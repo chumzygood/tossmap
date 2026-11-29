@@ -84,6 +84,9 @@ https://tossmap.com/oh/cleveland/medina-county-recycling-center/
 https://tossmap.com/oh/cleveland/lake-county-solid-waste-facility/
 https://tossmap.com/oh/cleveland/lorain-county-collection-center/
 https://tossmap.com/oh/cleveland/geauga-collection-facility/
+https://tossmap.com/oh/cleveland/brooklyn-heights-service-garage/
+https://tossmap.com/oh/cleveland/east-cleveland-service-department/
+https://tossmap.com/oh/cleveland/shaker-heights-public-works/
 https://tossmap.com/ky/louisville/haz-bin/
 https://tossmap.com/ky/louisville/waste-reduction-center/
 https://tossmap.com/ny/new-york/dsny-special-waste-drop-off-bronx/
@@ -123,6 +126,8 @@ https://tossmap.com/hi/honolulu/wahiawa-convenience-center/
 https://tossmap.com/hi/honolulu/e-opala-e-waste-drop-off-mapunapuna/
 https://tossmap.com/hi/honolulu/t-n-computer-recycling-south-beretania/
 https://tossmap.com/hi/honolulu/pacific-commercial-services-e-waste-kapolei/
+https://tossmap.com/hi/honolulu/t-n-computer-recycling-kapahulu/
+https://tossmap.com/hi/honolulu/t-n-computer-recycling-north-king/
 https://tossmap.com/md/baltimore/sisson-street-residential-recycling-center-hhw-days/
 https://tossmap.com/md/baltimore/eastern-residential-recycling-center/
 https://tossmap.com/md/baltimore/northwest-transfer-station-residential-drop-off/

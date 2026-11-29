@@ -894,6 +894,46 @@ for m in M:
         if f["name"]=="Household Chemicals & Computer Recycling Facility" and m["city"]=="Chicago":
             f["source"]="https://www.chicago.gov/city/en/depts/env/supp_info/environmental-permitting-and-inspection/hccrf.html"; f["checked"]=D28
 
+# --- Nov 29 2026 daily pass additions (each verified against cited official source on 2026-11-29) ---
+D29="2026-11-29"
+CUYCALL29=CUYCALL[0].upper()+CUYCALL[1:]
+add("Cleveland",
+  F("Brooklyn Heights Service Garage (computers, tires & batteries)","233 Tuxedo Avenue, Brooklyn Heights, OH",
+    "Computer equipment, scrap tires and rechargeable batteries: year-round, Mon–Fri 7am–2:30pm",
+    CUYM.format("brooklyn-heights"),
+    "Year-round: computer equipment including cell phones (no TVs); scrap tires (automotive only, 20 in. or less, no truck tires, no rims); rechargeable batteries; holiday lights; campaign signs",
+    "",
+    "Village of Brooklyn Heights Service Garage. Household hazardous waste (no latex paint) and large appliances are collected curbside on Fridays instead of at a drop-off; call the Service Garage for details. "+CUYCALL29+"Service Department (216) 351-0131",D29),
+  F("East Cleveland Service Department (scrap tires)","1610 Eddy Road, East Cleveland, OH",
+    "Scrap tires: Mon–Fri 7:30am–4pm",
+    CUYM.format("east-cleveland"),
+    "Scrap tires (automotive only, 20 in. or less, no rims). The city service garage also has the city's recycling drop-off bins (cans, cardboard, cartons, cups, glass bottles and jars, paper, plastic bottles, jugs and tubs, clear plastic clamshells)",
+    "",
+    "City of East Cleveland service department; East Cleveland has no curbside recycling, so recycling goes to the drop-off bins here. "+CUYCALL29+"Service Department (216) 681-2419",D29),
+  F("Shaker Heights Public Works (tires, batteries & HHW days)","15600 Chagrin Boulevard, Shaker Heights, OH",
+    "Scrap tires, rechargeable and vehicle batteries, fluorescent bulbs and scrap metal: Sat & Sun 8am–4pm; appliances Saturdays 8am–4pm. Computer equipment (2026): Jan 10–11, Apr 11–12, Apr 18–19, Aug 1–2 and Aug 8–9. HHW (2026): Apr 25–26, May 2–3, Sep 19–20 and Sep 26–27, 8am–4pm. All 2026 computer and HHW dates have passed; no 2027 dates are posted yet",
+    CUYM.format("shaker-heights"),
+    "Weekends: scrap tires (automotive only, 20 in. or less, no rims); rechargeable and vehicle batteries; fluorescent bulbs; scrap metal; campaign signs; appliances (Saturdays). On listed dates: computer equipment including cell phones (no TVs) and "+CUYACC.lower()[0]+CUYACC[1:],
+    "HHW free (Cuyahoga County HHW program); other fees not stated by source",
+    "City of Shaker Heights Public Works Department; residents only. Per the District's HHW page, HHW drop-offs do not take latex paint, batteries, fluorescent bulbs or business waste; Shaker Heights takes batteries and bulbs at its separate weekend drop-off. HHW program details: "+CUYU.format("shaker-heights")+". Service Department (216) 491-1490",D29))
+add("Honolulu",
+  F("T&N Computer Recycling (Kapahulu Avenue)","548 Kapahulu Avenue, Honolulu, HI 96815",
+    "Mon–Fri 9:15am–4:45pm; Sat 8am–3:30pm; closed for lunch 12:30–1pm",HDOH,HDACC,
+    "Free drop-off (T&N lists its drop-off sites as free)",
+    "Listed by the Hawaii State Department of Health as an Oahu collection location for covered electronic devices. T&N's own drop-off page says it takes all TVs and listed electronics in the bins, but no batteries of any kind (UPS backups with the battery in the unit are accepted), no hazardous materials, packaging, cardboard boxes, trash, or AC and refrigeration units: https://www.tncomputerrecycling.com/gallery. (808) 371-0281",D29),
+  F("T&N Computer Recycling (North King Street)","693 North King Street, Honolulu, HI 96817",
+    "Mon–Fri 9:15am–4:45pm; Sat 8am–3:30pm; closed for lunch 12:30–1pm",HDOH,HDACC,
+    "Free drop-off (T&N lists its drop-off sites as free)",
+    "Listed by the Hawaii State Department of Health as an Oahu collection location for covered electronic devices. T&N's own drop-off page says it takes all TVs and listed electronics in the bins, but no batteries of any kind (UPS backups with the battery in the unit are accepted), no hazardous materials, packaging, cardboard boxes, trash, or AC and refrigeration units: https://www.tncomputerrecycling.com/gallery. (808) 371-0281",D29))
+# Re-verified against the official page on 2026-11-29 (event dates unchanged: Baltimore Dec 4–5, Cleveland first Friday Dec 4,
+# CVWMA Dec 5, DC Dec 12 on DPW's Eventbrite list, Chesterfield Mar 13 and Oct 30, 2027).
+REVERIFIED29={"Sisson Street Residential Recycling Center (HHW days)","DPW Special Waste Collection Event – RFK Stadium Lot 8",
+  "Carr Center (Division of Waste)","Ridge Road Transfer Station","Securis First Saturday Electronics Recycling (CVWMA)",
+  "Chesterfield County Shred, E-Cycle & HHW Recycling Event (Fairgrounds)"}
+for m in M:
+    for f in m["facilities"]:
+        if f["name"] in REVERIFIED29: f["checked"]=D29
+
 # Stable facility URLs and reviewed answers live in a separate source-backed seed file.
 # A changed listing invalidates old answers instead of silently carrying them forward.
 import hashlib, re

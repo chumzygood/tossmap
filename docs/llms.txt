@@ -1,8 +1,8 @@
 # TossMap
 
-> Every TossMap listing is verified against an official government or facility-operator source. Each of the 230 sites includes that source link and a last-checked date. The data is unique because it is a source-backed, dated record — not an unverified aggregate. TossMap does not operate the listed facilities.
+> Every TossMap listing is verified against an official government or facility-operator source. Each of the 235 sites includes that source link and a last-checked date. The data is unique because it is a source-backed, dated record — not an unverified aggregate. TossMap does not operate the listed facilities.
 
-TossMap lists 230 drop-off sites across 54 US metro areas in 31 states. Listings include accepted materials, addresses, hours, fees and eligibility notes when the official source provides them. Rules and hours can change. Confirm with the linked operator before driving; a listing does not guarantee acceptance, availability or free service. Do not treat household waste listings as permission to bring commercial waste.
+TossMap lists 235 drop-off sites across 54 US metro areas in 31 states. Listings include accepted materials, addresses, hours, fees and eligibility notes when the official source provides them. Rules and hours can change. Confirm with the linked operator before driving; a listing does not guarantee acceptance, availability or free service. Do not treat household waste listings as permission to bring commercial waste.
 
 A complete plain-text dump of every listing is in [llms-full.txt](https://tossmap.com/llms-full.txt).
 API for agents: https://api.tossmap.com/llms.txt — paid per call in USDC via x402; free coverage checks and 3 free searches/day.
@@ -10,12 +10,12 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 
 ## Find a drop-off
 - [Cities and materials](https://tossmap.com/): directory index
-- [Paint](https://tossmap.com/paint/): 149 official listings in 49 metro areas
-- [Electronics (e-waste)](https://tossmap.com/e-waste/): 142 official listings in 32 metro areas
-- [Tires](https://tossmap.com/tires/): 129 official listings in 27 metro areas
-- [Batteries](https://tossmap.com/batteries/): 156 official listings in 51 metro areas
+- [Paint](https://tossmap.com/paint/): 150 official listings in 49 metro areas
+- [Electronics (e-waste)](https://tossmap.com/e-waste/): 146 official listings in 32 metro areas
+- [Tires](https://tossmap.com/tires/): 132 official listings in 27 metro areas
+- [Batteries](https://tossmap.com/batteries/): 159 official listings in 51 metro areas
 - [Motor oil](https://tossmap.com/motor-oil/): 116 official listings in 30 metro areas
-- [Household chemicals](https://tossmap.com/household-chemicals/): 137 official listings in 47 metro areas
+- [Household chemicals](https://tossmap.com/household-chemicals/): 138 official listings in 47 metro areas
 
 ## Cities
 - [Albuquerque, NM](https://tossmap.com/nm/albuquerque/)
@@ -132,6 +132,9 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 - [Lake County Solid Waste Facility (e-waste, tires & Saturday HHW) — Cleveland, OH](https://tossmap.com/oh/cleveland/lake-county-solid-waste-facility/)
 - [Lorain County Collection Center (HHW, tires & electronics) — Cleveland, OH](https://tossmap.com/oh/cleveland/lorain-county-collection-center/)
 - [Geauga Collection Facility (HHW, electronics & appliances) — Cleveland, OH](https://tossmap.com/oh/cleveland/geauga-collection-facility/)
+- [Brooklyn Heights Service Garage (computers, tires & batteries) — Cleveland, OH](https://tossmap.com/oh/cleveland/brooklyn-heights-service-garage/)
+- [East Cleveland Service Department (scrap tires) — Cleveland, OH](https://tossmap.com/oh/cleveland/east-cleveland-service-department/)
+- [Shaker Heights Public Works (tires, batteries & HHW days) — Cleveland, OH](https://tossmap.com/oh/cleveland/shaker-heights-public-works/)
 - [SWACO Household Hazardous Waste Drop-Off — Columbus, OH](https://tossmap.com/oh/columbus/swaco-household-hazardous-waste-drop-off/)
 - [SWACO Recycling Convenience Center — Columbus, OH](https://tossmap.com/oh/columbus/swaco-recycling-convenience-center/)
 - [Dallas County Home Chemical Collection Center — Dallas, TX](https://tossmap.com/tx/dallas/dallas-county-home-chemical-collection-center/)
@@ -165,6 +168,8 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 - [E-Opala (e-waste drop-off, Māpunapuna) — Honolulu, HI](https://tossmap.com/hi/honolulu/e-opala-e-waste-drop-off-mapunapuna/)
 - [T&N Computer Recycling (South Beretania Street) — Honolulu, HI](https://tossmap.com/hi/honolulu/t-n-computer-recycling-south-beretania/)
 - [Pacific Commercial Services (e-waste drop-off, Kapolei) — Honolulu, HI](https://tossmap.com/hi/honolulu/pacific-commercial-services-e-waste-kapolei/)
+- [T&N Computer Recycling (Kapahulu Avenue) — Honolulu, HI](https://tossmap.com/hi/honolulu/t-n-computer-recycling-kapahulu/)
+- [T&N Computer Recycling (North King Street) — Honolulu, HI](https://tossmap.com/hi/honolulu/t-n-computer-recycling-north-king/)
 - [Environmental Service Center – South — Houston, TX](https://tossmap.com/tx/houston/environmental-service-center-south/)
 - [Environmental Service Center – North — Houston, TX](https://tossmap.com/tx/houston/environmental-service-center-north/)
 - [Residential Drop-Off Center – North — Houston, TX](https://tossmap.com/tx/houston/residential-drop-off-center-north/)

@@ -531,7 +531,7 @@ def material_seo(s, n, nsites, nmetros):
     h1=f"Where to drop off {low} near you"
     desc=f"{plural(nsites,'official '+low+' drop-off location')} in {nmetros} US metro areas, with addresses, hours, limits and source links."
     if s=="tires":
-        title=f"Tire disposal near me: {nsites} official drop-off sites in {nmetros} metros | TossMap"
+        title=f"Tire disposal near me: {nsites} official drop-off sites | TossMap"
         h1="Tire disposal near you: official drop-off sites by city"
         desc=f"Tire disposal near you: {nsites} official drop-off sites in {nmetros} US metros, with addresses, hours, tire limits, fees and a source link for every listing."
     elif s=="e-waste":
@@ -544,7 +544,7 @@ def material_seo(s, n, nsites, nmetros):
         # Battery types differ by site (some take only vehicle/lead-acid batteries); each listing states what it takes.
         desc=f"Battery disposal near you: {nsites} official drop-off sites in {nmetros} US metros, from Portland to NYC. Battery types each site takes, hours and source links."
     elif s=="household-chemicals":
-        title=f"Household hazardous waste disposal near me: {nsites} sites by city | TossMap"
+        title=f"Household hazardous waste disposal near me: {nsites} sites | TossMap"
         h1="Household hazardous waste disposal near you"
         # Do not claim every listing takes cleaners and pesticides; those appear on some, not all, household-chemicals sites.
         desc=f"Household hazardous waste (HHW) disposal near you: {nsites} official drop-off sites in {nmetros} US metros, with hours, limits and source links."
@@ -974,6 +974,8 @@ for (sn,st),ms in sorted(states.items()):
         short={"Electronics (e-waste)":"e-waste","Household chemicals":"chemicals"}
         tl=[short.get(n,n).lower() for _,n in have if n!="Household chemicals"][:3]
         title=f"Where to dump {', '.join(tl[:-1])+' & '+tl[-1] if len(tl)>1 else (tl[0] if tl else 'hazardous waste')} in {m['city']}, {st} | TossMap"
+        # SEO length guard (Nov 29 2026): city titles over 70 chars name the first two materials only.
+        if len(title)>70 and len(tl)>2: title=f"Where to dump {tl[0]} & {tl[1]} in {m['city']}, {st} | TossMap"
         what=", ".join(n.split(" (")[0].lower() for _,n in have[:4]) or "household hazardous waste"
         desc=(f"{plural(len(fs),'official drop-off site')} in {m['city']}, {st} for {what}: addresses, hours, fees and source links, last checked {chk}." if fs
               else f"How {m['city']}, {st} handles household hazardous waste, from official sources.")

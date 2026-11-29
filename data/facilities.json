@@ -4524,7 +4524,7 @@
     "fees": "Free",
     "notes": "DC residents only; register in advance on Eventbrite; bring proof of residency and registration. The Nov 14 event has been held; no later 2026–27 date is listed yet.",
     "source": "https://dpw.dc.gov/specialwaste",
-    "checked": "2026-11-27",
+    "checked": "2026-11-29",
     "slug": "dpw-special-waste-collection-event-rfk-stadium-lot-8",
     "questions": {
      "residents_only": {
@@ -6316,7 +6316,7 @@
     "fees": "Free",
     "notes": "Baltimore City residents only; materials in original labeled packaging; no commercial vehicles. 410-396-7250",
     "source": "https://www.baltimorecity.gov/publicworks/recycling-services/household-hazardous-waste-recycling",
-    "checked": "2026-11-27",
+    "checked": "2026-11-29",
     "slug": "sisson-street-residential-recycling-center-hhw-days",
     "questions": {
      "residents_only": {
@@ -9564,7 +9564,7 @@
     "fees": "Free",
     "notes": "City of Cleveland residents only",
     "source": "https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste",
-    "checked": "2026-11-27",
+    "checked": "2026-11-29",
     "slug": "carr-center-division-of-waste",
     "questions": {
      "residents_only": {
@@ -9628,7 +9628,7 @@
     "fees": "Free for qualifying resident drop-offs; fee may apply beyond tire/dump limits",
     "notes": "City of Cleveland residents only; proof of residency required for drop-off",
     "source": "https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste",
-    "checked": "2026-11-27",
+    "checked": "2026-11-29",
     "slug": "ridge-road-transfer-station",
     "questions": {
      "residents_only": {
@@ -12179,6 +12179,198 @@
     "operator": "Geauga-Trumbull Solid Waste Management District",
     "source_notice": "",
     "questions_reviewed": "2026-11-28"
+   },
+   {
+    "name": "Brooklyn Heights Service Garage (computers, tires & batteries)",
+    "address": "233 Tuxedo Avenue, Brooklyn Heights, OH",
+    "hours": "Computer equipment, scrap tires and rechargeable batteries: year-round, Mon–Fri 7am–2:30pm",
+    "accepts": "Year-round: computer equipment including cell phones (no TVs); scrap tires (automotive only, 20 in. or less, no truck tires, no rims); rechargeable batteries; holiday lights; campaign signs",
+    "fees": "",
+    "notes": "Village of Brooklyn Heights Service Garage. Household hazardous waste (no latex paint) and large appliances are collected curbside on Fridays instead of at a drop-off; call the Service Garage for details. The District says most communities accept waste only from their own residents, so call the city before going. Service Department (216) 351-0131",
+    "source": "https://cuyahogarecycles.org/recycle-in/brooklyn-heights/",
+    "checked": "2026-11-29",
+    "slug": "brooklyn-heights-service-garage",
+    "questions": {
+     "residents_only": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "id_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "appointment_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "fee_charged": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "tires": {
+      "answer": "yes",
+      "evidence": "CuyahogaRecycles Brooklyn Heights page (https://cuyahogarecycles.org/recycle-in/brooklyn-heights/, fetched 2026-11-29): “Brooklyn Heights has a year-round drop-off for scrap tires at the Brooklyn Heights Service Garage. Automotive only (20\" or less), NO TRUCK TIRES, and no tires on rims.”"
+     },
+     "paint": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "e_waste": {
+      "answer": "yes",
+      "evidence": "CuyahogaRecycles Brooklyn Heights page (https://cuyahogarecycles.org/recycle-in/brooklyn-heights/, fetched 2026-11-29): “Brooklyn Heights has a year-round drop-off for computer equipment at the Brooklyn Heights Service Garage. Hours are Monday-Friday from 7:00 AM-2:30 PM. No TVs accepted.”"
+     },
+     "batteries": {
+      "answer": "yes",
+      "evidence": "Rechargeable — CuyahogaRecycles Brooklyn Heights page (https://cuyahogarecycles.org/recycle-in/brooklyn-heights/, fetched 2026-11-29): “Brooklyn Heights has a year-round drop-off for rechargeable batteries at the Brooklyn Heights Service Garage. Hours are Monday-Friday from 7:00 AM-2:30 PM.”"
+     },
+     "motor_oil": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "household_chemicals": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "quantity_limits": {
+      "answer": "yes",
+      "evidence": "CuyahogaRecycles Brooklyn Heights page (https://cuyahogarecycles.org/recycle-in/brooklyn-heights/, fetched 2026-11-29): tires: “Automotive only (20\" or less), NO TRUCK TIRES, and no tires on rims.”"
+     },
+     "businesses_accepted": {
+      "answer": "not stated by source",
+      "evidence": ""
+     }
+    },
+    "operator": "Village of Brooklyn Heights (Cuyahoga County Solid Waste District listing)",
+    "source_notice": "",
+    "questions_reviewed": "2026-11-29"
+   },
+   {
+    "name": "East Cleveland Service Department (scrap tires)",
+    "address": "1610 Eddy Road, East Cleveland, OH",
+    "hours": "Scrap tires: Mon–Fri 7:30am–4pm",
+    "accepts": "Scrap tires (automotive only, 20 in. or less, no rims). The city service garage also has the city's recycling drop-off bins (cans, cardboard, cartons, cups, glass bottles and jars, paper, plastic bottles, jugs and tubs, clear plastic clamshells)",
+    "fees": "",
+    "notes": "City of East Cleveland service department; East Cleveland has no curbside recycling, so recycling goes to the drop-off bins here. The District says most communities accept waste only from their own residents, so call the city before going. Service Department (216) 681-2419",
+    "source": "https://cuyahogarecycles.org/recycle-in/east-cleveland/",
+    "checked": "2026-11-29",
+    "slug": "east-cleveland-service-department",
+    "questions": {
+     "residents_only": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "id_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "appointment_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "fee_charged": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "tires": {
+      "answer": "yes",
+      "evidence": "CuyahogaRecycles East Cleveland page (https://cuyahogarecycles.org/recycle-in/east-cleveland/, fetched 2026-11-29): “East Cleveland has a drop-off for scrap tires at the city service department. Automotive only (20\" or less) and no tires on rims. Hours are Monday-Friday 7:30 AM-4:00 PM.”"
+     },
+     "paint": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "e_waste": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "batteries": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "motor_oil": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "household_chemicals": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "quantity_limits": {
+      "answer": "yes",
+      "evidence": "CuyahogaRecycles East Cleveland page (https://cuyahogarecycles.org/recycle-in/east-cleveland/, fetched 2026-11-29): tires: “Automotive only (20\" or less) and no tires on rims.”"
+     },
+     "businesses_accepted": {
+      "answer": "not stated by source",
+      "evidence": ""
+     }
+    },
+    "operator": "City of East Cleveland (Cuyahoga County Solid Waste District listing)",
+    "source_notice": "",
+    "questions_reviewed": "2026-11-29"
+   },
+   {
+    "name": "Shaker Heights Public Works (tires, batteries & HHW days)",
+    "address": "15600 Chagrin Boulevard, Shaker Heights, OH",
+    "hours": "Scrap tires, rechargeable and vehicle batteries, fluorescent bulbs and scrap metal: Sat & Sun 8am–4pm; appliances Saturdays 8am–4pm. Computer equipment (2026): Jan 10–11, Apr 11–12, Apr 18–19, Aug 1–2 and Aug 8–9. HHW (2026): Apr 25–26, May 2–3, Sep 19–20 and Sep 26–27, 8am–4pm. All 2026 computer and HHW dates have passed; no 2027 dates are posted yet",
+    "accepts": "Weekends: scrap tires (automotive only, 20 in. or less, no rims); rechargeable and vehicle batteries; fluorescent bulbs; scrap metal; campaign signs; appliances (Saturdays). On listed dates: computer equipment including cell phones (no TVs) and household hazardous waste (oil-based paint, solvents, automotive fluids, aerosols, pesticides, pool chemicals, household cleaners). No latex paint",
+    "fees": "HHW free (Cuyahoga County HHW program); other fees not stated by source",
+    "notes": "City of Shaker Heights Public Works Department; residents only. Per the District's HHW page, HHW drop-offs do not take latex paint, batteries, fluorescent bulbs or business waste; Shaker Heights takes batteries and bulbs at its separate weekend drop-off. HHW program details: https://cuyahogarecycles.org/recycle-in/shaker-heights/household_hazardous_waste/. Service Department (216) 491-1490",
+    "source": "https://cuyahogarecycles.org/recycle-in/shaker-heights/",
+    "checked": "2026-11-29",
+    "slug": "shaker-heights-public-works",
+    "questions": {
+     "residents_only": {
+      "answer": "yes",
+      "evidence": "CuyahogaRecycles Shaker Heights page (https://cuyahogarecycles.org/recycle-in/shaker-heights/, fetched 2026-11-29): tires, batteries, computers and HHW: “Residents only.” (e.g. “Shaker Heights has a drop-off for scrap tires on Saturdays and Sundays at the Shaker Heights Public Works Department. Residents only.”)"
+     },
+     "id_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "appointment_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "fee_charged": {
+      "answer": "no",
+      "evidence": "HHW only — CuyahogaRecycles Shaker Heights household hazardous waste page (https://cuyahogarecycles.org/recycle-in/shaker-heights/household_hazardous_waste/, fetched 2026-11-29): “The program is free to all Cuyahoga County households”. (Tire, battery and computer drop-off fees not stated.)"
+     },
+     "tires": {
+      "answer": "yes",
+      "evidence": "CuyahogaRecycles Shaker Heights page (https://cuyahogarecycles.org/recycle-in/shaker-heights/, fetched 2026-11-29): “Shaker Heights has a drop-off for scrap tires on Saturdays and Sundays at the Shaker Heights Public Works Department. Residents only. Hours are 8:00 AM-4:00 PM. Automotive tires only (20\" or less) and no tires on rims.”"
+     },
+     "paint": {
+      "answer": "yes",
+      "evidence": "Oil-based only, on HHW dates — CuyahogaRecycles Shaker Heights household hazardous waste page (https://cuyahogarecycles.org/recycle-in/shaker-heights/household_hazardous_waste/, fetched 2026-11-29): HHW examples include “oil or solvent-based paint”; Shaker Heights: “No latex paint.”"
+     },
+     "e_waste": {
+      "answer": "yes",
+      "evidence": "Listed 2026 dates only (all passed) — CuyahogaRecycles Shaker Heights page (https://cuyahogarecycles.org/recycle-in/shaker-heights/, fetched 2026-11-29): “In 2026, Shaker Heights will have a drop-off for computer equipment on January 10-11, April 11-12, April 18-19, August 1-2, and August 8-9 at the Shaker Heights Public Works Department. Residents only. Hours are 8:00 AM-4:00 PM. No TVs accepted.”"
+     },
+     "batteries": {
+      "answer": "yes",
+      "evidence": "Rechargeable and vehicle batteries, weekend drop-off — CuyahogaRecycles Shaker Heights page (https://cuyahogarecycles.org/recycle-in/shaker-heights/, fetched 2026-11-29): “Shaker Heights has a drop-off for rechargeable batteries and vehicle batteries on Saturdays and Sundays at the Shaker Heights Public Works Department. Residents only. Hours are 8:00 AM-4:00 PM.”"
+     },
+     "motor_oil": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "household_chemicals": {
+      "answer": "yes",
+      "evidence": "Listed 2026 dates only (all passed) — CuyahogaRecycles Shaker Heights page (https://cuyahogarecycles.org/recycle-in/shaker-heights/, fetched 2026-11-29): “In 2026, Shaker Heights will have a drop-off for household hazardous waste on April 25-26, May 2-3, September 19-20, and September 26-27 at the Shaker Heights Public Works Department. Residents only. Hours are 8:00 AM-4:00 PM. No latex paint.” CuyahogaRecycles Shaker Heights household hazardous waste page (https://cuyahogarecycles.org/recycle-in/shaker-heights/household_hazardous_waste/, fetched 2026-11-29): examples include solvents, automotive fluids, aerosols, pesticides, pool chemicals and household cleaners."
+     },
+     "quantity_limits": {
+      "answer": "yes",
+      "evidence": "CuyahogaRecycles Shaker Heights page (https://cuyahogarecycles.org/recycle-in/shaker-heights/, fetched 2026-11-29): tires: “Automotive tires only (20\" or less) and no tires on rims.”"
+     },
+     "businesses_accepted": {
+      "answer": "no",
+      "evidence": "CuyahogaRecycles Shaker Heights household hazardous waste page (https://cuyahogarecycles.org/recycle-in/shaker-heights/household_hazardous_waste/, fetched 2026-11-29): “Businesses must contract with a licensed company for proper disposal or recycling.”"
+     }
+    },
+    "operator": "City of Shaker Heights (Cuyahoga County Solid Waste District program)",
+    "source_notice": "",
+    "questions_reviewed": "2026-11-29"
    }
   ],
   "note": ""
@@ -12964,7 +13156,7 @@
     "fees": "Fees apply to some items (e.g. computers/laptops with hard drives $5, LCD TV $25, CRT TV $28–$35, LCD monitor $10); many items free. Credit or debit cards only (no cash or checks)",
     "notes": "Central Virginia Waste Management Authority (CVWMA) contractor Securis runs this monthly event; CVWMA says it is open to all residents of Central Virginia. Item list and fee table: https://securis.com/events/richmond-recycling-events/",
     "source": "https://cvwma.com/cvwma-locations/henrico-2/",
-    "checked": "2026-11-27",
+    "checked": "2026-11-29",
     "slug": "securis-first-saturday-electronics-recycling-henrico",
     "questions": {
      "residents_only": {
@@ -13604,7 +13796,7 @@
     "fees": "HHW and paper shredding free; CRT TVs $28 (27 inch or less) or $37 (over 27 inch); hard drive, phone and tablet shredding $8–$10.50 per item; other electronics $5.25–$40 per item",
     "notes": "Chesterfield County recycling event for county residents, listed on the CVWMA events calendar (Oct 30, 2027 event: https://cvwma.com/event/chesterfield-county-shred-e-cycle-and-household-household-waste-recycling-event/). Limits: acids, bases and solvents under 5 gallons each; pool chemicals 2 bags or 5 containers, under 3 gallons; pesticides/herbicides 5 containers, under 3 gallons; fertilizers 2 bags; thermostats/thermometers 2",
     "source": "https://cvwma.com/event/chesterfield-county-shred-e-cycle-and-household-hazardous-waste-recycling/",
-    "checked": "2026-11-27",
+    "checked": "2026-11-29",
     "slug": "chesterfield-county-shred-e-cycle-hhw-event-fairgrounds",
     "questions": {
      "residents_only": {
@@ -14976,49 +15168,49 @@
       "evidence": ""
      },
      "appointment_required": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "no",
+      "evidence": "E-Opala Oahu FAQ page (https://eopala.com/page/frequently-asked-questions-faq/?pid=235, fetched 2026-11-29): “For e-waste drop-offs appointments are not required, but preferred.”"
      },
      "fee_charged": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "yes",
+      "evidence": "Some items (most are free) — E-Opala Oahu FAQ page (https://eopala.com/page/frequently-asked-questions-faq/?pid=235, fetched 2026-11-29): “Most items are accepted free of charge . Fees may apply for certain items (e.g.,loose batteries).”"
      },
      "tires": {
       "answer": "not stated by source",
       "evidence": ""
      },
      "paint": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "no",
+      "evidence": "E-Opala Oahu Accepted E-Waste Items page (https://eopala.com/page/accepted-e-waste-items/?pid=811, updated July 31, 2025, fetched 2026-11-29): Items we do NOT accept: “Hazardous Materials (e.g., chemicals, cleaners, paint)”."
      },
      "e_waste": {
       "answer": "yes",
       "evidence": "Hawaii State Department of Health E-waste Collection Locations page (https://health.hawaii.gov/ewaste/e-waste-collection-locations/, fetched 2026-11-26): “Recycling Options for Computers, Monitors, Laptops, Tablets/E-Readers, Printers, Television, facsimile machines, videocassette recorders, … video game consoles.” City & County of Honolulu (Oahu): “E-Opala inc 2627 Kilihau St. (Mapunapuna) Honolulu, 96819 Hours: Daily 9:00 am – 4:30 pm”."
      },
      "batteries": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "yes",
+      "evidence": "For a fee — E-Opala Oahu Accepted E-Waste Items page (https://eopala.com/page/accepted-e-waste-items/?pid=811, updated July 31, 2025, fetched 2026-11-29): Batteries: “UPS backups Alkaline* Nickel Metal Hydride (Ni-MH)* Nickel Cadmium (Ni-Cd)* Lithium-ion * Lead Acid” — “Batteries are collected for a fee, please contact us for pricing”."
      },
      "motor_oil": {
       "answer": "not stated by source",
       "evidence": ""
      },
      "household_chemicals": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "no",
+      "evidence": "E-Opala Oahu Accepted E-Waste Items page (https://eopala.com/page/accepted-e-waste-items/?pid=811, updated July 31, 2025, fetched 2026-11-29): Items we do NOT accept: “Hazardous Materials (e.g., chemicals, cleaners, paint)”."
      },
      "quantity_limits": {
       "answer": "not stated by source",
       "evidence": ""
      },
      "businesses_accepted": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "yes",
+      "evidence": "E-Opala Oahu FAQ page (https://eopala.com/page/frequently-asked-questions-faq/?pid=235, fetched 2026-11-29): “Can businesses or schools drop off e-waste? Yes, Absolutely!”"
      }
     },
     "operator": "E-Opala Inc. (Hawaii DOH-listed collector)",
     "source_notice": "",
-    "questions_reviewed": "2026-11-26"
+    "questions_reviewed": "2026-11-29"
    },
    {
     "name": "T&N Computer Recycling (South Beretania Street)",
@@ -15044,8 +15236,8 @@
       "evidence": ""
      },
      "fee_charged": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "no",
+      "evidence": "T&N Computer Recycling Free Drop-off Locations page (https://www.tncomputerrecycling.com/gallery, fetched 2026-11-29; its site schedule is labelled valid to 01-01-2026, the acceptance rules are not dated): “FREE Electronics & Television Drop-off Locations” lists “1436 S Beretania Street Honolulu, HI”."
      },
      "tires": {
       "answer": "not stated by source",
@@ -15060,16 +15252,16 @@
       "evidence": "Hawaii State Department of Health E-waste Collection Locations page (https://health.hawaii.gov/ewaste/e-waste-collection-locations/, fetched 2026-11-26): “Recycling Options for Computers, Monitors, Laptops, Tablets/E-Readers, Printers, Television, facsimile machines, videocassette recorders, … video game consoles.” City & County of Honolulu (Oahu): “T & N Computer Recycling 1436 S Beretania Street, Honolulu 96814 Hours: Monday-Friday: 9:15 am – 4:45 pm, Saturday: 8:00 am – 3:00 pm, Closed for lunch from 12:30 pm – 1:00 pm”."
      },
      "batteries": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "no",
+      "evidence": "Loose batteries (UPS units with the battery inside are accepted) — T&N Computer Recycling Free Drop-off Locations page (https://www.tncomputerrecycling.com/gallery, fetched 2026-11-29; its site schedule is labelled valid to 01-01-2026, the acceptance rules are not dated): Non-Acceptable items: “NO BATTERIES OF ANY KIND”; Acceptable: “UPS back up battery with Battery in unit”."
      },
      "motor_oil": {
       "answer": "not stated by source",
       "evidence": ""
      },
      "household_chemicals": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "no",
+      "evidence": "T&N Computer Recycling Free Drop-off Locations page (https://www.tncomputerrecycling.com/gallery, fetched 2026-11-29; its site schedule is labelled valid to 01-01-2026, the acceptance rules are not dated): Non-Acceptable items: “NO HAZARDOUS MATERIALS”."
      },
      "quantity_limits": {
       "answer": "not stated by source",
@@ -15082,7 +15274,7 @@
     },
     "operator": "T&N Computer Recycling (Hawaii DOH-listed collector)",
     "source_notice": "",
-    "questions_reviewed": "2026-11-26"
+    "questions_reviewed": "2026-11-29"
    },
    {
     "name": "Pacific Commercial Services (e-waste drop-off, Kapolei)",
@@ -15147,6 +15339,134 @@
     "operator": "Pacific Commercial Services, Inc. (Hawaii DOH-listed collector)",
     "source_notice": "",
     "questions_reviewed": "2026-11-27"
+   },
+   {
+    "name": "T&N Computer Recycling (Kapahulu Avenue)",
+    "address": "548 Kapahulu Avenue, Honolulu, HI 96815",
+    "hours": "Mon–Fri 9:15am–4:45pm; Sat 8am–3:30pm; closed for lunch 12:30–1pm",
+    "accepts": "Covered electronic devices under Hawaii's Electronic Device Recycling and Recovery Law: computers, monitors, laptops, tablets and e-readers, printers, TVs (9 in. screen or larger), fax machines, VCRs, DVD players and recorders, portable digital music players, household routers and modems, and peripherals (keyboards, mice, cords, power supplies and adapters, computer or TV speakers and sound bars, video game consoles)",
+    "fees": "Free drop-off (T&N lists its drop-off sites as free)",
+    "notes": "Listed by the Hawaii State Department of Health as an Oahu collection location for covered electronic devices. T&N's own drop-off page says it takes all TVs and listed electronics in the bins, but no batteries of any kind (UPS backups with the battery in the unit are accepted), no hazardous materials, packaging, cardboard boxes, trash, or AC and refrigeration units: https://www.tncomputerrecycling.com/gallery. (808) 371-0281",
+    "source": "https://health.hawaii.gov/ewaste/e-waste-collection-locations/",
+    "checked": "2026-11-29",
+    "slug": "t-n-computer-recycling-kapahulu",
+    "questions": {
+     "residents_only": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "id_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "appointment_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "fee_charged": {
+      "answer": "no",
+      "evidence": "T&N Computer Recycling Free Drop-off Locations page (https://www.tncomputerrecycling.com/gallery, fetched 2026-11-29; its site schedule is labelled valid to 01-01-2026, the acceptance rules are not dated): “FREE Electronics & Television Drop-off Locations” lists “548 Kapahulu Ave Honolulu, HI”."
+     },
+     "tires": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "paint": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "e_waste": {
+      "answer": "yes",
+      "evidence": "Hawaii State Department of Health E-waste Collection Locations page (https://health.hawaii.gov/ewaste/e-waste-collection-locations/, fetched 2026-11-29): “Recycling Options for Computers, Monitors, Laptops, Tablets/E-Readers, Printers, Television, …” City & County of Honolulu (Oahu), T & N Computer Recycling: “548 Kapahulu Avenue, Honolulu 96815 Hours: Monday-Friday: 9:15 am – 4:45 pm, Saturday: 8:00 am – 3:30 pm”."
+     },
+     "batteries": {
+      "answer": "no",
+      "evidence": "Loose batteries (UPS units with the battery inside are accepted) — T&N Computer Recycling Free Drop-off Locations page (https://www.tncomputerrecycling.com/gallery, fetched 2026-11-29; its site schedule is labelled valid to 01-01-2026, the acceptance rules are not dated): Non-Acceptable items: “NO BATTERIES OF ANY KIND”; Acceptable: “UPS back up battery with Battery in unit”."
+     },
+     "motor_oil": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "household_chemicals": {
+      "answer": "no",
+      "evidence": "T&N Computer Recycling Free Drop-off Locations page (https://www.tncomputerrecycling.com/gallery, fetched 2026-11-29; its site schedule is labelled valid to 01-01-2026, the acceptance rules are not dated): Non-Acceptable items: “NO HAZARDOUS MATERIALS”."
+     },
+     "quantity_limits": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "businesses_accepted": {
+      "answer": "not stated by source",
+      "evidence": ""
+     }
+    },
+    "operator": "T&N Computer Recycling (Hawaii DOH-listed collector)",
+    "source_notice": "",
+    "questions_reviewed": "2026-11-29"
+   },
+   {
+    "name": "T&N Computer Recycling (North King Street)",
+    "address": "693 North King Street, Honolulu, HI 96817",
+    "hours": "Mon–Fri 9:15am–4:45pm; Sat 8am–3:30pm; closed for lunch 12:30–1pm",
+    "accepts": "Covered electronic devices under Hawaii's Electronic Device Recycling and Recovery Law: computers, monitors, laptops, tablets and e-readers, printers, TVs (9 in. screen or larger), fax machines, VCRs, DVD players and recorders, portable digital music players, household routers and modems, and peripherals (keyboards, mice, cords, power supplies and adapters, computer or TV speakers and sound bars, video game consoles)",
+    "fees": "Free drop-off (T&N lists its drop-off sites as free)",
+    "notes": "Listed by the Hawaii State Department of Health as an Oahu collection location for covered electronic devices. T&N's own drop-off page says it takes all TVs and listed electronics in the bins, but no batteries of any kind (UPS backups with the battery in the unit are accepted), no hazardous materials, packaging, cardboard boxes, trash, or AC and refrigeration units: https://www.tncomputerrecycling.com/gallery. (808) 371-0281",
+    "source": "https://health.hawaii.gov/ewaste/e-waste-collection-locations/",
+    "checked": "2026-11-29",
+    "slug": "t-n-computer-recycling-north-king",
+    "questions": {
+     "residents_only": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "id_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "appointment_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "fee_charged": {
+      "answer": "no",
+      "evidence": "T&N Computer Recycling Free Drop-off Locations page (https://www.tncomputerrecycling.com/gallery, fetched 2026-11-29; its site schedule is labelled valid to 01-01-2026, the acceptance rules are not dated): “FREE Electronics & Television Drop-off Locations” lists “693 North King Street Honolulu, HI”."
+     },
+     "tires": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "paint": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "e_waste": {
+      "answer": "yes",
+      "evidence": "Hawaii State Department of Health E-waste Collection Locations page (https://health.hawaii.gov/ewaste/e-waste-collection-locations/, fetched 2026-11-29): “Recycling Options for Computers, Monitors, Laptops, Tablets/E-Readers, Printers, Television, …” City & County of Honolulu (Oahu), T & N Computer Recycling: “693 North King Street, Honolulu 96817 Hours: Monday-Friday: 9:15 am – 4:45 pm, Saturday: 8:00 am – 3:30 pm”."
+     },
+     "batteries": {
+      "answer": "no",
+      "evidence": "Loose batteries (UPS units with the battery inside are accepted) — T&N Computer Recycling Free Drop-off Locations page (https://www.tncomputerrecycling.com/gallery, fetched 2026-11-29; its site schedule is labelled valid to 01-01-2026, the acceptance rules are not dated): Non-Acceptable items: “NO BATTERIES OF ANY KIND”; Acceptable: “UPS back up battery with Battery in unit”."
+     },
+     "motor_oil": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "household_chemicals": {
+      "answer": "no",
+      "evidence": "T&N Computer Recycling Free Drop-off Locations page (https://www.tncomputerrecycling.com/gallery, fetched 2026-11-29; its site schedule is labelled valid to 01-01-2026, the acceptance rules are not dated): Non-Acceptable items: “NO HAZARDOUS MATERIALS”."
+     },
+     "quantity_limits": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "businesses_accepted": {
+      "answer": "not stated by source",
+      "evidence": ""
+     }
+    },
+    "operator": "T&N Computer Recycling (Hawaii DOH-listed collector)",
+    "source_notice": "",
+    "questions_reviewed": "2026-11-29"
    }
   ],
   "note": "Household chemical HHW is appointment-only at city drop-off events (200-appointment cap). The final 2026 event was held Sat Nov 7; 2027 dates are TBD. Call (808) 768-3201 or email hhw@honolulu.gov. Source: https://www.honolulu.gov/env/ref/hhw-2/ (checked 2026-11-10)"

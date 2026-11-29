@@ -50,7 +50,7 @@ class FacilityTests(unittest.TestCase):
                 for k,a in f['questions'].items():
                     self.assertIn(a['answer'],('yes','no',UNKNOWN))
                     if a['answer']!=UNKNOWN: self.assertTrue(a['evidence'],(f['name'],k))
-        self.assertEqual(len(paths),230)
+        self.assertEqual(len(paths),235)
         self.assertEqual(len(set(paths)),len(paths))
     def test_all_facility_pages_and_visible_schema(self):
         sitemap={u.text for u in ET.parse('docs/sitemap.xml').getroot().iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')}
@@ -81,9 +81,9 @@ class FacilityTests(unittest.TestCase):
                     if f['questions'][key]['answer']=='yes':
                         anchor=f'/{ms}/#{slug(m["city"])}-{slug(m["st"])}'
                         self.assertIn(anchor,doc.links); self.assertIn(anchor.split('#')[1],read(f'/{ms}/').ids)
-        self.assertEqual(len(queue),230); self.assertEqual(len(set(queue)),230)
+        self.assertEqual(len(queue),235); self.assertEqual(len(set(queue)),235)
         self.assertTrue(queue[0].startswith(BASE+'/va/richmond/'))
-        self.assertEqual(len(sitemap),327)
+        self.assertEqual(len(sitemap),332)
     def test_state_pages_itemlist_matches_city_links(self):
         states={}
         for m in D: states.setdefault(m['st'],[]).append(m)
@@ -184,15 +184,21 @@ class FacilityTests(unittest.TestCase):
         tires=Path('docs/tires/index.html').read_text()
         hhw=Path('docs/household-chemicals/index.html').read_text()
         home=Path('docs/index.html').read_text()
-        self.assertIn(f'<title>Tire disposal near me: {tn} official drop-off sites in {tm} metros | TossMap</title>',tires)
+        self.assertIn(f'<title>Tire disposal near me: {tn} official drop-off sites | TossMap</title>',tires)
         self.assertIn('<h1>Tire disposal near you: official drop-off sites by city</h1>',tires)
         self.assertIn(f'content="Tire disposal near you: {tn} official drop-off sites in {tm} US metros, with addresses, hours, tire limits, fees and a source link for every listing."',tires)
         self.assertIn('<h2>Where is tire disposal near me?</h2>',tires)
         self.assertIn(f'TossMap lists {tn} official drop-off sites in {tm} US metro areas that list tires as accepted.',tires)
-        self.assertIn(f'<title>Household hazardous waste disposal near me: {hn} sites by city | TossMap</title>',hhw)
+        self.assertIn(f'<title>Household hazardous waste disposal near me: {hn} sites | TossMap</title>',hhw)
         self.assertIn('<h1>Household hazardous waste disposal near you</h1>',hhw)
         self.assertIn(f'content="Household hazardous waste (HHW) disposal near you: {hn} official drop-off sites in {hm} US metros, with hours, limits and source links."',hhw)
         self.assertIn('metros: addresses, hours, fees and sources, checked regularly.',home)
+        # Nov 29 2026: every indexable page title stays within 70 characters.
+        import glob,html as _h,re as _re
+        for p in glob.glob('docs/**/*.html',recursive=True):
+            if '/embed/' in p: continue
+            t=_re.search(r'<title>(.*?)</title>',Path(p).read_text(),_re.S)
+            if t: self.assertLessEqual(len(_h.unescape(t.group(1))),70,p)
         self.assertNotIn('metros—addresses',home)
     def test_home_links_upcoming_and_recent_listings(self):
         import datetime
