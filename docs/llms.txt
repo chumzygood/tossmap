@@ -311,6 +311,7 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 - [Fairfax County I-95 Landfill Complex (HHW & e-waste) — Washington, DC](https://tossmap.com/dc/washington/fairfax-county-i-95-landfill-complex-hhw-e-waste/)
 
 ## Optional
+- [Dataset](https://tossmap.com/data/): coverage, a free sample, and how agents can buy access
 - [Privacy](https://tossmap.com/privacy.html)
 - [Newsletter](https://tossmap.com/newsletter/): local drop-off updates
 - [Full listings (plain text)](https://tossmap.com/llms-full.txt)

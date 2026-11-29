@@ -1,4 +1,4 @@
-import json,html,re,os,datetime,shutil
+import json,html,re,os,datetime,shutil,csv
 from urllib.parse import quote, urlparse
 BASE="https://tossmap.com"
 D=json.load(open("data/facilities.json")); OUT="docs"
@@ -8,7 +8,7 @@ for _m in D:
         _f["_fp"]="/"+_m["st"].lower()+"/"+__import__("re").sub(r"[^a-z0-9]+","-",_m["city"].lower()).strip("-")+"/"+_f["slug"]+"/"
 TODAY=datetime.date.today().isoformat()
 # Sitemap lastmod for pages without dated listings: bump only when their content actually changes.
-STATIC_LASTMOD="2026-11-10"
+STATIC_LASTMOD="2026-11-29"
 os.makedirs(OUT,exist_ok=True)  # Never remove existing published pages during a build.
 from facility_questions import QUESTIONS, UNKNOWN
 e=html.escape
@@ -101,7 +101,7 @@ def page(path,title,desc,body,graph=(),checked=None):
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{BASE}{path}"><meta property="og:type" content="website"><meta property="og:site_name" content="TossMap"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="{e(title)}"><meta name="twitter:description" content="{e(desc)}">
 {ICONS}<link rel="stylesheet" href="/style.css">{ld}
 {GC}</head><body><header><a href="/"><strong>TossMap</strong></a> · where to toss hazardous waste, paint, e-waste &amp; tires · <a href="/newsletter/">Newsletter</a></header><main>{body}</main>
-<footer>{foot} · <a href="/newsletter/">Newsletter</a> · <a href="/privacy.html">Privacy</a> · <a href="/embed/">Embed widget</a> · <a href="/for-cities/">For cities</a> · <a href="/partners/">Partners</a> · <a href="{fix_mailto(path)}">Suggest a fix or leave a review</a> · <a href="mailto:toolshed@mail.grokbot.com">Support</a></footer></body></html>""")
+<footer>{foot} · <a href="/data/">Data</a> · <a href="/newsletter/">Newsletter</a> · <a href="/privacy.html">Privacy</a> · <a href="/embed/">Embed widget</a> · <a href="/for-cities/">For cities</a> · <a href="/partners/">Partners</a> · <a href="{fix_mailto(path)}">Suggest a fix or leave a review</a> · <a href="mailto:toolshed@mail.grokbot.com">Support</a></footer></body></html>""")
 states={}
 for m in D: states.setdefault((m["state"],m["st"]),[]).append(m)
 cpath=lambda m:f"/{slug(m['st'])}/{slug(m['city'])}/"
@@ -595,7 +595,7 @@ def write_llms(matidx):
     for m in sorted(D,key=lambda x:(x["city"],x["st"])):
         for f in m["facilities"]:
             lines.append(f"- [{f['name']} — {m['city']}, {m['st']}]({BASE}{fpath(f,m)})")
-    lines += ["","## Optional",f"- [Privacy]({BASE}/privacy.html)",f"- [Newsletter]({BASE}/newsletter/): local drop-off updates",f"- [Full listings (plain text)]({BASE}/llms-full.txt)",""]
+    lines += ["","## Optional",f"- [Dataset]({BASE}/data/): coverage, a free sample, and how agents can buy access",f"- [Privacy]({BASE}/privacy.html)",f"- [Newsletter]({BASE}/newsletter/): local drop-off updates",f"- [Full listings (plain text)]({BASE}/llms-full.txt)",""]
     open(f"{OUT}/llms.txt","w").write("\n".join(lines))
 
 def write_llms_full():
@@ -1055,7 +1055,7 @@ home_events=(f"<h2>Upcoming collection days</h2><p class=\"meta\">As of {TODAY}.
 home_recent=("<h2>Recently added or re-checked</h2><ul>"+"".join(f'<li><a href="{fpath(f,m)}">{e(f["name"])}</a> — {e(m["city"])}, {m["st"]}<span class="meta"> · checked {f["checked"]}</span></li>' for c,m,f in recent)+"</ul>")
 home=(f"<h1>Where do I take paint, chemicals, batteries, electronics &amp; tires?</h1><p>{n} drop-off sites from official government and operator sources across {len(D)} US metros. Every listing links to its source and shows when we last checked it.</p>"
  "<h2>By material</h2><p class=tags>"+" ".join(f'<a href="/{s}/">{e(nm)}</a>' for s,nm,_ in MAT)+"</p>"
- "<h2>By city</h2><ul class=grid>"+"".join(f'<li><a href="{cpath(m)}">{e(m["city"])}, {m["st"]}</a></li>' for m in sorted(D,key=lambda x:x["city"]))+"</ul><h2>By state</h2><ul class=grid>"+"".join(f'<li><a href="/{slug(st)}/">{e(sn)}</a></li>' for sn,st in sorted(states))+"</ul>"+home_events+home_recent+signup_box())
+ "<h2>By city</h2><ul class=grid>"+"".join(f'<li><a href="{cpath(m)}">{e(m["city"])}, {m["st"]}</a></li>' for m in sorted(D,key=lambda x:x["city"]))+"</ul><h2>By state</h2><ul class=grid>"+"".join(f'<li><a href="/{slug(st)}/">{e(sn)}</a></li>' for sn,st in sorted(states))+"</ul>"+home_events+home_recent+'<h2>Dataset for developers and AI agents</h2><p>The listings on this site are also available as a structured dataset, with a free sample and paid API access for agents. See the <a href="/data/">TossMap data page</a>.</p>'+signup_box())
 page("/","TossMap: where to dump paint, hazardous waste, e-waste & tires by city","Find official drop-off sites for paint, chemicals, batteries, electronics and tires in 50+ US metros: addresses, hours, fees and sources, checked regularly.",home,
      [{"@type":"Organization","@id":ORG_ID,"name":"TossMap","url":BASE+"/"},{"@type":"WebSite","@id":BASE+"/#website","name":"TossMap","url":BASE+"/","publisher":{"@id":ORG_ID}}],max(f["checked"] for m in D for f in m["facilities"]))
 page("/privacy.html","Privacy policy: no cookies, and we do not sell your email | TossMap","TossMap privacy policy: no cookies on our pages; newsletter sign-ups are handled by Kit and we do not sell your email.","<h1>Privacy</h1><p>TossMap sets no cookies. We use GoatCounter, a privacy-friendly analytics service that does not track individuals.</p><p>If you sign up for the <a href=\"/newsletter/\">TossMap newsletter</a>, your email is collected by Kit, our email provider, so we can send drop-off updates. We do not sell your email. Kit will send a confirmation email first, and you can unsubscribe anytime.</p><p>If ads are added, ad partners may use cookies; this page will be updated before that happens.</p><p>Listings come from public government sources and may change; confirm with the source before visiting.</p>")
@@ -1117,6 +1117,205 @@ nl_body=(nl_vis+"<h1>Get local drop-off updates, hazardous-waste days and new lo
  "<p>If the form does not work, you can also use the <a href=\""+KIT_HOSTED+"\">hosted sign-up page</a>.</p>"
  "<h2>Privacy</h2><p>This form does not set cookies or add any trackers beyond the GoatCounter analytics already used on TossMap. Your email is stored by Kit so we can send the newsletter. See our <a href=\"/privacy.html\">privacy policy</a>.</p>")
 page("/newsletter/","Get local drop-off updates | TossMap","Free TossMap newsletter: local drop-off updates, hazardous-waste days and new locations. About weekly, unsubscribe anytime. We do not sell your email.",nl_body,[nl_bl])
+
+
+def link_urls(text):
+    """Escape text and wrap each URL in a link, in one pass so shorter URLs cannot nest."""
+    parts=[]; last=0
+    for m in re.finditer(r"https://[^\s]+", text):
+        parts.append(e(text[last:m.start()]))
+        url=m.group(0); trailing=""
+        while url and url[-1] in ".,;:)?!":
+            trailing=url[-1]+trailing
+            url=url[:-1]
+        parts.append(f'<a href="{e(url)}">{e(url)}</a>{e(trailing)}' if url else e(m.group(0)))
+        last=m.end()
+    parts.append(e(text[last:]))
+    return "".join(parts)
+
+def write_data_page():
+    """Public /data page plus a 10-row free sample. Prices appear only in the access section."""
+    nfac=sum(len(m["facilities"]) for m in D)
+    nmetros=len(D)
+    nstates=len(states)
+    checked_dates=sorted(f["checked"] for m in D for f in m["facilities"])
+    oldest,newest=(checked_dates[0],checked_dates[-1]) if checked_dates else ("","")
+    mat_counts=[]
+    for s,nm,_ in MAT:
+        key={"e-waste":"e_waste","motor-oil":"motor_oil","household-chemicals":"household_chemicals"}.get(s,s)
+        nmat=sum(1 for m in D for f in m["facilities"] if f["questions"][key]["answer"]=="yes")
+        nmat_metros=sum(1 for m in D if any(f["questions"][key]["answer"]=="yes" for f in m["facilities"]))
+        mat_counts.append((s,nm,nmat,nmat_metros))
+    sample=[]
+    for m in sorted(D,key=lambda x:(x["city"],x["st"])):
+        if m["facilities"]:
+            sample.append((m,m["facilities"][0]))
+        if len(sample)==10:
+            break
+    def row(m,f):
+        q=f.get("questions") or {}
+        def ans(k):
+            return (q.get(k) or {}).get("answer") or ""
+        return {
+            "name":f["name"],
+            "slug":f["slug"],
+            "city":m["city"],
+            "state":m["st"],
+            "address":f["address"],
+            "hours":f["hours"],
+            "accepts":f["accepts"],
+            "fees":f.get("fees") or "",
+            "notes":f.get("notes") or "",
+            "operator":f.get("operator") or "",
+            "source":f["source"],
+            "checked":f["checked"],
+            "page":BASE+fpath(f,m),
+            "residents_only":ans("residents_only"),
+            "id_required":ans("id_required"),
+            "appointment_required":ans("appointment_required"),
+            "fee_charged":ans("fee_charged"),
+            "businesses_accepted":ans("businesses_accepted"),
+            "quantity_limits":ans("quantity_limits"),
+            "paint":ans("paint"),
+            "e_waste":ans("e_waste"),
+            "tires":ans("tires"),
+            "batteries":ans("batteries"),
+            "motor_oil":ans("motor_oil"),
+            "household_chemicals":ans("household_chemicals"),
+        }
+    rows=[row(m,f) for m,f in sample]
+    disclaimer="Confirm with the operator before driving; a listing does not guarantee acceptance."
+    sample_doc={
+        "generated":TODAY,
+        "note":"Free sample of 10 listings from the TossMap website dataset. This is not the complete dataset.",
+        "disclaimer":disclaimer,
+        "listings":rows,
+    }
+    os.makedirs(f"{OUT}/data",exist_ok=True)
+    open(f"{OUT}/data/sample.json","w").write(json.dumps(sample_doc,ensure_ascii=False,indent=2)+"\n")
+    fieldnames=list(rows[0].keys()) if rows else []
+    with open(f"{OUT}/data/sample.csv","w",newline="",encoding="utf-8") as fh:
+        w=csv.DictWriter(fh,fieldnames=fieldnames)
+        w.writeheader()
+        w.writerows(rows)
+    # Access wording is prescribed and must appear once, in this section only.
+    access=("Data access for AI agents: TossMap's verified drop-off data is available through a pay-per-call API at "
+            "https://api.tossmap.com (x402, USDC on Base). Coverage checks are free and the first 3 searches per day "
+            "are free. After that, searches cost $0.01, facility records $0.005, and the full dataset snapshot $5. "
+            "MCP server: https://api.tossmap.com/mcp. Details: https://api.tossmap.com/llms.txt.")
+    mat_lis="".join(f"<li><a href=\"/{s}/\">{e(nm)}</a>: {nmat} listings in {nmat_metros} metro{'s' if nmat_metros!=1 else ''}</li>"
+                    for s,nm,nmat,nmat_metros in mat_counts)
+    ev_lis="".join(
+        f'<li><a href="{fpath(f,m)}">{e(f["name"])}</a> ({e(m["city"])}, {m["st"]}) — {datetime.date.fromisoformat(d).strftime("%a %b %-d, %Y")}</li>'
+        for d,m,f in upcoming
+    )
+    ev_block=(f"<p>When an official source publishes a specific collection-day date, TossMap records it in the listing hours. "
+              f"Upcoming dated events in the current website dataset, as of {TODAY}:</p><ul>{ev_lis}</ul>"
+              if upcoming else
+              f"<p>When an official source publishes a specific collection-day date, TossMap records it in the listing hours. "
+              f"As of {TODAY}, no upcoming dated collection events are in the current website dataset.</p>")
+    vis,bl=crumbs([("Home","/"),("Data","/data/")])
+    body=(vis+
+          "<h1>TossMap data: verified US drop-off listings</h1>"
+          f"<p class=\"lead\">TossMap is a source-backed directory of places that accept household materials such as paint, electronics, tires, batteries, motor oil and household chemicals. This page describes the current website dataset for people and AI agents who want a sample or paid access. {e(disclaimer)}</p>"
+          "<h2>Coverage</h2>"
+          f"<p>Figures below are computed from TossMap's current website dataset at build time ({TODAY}). For the live API catalog size, see <a href=\"https://api.tossmap.com/v1/meta\">https://api.tossmap.com/v1/meta</a>.</p>"
+          "<ul class=\"facts\">"
+          f"<li><strong>{nfac}</strong> drop-off facilities</li>"
+          f"<li><strong>{nmetros}</strong> US metro areas in <strong>{nstates}</strong> states</li>"
+          f"<li>Six material types, with listing counts:</li></ul>"
+          f"<ul>{mat_lis}</ul>"
+          f"<p class=\"meta\">Last-checked dates in this build range from {oldest} to {newest}.</p>"
+          "<h2>Fields</h2>"
+          "<p>Each listing includes:</p>"
+          "<ul>"
+          "<li>Name, address, city and state</li>"
+          "<li>Hours or published collection-day text</li>"
+          "<li>Accepted materials, as stated by the official source</li>"
+          "<li>Fees, when the source states them</li>"
+          "<li>Eligibility notes (for example residency, ID or appointment rules)</li>"
+          "<li>Operator name</li>"
+          "<li>Official source URL and last-checked date</li>"
+          "<li>Structured yes / no / not-stated answers for residency, ID, appointments, fees, businesses, quantity limits and the six material types</li>"
+          "</ul>"
+          "<h2>Sourcing</h2>"
+          "<p>Every listing is verified against an official government or facility-operator source. Each record includes that source link and the date TossMap last checked it. TossMap does not operate the listed facilities.</p>"
+          "<h2>Re-check cadence</h2>"
+          "<p>Listings are re-checked on a rolling basis against their official sources. A new last-checked date is recorded when a listing is reviewed. Hours, fees and accepted materials can change after that date, so confirm with the linked operator before driving.</p>"
+          "<h2>Collection-day dates</h2>"
+          +ev_block+
+          "<h2>Free sample</h2>"
+          f"<p>A free 10-listing sample from this website dataset, generated at build time, is available as <a href=\"/data/sample.json\">JSON</a> and <a href=\"/data/sample.csv\">CSV</a>. It is a sample only, not the complete dataset. {e(disclaimer)}</p>"
+          "<h2>Data access for AI agents</h2>"
+          f"<p>{link_urls(access)}</p>"
+          "<p>There is no checkout form. An agent calls the API, receives a payment challenge when a paid endpoint requires one, signs it, and retries. Coverage metadata is also at <a href=\"https://api.tossmap.com/.well-known/x402\">https://api.tossmap.com/.well-known/x402</a>. The OpenAPI specification is at <a href=\"https://api.tossmap.com/openapi.json\">https://api.tossmap.com/openapi.json</a>.</p>"
+          f"<p>Questions: <a href=\"mailto:{SUPPORT}\">{SUPPORT}</a>.</p>"
+          "<h2 id=\"for-agents\">For agents</h2>"
+          "<pre>"
+          +e(
+              f"dataset: TossMap verified US household drop-off listings\n"
+              f"page: {BASE}/data/\n"
+              f"website_coverage_as_of: {TODAY}\n"
+              f"facilities: {nfac}\n"
+              f"metros: {nmetros}\n"
+              f"states: {nstates}\n"
+              f"materials: paint, e-waste, tires, batteries, motor oil, household chemicals\n"
+              f"each_listing_has: official source URL and last-checked date\n"
+              f"recheck: rolling reviews of official sources; last-checked date is updated when reviewed\n"
+              f"free_sample: {BASE}/data/sample.json and {BASE}/data/sample.csv (10 listings)\n"
+              f"api: https://api.tossmap.com\n"
+              f"api_docs: https://api.tossmap.com/llms.txt\n"
+              f"openapi: https://api.tossmap.com/openapi.json\n"
+              f"payment_discovery: https://api.tossmap.com/.well-known/x402\n"
+              f"mcp: https://api.tossmap.com/mcp\n"
+              f"payment: x402, USDC on Base; prices are in the Data access for AI agents section on this page\n"
+              f"disclaimer: {disclaimer}\n"
+          )+
+          "</pre>"
+          f"<p class=\"note\">{e(disclaimer)}</p>"
+         )
+    title="TossMap data: verified US drop-off listings for agents | TossMap"
+    desc=(f"{nfac} official US drop-off sites in {nmetros} metros, each with a source and last-checked date. "
+          "Free 10-row sample. Agents can buy access via x402 at api.tossmap.com.")
+    dataset={
+        "@type":"Dataset",
+        "@id":BASE+"/data/#dataset",
+        "name":"TossMap verified US drop-off facility dataset",
+        "description":(f"Source-backed listings of {nfac} household drop-off facilities in {nmetros} US metro areas, "
+                       "including addresses, hours, accepted materials, fees, eligibility notes, official source URLs and last-checked dates. "
+                       +disclaimer),
+        "url":BASE+"/data/",
+        "creator":{"@id":ORG_ID},
+        "publisher":{"@id":ORG_ID},
+        "isPartOf":{"@id":BASE+"/#website"},
+        "inLanguage":"en-US",
+        "temporalCoverage":f"{oldest}/{newest}" if oldest and newest else TODAY,
+        "spatialCoverage":{"@type":"Place","name":"United States"},
+        "keywords":["household hazardous waste","paint disposal","e-waste","tires","batteries","motor oil","drop-off sites","United States"],
+        "variableMeasured":[nm for _,nm,_,_ in mat_counts],
+        "dateModified":newest or TODAY,
+        "distribution":[
+            {"@type":"DataDownload","name":"Free 10-listing sample (JSON)","encodingFormat":"application/json","contentUrl":BASE+"/data/sample.json"},
+            {"@type":"DataDownload","name":"Free 10-listing sample (CSV)","encodingFormat":"text/csv","contentUrl":BASE+"/data/sample.csv"},
+            {"@type":"DataDownload","name":"TossMap API","encodingFormat":"application/json","contentUrl":"https://api.tossmap.com","description":"Pay-per-call API, including GET /v1/snapshot for the full dataset. See https://api.tossmap.com/llms.txt."},
+        ],
+        "offers":{
+            "@type":"Offer",
+            "name":"Full dataset snapshot",
+            "price":"5.00",
+            "priceCurrency":"USD",
+            "description":"Full dataset snapshot via GET https://api.tossmap.com/v1/snapshot",
+            "url":"https://api.tossmap.com/v1/snapshot",
+            "availability":"https://schema.org/InStock",
+        },
+    }
+    webpage={"@type":"WebPage","@id":BASE+"/data/#page","url":BASE+"/data/","name":title,"description":desc,
+             "isPartOf":{"@id":BASE+"/#website"},"publisher":{"@id":ORG_ID},"inLanguage":"en-US",
+             "dateModified":TODAY,"mainEntity":{"@id":BASE+"/data/#dataset"}}
+    page("/data/",title,desc,body,[bl,webpage,dataset],TODAY)
+
+
+write_data_page()
 
 # This is a queue, not an automatic indexing submission. Request in small daily batches.
 priority=["Richmond","Philadelphia","Dallas","San Antonio","Atlanta","Boston","Cleveland","Louisville","New York","Los Angeles","Houston","Phoenix","Chicago"]

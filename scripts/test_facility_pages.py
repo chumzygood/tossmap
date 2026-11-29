@@ -83,7 +83,7 @@ class FacilityTests(unittest.TestCase):
                         self.assertIn(anchor,doc.links); self.assertIn(anchor.split('#')[1],read(f'/{ms}/').ids)
         self.assertEqual(len(queue),235); self.assertEqual(len(set(queue)),235)
         self.assertTrue(queue[0].startswith(BASE+'/va/richmond/'))
-        self.assertEqual(len(sitemap),332)
+        self.assertEqual(len(sitemap),333)
     def test_state_pages_itemlist_matches_city_links(self):
         states={}
         for m in D: states.setdefault(m['st'],[]).append(m)
@@ -352,5 +352,64 @@ class FacilityTests(unittest.TestCase):
         self.assertEqual(facilities['New Kent County Main Refuse Site (Route 618)']['questions']['tires']['answer'],'no')
         self.assertEqual(facilities['Sheldon Road HHW Collection Center']['questions']['e_waste']['answer'],'no')
         self.assertEqual(facilities['Prince George County Convenience Center']['questions']['paint']['answer'],'no')
+
+
+    def test_data_page_sample_and_access(self):
+        n=sum(len(m['facilities']) for m in D)
+        nmetros=len(D)
+        nstates=len({m['st'] for m in D})
+        sitemap={u.text for u in ET.parse('docs/sitemap.xml').getroot().iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')}
+        self.assertIn(BASE+'/data/', sitemap)
+        doc=read('/data/')
+        self.assertEqual(doc.canonical,[BASE+'/data/'])
+        self.assertEqual(doc.h1,1)
+        html=Path('docs/data/index.html').read_text()
+        text=norm(' '.join(doc.visible))
+        self.assertIn('/data/', read('/').links)
+        self.assertIn('/data/', read(city_path(D[0])).links)
+        self.assertIn('TossMap data: verified US drop-off listings', text)
+        self.assertIn(f'{n} drop-off facilities', text)
+        self.assertIn(f'{nmetros} US metro areas', text)
+        self.assertIn(f'{nstates} states', text)
+        self.assertIn('/data/sample.json', doc.links)
+        self.assertIn('/data/sample.csv', doc.links)
+        self.assertIn('https://api.tossmap.com/llms.txt', doc.links)
+        self.assertIn('https://api.tossmap.com/mcp', text)
+        self.assertIn('https://api.tossmap.com/.well-known/x402', doc.links)
+        access=("Data access for AI agents: TossMap's verified drop-off data is available through a pay-per-call API at "
+                "https://api.tossmap.com (x402, USDC on Base). Coverage checks are free and the first 3 searches per day "
+                "are free. After that, searches cost $0.01, facility records $0.005, and the full dataset snapshot $5. "
+                "MCP server: https://api.tossmap.com/mcp. Details: https://api.tossmap.com/llms.txt.")
+        para=re.search(r'<h2>Data access for AI agents</h2><p>(.*?)</p>', html, re.S)
+        self.assertIsNotNone(para)
+        plain=re.sub(r'<[^>]+>','',unescape(para.group(1)))
+        self.assertEqual(plain, access)
+        # Prices stay in that access section: they must not appear in earlier visible copy.
+        before=text.split('Data access for AI agents:')[0]
+        self.assertNotIn('$0.01', before)
+        self.assertNotIn('$0.005', before)
+        self.assertNotIn('$5', before)
+
+        self.assertIn('Confirm with the operator before driving; a listing does not guarantee acceptance.', text)
+        self.assertNotIn('license', text.lower())
+        # Never publish the payment wallet.
+        self.assertNotIn('0x80B72C', html)
+        self.assertNotIn('0x80b72c', html.lower())
+        sample=json.loads(Path('docs/data/sample.json').read_text())
+        self.assertEqual(len(sample['listings']),10)
+        self.assertIn('disclaimer', sample)
+        csv_text=Path('docs/data/sample.csv').read_text()
+        self.assertEqual(len(csv_text.strip().splitlines()),11)
+        graph=doc.jsonld[0]['@graph']
+        dataset=next(x for x in graph if x['@type']=='Dataset')
+        self.assertEqual(dataset['offers']['price'],'5.00')
+        self.assertEqual(dataset['offers']['priceCurrency'],'USD')
+        self.assertTrue(any(d.get('contentUrl')=='https://api.tossmap.com' for d in dataset['distribution']))
+        self.assertTrue(any(d.get('contentUrl')==BASE+'/data/sample.json' for d in dataset['distribution']))
+        llms=Path('docs/llms.txt').read_text()
+        self.assertIn(f'{BASE}/data/', llms)
+        self.assertIn('API for agents: https://api.tossmap.com/llms.txt — paid per call in USDC via x402; free coverage checks and 3 free searches/day.', llms)
+        self.assertIn('MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: search_facilities, get_facility, coverage).', llms)
+
 
 if __name__=='__main__': unittest.main(verbosity=2)
