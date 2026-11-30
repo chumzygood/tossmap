@@ -84,7 +84,7 @@ SEO_OVERRIDE={
  "/ca/sacramento/":("Sacramento tire, e-waste & hazardous waste drop-offs | TossMap",
    "Sacramento-area drop-offs: free resident tires (4/day) and e-waste at Kiefer Landfill; paint, batteries and chemicals at NARS, Fruitridge Rd and Elk Grove."),
  "/ca/san-jose/santa-clara-county-hhw-san-jose/":("Santa Clara County Household Hazardous Waste, San Jose | TossMap",
-   "Santa Clara County HHW drop-off, 1608 Las Plumas Ave, San Jose: free, by appointment Thu–Sat with proof of residency. Paint, batteries, chemicals, auto fluids."),
+   "Santa Clara County HHW in San Jose: free, by appointment Thu–Sat with proof of residency; address given after booking. Paint, batteries, chemicals, auto fluids."),
  "/or/portland/metro-south-hazardous-waste/":("Metro South Hazardous Waste, Oregon City: free drop-off | TossMap",
    "Metro South Hazardous Waste, 2001 Washington St, Oregon City: free household drop-off for paint, chemicals, batteries and bulbs. Daily 9am–4pm, 35 gal limit."),
  "/va/richmond/henrico-springfield-road-public-use-area-west-end/":("Henrico Springfield Road Public Use Area: hours, fees | TossMap",
@@ -507,6 +507,8 @@ def facility_place(f, m):
     if f.get("fees"): props.append({"@type":"PropertyValue","name":"Fees","value":f["fees"]})
     if f.get("operator") and f["operator"]!=UNKNOWN:
         props.append({"@type":"PropertyValue","name":"Operator","value":f["operator"]})
+    if (f.get("source_notice") or "").strip():
+        props.append({"@type":"PropertyValue","name":"Source notice","value":f["source_notice"]})
     place["additionalProperty"]=props
     # Telephone only when the source-backed notes contain exactly one distinct US phone number (already visible on the page).
     phones={re.sub(r"\D","",x) for x in re.findall(r"\(?\b\d{3}\)?[ .-]\d{3}-\d{4}\b",f.get("notes") or "")}

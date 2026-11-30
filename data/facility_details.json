@@ -4791,12 +4791,12 @@
   "slug": "santa-clara-county-hhw-san-jose",
   "operator": "not stated by source",
   "source": "https://hhw.santaclaracounty.gov/drop-household-waste",
-  "source_checked": "2026-11-02",
+  "source_checked": "2026-11-30",
   "listing_fingerprint": "3179f08eb1238158b1ae26efe119006c8f81ee34361fc4150f79c3797a344324",
   "questions": {
    "residents_only": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "Santa Clara County Household Hazardous Waste drop-off page (https://hhw.santaclaracounty.gov/drop-household-waste, fetched 2026-11-30): “The Household Hazardous Waste Program is a free hazardous waste drop-off for County residents.” The same page tells Palo Alto residents not to make an appointment and to use the Palo Alto program instead."
    },
    "id_required": {
     "answer": "yes",
@@ -4842,7 +4842,9 @@
     "answer": "not stated by source",
     "evidence": ""
    }
-  }
+  },
+  "questions_reviewed": "2026-11-30",
+  "source_notice": "The County no longer publishes the drop-off street address on its website. It says the address is provided after an appointment is booked, to prevent illegal dumping when sites are closed (https://hhw.santaclaracounty.gov/drop-household-waste, checked 2026-11-30)."
  },
  "MO|St. Louis|St. Louis County HHW – South": {
   "slug": "st-louis-county-hhw-south",
