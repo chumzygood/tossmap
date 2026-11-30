@@ -3841,15 +3841,15 @@
     "address": "151 S Rooney Rd, Golden, CO 80401",
     "hours": "Wed & Sat 8am–2pm, by appointment",
     "accepts": "Most household hazardous waste (see the operator’s Accepted Items page for the current list and the Pricing page for fees).",
-    "fees": "",
-    "notes": "Open year-round, Wednesday and Saturday 8am–2pm, by appointment only. Residential customers schedule online; non-residential entities (VSQGs) should call 303-316-6262. The operator says most household hazardous waste is accepted and points to its Accepted Items and Pricing pages for the current list and fees (those pages were not available when this listing was checked on Nov. 26, 2026).",
+    "fees": "Jefferson County residents with proof of residency: $30 co-pay up to 75 lb, then $2.03/lb; out-of-county residents: $127.60 co-pay up to 75 lb, then $2.28/lb. E-waste and TVs $1.91/lb (TVs max $203.35 each). Free: oil and latex house paint products, automotive batteries, motor oil. Businesses (VSQGs): $3.45/lb, $174.40 minimum",
+    "notes": "Open year-round, Wednesday and Saturday 8am–2pm, by appointment only. Residential customers schedule online; non-residential entities (VSQGs) must call 303-316-6262 to schedule. Paint products up to 5-gallon containers and 200 gallons per visit (spray paint not included); motor oil up to 5-gallon containers. Fees and exceptions: https://www.rooneyroadrecycling.org/pricing",
     "source": "https://www.rooneyroadrecycling.org/",
-    "checked": "2026-11-26",
+    "checked": "2026-11-30",
     "slug": "rooney-road-recycling-center",
     "questions": {
      "residents_only": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "no",
+      "evidence": "Rooney Road Recycling Center Pricing page (https://www.rooneyroadrecycling.org/pricing, fetched 2026-11-30): Out-of-county residents are priced separately: “Out-of-county residents $127.60 Co-pay up to 75 pounds then $2.28 per pound”."
      },
      "id_required": {
       "answer": "not stated by source",
@@ -3860,45 +3860,45 @@
       "evidence": "Rooney Road Recycling Center homepage (fetched 2026-11-26): open Wednesday and Saturday 8am–2pm, “by appointment only.”"
      },
      "fee_charged": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "yes",
+      "evidence": "Rooney Road Recycling Center Pricing page (https://www.rooneyroadrecycling.org/pricing, fetched 2026-11-30): “Jefferson county residents with proof of residency $30.00 Co-pay up to 75 pounds Then $2.03 per pound”; “Out-of-county residents $127.60 Co-pay up to 75 pounds then $2.28 per pound”"
      },
      "tires": {
       "answer": "not stated by source",
       "evidence": ""
      },
      "paint": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "yes",
+      "evidence": "Free — Rooney Road Recycling Center Pricing page (https://www.rooneyroadrecycling.org/pricing, fetched 2026-11-30): “Free Items Paint products: Oil and latex house paint, primers, stains, sealers and clear coatings such as shellac and varnish. (Up to 5 gallon containers, 200 gallons per visit. Spray paint is not included.)”"
      },
      "e_waste": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "yes",
+      "evidence": "For a fee — Rooney Road Recycling Center Pricing page (https://www.rooneyroadrecycling.org/pricing, fetched 2026-11-30): “Electronic Waste (E-waste) = $1.91 per pound TVs = $1.91 per pound, $203.35 max. per TV**”"
      },
      "batteries": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "yes",
+      "evidence": "Automotive batteries free — Rooney Road Recycling Center Pricing page (https://www.rooneyroadrecycling.org/pricing, fetched 2026-11-30): “Free Items Paint products: Oil and latex house paint, primers, stains, sealers and clear coatings such as shellac and varnish. (Up to 5 gallon containers, 200 gallons per visit. Spray paint is not included.) Automotive batteries Motor oil (up to 5 gallon containers)”"
      },
      "motor_oil": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "yes",
+      "evidence": "Free — Rooney Road Recycling Center Pricing page (https://www.rooneyroadrecycling.org/pricing, fetched 2026-11-30): “Motor oil (up to 5 gallon containers)” is listed under Free Items."
      },
      "household_chemicals": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "yes",
+      "evidence": "Rooney Road Recycling Center homepage (https://www.rooneyroadrecycling.org/, fetched 2026-11-30): “We accept most household hazardous waste items at an affordable price thanks to your jurisdiction that helps pay for the cost.”"
      },
      "quantity_limits": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "yes",
+      "evidence": "Rooney Road Recycling Center Pricing page (https://www.rooneyroadrecycling.org/pricing, fetched 2026-11-30): paint products: “(Up to 5 gallon containers, 200 gallons per visit. Spray paint is not included.)”; motor oil “(up to 5 gallon containers)”."
      },
      "businesses_accepted": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "yes",
+      "evidence": "Non-residential (VSQG) customers by phone appointment — Rooney Road Recycling Center Pricing page (https://www.rooneyroadrecycling.org/pricing, fetched 2026-11-30): “All non-residential customers pay the VSQG recycling fees and must call to schedule an appointment (you cannot book online.)”"
      }
     },
     "operator": "Rooney Road Recycling Center",
     "source_notice": "",
-    "questions_reviewed": "2026-11-26"
+    "questions_reviewed": "2026-11-30"
    }
   ],
   "note": "Denver's own program is at-your-door pickup ($15, once per year; 1-800-449-7587). Source: https://denvergov.org/My-Property/Recycle-Compost-Trash/Recycle/Household-Hazardous-Waste/Household-Hazardous-Waste-At-Your-Door-Collection"
@@ -4524,7 +4524,7 @@
     "fees": "Free",
     "notes": "DC residents only; register in advance on Eventbrite; bring proof of residency and registration. The Nov 14 event has been held; no later 2026–27 date is listed yet.",
     "source": "https://dpw.dc.gov/specialwaste",
-    "checked": "2026-11-29",
+    "checked": "2026-11-30",
     "slug": "dpw-special-waste-collection-event-rfk-stadium-lot-8",
     "questions": {
      "residents_only": {
@@ -6316,7 +6316,7 @@
     "fees": "Free",
     "notes": "Baltimore City residents only; materials in original labeled packaging; no commercial vehicles. 410-396-7250",
     "source": "https://www.baltimorecity.gov/publicworks/recycling-services/household-hazardous-waste-recycling",
-    "checked": "2026-11-29",
+    "checked": "2026-11-30",
     "slug": "sisson-street-residential-recycling-center-hhw-days",
     "questions": {
      "residents_only": {
@@ -9564,7 +9564,7 @@
     "fees": "Free",
     "notes": "City of Cleveland residents only",
     "source": "https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste",
-    "checked": "2026-11-29",
+    "checked": "2026-11-30",
     "slug": "carr-center-division-of-waste",
     "questions": {
      "residents_only": {
@@ -9628,7 +9628,7 @@
     "fees": "Free for qualifying resident drop-offs; fee may apply beyond tire/dump limits",
     "notes": "City of Cleveland residents only; proof of residency required for drop-off",
     "source": "https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste",
-    "checked": "2026-11-29",
+    "checked": "2026-11-30",
     "slug": "ridge-road-transfer-station",
     "questions": {
      "residents_only": {
@@ -12371,6 +12371,70 @@
     "operator": "City of Shaker Heights (Cuyahoga County Solid Waste District program)",
     "source_notice": "",
     "questions_reviewed": "2026-11-29"
+   },
+   {
+    "name": "RET3 Job Corp. (electronics drop-off)",
+    "address": "1814 East 40th Street, Cleveland, OH 44103",
+    "hours": "Weekdays 8am–3pm (entrance on East 39th Street, rear of the building)",
+    "accepts": "Computers and laptops, tablets and e-readers, monitors (CRT, LCD, LED), keyboards, mice, cords and other peripherals, printers, cell phones, telecom and networking equipment, servers, video games, stereo equipment, electronic equipment batteries, accessories and cables, ink and toner cartridges, DVD/CD players, cable boxes, media players. Not accepted: all televisions, household appliances, paint or oil, medical electronics, mercury-containing items, ballasts, light bulbs, smoke detectors, Freon appliances",
+    "fees": "CRT monitor drop-off incurs a recycling fee; other fees not stated by source",
+    "notes": "Nonprofit R2- and RIOS-certified electronics recycler and refurbisher. Donations are welcome from individuals and businesses. The Cuyahoga County Solid Waste District sends the computer and cell-phone drop-off bins at its Garfield Heights office to RET3 (https://cuyahogarecycles.org/what_we_accept/). (216) 361-9991",
+    "source": "https://ret3.org/donate/",
+    "checked": "2026-11-30",
+    "slug": "ret3-job-corp-electronics-drop-off",
+    "questions": {
+     "residents_only": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "id_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "appointment_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "fee_charged": {
+      "answer": "yes",
+      "evidence": "CRT monitors only — RET3 Job Corp. Donate page (https://ret3.org/donate/, fetched 2026-11-30): “Note: CRT monitor drop off will incur a recycling fee.”"
+     },
+     "tires": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "paint": {
+      "answer": "no",
+      "evidence": "RET3 Job Corp. Donate page (https://ret3.org/donate/, fetched 2026-11-30): Non-acceptable Materials: “Paint or oil”."
+     },
+     "e_waste": {
+      "answer": "yes",
+      "evidence": "RET3 Job Corp. Donate page (https://ret3.org/donate/, fetched 2026-11-30): Acceptable Materials: “Computers/ laptops Tablets/e-readers Monitors (CRTS, LCD, LED Flatscreens) Keyboards, mice, cords, and other peripherals Printers Cell phones …” (no TVs: “ALL Televisions” are non-acceptable)."
+     },
+     "batteries": {
+      "answer": "yes",
+      "evidence": "Batteries from electronic equipment only — RET3 Job Corp. Donate page (https://ret3.org/donate/, fetched 2026-11-30): Acceptable Materials include “Electronic equipment batteries”."
+     },
+     "motor_oil": {
+      "answer": "no",
+      "evidence": "RET3 Job Corp. Donate page (https://ret3.org/donate/, fetched 2026-11-30): Non-acceptable Materials: “Paint or oil”."
+     },
+     "household_chemicals": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "quantity_limits": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "businesses_accepted": {
+      "answer": "yes",
+      "evidence": "RET3 Job Corp. Donate page (https://ret3.org/donate/, fetched 2026-11-30): “All donations are welcome at RET3, whether you’re a small business, major corporation, or an individual.”"
+     }
+    },
+    "operator": "RET3 Job Corp. (nonprofit electronics recycler)",
+    "source_notice": "",
+    "questions_reviewed": "2026-11-30"
    }
   ],
   "note": ""
@@ -12392,8 +12456,8 @@
     "slug": "east-richmond-road-convenience-center",
     "questions": {
      "residents_only": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "yes",
+      "evidence": "City of Richmond DPW Trash Collection page (https://www.rva.gov/public-works/trash-collection, fetched 2026-11-30): “East Richmond Road Convenience Center (ERRCC) - City residents ONLY, identification will be verified- 3800 East Richmond Road”"
      },
      "id_required": {
       "answer": "yes",
@@ -12436,13 +12500,13 @@
       "evidence": "Paints (20 gal/month/household), solvents, thinners, stains, varnish, motor oil, antifreeze, car fluids, lead-acid car batteries, cooking oil, fuels; passenger tires without rims (limit 4; no off-road or oversized); Free; Richmond residents with proof of residency (license, utility bill, or registration). No pesticides, herbicides, fire extinguishers, asbestos, explosives. 804-646-4706"
      },
      "businesses_accepted": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "no",
+      "evidence": "City of Richmond DPW Trash Collection page (https://www.rva.gov/public-works/trash-collection, fetched 2026-11-30): “Hazardous waste items from commercial entities or from persons living outside of the city limits are also not accepted at the facility.”"
      }
     },
     "operator": "not stated by source",
     "source_notice": "",
-    "questions_reviewed": "2026-11-09"
+    "questions_reviewed": "2026-11-30"
    },
    {
     "name": "Richmond Southside Transfer Station",
@@ -13156,7 +13220,7 @@
     "fees": "Fees apply to some items (e.g. computers/laptops with hard drives $5, LCD TV $25, CRT TV $28–$35, LCD monitor $10); many items free. Credit or debit cards only (no cash or checks)",
     "notes": "Central Virginia Waste Management Authority (CVWMA) contractor Securis runs this monthly event; CVWMA says it is open to all residents of Central Virginia. Item list and fee table: https://securis.com/events/richmond-recycling-events/",
     "source": "https://cvwma.com/cvwma-locations/henrico-2/",
-    "checked": "2026-11-29",
+    "checked": "2026-11-30",
     "slug": "securis-first-saturday-electronics-recycling-henrico",
     "questions": {
      "residents_only": {
@@ -13796,7 +13860,7 @@
     "fees": "HHW and paper shredding free; CRT TVs $28 (27 inch or less) or $37 (over 27 inch); hard drive, phone and tablet shredding $8–$10.50 per item; other electronics $5.25–$40 per item",
     "notes": "Chesterfield County recycling event for county residents, listed on the CVWMA events calendar (Oct 30, 2027 event: https://cvwma.com/event/chesterfield-county-shred-e-cycle-and-household-household-waste-recycling-event/). Limits: acids, bases and solvents under 5 gallons each; pool chemicals 2 bags or 5 containers, under 3 gallons; pesticides/herbicides 5 containers, under 3 gallons; fertilizers 2 bags; thermostats/thermometers 2",
     "source": "https://cvwma.com/event/chesterfield-county-shred-e-cycle-and-household-hazardous-waste-recycling/",
-    "checked": "2026-11-29",
+    "checked": "2026-11-30",
     "slug": "chesterfield-county-shred-e-cycle-hhw-event-fairgrounds",
     "questions": {
      "residents_only": {
@@ -14502,6 +14566,134 @@
     "lat": 29.91358,
     "lng": -90.26118,
     "geocode_source": "US EPA FRS/ECHO SpatialMetadata, registry 110013981557, NAD83, 30 m, center of facility; https://echo.epa.gov/detailed-facility-report?fid=110013981557"
+   },
+   {
+    "name": "Liberty Tire Recycling – New Orleans (formerly Colt Scrap Tire Center)",
+    "address": "9300 Old Gentilly Road, New Orleans, LA 70127",
+    "hours": "Mon–Fri 7am–3pm",
+    "accepts": "Waste tires. The City says drop-offs of up to 20 tires at a time are accepted from people who are not licensed tire transporters; more than 20 at one time only from LDEQ-permitted transport vehicles with the required manifests",
+    "fees": "",
+    "notes": "The City of New Orleans names Colt Scrap Tire Center at this address as the licensed, legal place to dispose of waste tires and says to contact the facility for hours and fees (City page last updated Aug 29, 2022). Colt, Inc. is now part of Liberty Tire Recycling, which lists its New Orleans Recycling Facility and Office at 9300 Old Gentilly Rd. with hours Mon–Fri 7am–3pm: https://libertytire.com/Colt-Inc-is-now-Liberty-Tire/. Orleans Parish residents can also take up to 5 tires to the City's Recycling Drop-Off Center on Saturdays. (800) 259-8311",
+    "source": "https://nola.gov/tire-shop-regulations/",
+    "checked": "2026-11-30",
+    "slug": "liberty-tire-recycling-new-orleans",
+    "questions": {
+     "residents_only": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "id_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "appointment_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "fee_charged": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "tires": {
+      "answer": "yes",
+      "evidence": "City of New Orleans Tire Shop Regulations page (https://nola.gov/tire-shop-regulations/, last updated 8/29/2022, fetched 2026-11-30): “Colt Tire Scrap Center is the licensed, legal location to dispose of waste tires generated by tire shops and auto service centers. They will accept drop-offs of up to 20 tires from non-licensed transporters.” Liberty Tire Recycling “Colt Inc is now Liberty Tire” page (https://libertytire.com/Colt-Inc-is-now-Liberty-Tire/, fetched 2026-11-30): “Colt, Inc. Is now part of Liberty Tire Recycling.” New Orleans Recycling Facility: “9300 Old Gentilly Rd. New Orleans, LA 70127”."
+     },
+     "paint": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "e_waste": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "batteries": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "motor_oil": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "household_chemicals": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "quantity_limits": {
+      "answer": "yes",
+      "evidence": "City of New Orleans Tire Shop Regulations page (https://nola.gov/tire-shop-regulations/, last updated 8/29/2022, fetched 2026-11-30): “They will accept drop-offs of up to 20 tires from non-licensed transporters. Colt will only accept more than 20 tires, at one time, from transport vehicles with valid LDEQ permits permanently displayed on the doors of the vehicles along with the required manifests.”"
+     },
+     "businesses_accepted": {
+      "answer": "not stated by source",
+      "evidence": ""
+     }
+    },
+    "operator": "Liberty Tire Recycling (formerly Colt, Inc.); named by the City of New Orleans",
+    "source_notice": "",
+    "questions_reviewed": "2026-11-30"
+   },
+   {
+    "name": "Kenner Drop-Off Site for Bulk Waste",
+    "address": "1803 24th Street, Kenner, LA 70062",
+    "hours": "Sat & Sun 9am–3pm; no weekday drop-offs",
+    "accepts": "Bulky waste: furniture and mattresses, appliances (refrigerator doors removed), scrap metal, minor residential construction debris (small quantities only, no contractor loads), yard waste, rugs, carpets, doors, toilets, sinks. Electronics (TVs, computers, printers) only if allowed; check with the site. Not accepted: hazardous waste (paint, oil, chemicals, batteries, pesticides), tires, medical waste or sharps, large contractor or commercial construction debris, gas tanks or equipment with fluids still inside",
+    "fees": "",
+    "notes": "City of Kenner drop-off site for Kenner residents; residency is verified on arrival, so arrive early to allow time to unload. City of Kenner (504) 468-7240",
+    "source": "https://www.kenner.la.us/345/Drop-Off-Site-for-Bulk-Waste",
+    "checked": "2026-11-30",
+    "slug": "kenner-drop-off-site-for-bulk-waste",
+    "questions": {
+     "residents_only": {
+      "answer": "yes",
+      "evidence": "City of Kenner Drop-Off Site for Bulk Waste page (https://www.kenner.la.us/345/Drop-Off-Site-for-Bulk-Waste, fetched 2026-11-30): “The drop-off site is intended for residents to have a convenient place to dispose of their bulky waste…”; “Please arrive early to allow enough time for unloading and verification of residency.”"
+     },
+     "id_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "appointment_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "fee_charged": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "tires": {
+      "answer": "no",
+      "evidence": "City of Kenner Drop-Off Site for Bulk Waste page (https://www.kenner.la.us/345/Drop-Off-Site-for-Bulk-Waste, fetched 2026-11-30): Not Accepted (Prohibited Items): “Tires”."
+     },
+     "paint": {
+      "answer": "no",
+      "evidence": "City of Kenner Drop-Off Site for Bulk Waste page (https://www.kenner.la.us/345/Drop-Off-Site-for-Bulk-Waste, fetched 2026-11-30): Not Accepted (Prohibited Items): “Hazardous waste (paint, oil, chemicals, batteries, pesticides)”."
+     },
+     "e_waste": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "batteries": {
+      "answer": "no",
+      "evidence": "City of Kenner Drop-Off Site for Bulk Waste page (https://www.kenner.la.us/345/Drop-Off-Site-for-Bulk-Waste, fetched 2026-11-30): Not Accepted (Prohibited Items): “Hazardous waste (paint, oil, chemicals, batteries, pesticides)”."
+     },
+     "motor_oil": {
+      "answer": "no",
+      "evidence": "City of Kenner Drop-Off Site for Bulk Waste page (https://www.kenner.la.us/345/Drop-Off-Site-for-Bulk-Waste, fetched 2026-11-30): Not Accepted (Prohibited Items): “Hazardous waste (paint, oil, chemicals, batteries, pesticides)”."
+     },
+     "household_chemicals": {
+      "answer": "no",
+      "evidence": "City of Kenner Drop-Off Site for Bulk Waste page (https://www.kenner.la.us/345/Drop-Off-Site-for-Bulk-Waste, fetched 2026-11-30): Not Accepted (Prohibited Items): “Hazardous waste (paint, oil, chemicals, batteries, pesticides)”."
+     },
+     "quantity_limits": {
+      "answer": "yes",
+      "evidence": "City of Kenner Drop-Off Site for Bulk Waste page (https://www.kenner.la.us/345/Drop-Off-Site-for-Bulk-Waste, fetched 2026-11-30): “Minor Residential Construction Debris : wood scraps, sheetrock/drywall, siding, flooring, tiles (small quantities only, no contractor loads)”"
+     },
+     "businesses_accepted": {
+      "answer": "not stated by source",
+      "evidence": ""
+     }
+    },
+    "operator": "City of Kenner",
+    "source_notice": "",
+    "questions_reviewed": "2026-11-30"
    }
   ],
   "note": ""
@@ -15470,6 +15662,134 @@
     "operator": "T&N Computer Recycling (Hawaii DOH-listed collector)",
     "source_notice": "",
     "questions_reviewed": "2026-11-29"
+   },
+   {
+    "name": "Waimānalo Gulch Sanitary Landfill",
+    "address": "92-460 Farrington Highway, Kapolei, HI 96707",
+    "hours": "Daily 7am–4:30pm (closed Christmas and New Year's Day)",
+    "accepts": "Residents: small quantities of inert materials only (e.g. dirt, gravel, sand, concrete, tile); dead animals by scheduled appointment, wrapped or covered. Not accepted: combustible waste, bulky items, tires, auto batteries, appliances or scrap metal (take these to a City convenience center or transfer station)",
+    "fees": "",
+    "notes": "City and County of Honolulu landfill. Residents are limited to two loads per day and up to four loads per week; a vehicle hauling a full trailer counts as two loads. Businesses and commercial waste haulers must have an account with the City. Call (808) 668-2985 ext. 110 to schedule dead animal disposal. Entrance just past the Ko Olina off-ramp. (808) 668-2985",
+    "source": "https://www.honolulu.gov/env/ref/landfill/",
+    "checked": "2026-11-30",
+    "slug": "waimanalo-gulch-sanitary-landfill",
+    "questions": {
+     "residents_only": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "id_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "appointment_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "fee_charged": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "tires": {
+      "answer": "no",
+      "evidence": "City and County of Honolulu Department of Environmental Services Landfill page (https://www.honolulu.gov/env/ref/landfill/, fetched 2026-11-30): “The landfill does not accept combustible waste, bulky items, tires, auto batteries, appliances or scrap metals.”"
+     },
+     "paint": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "e_waste": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "batteries": {
+      "answer": "no",
+      "evidence": "Auto batteries — City and County of Honolulu Department of Environmental Services Landfill page (https://www.honolulu.gov/env/ref/landfill/, fetched 2026-11-30): “The landfill does not accept combustible waste, bulky items, tires, auto batteries, appliances or scrap metals.”"
+     },
+     "motor_oil": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "household_chemicals": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "quantity_limits": {
+      "answer": "yes",
+      "evidence": "City and County of Honolulu Department of Environmental Services Landfill page (https://www.honolulu.gov/env/ref/landfill/, fetched 2026-11-30): “Residents are limited to two loads per day and up to four loads per week. A vehicle hauling a full trailer will be counted as two loads. Only accepting small quantities of inert materials (e.g. dirt, gravel, sand, concrete, tile).”"
+     },
+     "businesses_accepted": {
+      "answer": "yes",
+      "evidence": "With a City account — City and County of Honolulu Department of Environmental Services Landfill page (https://www.honolulu.gov/env/ref/landfill/, fetched 2026-11-30): “Businesses or commercial waste haulers must have an account with the dity [sic] to dispose at the landfill.”"
+     }
+    },
+    "operator": "City and County of Honolulu Department of Environmental Services",
+    "source_notice": "",
+    "questions_reviewed": "2026-11-30"
+   },
+   {
+    "name": "PVT Landfill (construction & demolition debris)",
+    "address": "87-2020 Farrington Highway, Waianae, HI 96792",
+    "hours": "Mon–Fri 7am–3:30pm; last loads on the scale between 1:30pm and 3pm depending on load type; closed weekends and listed holidays",
+    "accepts": "Construction and demolition debris only, pre-approved by PVT: concrete, hollow tile, asphalt, wood, glass, masonry, roofing, siding, plaster, dirt, rock and brush. Not accepted: household waste and household hazardous waste, green waste, tires, batteries, paints and solvents, motor oil and other auto fluids, white goods, mattresses, A/C units, propane tanks, asbestos, boats and other watercraft",
+    "fees": "",
+    "notes": "Privately operated C&D landfill (PVT Land Company) serving Oahu only. All materials must be pre-approved: submit PVT's current Request for Clearance form at least 7 days before hauling; dirt loads need soil profile sheets. Entrance about a quarter mile up Lualualei Naval Road off Farrington Highway (first road after the Nanakuli McDonald's). Policies: https://pvtland.com/wp-content/uploads/2026/11/Landfill-Policies-and-Procedures-Final-Nov-2026.pdf. For household rubbish use a City convenience center. (808) 668-4561",
+    "source": "https://pvtland.com/information/",
+    "checked": "2026-11-30",
+    "slug": "pvt-landfill-construction-demolition",
+    "questions": {
+     "residents_only": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "id_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "appointment_required": {
+      "answer": "yes",
+      "evidence": "Pre-approval of every load (Request for Clearance) — PVT Land Company Landfill Policies and Procedures (https://pvtland.com/wp-content/uploads/2026/11/Landfill-Policies-and-Procedures-Final-Nov-2026.pdf, fetched 2026-11-30): “All materials to be landfilled must be approved by PVT prior to acceptance and disposal.” Submittal “must be made no less than seven (7) days prior to commencement of the demolition or scheduled hauling of Permitted Materials to the landfill.”"
+     },
+     "fee_charged": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "tires": {
+      "answer": "no",
+      "evidence": "PVT Land Company Landfill Policies and Procedures (https://pvtland.com/wp-content/uploads/2026/11/Landfill-Policies-and-Procedures-Final-Nov-2026.pdf, fetched 2026-11-30): Garage and shed storage items not accepted: “Gasoline, motor oil, liquid petroleum products, tires, batteries, brake/transmission fluid, engine degreasers, carburetor cleaners, paints, thinners, solvents, varnish, adhesives, epoxies, paint stripper, gunk remover, chemicals of any type, herbicides, pesticides, fertilizer, and cleaning solvents of any type are all deemed unacceptable.”"
+     },
+     "paint": {
+      "answer": "no",
+      "evidence": "PVT Land Company Landfill Policies and Procedures (https://pvtland.com/wp-content/uploads/2026/11/Landfill-Policies-and-Procedures-Final-Nov-2026.pdf, fetched 2026-11-30): Garage and shed storage items not accepted: “Gasoline, motor oil, liquid petroleum products, tires, batteries, brake/transmission fluid, engine degreasers, carburetor cleaners, paints, thinners, solvents, varnish, adhesives, epoxies, paint stripper, gunk remover, chemicals of any type, herbicides, pesticides, fertilizer, and cleaning solvents of any type are all deemed unacceptable.”"
+     },
+     "e_waste": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "batteries": {
+      "answer": "no",
+      "evidence": "PVT Land Company Landfill Policies and Procedures (https://pvtland.com/wp-content/uploads/2026/11/Landfill-Policies-and-Procedures-Final-Nov-2026.pdf, fetched 2026-11-30): Garage and shed storage items not accepted: “Gasoline, motor oil, liquid petroleum products, tires, batteries, brake/transmission fluid, engine degreasers, carburetor cleaners, paints, thinners, solvents, varnish, adhesives, epoxies, paint stripper, gunk remover, chemicals of any type, herbicides, pesticides, fertilizer, and cleaning solvents of any type are all deemed unacceptable.”"
+     },
+     "motor_oil": {
+      "answer": "no",
+      "evidence": "PVT Land Company Landfill Policies and Procedures (https://pvtland.com/wp-content/uploads/2026/11/Landfill-Policies-and-Procedures-Final-Nov-2026.pdf, fetched 2026-11-30): Garage and shed storage items not accepted: “Gasoline, motor oil, liquid petroleum products, tires, batteries, brake/transmission fluid, engine degreasers, carburetor cleaners, paints, thinners, solvents, varnish, adhesives, epoxies, paint stripper, gunk remover, chemicals of any type, herbicides, pesticides, fertilizer, and cleaning solvents of any type are all deemed unacceptable.”"
+     },
+     "household_chemicals": {
+      "answer": "no",
+      "evidence": "PVT Land Company Landfill Policies and Procedures (https://pvtland.com/wp-content/uploads/2026/11/Landfill-Policies-and-Procedures-Final-Nov-2026.pdf, fetched 2026-11-30): “As stated, household wastes, including household hazard wastes are prohibited.”"
+     },
+     "quantity_limits": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "businesses_accepted": {
+      "answer": "yes",
+      "evidence": "PVT Land Company Landfill Policies and Procedures (https://pvtland.com/wp-content/uploads/2026/11/Landfill-Policies-and-Procedures-Final-Nov-2026.pdf, fetched 2026-11-30): Permitted: “materials which originate from construction or demolition sites”; PVT “serves the C&D landfill needs of the City and County of Honolulu”."
+     }
+    },
+    "operator": "PVT Land Company, Ltd.",
+    "source_notice": "",
+    "questions_reviewed": "2026-11-30"
    }
   ],
   "note": "Household chemical HHW is appointment-only at city drop-off events (200-appointment cap). The final 2026 event was held Sat Nov 7; 2027 dates are TBD. Call (808) 768-3201 or email hhw@honolulu.gov. Source: https://www.honolulu.gov/env/ref/hhw-2/ (checked 2026-11-10)"

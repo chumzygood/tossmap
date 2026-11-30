@@ -87,6 +87,7 @@ https://tossmap.com/oh/cleveland/geauga-collection-facility/
 https://tossmap.com/oh/cleveland/brooklyn-heights-service-garage/
 https://tossmap.com/oh/cleveland/east-cleveland-service-department/
 https://tossmap.com/oh/cleveland/shaker-heights-public-works/
+https://tossmap.com/oh/cleveland/ret3-job-corp-electronics-drop-off/
 https://tossmap.com/ky/louisville/haz-bin/
 https://tossmap.com/ky/louisville/waste-reduction-center/
 https://tossmap.com/ny/new-york/dsny-special-waste-drop-off-bronx/
@@ -128,6 +129,16 @@ https://tossmap.com/hi/honolulu/t-n-computer-recycling-south-beretania/
 https://tossmap.com/hi/honolulu/pacific-commercial-services-e-waste-kapolei/
 https://tossmap.com/hi/honolulu/t-n-computer-recycling-kapahulu/
 https://tossmap.com/hi/honolulu/t-n-computer-recycling-north-king/
+https://tossmap.com/hi/honolulu/waimanalo-gulch-sanitary-landfill/
+https://tossmap.com/hi/honolulu/pvt-landfill-construction-demolition/
+https://tossmap.com/la/new-orleans/recycling-drop-off-center/
+https://tossmap.com/la/new-orleans/jefferson-parish-metairie-drop-off-site/
+https://tossmap.com/la/new-orleans/jefferson-parish-marrero-drop-off-site/
+https://tossmap.com/la/new-orleans/gretna-burmaster-waste-drop-off-site/
+https://tossmap.com/la/new-orleans/jefferson-parish-lafitte-drop-off-site/
+https://tossmap.com/la/new-orleans/jefferson-parish-landfill-citizens-dump-area/
+https://tossmap.com/la/new-orleans/liberty-tire-recycling-new-orleans/
+https://tossmap.com/la/new-orleans/kenner-drop-off-site-for-bulk-waste/
 https://tossmap.com/md/baltimore/sisson-street-residential-recycling-center-hhw-days/
 https://tossmap.com/md/baltimore/eastern-residential-recycling-center/
 https://tossmap.com/md/baltimore/northwest-transfer-station-residential-drop-off/
@@ -142,12 +153,6 @@ https://tossmap.com/fl/miami/north-dade-trash-and-recycling-center/
 https://tossmap.com/fl/miami/palm-springs-north-trash-and-recycling-center/
 https://tossmap.com/fl/miami/sunset-kendall-trash-and-recycling-center/
 https://tossmap.com/fl/miami/moody-drive-trash-and-recycling-center/
-https://tossmap.com/la/new-orleans/recycling-drop-off-center/
-https://tossmap.com/la/new-orleans/jefferson-parish-metairie-drop-off-site/
-https://tossmap.com/la/new-orleans/jefferson-parish-marrero-drop-off-site/
-https://tossmap.com/la/new-orleans/gretna-burmaster-waste-drop-off-site/
-https://tossmap.com/la/new-orleans/jefferson-parish-lafitte-drop-off-site/
-https://tossmap.com/la/new-orleans/jefferson-parish-landfill-citizens-dump-area/
 https://tossmap.com/nc/raleigh/north-wake-hhw-facility/
 https://tossmap.com/nc/raleigh/south-wake-hhw-facility/
 https://tossmap.com/nc/raleigh/east-wake-hhw-facility/

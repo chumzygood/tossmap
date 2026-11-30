@@ -934,6 +934,57 @@ for m in M:
     for f in m["facilities"]:
         if f["name"] in REVERIFIED29: f["checked"]=D29
 
+# --- Nov 30 2026 daily pass additions (each verified against cited official source on 2026-11-30) ---
+D30="2026-11-30"
+add("New Orleans",
+  F("Liberty Tire Recycling – New Orleans (formerly Colt Scrap Tire Center)","9300 Old Gentilly Road, New Orleans, LA 70127",
+    "Mon–Fri 7am–3pm",
+    "https://nola.gov/tire-shop-regulations/",
+    "Waste tires. The City says drop-offs of up to 20 tires at a time are accepted from people who are not licensed tire transporters; more than 20 at one time only from LDEQ-permitted transport vehicles with the required manifests",
+    "",
+    "The City of New Orleans names Colt Scrap Tire Center at this address as the licensed, legal place to dispose of waste tires and says to contact the facility for hours and fees (City page last updated Aug 29, 2022). Colt, Inc. is now part of Liberty Tire Recycling, which lists its New Orleans Recycling Facility and Office at 9300 Old Gentilly Rd. with hours Mon–Fri 7am–3pm: https://libertytire.com/Colt-Inc-is-now-Liberty-Tire/. Orleans Parish residents can also take up to 5 tires to the City's Recycling Drop-Off Center on Saturdays. (800) 259-8311",D30),
+  F("Kenner Drop-Off Site for Bulk Waste","1803 24th Street, Kenner, LA 70062",
+    "Sat & Sun 9am–3pm; no weekday drop-offs",
+    "https://www.kenner.la.us/345/Drop-Off-Site-for-Bulk-Waste",
+    "Bulky waste: furniture and mattresses, appliances (refrigerator doors removed), scrap metal, minor residential construction debris (small quantities only, no contractor loads), yard waste, rugs, carpets, doors, toilets, sinks. Electronics (TVs, computers, printers) only if allowed; check with the site. Not accepted: hazardous waste (paint, oil, chemicals, batteries, pesticides), tires, medical waste or sharps, large contractor or commercial construction debris, gas tanks or equipment with fluids still inside",
+    "",
+    "City of Kenner drop-off site for Kenner residents; residency is verified on arrival, so arrive early to allow time to unload. City of Kenner (504) 468-7240",D30))
+add("Cleveland",
+  F("RET3 Job Corp. (electronics drop-off)","1814 East 40th Street, Cleveland, OH 44103",
+    "Weekdays 8am–3pm (entrance on East 39th Street, rear of the building)",
+    "https://ret3.org/donate/",
+    "Computers and laptops, tablets and e-readers, monitors (CRT, LCD, LED), keyboards, mice, cords and other peripherals, printers, cell phones, telecom and networking equipment, servers, video games, stereo equipment, electronic equipment batteries, accessories and cables, ink and toner cartridges, DVD/CD players, cable boxes, media players. Not accepted: all televisions, household appliances, paint or oil, medical electronics, mercury-containing items, ballasts, light bulbs, smoke detectors, Freon appliances",
+    "CRT monitor drop-off incurs a recycling fee; other fees not stated by source",
+    "Nonprofit R2- and RIOS-certified electronics recycler and refurbisher. Donations are welcome from individuals and businesses. The Cuyahoga County Solid Waste District sends the computer and cell-phone drop-off bins at its Garfield Heights office to RET3 (https://cuyahogarecycles.org/what_we_accept/). (216) 361-9991",D30))
+add("Honolulu",
+  F("Waimānalo Gulch Sanitary Landfill","92-460 Farrington Highway, Kapolei, HI 96707",
+    "Daily 7am–4:30pm (closed Christmas and New Year's Day)",
+    "https://www.honolulu.gov/env/ref/landfill/",
+    "Residents: small quantities of inert materials only (e.g. dirt, gravel, sand, concrete, tile); dead animals by scheduled appointment, wrapped or covered. Not accepted: combustible waste, bulky items, tires, auto batteries, appliances or scrap metal (take these to a City convenience center or transfer station)",
+    "",
+    "City and County of Honolulu landfill. Residents are limited to two loads per day and up to four loads per week; a vehicle hauling a full trailer counts as two loads. Businesses and commercial waste haulers must have an account with the City. Call (808) 668-2985 ext. 110 to schedule dead animal disposal. Entrance just past the Ko Olina off-ramp. (808) 668-2985",D30),
+  F("PVT Landfill (construction & demolition debris)","87-2020 Farrington Highway, Waianae, HI 96792",
+    "Mon–Fri 7am–3:30pm; last loads on the scale between 1:30pm and 3pm depending on load type; closed weekends and listed holidays",
+    "https://pvtland.com/information/",
+    "Construction and demolition debris only, pre-approved by PVT: concrete, hollow tile, asphalt, wood, glass, masonry, roofing, siding, plaster, dirt, rock and brush. Not accepted: household waste and household hazardous waste, green waste, tires, batteries, paints and solvents, motor oil and other auto fluids, white goods, mattresses, A/C units, propane tanks, asbestos, boats and other watercraft",
+    "",
+    "Privately operated C&D landfill (PVT Land Company) serving Oahu only. All materials must be pre-approved: submit PVT's current Request for Clearance form at least 7 days before hauling; dirt loads need soil profile sheets. Entrance about a quarter mile up Lualualei Naval Road off Farrington Highway (first road after the Nanakuli McDonald's). Policies: https://pvtland.com/wp-content/uploads/2026/11/Landfill-Policies-and-Procedures-Final-Nov-2026.pdf. For household rubbish use a City convenience center. (808) 668-4561",D30))
+# Rooney Road: the operator's Pricing page (https://www.rooneyroadrecycling.org/pricing) was readable on 2026-11-30.
+for m in M:
+    for f in m["facilities"]:
+        if f["name"]=="Rooney Road Recycling Center" and m["city"]=="Denver":
+            f["fees"]="Jefferson County residents with proof of residency: $30 co-pay up to 75 lb, then $2.03/lb; out-of-county residents: $127.60 co-pay up to 75 lb, then $2.28/lb. E-waste and TVs $1.91/lb (TVs max $203.35 each). Free: oil and latex house paint products, automotive batteries, motor oil. Businesses (VSQGs): $3.45/lb, $174.40 minimum"
+            f["notes"]="Open year-round, Wednesday and Saturday 8am–2pm, by appointment only. Residential customers schedule online; non-residential entities (VSQGs) must call 303-316-6262 to schedule. Paint products up to 5-gallon containers and 200 gallons per visit (spray paint not included); motor oil up to 5-gallon containers. Fees and exceptions: https://www.rooneyroadrecycling.org/pricing"
+            f["checked"]=D30
+# Re-verified against the official page on 2026-11-30 (event dates unchanged: Baltimore Dec 4–5, Cleveland first Friday Dec 4,
+# CVWMA Dec 5, DC Dec 12 on DPW's Eventbrite list, Chesterfield Mar 13 and Oct 30, 2027). No listed event has passed yet.
+REVERIFIED30={"Sisson Street Residential Recycling Center (HHW days)","DPW Special Waste Collection Event – RFK Stadium Lot 8",
+  "Carr Center (Division of Waste)","Ridge Road Transfer Station","Securis First Saturday Electronics Recycling (CVWMA)",
+  "Chesterfield County Shred, E-Cycle & HHW Recycling Event (Fairgrounds)"}
+for m in M:
+    for f in m["facilities"]:
+        if f["name"] in REVERIFIED30: f["checked"]=D30
+
 # Stable facility URLs and reviewed answers live in a separate source-backed seed file.
 # A changed listing invalidates old answers instead of silently carrying them forward.
 import hashlib, re

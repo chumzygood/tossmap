@@ -1352,7 +1352,7 @@ def write_license_page():
           f"<p>Questions about this license: <a href=\"mailto:{contact}\">{contact}</a>.</p>"
          )
     title="TossMap Data License v1.0 (Nov 29, 2026) | TossMap"
-    desc="TossMap Data License v1.0: the free sample and public pages are CC BY 4.0; paid API and snapshot data is licensed per purchase for your own use, not for resale as a dataset."
+    desc="TossMap Data License v1.0: sample and public pages are CC BY 4.0; paid API and snapshot data is licensed per purchase for your own use, not resale as a dataset."
     webpage={"@type":"WebPage","@id":BASE+"/data/license/#page","url":BASE+"/data/license/","name":"TossMap Data License v1.0",
              "description":desc,"isPartOf":{"@id":BASE+"/#website"},"publisher":{"@id":ORG_ID},"inLanguage":"en-US",
              "dateModified":"2026-11-29","license":BASE+"/data/license/"}
