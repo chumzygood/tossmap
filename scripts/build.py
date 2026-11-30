@@ -595,7 +595,7 @@ def write_llms(matidx):
     for m in sorted(D,key=lambda x:(x["city"],x["st"])):
         for f in m["facilities"]:
             lines.append(f"- [{f['name']} — {m['city']}, {m['st']}]({BASE}{fpath(f,m)})")
-    lines += ["","## Optional",f"- [Dataset]({BASE}/data/): coverage, a free sample, and how agents can buy access",f"- [Privacy]({BASE}/privacy.html)",f"- [Newsletter]({BASE}/newsletter/): local drop-off updates",f"- [Full listings (plain text)]({BASE}/llms-full.txt)",""]
+    lines += ["","## Optional",f"- [Dataset]({BASE}/data/): coverage, a free sample, and how agents can buy access",f"- [License]({BASE}/data/license/): TossMap Data License v1.0",f"- [Privacy]({BASE}/privacy.html)",f"- [Newsletter]({BASE}/newsletter/): local drop-off updates",f"- [Full listings (plain text)]({BASE}/llms-full.txt)",""]
     open(f"{OUT}/llms.txt","w").write("\n".join(lines))
 
 def write_llms_full():
@@ -1189,12 +1189,16 @@ def write_data_page():
         "generated":TODAY,
         "note":"Free sample of 10 listings from the TossMap website dataset. This is not the complete dataset.",
         "disclaimer":disclaimer,
+        "license":"CC BY 4.0",
+        "license_url":BASE+"/data/license/",
+        "attribution":"TossMap (tossmap.com)",
         "listings":rows,
     }
     os.makedirs(f"{OUT}/data",exist_ok=True)
     open(f"{OUT}/data/sample.json","w").write(json.dumps(sample_doc,ensure_ascii=False,indent=2)+"\n")
     fieldnames=list(rows[0].keys()) if rows else []
     with open(f"{OUT}/data/sample.csv","w",newline="",encoding="utf-8") as fh:
+        fh.write("# TossMap 10-listing sample. License: CC BY 4.0. Credit: TossMap (tossmap.com). Terms: https://tossmap.com/data/license/\n")
         w=csv.DictWriter(fh,fieldnames=fieldnames)
         w.writeheader()
         w.writerows(rows)
@@ -1245,11 +1249,16 @@ def write_data_page():
           "<h2>Collection-day dates</h2>"
           +ev_block+
           "<h2>Free sample</h2>"
-          f"<p>A free 10-listing sample from this website dataset, generated at build time, is available as <a href=\"/data/sample.json\">JSON</a> and <a href=\"/data/sample.csv\">CSV</a>. It is a sample only, not the complete dataset. {e(disclaimer)}</p>"
+          f"<p>A free 10-listing sample from this website dataset, generated at build time, is available as <a href=\"/data/sample.json\">JSON</a> and <a href=\"/data/sample.csv\">CSV</a>. It is a sample only, not the complete dataset. The sample and the public pages on tossmap.com are licensed under <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>; please credit TossMap (tossmap.com). {e(disclaimer)}</p>"
           "<h2>Data access for AI agents</h2>"
           f"<p>{link_urls(access)}</p>"
           "<p>There is no checkout form. An agent calls the API, receives a payment challenge when a paid endpoint requires one, signs it, and retries. Coverage metadata is also at <a href=\"https://api.tossmap.com/.well-known/x402\">https://api.tossmap.com/.well-known/x402</a>. The OpenAPI specification is at <a href=\"https://api.tossmap.com/openapi.json\">https://api.tossmap.com/openapi.json</a>.</p>"
           f"<p>Questions: <a href=\"mailto:{SUPPORT}\">{SUPPORT}</a>.</p>"
+          "<h2>License</h2>"
+          "<p>TossMap Data License v1.0, effective Nov 29, 2026, is published at <a href=\"/data/license/\">/data/license/</a>. "
+          "The free sample and public site pages are under CC BY 4.0, with credit to TossMap (tossmap.com). "
+          "Paid API and snapshot use is licensed per purchase for the buyer's own internal use and products, as described on the license page. "
+          "TossMap is operated by Omni Development Partners.</p>"
           "<h2 id=\"for-agents\">For agents</h2>"
           "<pre>"
           +e(
@@ -1269,6 +1278,7 @@ def write_data_page():
               f"payment_discovery: https://api.tossmap.com/.well-known/x402\n"
               f"mcp: https://api.tossmap.com/mcp\n"
               f"payment: x402, USDC on Base; prices are in the Data access for AI agents section on this page\n"
+              f"license: {BASE}/data/license/\n"
               f"disclaimer: {disclaimer}\n"
           )+
           "</pre>"
@@ -1285,6 +1295,7 @@ def write_data_page():
                        "including addresses, hours, accepted materials, fees, eligibility notes, official source URLs and last-checked dates. "
                        +disclaimer),
         "url":BASE+"/data/",
+        "license":BASE+"/data/license/",
         "creator":{"@id":ORG_ID},
         "publisher":{"@id":ORG_ID},
         "isPartOf":{"@id":BASE+"/#website"},
@@ -1315,7 +1326,40 @@ def write_data_page():
     page("/data/",title,desc,body,[bl,webpage,dataset],TODAY)
 
 
+
+def write_license_page():
+    """Plain-language TossMap Data License v1.0. This is not legal advice."""
+    vis,bl=crumbs([("Home","/"),("Data","/data/"),("License","/data/license/")])
+    contact="toolshed+tossmap@mail.grokbot.com"
+    body=(vis+
+          "<h1>TossMap Data License v1.0</h1>"
+          "<p class=\"meta\">Effective Nov 29, 2026. Owner: Omni Development Partners, operator of TossMap. This is a plain-language license, not legal advice.</p>"
+          "<p>These terms explain how you may use TossMap data. By using the free sample, the public pages on tossmap.com, or paid API or snapshot data, you agree to this license.</p>"
+          "<h2>1. Free sample and public site pages</h2>"
+          "<p>The free 10-listing sample (including the JSON and CSV files at /data/sample.json and /data/sample.csv) and the public pages on tossmap.com are licensed under the "
+          "<a href=\"https://creativecommons.org/licenses/by/4.0/\">Creative Commons Attribution 4.0 International (CC BY 4.0)</a> license. "
+          "You may share and adapt that material, including for commercial use, if you give credit to TossMap (tossmap.com) and note any changes you make. The CC BY 4.0 deed and legal code are published by Creative Commons.</p>"
+          "<h2>2. Paid API and snapshot data</h2>"
+          "<p>Data you obtain through TossMap's paid API or the full dataset snapshot is licensed per purchase to you, the buyer. You may use it for your own internal purposes and in your own products, including showing results to your end users, as long as you give attribution to TossMap (tossmap.com).</p>"
+          "<p>You may not resell, redistribute, or republish the paid API or snapshot data as a standalone or bulk dataset, or as a competing directory.</p>"
+          "<h2>3. AI training and AI agent use</h2>"
+          "<p>AI training and AI agent use are allowed under the same rules: the free sample and public pages follow CC BY 4.0, and paid API or snapshot data may be used in your own systems and products, including by AI agents, but may not be resold, redistributed, or republished as a standalone or bulk dataset or as a competing directory.</p>"
+          "<h2>4. No guarantee; confirm with the operator</h2>"
+          "<p>The data is provided as-is. TossMap does not operate the listed facilities and does not guarantee that a facility will accept any item, be open at the listed hours, or charge the listed fees. Hours, fees and accepted materials can change after the last-checked date. You should confirm with the operator before driving or relying on a listing. To the extent the law allows, Omni Development Partners and TossMap are not liable for losses that come from using this data, including a trip to a facility that does not accept your items.</p>"
+          "<h2>5. Source facts</h2>"
+          "<p>Facts in each listing come from official government and facility-operator sources. Those source facts belong to those sources. TossMap's compilation, structured answers, last-checked dates and presentation are licensed as described above. A listing is not an official statement by the source agency.</p>"
+          "<h2>6. Contact</h2>"
+          f"<p>Questions about this license: <a href=\"mailto:{contact}\">{contact}</a>.</p>"
+         )
+    title="TossMap Data License v1.0 (Nov 29, 2026) | TossMap"
+    desc="TossMap Data License v1.0: the free sample and public pages are CC BY 4.0; paid API and snapshot data is licensed per purchase for your own use, not for resale as a dataset."
+    webpage={"@type":"WebPage","@id":BASE+"/data/license/#page","url":BASE+"/data/license/","name":"TossMap Data License v1.0",
+             "description":desc,"isPartOf":{"@id":BASE+"/#website"},"publisher":{"@id":ORG_ID},"inLanguage":"en-US",
+             "dateModified":"2026-11-29","license":BASE+"/data/license/"}
+    page("/data/license/",title,desc,body,[bl,webpage],"2026-11-29")
+
 write_data_page()
+write_license_page()
 
 # This is a queue, not an automatic indexing submission. Request in small daily batches.
 priority=["Richmond","Philadelphia","Dallas","San Antonio","Atlanta","Boston","Cleveland","Louisville","New York","Los Angeles","Houston","Phoenix","Chicago"]

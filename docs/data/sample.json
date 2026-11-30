@@ -2,6 +2,9 @@
   "generated": "2026-11-29",
   "note": "Free sample of 10 listings from the TossMap website dataset. This is not the complete dataset.",
   "disclaimer": "Confirm with the operator before driving; a listing does not guarantee acceptance.",
+  "license": "CC BY 4.0",
+  "license_url": "https://tossmap.com/data/license/",
+  "attribution": "TossMap (tossmap.com)",
   "listings": [
     {
       "name": "HHW Collection Center (Safety-Kleen)",

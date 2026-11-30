@@ -83,7 +83,7 @@ class FacilityTests(unittest.TestCase):
                         self.assertIn(anchor,doc.links); self.assertIn(anchor.split('#')[1],read(f'/{ms}/').ids)
         self.assertEqual(len(queue),235); self.assertEqual(len(set(queue)),235)
         self.assertTrue(queue[0].startswith(BASE+'/va/richmond/'))
-        self.assertEqual(len(sitemap),333)
+        self.assertEqual(len(sitemap),334)
     def test_state_pages_itemlist_matches_city_links(self):
         states={}
         for m in D: states.setdefault(m['st'],[]).append(m)
@@ -391,25 +391,55 @@ class FacilityTests(unittest.TestCase):
         self.assertNotIn('$5', before)
 
         self.assertIn('Confirm with the operator before driving; a listing does not guarantee acceptance.', text)
-        self.assertNotIn('license', text.lower())
+        self.assertIn('/data/license/', doc.links)
+        self.assertIn('TossMap Data License v1.0', text)
         # Never publish the payment wallet.
         self.assertNotIn('0x80B72C', html)
         self.assertNotIn('0x80b72c', html.lower())
         sample=json.loads(Path('docs/data/sample.json').read_text())
         self.assertEqual(len(sample['listings']),10)
         self.assertIn('disclaimer', sample)
+        self.assertEqual(sample['license'],'CC BY 4.0')
+        self.assertEqual(sample['license_url'],BASE+'/data/license/')
+        self.assertEqual(sample['attribution'],'TossMap (tossmap.com)')
         csv_text=Path('docs/data/sample.csv').read_text()
-        self.assertEqual(len(csv_text.strip().splitlines()),11)
+        self.assertIn('https://tossmap.com/data/license/', csv_text.splitlines()[0])
+        self.assertIn('CC BY 4.0', csv_text.splitlines()[0])
+        data_rows=[ln for ln in csv_text.splitlines() if ln and not ln.startswith('#')]
+        self.assertEqual(len(data_rows),11)
         graph=doc.jsonld[0]['@graph']
         dataset=next(x for x in graph if x['@type']=='Dataset')
         self.assertEqual(dataset['offers']['price'],'5.00')
         self.assertEqual(dataset['offers']['priceCurrency'],'USD')
+        self.assertEqual(dataset['license'],BASE+'/data/license/')
         self.assertTrue(any(d.get('contentUrl')=='https://api.tossmap.com' for d in dataset['distribution']))
         self.assertTrue(any(d.get('contentUrl')==BASE+'/data/sample.json' for d in dataset['distribution']))
         llms=Path('docs/llms.txt').read_text()
         self.assertIn(f'{BASE}/data/', llms)
+        self.assertIn(f'{BASE}/data/license/', llms)
         self.assertIn('API for agents: https://api.tossmap.com/llms.txt — paid per call in USDC via x402; free coverage checks and 3 free searches/day.', llms)
         self.assertIn('MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: search_facilities, get_facility, coverage).', llms)
+
+    def test_data_license_page_terms(self):
+        sitemap={u.text for u in ET.parse('docs/sitemap.xml').getroot().iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')}
+        self.assertIn(BASE+'/data/license/', sitemap)
+        doc=read('/data/license/')
+        self.assertEqual(doc.canonical,[BASE+'/data/license/'])
+        self.assertEqual(doc.h1,1)
+        text=norm(' '.join(doc.visible))
+        self.assertIn('TossMap Data License v1.0', text)
+        self.assertIn('Effective Nov 29, 2026', text)
+        self.assertIn('Omni Development Partners', text)
+        self.assertIn('CC BY 4.0', text)
+        self.assertIn('TossMap (tossmap.com)', text)
+        self.assertIn('toolshed+tossmap@mail.grokbot.com', text)
+        self.assertIn('https://creativecommons.org/licenses/by/4.0/', doc.links)
+        self.assertIn('competing directory', text.lower())
+        self.assertIn('AI training', text)
+        self.assertIn('as-is', text.lower())
+        self.assertIn('confirm with the operator', text.lower())
+        html=Path('docs/data/license/index.html').read_text()
+        self.assertNotIn('0x80B72C', html)
 
 
 if __name__=='__main__': unittest.main(verbosity=2)

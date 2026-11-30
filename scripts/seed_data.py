@@ -843,7 +843,7 @@ add("Honolulu",
     "1st Wednesday of each month 8am–4pm; call to schedule an appointment",HDOH,HDACC,"",
     "Listed by the Hawaii State Department of Health as an Oahu (City & County of Honolulu) collection location for covered electronic devices. The DOH listing also says “Collection Service starts at $400.00 (complete forms on website)”. (808) 545-4599",D27))
 add("Richmond",
-  F("Charles City County Munford Road Convenience Center","15000 Munford Road, Providence Forge, VA",
+  F("Charles City County Munford Road Convenience Center","15000 Munford Road, Providence Forge, VA 23140",
     "Mon, Wed, Fri & Sat 7am–5pm; Tue & Thu 9am–7pm; closed Sun and on New Year's Day, Easter, Memorial Day, July 4, Labor Day, Thanksgiving and Christmas (times subject to change without notice)",
     "https://charlescityva.us/514/Waste-Management-Convenience-Centers",
     "Used motor oil and used antifreeze (residential only, 5 gallons or less; other fluids and oil filters not accepted); lead-acid batteries; household trash; recyclables (cardboard, mixed paper, #1 and #2 narrow-neck plastic bottles, aluminum and steel cans, glass bottles and jars); appliances with liquids drained; push mowers and weed eaters (motors stripped and drained); latex paint only when dried out in the can. Not accepted: oil-based paints and solvents. For tires, CVWMA points residents to tire retailers or the county's annual Tire Amnesty Day; for electronics, to CVWMA electronics recycling events",
@@ -952,5 +952,23 @@ for m in M:
             f.update(detail.get("source_fields",{}))
             f["source_notice"]=detail.get("source_notice", "")
             f["questions_reviewed"]=detail.get("questions_reviewed",f["checked"])
+
+# 2026-11-29 geocode pass: only official government or operator facts.
+# Munford Road: ZIP 23140 is published on CVWMA's drop-off list
+# (https://cvwma.com/programs/drop-off-recycling/) and in Charles City County
+# newsletters. Census, Nominatim and VGIN did not match house number 15000, and
+# the county parcel GIS has no 15000 Munford parcel, so no coordinates are stored.
+# Jefferson Parish Landfill: the parish already publishes
+# "5800 Highway 90 West, Waggaman, LA 70094". Coordinates are US EPA FRS/ECHO
+# SpatialMetadata for registry 110013981557 (NAD83, 30 m, center of facility),
+# retrieved 2026-11-29 from
+# https://echodata.epa.gov/echo/dfr_rest_services.get_dfr?output=JSON&p_id=110013981557
+for m in M:
+    for f in m["facilities"]:
+        if f["name"]=="Jefferson Parish Landfill (Citizens' Dump Area)":
+            f["lat"]=29.91358
+            f["lng"]=-90.26118
+            f["geocode_source"]="US EPA FRS/ECHO SpatialMetadata, registry 110013981557, NAD83, 30 m, center of facility; https://echo.epa.gov/detailed-facility-report?fid=110013981557"
+
 json.dump(M,open("data/facilities.json","w"),indent=1,ensure_ascii=False)
 print(len(M),"metros",sum(len(m["facilities"]) for m in M),"facilities")

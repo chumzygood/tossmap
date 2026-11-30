@@ -312,6 +312,7 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 
 ## Optional
 - [Dataset](https://tossmap.com/data/): coverage, a free sample, and how agents can buy access
+- [License](https://tossmap.com/data/license/): TossMap Data License v1.0
 - [Privacy](https://tossmap.com/privacy.html)
 - [Newsletter](https://tossmap.com/newsletter/): local drop-off updates
 - [Full listings (plain text)](https://tossmap.com/llms-full.txt)
