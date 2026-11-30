@@ -83,11 +83,23 @@ SEO_OVERRIDE={
    "South Wake Multi-Material Recycling Facility, 6130 Old Smithfield Rd, Apex, NC: electronics, large appliances, motor oil and antifreeze. Mon–Sat 8am–4pm."),
  "/ca/sacramento/":("Sacramento tire, e-waste & hazardous waste drop-offs | TossMap",
    "Sacramento-area drop-offs: free resident tires (4/day) and e-waste at Kiefer Landfill; paint, batteries and chemicals at NARS, Fruitridge Rd and Elk Grove."),
- "/ca/san-jose/santa-clara-county-hhw-san-jose/":("Santa Clara County HHW San Jose: appointments & items | TossMap",
+ "/ca/san-jose/santa-clara-county-hhw-san-jose/":("Santa Clara County Household Hazardous Waste, San Jose | TossMap",
    "Santa Clara County HHW drop-off, 1608 Las Plumas Ave, San Jose: free, by appointment Thu–Sat with proof of residency. Paint, batteries, chemicals, auto fluids."),
+ "/or/portland/metro-south-hazardous-waste/":("Metro South Hazardous Waste, Oregon City: free drop-off | TossMap",
+   "Metro South Hazardous Waste, 2001 Washington St, Oregon City: free household drop-off for paint, chemicals, batteries and bulbs. Daily 9am–4pm, 35 gal limit."),
+ "/va/richmond/henrico-springfield-road-public-use-area-west-end/":("Henrico Springfield Road Public Use Area: hours, fees | TossMap",
+   "Henrico Springfield Road Public Use Area, 10600 Fords Country Lane, Glen Allen: 7:30am–7pm, $5/trip, free oil, gas, antifreeze, oil-based paint. Residents only."),
+ "/fl/jacksonville/":("Jacksonville Household Hazardous Waste Facility: hours | TossMap",
+   "Jacksonville Household Hazardous Waste Facility, 2675 Commonwealth Ave: Tue–Sat 8am–5pm, free for Duval residents. Paint, motor oil, batteries, bulbs, e-waste."),
 }
 # City pages whose main facility has a well-known name people search for: H1 and first FAQ name it (data comes from that listing).
 CITY_NAMED={("NE","Omaha"):"Under The Sink"}
+# Visible H1 only; does not rename the listing in breadcrumbs, cards or JSON-LD.
+H1_OVERRIDE={
+ "/or/portland/metro-south-hazardous-waste/":"Metro South Hazardous Waste drop-off (Oregon City, Portland metro)",
+ "/fl/jacksonville/":"Jacksonville Household Hazardous Waste Facility: where to drop off paint, e-waste and chemicals",
+ "/ca/san-jose/santa-clara-county-hhw-san-jose/":"Santa Clara County Household Hazardous Waste drop-off, San Jose",
+}
 def fix_mailto(path):
     return "mailto:toolshed@mail.grokbot.com?subject="+quote(f"TossMap fix: {path}", safe="")
 def page(path,title,desc,body,graph=(),checked=None):
@@ -864,7 +876,7 @@ def facility_page(f,m):
         entities.append({"@type":"Question","name":label,"acceptedAnswer":{"@type":"Answer","text":text}})
     materials=" · ".join(f'<a href="/{ms}/">{e(n)}</a>' for ms,n,_ in mats(f))
     others=[o for o in m["facilities"] if o is not f]
-    body=(vis+f'<h1>{e(f["name"])}</h1>'+facility_direct_answer(f,m)+facility_overview(f,m)
+    body=(vis+f'<h1>{e(H1_OVERRIDE.get(fp,f["name"]))}</h1>'+facility_direct_answer(f,m)+facility_overview(f,m)
           +(f'<p class="note">{e(f["source_notice"])}</p>' if f.get("source_notice") else "")
           +(f'<p class="note"><strong>Past event:</strong> {e(past_event_note(f))}</p>' if is_past_event(f) else "")
           +'<section class="card"><h2>Before you go</h2><dl>'
@@ -965,6 +977,7 @@ for (sn,st),ms in sorted(states.items()):
         h1=f'Where to dump {and_list(hl) if hl else "household hazardous waste"} in {m["city"]}, {st}'
         named=CITY_NAMED.get((m["st"],m["city"]))
         if named and any(f["name"]==named for f in fs): h1=f'{named}: where to dump {and_list(hl) if hl else "household hazardous waste"} in {m["city"]}, {st}'
+        h1=H1_OVERRIDE.get(cp,h1)
         body=(vis+f'<h1>{e(h1)}</h1>'+city_direct_answer(m, have)+freshness_html(fs)+note+ans_html
               +"".join(fac(f,m) for f in fs)+("<p>No permanent drop-off site listed yet. See the note above for event-based or alternate official options, and check back after the next source review.</p>" if not fs else "")
               +weekend_block(m)
