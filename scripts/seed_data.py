@@ -985,6 +985,59 @@ for m in M:
     for f in m["facilities"]:
         if f["name"] in REVERIFIED30: f["checked"]=D30
 
+# --- Dec 1 2026 daily pass additions (each verified against cited official source on 2026-12-01) ---
+D01="2026-12-01"
+ABQ="https://www.cabq.gov/solidwaste/trash-collection/trash-drop-off"
+abqacc="Household trash, yard waste and large items from residents and small commercial haulers. Item limits: up to 5 tires (auto/small truck) per customer; 2 appliances with refrigerant intact (1 at Don Reservoir); up to 3 mattresses; up to 5 pallets; 9 cubic feet (2 wheelbarrow loads) of concrete, dirt, rock, gravel or brick; 3 automotive parts (bumpers, fenders, grills only). Not accepted: hazardous waste, medical or infectious waste, dead animals, ammunition or firearms, hot or smoldering waste, construction or demolition debris (including drywall and carpet), roofing, waste with free liquids, fire extinguishers, compressed gas cylinders, roll-off containers, artificial turf, railroad ties, root balls"
+abqfee="City residents $5.00 per load (plus tax); non-city residents $12.00 per load (plus tax). Unsecured (untarped) loads: $10.54 per load for city residents and businesses, $24.00 for non-residents. 1 load = 4×8×2 ft. Cash, check, Mastercard, Visa and American Express"
+abqnote="City of Albuquerque Solid Waste Management Department convenience center for residents and small commercial haulers. Proof of residency for the city rate: utility bill, driver's license or ID card. Vehicles must be rated under two tons. Over-limit tires, mattresses or pallets go to Cerro Colorado Landfill. Household hazardous waste goes to the City's HHW collection center. Fee and rule changes: https://www.cabq.gov/solidwaste/trash-collection/convenience-center-rule-changes-2026."
+add("Albuquerque",
+  F("Eagle Rock Convenience Center","6301 Eagle Rock NE, Albuquerque, NM",
+    "Daily 8am–5pm; no vehicles admitted after 4:30pm (closed Thanksgiving, Christmas and New Year's Day)",ABQ,abqacc,abqfee,
+    abqnote+" Also a recycling drop-off site. Trailers up to 35 ft combined length. North off I-25 and Alameda to Eagle Rock. 505-768-3925",D01),
+  F("Don Reservoir Convenience Center","117 114th SW, Albuquerque, NM",
+    "Daily 8am–5pm; no vehicles admitted after 4:30pm (closed Thanksgiving, Christmas and New Year's Day)",ABQ,abqacc,abqfee,
+    abqnote+" No recyclables accepted; cannot receive refrigerators (one appliance per customer). Trailers up to 30 ft combined length. West of 98th St off West Central Ave. 505-768-3920",D01),
+  F("Montessa Park Convenience Center","3512 Los Picaros SE, Albuquerque, NM",
+    "Fri–Sun 8am–5pm; no vehicles admitted after 4:30pm (closed only Christmas and New Year's Day)",ABQ,abqacc,abqfee,
+    abqnote+" No recyclables accepted. Trailers up to 40 ft combined length. Rio Bravo west to Broadway, south to Bobby Foster Road. 505-768-3930",D01))
+add("San Diego",
+  F("Miramar Recycling Center","5165 Convoy St, San Diego, CA 92111",
+    "Mon–Sat 7am–4:30pm; closed Sunday and New Year's Day, Memorial Day, Independence Day, Labor Day, Thanksgiving and Christmas",
+    "https://www.sandiego.gov/environmental-services/recycling/centers/miramarrecycle",
+    "Tires (18 in. and under, no rims); e-waste (computer monitors, CPUs, laptops and TVs free; small household electronics and small computer devices such as printers, keyboards and mice for a fee, 49 lb per item); household appliances; cooking oil up to 7.5 gallons; non-CRV glass, ferrous metals, mixed paper and plastic containers; CRV beverage containers for refund",
+    "Tires $7 each; small household electronics and small computer devices $0.25 per pound; appliances $12 each ($25 each with CFCs/freon); monitors, CPUs, laptops, TVs and cooking oil free. Pricing subject to change",
+    "Operated by Allan Company for the City of San Diego near the Miramar Landfill entrance, north of State Route 52. Call 858-268-8971 to confirm pricing or accepted items. Household hazardous waste goes to the separate HHW Transfer Facility by appointment.",D01))
+add("Tucson",
+  F("Los Reales Landfill (residential self-haul)","5300 E Los Reales Rd, Tucson, AZ 85756",
+    "Mon–Sat 6am–5pm; closed Sundays, New Year's Day, Thanksgiving and Christmas",
+    "https://www.tucsonaz.gov/Departments/Environmental-Services/Los-Reales-Sustainability-Campus/Residential-Self-Hauler-Rates",
+    "Passenger tires (limit 10); green waste, wooden pallets, mattresses, furniture, rugs, concrete/asphalt, construction debris; refrigerant appliances (fee). Not accepted: explosives, ammunition, regulated hazardous waste, PCBs, universal waste, radioactive materials, bulk liquids, raw septage, intact automobiles, lead-acid batteries, waste oil",
+    "Covered load under 2,000 lb $18; covered load over 2,000 lb $38 per ton; uncovered loads +$10; tires $5 each (passenger only, limit 10) plus other fees; refrigerant appliances $20 each; all loads +$2 environmental fee. Card or mobile pay only (Visa, Mastercard, Discover)",
+    "City of Tucson's only active landfill, serving Tucson and Pima County residents, businesses and commercial haulers. South of Los Reales Rd at Craycroft Rd (turn south on Craycroft off I-10). The campus also has a neighborhood recycling center and the separate HHW facility. 520-791-4183",D01))
+add("Honolulu",
+  F("Hawaiian Earth Recycling (green waste & food waste composting)","65-1101 Wilikina Drive, Wahiawā, HI",
+    "Mon–Sat 7am–4:30pm; Sun 8am–noon (closed Christmas and New Year's Day)",
+    "https://www.honolulu.gov/env/ref/waste-drop-off-locations/",
+    "Green waste and food waste for composting (the City's contracted green waste facility)",
+    "Businesses are charged a one-time disposal fee or may set up an account",
+    "City and County of Honolulu's contracted composting facility, open to businesses and residents. Residents are allowed two loads per day at City disposal sites, including this one. (808) 682-5895",D01))
+# Republic Services' 2026 Southern Nevada HHW calendar (https://www.republicservices.com/sites/default/files/legacy_documents/Muni/Southern%20Nevada/2026-HHW-Calendar.pdf, read 2026-12-01)
+for m in M:
+    for f in m["facilities"]:
+        if f["name"]=="Republic Services HHW – Henderson":
+            f["accepts"]="Household hazardous waste in structurally sound, sealed containers: paint, oil/gasoline (limit 5 gallons), batteries, pesticide/fertilizer, flammable liquids, aerosol cans, drain and oven cleaners, adhesives, pool chemicals"
+            f["notes"]="HHW drop-off is Wednesday–Saturday 9am–1pm on South Valley weeks of Republic Services' rotating 2026 calendar (remaining 2026: Dec 9–12 and Dec 23–26), closed all holidays, at the Henderson Transfer Station. Household waste only: limit 40 lbs dry or 15 gallons liquid; gasoline 5 gallons. Recycling is accepted Monday–Sunday 7am–3pm. Phone 702.599.5768. 2026 calendar: https://www.republicservices.com/sites/default/files/legacy_documents/Muni/Southern%20Nevada/2026-HHW-Calendar.pdf"
+            f["checked"]=D01
+# Re-verified against the official page on 2026-12-01 (event dates unchanged: Baltimore Dec 4–5, Cleveland first Friday Dec 4,
+# CVWMA/Securis Dec 5, DC Dec 12 on DPW's Eventbrite list, Chesterfield Mar 13 and Oct 30, 2027). No listed event has passed yet.
+REVERIFIED01={"Sisson Street Residential Recycling Center (HHW days)","DPW Special Waste Collection Event – RFK Stadium Lot 8",
+  "Carr Center (Division of Waste)","Ridge Road Transfer Station","Securis First Saturday Electronics Recycling (CVWMA)",
+  "Chesterfield County Shred, E-Cycle & HHW Recycling Event (Fairgrounds)"}
+for m in M:
+    for f in m["facilities"]:
+        if f["name"] in REVERIFIED01: f["checked"]=D01
+
 # Stable facility URLs and reviewed answers live in a separate source-backed seed file.
 # A changed listing invalidates old answers instead of silently carrying them forward.
 import hashlib, re

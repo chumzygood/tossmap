@@ -1,6 +1,6 @@
 # TossMap — full facility listings
 
-Every listing below is verified against an official government or facility-operator source and includes that source URL and a last-checked date. TossMap lists 240 drop-off sites across 54 US metro areas in 31 states. TossMap does not operate these facilities. Rules and hours can change; confirm with the official source before driving.
+Every listing below is verified against an official government or facility-operator source and includes that source URL and a last-checked date. TossMap lists 246 drop-off sites across 54 US metro areas in 31 states. TossMap does not operate these facilities. Rules and hours can change; confirm with the official source before driving.
 
 A shorter index is in https://tossmap.com/llms.txt.
 
@@ -39,6 +39,16 @@ Fees: Free for Tucson residents; $15 for listed nearby residents
 Official source: https://www.tucsonaz.gov/Departments/Environmental-Services/Household-Hazardous-Waste
 Last checked: 2026-11-02
 TossMap page: https://tossmap.com/az/tucson/los-reales-sustainability-campus-hhw/
+
+Name: Los Reales Landfill (residential self-haul)
+City/state: Tucson, AZ
+Address: 5300 E Los Reales Rd, Tucson, AZ 85756
+Materials accepted: Passenger tires (limit 10); green waste, wooden pallets, mattresses, furniture, rugs, concrete/asphalt, construction debris; refrigerant appliances (fee). Not accepted: explosives, ammunition, regulated hazardous waste, PCBs, universal waste, radioactive materials, bulk liquids, raw septage, intact automobiles, lead-acid batteries, waste oil
+Hours: Mon–Sat 6am–5pm; closed Sundays, New Year's Day, Thanksgiving and Christmas
+Fees: Covered load under 2,000 lb $18; covered load over 2,000 lb $38 per ton; uncovered loads +$10; tires $5 each (passenger only, limit 10) plus other fees; refrigerant appliances $20 each; all loads +$2 environmental fee. Card or mobile pay only (Visa, Mastercard, Discover)
+Official source: https://www.tucsonaz.gov/Departments/Environmental-Services/Los-Reales-Sustainability-Campus/Residential-Self-Hauler-Rates
+Last checked: 2026-12-01
+TossMap page: https://tossmap.com/az/tucson/los-reales-landfill/
 
 ## California
 
@@ -202,6 +212,16 @@ Official source: https://www.sandiego.gov/environmental-services/ep/hazardous
 Last checked: 2026-11-02
 TossMap page: https://tossmap.com/ca/san-diego/hhw-transfer-facility-miramar-landfill/
 
+Name: Miramar Recycling Center
+City/state: San Diego, CA
+Address: 5165 Convoy St, San Diego, CA 92111
+Materials accepted: Tires (18 in. and under, no rims); e-waste (computer monitors, CPUs, laptops and TVs free; small household electronics and small computer devices such as printers, keyboards and mice for a fee, 49 lb per item); household appliances; cooking oil up to 7.5 gallons; non-CRV glass, ferrous metals, mixed paper and plastic containers; CRV beverage containers for refund
+Hours: Mon–Sat 7am–4:30pm; closed Sunday and New Year's Day, Memorial Day, Independence Day, Labor Day, Thanksgiving and Christmas
+Fees: Tires $7 each; small household electronics and small computer devices $0.25 per pound; appliances $12 each ($25 each with CFCs/freon); monitors, CPUs, laptops, TVs and cooking oil free. Pricing subject to change
+Official source: https://www.sandiego.gov/environmental-services/recycling/centers/miramarrecycle
+Last checked: 2026-12-01
+TossMap page: https://tossmap.com/ca/san-diego/miramar-recycling-center/
+
 ### San Francisco, CA
 
 Name: Recology SF Household Hazardous Waste Facility
@@ -261,7 +281,7 @@ Materials accepted: HHW (paints, chemicals, batteries, CFLs, motor oil, auto flu
 Hours: Event: Sat Dec 12, 2026, 8am–2pm (registration required; no entry after 2pm)
 Fees: Free
 Official source: https://dpw.dc.gov/specialwaste
-Last checked: 2026-11-30
+Last checked: 2026-12-01
 TossMap page: https://tossmap.com/dc/washington/dpw-special-waste-collection-event-rfk-stadium-lot-8/
 
 Name: Fairfax County I-66 Transfer Station (HHW & e-waste)
@@ -672,6 +692,16 @@ Official source: https://pvtland.com/information/
 Last checked: 2026-11-30
 TossMap page: https://tossmap.com/hi/honolulu/pvt-landfill-construction-demolition/
 
+Name: Hawaiian Earth Recycling (green waste & food waste composting)
+City/state: Honolulu, HI
+Address: 65-1101 Wilikina Drive, Wahiawā, HI
+Materials accepted: Green waste and food waste for composting (the City's contracted green waste facility)
+Hours: Mon–Sat 7am–4:30pm; Sun 8am–noon (closed Christmas and New Year's Day)
+Fees: Businesses are charged a one-time disposal fee or may set up an account
+Official source: https://www.honolulu.gov/env/ref/waste-drop-off-locations/
+Last checked: 2026-12-01
+TossMap page: https://tossmap.com/hi/honolulu/hawaiian-earth-recycling-wahiawa/
+
 ## Illinois
 
 ### Chicago, IL
@@ -829,7 +859,7 @@ Materials accepted: Automotive fluids, batteries, household cleaners, fungicides
 Hours: Collection days: Dec 4–5, 2026, 9am–5pm (Nov 6–7 already held)
 Fees: Free
 Official source: https://www.baltimorecity.gov/publicworks/recycling-services/household-hazardous-waste-recycling
-Last checked: 2026-11-30
+Last checked: 2026-12-01
 TossMap page: https://tossmap.com/md/baltimore/sisson-street-residential-recycling-center-hhw-days/
 
 Name: Eastern Residential Recycling Center
@@ -1021,11 +1051,11 @@ TossMap page: https://tossmap.com/nv/las-vegas/republic-services-hhw-north-las-v
 Name: Republic Services HHW – Henderson
 City/state: Las Vegas, NV
 Address: 560 Cape Horn Dr, Henderson, NV 89011
-Materials accepted: Household hazardous waste (call 702.599.5768 for the current list of accepted and unaccepted materials and rates).
+Materials accepted: Household hazardous waste in structurally sound, sealed containers: paint, oil/gasoline (limit 5 gallons), batteries, pesticide/fertilizer, flammable liquids, aerosol cans, drain and oven cleaners, adhesives, pool chemicals
 Hours: Wed–Sat 9am–1pm on scheduled dates
 Fees: not listed
 Official source: https://www.republicservices.com/municipality/southern-nevada/service-information
-Last checked: 2026-11-26
+Last checked: 2026-12-01
 TossMap page: https://tossmap.com/nv/las-vegas/republic-services-hhw-henderson/
 
 ## New Mexico
@@ -1041,6 +1071,36 @@ Fees: Free for City/Bernalillo County residents
 Official source: https://www.cabq.gov/solidwaste/hazardous-waste/household-hazardous-waste
 Last checked: 2026-11-02
 TossMap page: https://tossmap.com/nm/albuquerque/hhw-collection-center-safety-kleen/
+
+Name: Eagle Rock Convenience Center
+City/state: Albuquerque, NM
+Address: 6301 Eagle Rock NE, Albuquerque, NM
+Materials accepted: Household trash, yard waste and large items from residents and small commercial haulers. Item limits: up to 5 tires (auto/small truck) per customer; 2 appliances with refrigerant intact (1 at Don Reservoir); up to 3 mattresses; up to 5 pallets; 9 cubic feet (2 wheelbarrow loads) of concrete, dirt, rock, gravel or brick; 3 automotive parts (bumpers, fenders, grills only). Not accepted: hazardous waste, medical or infectious waste, dead animals, ammunition or firearms, hot or smoldering waste, construction or demolition debris (including drywall and carpet), roofing, waste with free liquids, fire extinguishers, compressed gas cylinders, roll-off containers, artificial turf, railroad ties, root balls
+Hours: Daily 8am–5pm; no vehicles admitted after 4:30pm (closed Thanksgiving, Christmas and New Year's Day)
+Fees: City residents $5.00 per load (plus tax); non-city residents $12.00 per load (plus tax). Unsecured (untarped) loads: $10.54 per load for city residents and businesses, $24.00 for non-residents. 1 load = 4×8×2 ft. Cash, check, Mastercard, Visa and American Express
+Official source: https://www.cabq.gov/solidwaste/trash-collection/trash-drop-off
+Last checked: 2026-12-01
+TossMap page: https://tossmap.com/nm/albuquerque/eagle-rock-convenience-center/
+
+Name: Don Reservoir Convenience Center
+City/state: Albuquerque, NM
+Address: 117 114th SW, Albuquerque, NM
+Materials accepted: Household trash, yard waste and large items from residents and small commercial haulers. Item limits: up to 5 tires (auto/small truck) per customer; 2 appliances with refrigerant intact (1 at Don Reservoir); up to 3 mattresses; up to 5 pallets; 9 cubic feet (2 wheelbarrow loads) of concrete, dirt, rock, gravel or brick; 3 automotive parts (bumpers, fenders, grills only). Not accepted: hazardous waste, medical or infectious waste, dead animals, ammunition or firearms, hot or smoldering waste, construction or demolition debris (including drywall and carpet), roofing, waste with free liquids, fire extinguishers, compressed gas cylinders, roll-off containers, artificial turf, railroad ties, root balls
+Hours: Daily 8am–5pm; no vehicles admitted after 4:30pm (closed Thanksgiving, Christmas and New Year's Day)
+Fees: City residents $5.00 per load (plus tax); non-city residents $12.00 per load (plus tax). Unsecured (untarped) loads: $10.54 per load for city residents and businesses, $24.00 for non-residents. 1 load = 4×8×2 ft. Cash, check, Mastercard, Visa and American Express
+Official source: https://www.cabq.gov/solidwaste/trash-collection/trash-drop-off
+Last checked: 2026-12-01
+TossMap page: https://tossmap.com/nm/albuquerque/don-reservoir-convenience-center/
+
+Name: Montessa Park Convenience Center
+City/state: Albuquerque, NM
+Address: 3512 Los Picaros SE, Albuquerque, NM
+Materials accepted: Household trash, yard waste and large items from residents and small commercial haulers. Item limits: up to 5 tires (auto/small truck) per customer; 2 appliances with refrigerant intact (1 at Don Reservoir); up to 3 mattresses; up to 5 pallets; 9 cubic feet (2 wheelbarrow loads) of concrete, dirt, rock, gravel or brick; 3 automotive parts (bumpers, fenders, grills only). Not accepted: hazardous waste, medical or infectious waste, dead animals, ammunition or firearms, hot or smoldering waste, construction or demolition debris (including drywall and carpet), roofing, waste with free liquids, fire extinguishers, compressed gas cylinders, roll-off containers, artificial turf, railroad ties, root balls
+Hours: Fri–Sun 8am–5pm; no vehicles admitted after 4:30pm (closed only Christmas and New Year's Day)
+Fees: City residents $5.00 per load (plus tax); non-city residents $12.00 per load (plus tax). Unsecured (untarped) loads: $10.54 per load for city residents and businesses, $24.00 for non-residents. 1 load = 4×8×2 ft. Cash, check, Mastercard, Visa and American Express
+Official source: https://www.cabq.gov/solidwaste/trash-collection/trash-drop-off
+Last checked: 2026-12-01
+TossMap page: https://tossmap.com/nm/albuquerque/montessa-park-convenience-center/
 
 ## New York
 
@@ -1225,7 +1285,7 @@ Materials accepted: E-waste: computers and cell phones (Mon–Fri; no TVs). HHW 
 Hours: Recycling, shredding & computer/cell-phone disposal: Mon–Fri 9am–3pm. HHW: first Friday of each month only, 9am–3pm (next: Fri Dec 4, 2026)
 Fees: Free
 Official source: https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste
-Last checked: 2026-11-30
+Last checked: 2026-12-01
 TossMap page: https://tossmap.com/oh/cleveland/carr-center-division-of-waste/
 
 Name: Ridge Road Transfer Station
@@ -1235,7 +1295,7 @@ Materials accepted: Passenger tires without rims (residents; up to 4 free dumps/
 Hours: Recycling: Mon–Sat 9am–3pm. Regular waste disposal: Sat 9am–3pm. HHW: first Friday of each month only, 9am–3pm (next: Fri Dec 4, 2026). Bulky/tire drop-off for residents (limits apply)
 Fees: Free for qualifying resident drop-offs; fee may apply beyond tire/dump limits
 Official source: https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste
-Last checked: 2026-11-30
+Last checked: 2026-12-01
 TossMap page: https://tossmap.com/oh/cleveland/ridge-road-transfer-station/
 
 Name: Cuyahoga County Solid Waste District HQ (electronics drop-off bins)
@@ -2351,7 +2411,7 @@ Materials accepted: Electronics: computers, laptops, monitors and TVs (including
 Hours: First Saturday of each month, 10am–2pm (next: Sat Dec 5, 2026)
 Fees: Fees apply to some items (e.g. computers/laptops with hard drives $5, LCD TV $25, CRT TV $28–$35, LCD monitor $10); many items free. Credit or debit cards only (no cash or checks)
 Official source: https://cvwma.com/cvwma-locations/henrico-2/
-Last checked: 2026-11-30
+Last checked: 2026-12-01
 TossMap page: https://tossmap.com/va/richmond/securis-first-saturday-electronics-recycling-henrico/
 
 Name: Hanover Route 301 Transfer Station
@@ -2451,7 +2511,7 @@ Materials accepted: Household hazardous waste (no fee): acids, drain cleaner, bl
 Hours: Event: Sat Mar 13, 2027, 9am–noon. Next listed date: Sat Oct 30, 2027, 9am–noon
 Fees: HHW and paper shredding free; CRT TVs $28 (27 inch or less) or $37 (over 27 inch); hard drive, phone and tablet shredding $8–$10.50 per item; other electronics $5.25–$40 per item
 Official source: https://cvwma.com/event/chesterfield-county-shred-e-cycle-and-household-hazardous-waste-recycling/
-Last checked: 2026-11-30
+Last checked: 2026-12-01
 TossMap page: https://tossmap.com/va/richmond/chesterfield-county-shred-e-cycle-hhw-event-fairgrounds/
 
 Name: Colonial Heights Recycling Center

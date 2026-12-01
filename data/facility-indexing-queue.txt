@@ -131,6 +131,7 @@ https://tossmap.com/hi/honolulu/t-n-computer-recycling-kapahulu/
 https://tossmap.com/hi/honolulu/t-n-computer-recycling-north-king/
 https://tossmap.com/hi/honolulu/waimanalo-gulch-sanitary-landfill/
 https://tossmap.com/hi/honolulu/pvt-landfill-construction-demolition/
+https://tossmap.com/hi/honolulu/hawaiian-earth-recycling-wahiawa/
 https://tossmap.com/la/new-orleans/recycling-drop-off-center/
 https://tossmap.com/la/new-orleans/jefferson-parish-metairie-drop-off-site/
 https://tossmap.com/la/new-orleans/jefferson-parish-marrero-drop-off-site/
@@ -180,6 +181,10 @@ https://tossmap.com/fl/orlando/orange-county-landfill/
 https://tossmap.com/fl/orlando/mcleod-road-transfer-station/
 https://tossmap.com/fl/orlando/seminole-county-central-transfer-station/
 https://tossmap.com/fl/orlando/seminole-county-landfill/
+https://tossmap.com/nm/albuquerque/hhw-collection-center-safety-kleen/
+https://tossmap.com/nm/albuquerque/eagle-rock-convenience-center/
+https://tossmap.com/nm/albuquerque/don-reservoir-convenience-center/
+https://tossmap.com/nm/albuquerque/montessa-park-convenience-center/
 https://tossmap.com/nc/charlotte/compost-central-disposal-recycling-center/
 https://tossmap.com/nc/charlotte/foxhole-disposal-recycling-center/
 https://tossmap.com/nc/charlotte/hickory-grove-disposal-recycling-center/
@@ -219,9 +224,12 @@ https://tossmap.com/mn/minneapolis/hennepin-county-drop-off-brooklyn-park/
 https://tossmap.com/mn/minneapolis/hennepin-county-drop-off-bloomington/
 https://tossmap.com/or/portland/metro-central-hazardous-waste/
 https://tossmap.com/or/portland/metro-south-hazardous-waste/
+https://tossmap.com/ca/san-diego/hhw-transfer-facility-miramar-landfill/
+https://tossmap.com/ca/san-diego/miramar-recycling-center/
 https://tossmap.com/mo/st-louis/st-louis-county-hhw-south/
 https://tossmap.com/mo/st-louis/st-louis-county-hhw-north/
-https://tossmap.com/nm/albuquerque/hhw-collection-center-safety-kleen/
+https://tossmap.com/az/tucson/los-reales-sustainability-campus-hhw/
+https://tossmap.com/az/tucson/los-reales-landfill/
 https://tossmap.com/tx/austin/recycle-reuse-drop-off-center/
 https://tossmap.com/oh/cincinnati/cincinnati-recycling-reuse-hub/
 https://tossmap.com/co/denver/rooney-road-recycling-center/
@@ -232,9 +240,7 @@ https://tossmap.com/tn/memphis/shelby-county-hhw-facility/
 https://tossmap.com/ok/oklahoma-city/household-hazardous-waste-collection-center/
 https://tossmap.com/ne/omaha/under-the-sink/
 https://tossmap.com/pa/pittsburgh/noble-environmental-hhw-electronics-drop-off/
-https://tossmap.com/ca/san-diego/hhw-transfer-facility-miramar-landfill/
 https://tossmap.com/ca/san-francisco/recology-sf-household-hazardous-waste-facility/
 https://tossmap.com/ca/san-jose/santa-clara-county-hhw-san-jose/
-https://tossmap.com/az/tucson/los-reales-sustainability-campus-hhw/
 https://tossmap.com/ok/tulsa/household-pollutant-collection-facility/
 https://tossmap.com/va/virginia-beach/landfill-resource-recovery-center-hhw/

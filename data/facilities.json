@@ -2363,6 +2363,70 @@
     "operator": "not stated by source",
     "source_notice": "",
     "questions_reviewed": "2026-11-02"
+   },
+   {
+    "name": "Miramar Recycling Center",
+    "address": "5165 Convoy St, San Diego, CA 92111",
+    "hours": "Mon–Sat 7am–4:30pm; closed Sunday and New Year's Day, Memorial Day, Independence Day, Labor Day, Thanksgiving and Christmas",
+    "accepts": "Tires (18 in. and under, no rims); e-waste (computer monitors, CPUs, laptops and TVs free; small household electronics and small computer devices such as printers, keyboards and mice for a fee, 49 lb per item); household appliances; cooking oil up to 7.5 gallons; non-CRV glass, ferrous metals, mixed paper and plastic containers; CRV beverage containers for refund",
+    "fees": "Tires $7 each; small household electronics and small computer devices $0.25 per pound; appliances $12 each ($25 each with CFCs/freon); monitors, CPUs, laptops, TVs and cooking oil free. Pricing subject to change",
+    "notes": "Operated by Allan Company for the City of San Diego near the Miramar Landfill entrance, north of State Route 52. Call 858-268-8971 to confirm pricing or accepted items. Household hazardous waste goes to the separate HHW Transfer Facility by appointment.",
+    "source": "https://www.sandiego.gov/environmental-services/recycling/centers/miramarrecycle",
+    "checked": "2026-12-01",
+    "slug": "miramar-recycling-center",
+    "questions": {
+     "residents_only": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "id_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "appointment_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "fee_charged": {
+      "answer": "yes",
+      "evidence": "Tires, appliances and some electronics — City of San Diego Miramar Recycling Center page (https://www.sandiego.gov/environmental-services/recycling/centers/miramarrecycle, fetched 2026-12-01): “Tires (18\" and under, no rims) $7 each”; “Small household electronics – coffee makers, vacuums and others* (weight limit of 49 pounds per item) $0.25 per pound”"
+     },
+     "tires": {
+      "answer": "yes",
+      "evidence": "City of San Diego Miramar Recycling Center page (https://www.sandiego.gov/environmental-services/recycling/centers/miramarrecycle, fetched 2026-12-01): Recycling Fees for Household Appliances, Tires and E-Waste: “Tires (18\" and under, no rims) $7 each”."
+     },
+     "paint": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "e_waste": {
+      "answer": "yes",
+      "evidence": "City of San Diego Miramar Recycling Center page (https://www.sandiego.gov/environmental-services/recycling/centers/miramarrecycle, fetched 2026-12-01): Free to Recycle: “Electronic Waste (E-Waste) Computer monitors Computer processing units (CPUs) Laptops Televisions Other e-waste requires a recycling fee.”"
+     },
+     "batteries": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "motor_oil": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "household_chemicals": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "quantity_limits": {
+      "answer": "yes",
+      "evidence": "City of San Diego Miramar Recycling Center page (https://www.sandiego.gov/environmental-services/recycling/centers/miramarrecycle, fetched 2026-12-01): “Up to 7.5 gallons of liquid cooking oil.”; electronics “(weight limit of 49 pounds per item)”; tires “18\" and under, no rims”."
+     },
+     "businesses_accepted": {
+      "answer": "not stated by source",
+      "evidence": ""
+     }
+    },
+    "operator": "Allan Company (operates the facility for the City of San Diego)",
+    "source_notice": "",
+    "questions_reviewed": "2026-12-01"
    }
   ],
   "note": ""
@@ -4524,7 +4588,7 @@
     "fees": "Free",
     "notes": "DC residents only; register in advance on Eventbrite; bring proof of residency and registration. The Nov 14 event has been held; no later 2026–27 date is listed yet.",
     "source": "https://dpw.dc.gov/specialwaste",
-    "checked": "2026-11-30",
+    "checked": "2026-12-01",
     "slug": "dpw-special-waste-collection-event-rfk-stadium-lot-8",
     "questions": {
      "residents_only": {
@@ -4832,16 +4896,16 @@
       "evidence": "Household hazardous waste (paint, chemicals, pesticides, automotive fluids, batteries, bulbs)"
      },
      "motor_oil": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "yes",
+      "evidence": "Republic Services 2026 Household Hazardous Waste Calendar (https://www.republicservices.com/sites/default/files/legacy_documents/Muni/Southern%20Nevada/2026-HHW-Calendar.pdf, fetched 2026-12-01): ACCEPTABLE HOUSEHOLD WASTE includes “Oil / Gasoline (Limit 5 Gallons)”."
      },
      "household_chemicals": {
       "answer": "yes",
       "evidence": "Household hazardous waste (paint, chemicals, pesticides, automotive fluids, batteries, bulbs)"
      },
      "quantity_limits": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "yes",
+      "evidence": "Republic Services 2026 Household Hazardous Waste Calendar (https://www.republicservices.com/sites/default/files/legacy_documents/Muni/Southern%20Nevada/2026-HHW-Calendar.pdf, fetched 2026-12-01): “Household Waste ONLY: Limit 40 lbs Dry Or 15 Gallons Liquid As Measured By Container Size - Gasoline Restricted To 5 Gallons”"
      },
      "businesses_accepted": {
       "answer": "not stated by source",
@@ -4850,17 +4914,17 @@
     },
     "operator": "Republic Services",
     "source_notice": "",
-    "questions_reviewed": "2026-11-02"
+    "questions_reviewed": "2026-12-01"
    },
    {
     "name": "Republic Services HHW – Henderson",
     "address": "560 Cape Horn Dr, Henderson, NV 89011",
     "hours": "Wed–Sat 9am–1pm on scheduled dates",
-    "accepts": "Household hazardous waste (call 702.599.5768 for the current list of accepted and unaccepted materials and rates).",
+    "accepts": "Household hazardous waste in structurally sound, sealed containers: paint, oil/gasoline (limit 5 gallons), batteries, pesticide/fertilizer, flammable liquids, aerosol cans, drain and oven cleaners, adhesives, pool chemicals",
     "fees": "",
-    "notes": "HHW drop-off is listed Wednesday–Saturday 9am–1pm at the Henderson Transfer Station, 560 Cape Horn Dr., Henderson, NV 89011. The transfer station itself is listed Monday–Sunday 7am–3pm. Phone 702.599.5768. Call for current rates and the list of accepted and unaccepted materials. The operator’s HHW calendar on the official page was still labeled 2025 when this listing was checked on Nov. 26, 2026, so confirm dates on the official page before you go.",
+    "notes": "HHW drop-off is Wednesday–Saturday 9am–1pm on South Valley weeks of Republic Services' rotating 2026 calendar (remaining 2026: Dec 9–12 and Dec 23–26), closed all holidays, at the Henderson Transfer Station. Household waste only: limit 40 lbs dry or 15 gallons liquid; gasoline 5 gallons. Recycling is accepted Monday–Sunday 7am–3pm. Phone 702.599.5768. 2026 calendar: https://www.republicservices.com/sites/default/files/legacy_documents/Muni/Southern%20Nevada/2026-HHW-Calendar.pdf",
     "source": "https://www.republicservices.com/municipality/southern-nevada/service-information",
-    "checked": "2026-11-26",
+    "checked": "2026-12-01",
     "slug": "republic-services-hhw-henderson",
     "questions": {
      "residents_only": {
@@ -4884,28 +4948,28 @@
       "evidence": ""
      },
      "paint": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "yes",
+      "evidence": "Republic Services 2026 Household Hazardous Waste Calendar (https://www.republicservices.com/sites/default/files/legacy_documents/Muni/Southern%20Nevada/2026-HHW-Calendar.pdf, fetched 2026-12-01): ACCEPTABLE HOUSEHOLD WASTE (In Structurally Sound & Sealed Containers): “Paint Oil / Gasoline (Limit 5 Gallons) Batteries Pesticide / Fertilizer Flammable Liquids Aerosol Cans Drain & Oven Cleaners Adhesives Pool Chemicals”"
      },
      "e_waste": {
       "answer": "not stated by source",
       "evidence": ""
      },
      "batteries": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "yes",
+      "evidence": "Republic Services 2026 Household Hazardous Waste Calendar (https://www.republicservices.com/sites/default/files/legacy_documents/Muni/Southern%20Nevada/2026-HHW-Calendar.pdf, fetched 2026-12-01): ACCEPTABLE HOUSEHOLD WASTE: “Paint Oil / Gasoline (Limit 5 Gallons) Batteries Pesticide / Fertilizer Flammable Liquids Aerosol Cans Drain & Oven Cleaners Adhesives Pool Chemicals”"
      },
      "motor_oil": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "yes",
+      "evidence": "Republic Services 2026 Household Hazardous Waste Calendar (https://www.republicservices.com/sites/default/files/legacy_documents/Muni/Southern%20Nevada/2026-HHW-Calendar.pdf, fetched 2026-12-01): ACCEPTABLE HOUSEHOLD WASTE includes “Oil / Gasoline (Limit 5 Gallons)”."
      },
      "household_chemicals": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "yes",
+      "evidence": "Republic Services 2026 Household Hazardous Waste Calendar (https://www.republicservices.com/sites/default/files/legacy_documents/Muni/Southern%20Nevada/2026-HHW-Calendar.pdf, fetched 2026-12-01): ACCEPTABLE HOUSEHOLD WASTE: “Paint Oil / Gasoline (Limit 5 Gallons) Batteries Pesticide / Fertilizer Flammable Liquids Aerosol Cans Drain & Oven Cleaners Adhesives Pool Chemicals”"
      },
      "quantity_limits": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "yes",
+      "evidence": "Republic Services 2026 Household Hazardous Waste Calendar (https://www.republicservices.com/sites/default/files/legacy_documents/Muni/Southern%20Nevada/2026-HHW-Calendar.pdf, fetched 2026-12-01): “Household Waste ONLY: Limit 40 lbs Dry Or 15 Gallons Liquid As Measured By Container Size - Gasoline Restricted To 5 Gallons”"
      },
      "businesses_accepted": {
       "answer": "not stated by source",
@@ -4914,7 +4978,7 @@
     },
     "operator": "Republic Services",
     "source_notice": "",
-    "questions_reviewed": "2026-11-26"
+    "questions_reviewed": "2026-12-01"
    }
   ],
   "note": ""
@@ -6316,7 +6380,7 @@
     "fees": "Free",
     "notes": "Baltimore City residents only; materials in original labeled packaging; no commercial vehicles. 410-396-7250",
     "source": "https://www.baltimorecity.gov/publicworks/recycling-services/household-hazardous-waste-recycling",
-    "checked": "2026-11-30",
+    "checked": "2026-12-01",
     "slug": "sisson-street-residential-recycling-center-hhw-days",
     "questions": {
      "residents_only": {
@@ -7643,6 +7707,198 @@
     "operator": "not stated by source",
     "source_notice": "",
     "questions_reviewed": "2026-11-10"
+   },
+   {
+    "name": "Eagle Rock Convenience Center",
+    "address": "6301 Eagle Rock NE, Albuquerque, NM",
+    "hours": "Daily 8am–5pm; no vehicles admitted after 4:30pm (closed Thanksgiving, Christmas and New Year's Day)",
+    "accepts": "Household trash, yard waste and large items from residents and small commercial haulers. Item limits: up to 5 tires (auto/small truck) per customer; 2 appliances with refrigerant intact (1 at Don Reservoir); up to 3 mattresses; up to 5 pallets; 9 cubic feet (2 wheelbarrow loads) of concrete, dirt, rock, gravel or brick; 3 automotive parts (bumpers, fenders, grills only). Not accepted: hazardous waste, medical or infectious waste, dead animals, ammunition or firearms, hot or smoldering waste, construction or demolition debris (including drywall and carpet), roofing, waste with free liquids, fire extinguishers, compressed gas cylinders, roll-off containers, artificial turf, railroad ties, root balls",
+    "fees": "City residents $5.00 per load (plus tax); non-city residents $12.00 per load (plus tax). Unsecured (untarped) loads: $10.54 per load for city residents and businesses, $24.00 for non-residents. 1 load = 4×8×2 ft. Cash, check, Mastercard, Visa and American Express",
+    "notes": "City of Albuquerque Solid Waste Management Department convenience center for residents and small commercial haulers. Proof of residency for the city rate: utility bill, driver's license or ID card. Vehicles must be rated under two tons. Over-limit tires, mattresses or pallets go to Cerro Colorado Landfill. Household hazardous waste goes to the City's HHW collection center. Fee and rule changes: https://www.cabq.gov/solidwaste/trash-collection/convenience-center-rule-changes-2026. Also a recycling drop-off site. Trailers up to 35 ft combined length. North off I-25 and Alameda to Eagle Rock. 505-768-3925",
+    "source": "https://www.cabq.gov/solidwaste/trash-collection/trash-drop-off",
+    "checked": "2026-12-01",
+    "slug": "eagle-rock-convenience-center",
+    "questions": {
+     "residents_only": {
+      "answer": "no",
+      "evidence": "City of Albuquerque Trash Drop Off page (https://www.cabq.gov/solidwaste/trash-collection/trash-drop-off, fetched 2026-12-01): “Non-city residents can use all Convenience Centers for $12.00 per load (plus tax).”"
+     },
+     "id_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "appointment_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "fee_charged": {
+      "answer": "yes",
+      "evidence": "City of Albuquerque Trash Drop Off page (https://www.cabq.gov/solidwaste/trash-collection/trash-drop-off, fetched 2026-12-01): “City residents can use all Convenience Centers for $5.00 per load (plus tax).” “Non-city residents can use all Convenience Centers for $12.00 per load (plus tax).”"
+     },
+     "tires": {
+      "answer": "yes",
+      "evidence": "City of Albuquerque Trash Drop Off page (https://www.cabq.gov/solidwaste/trash-collection/trash-drop-off, fetched 2026-12-01): “Up to 5 tires (auto/small truck) per customer at all locations.”"
+     },
+     "paint": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "e_waste": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "batteries": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "motor_oil": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "household_chemicals": {
+      "answer": "no",
+      "evidence": "City of Albuquerque Trash Drop Off page (https://www.cabq.gov/solidwaste/trash-collection/trash-drop-off, fetched 2026-12-01): Prohibited Items: “Do not dispose of the following items: Hazardous waste, medical waste, infectious waste…” “Check if you can dispose of household hazardous waste at the HHWCC.”"
+     },
+     "quantity_limits": {
+      "answer": "yes",
+      "evidence": "City of Albuquerque Trash Drop Off page (https://www.cabq.gov/solidwaste/trash-collection/trash-drop-off, fetched 2026-12-01): “Up to 5 tires (auto/small truck) per customer at all locations.” “Up to 3 mattresses per residential or small commercial customer are allowed”; “Up to 5 pallets per customer”"
+     },
+     "businesses_accepted": {
+      "answer": "yes",
+      "evidence": "Small commercial haulers — City of Albuquerque Trash Drop Off page (https://www.cabq.gov/solidwaste/trash-collection/trash-drop-off, fetched 2026-12-01): “The Solid Waste Management Department provides three convenience centers in the City where residents and small commercial haulers can drop-off trash.” City of Albuquerque Convenience Center Fee and Rule Changes 2026 page (https://www.cabq.gov/solidwaste/trash-collection/convenience-center-rule-changes-2026, fetched 2026-12-01): “$5.00 per load (plus tax) for residents and businesses within Albuquerque city limits”"
+     }
+    },
+    "operator": "City of Albuquerque Solid Waste Management Department",
+    "source_notice": "",
+    "questions_reviewed": "2026-12-01"
+   },
+   {
+    "name": "Don Reservoir Convenience Center",
+    "address": "117 114th SW, Albuquerque, NM",
+    "hours": "Daily 8am–5pm; no vehicles admitted after 4:30pm (closed Thanksgiving, Christmas and New Year's Day)",
+    "accepts": "Household trash, yard waste and large items from residents and small commercial haulers. Item limits: up to 5 tires (auto/small truck) per customer; 2 appliances with refrigerant intact (1 at Don Reservoir); up to 3 mattresses; up to 5 pallets; 9 cubic feet (2 wheelbarrow loads) of concrete, dirt, rock, gravel or brick; 3 automotive parts (bumpers, fenders, grills only). Not accepted: hazardous waste, medical or infectious waste, dead animals, ammunition or firearms, hot or smoldering waste, construction or demolition debris (including drywall and carpet), roofing, waste with free liquids, fire extinguishers, compressed gas cylinders, roll-off containers, artificial turf, railroad ties, root balls",
+    "fees": "City residents $5.00 per load (plus tax); non-city residents $12.00 per load (plus tax). Unsecured (untarped) loads: $10.54 per load for city residents and businesses, $24.00 for non-residents. 1 load = 4×8×2 ft. Cash, check, Mastercard, Visa and American Express",
+    "notes": "City of Albuquerque Solid Waste Management Department convenience center for residents and small commercial haulers. Proof of residency for the city rate: utility bill, driver's license or ID card. Vehicles must be rated under two tons. Over-limit tires, mattresses or pallets go to Cerro Colorado Landfill. Household hazardous waste goes to the City's HHW collection center. Fee and rule changes: https://www.cabq.gov/solidwaste/trash-collection/convenience-center-rule-changes-2026. No recyclables accepted; cannot receive refrigerators (one appliance per customer). Trailers up to 30 ft combined length. West of 98th St off West Central Ave. 505-768-3920",
+    "source": "https://www.cabq.gov/solidwaste/trash-collection/trash-drop-off",
+    "checked": "2026-12-01",
+    "slug": "don-reservoir-convenience-center",
+    "questions": {
+     "residents_only": {
+      "answer": "no",
+      "evidence": "City of Albuquerque Trash Drop Off page (https://www.cabq.gov/solidwaste/trash-collection/trash-drop-off, fetched 2026-12-01): “Non-city residents can use all Convenience Centers for $12.00 per load (plus tax).”"
+     },
+     "id_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "appointment_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "fee_charged": {
+      "answer": "yes",
+      "evidence": "City of Albuquerque Trash Drop Off page (https://www.cabq.gov/solidwaste/trash-collection/trash-drop-off, fetched 2026-12-01): “City residents can use all Convenience Centers for $5.00 per load (plus tax).” “Non-city residents can use all Convenience Centers for $12.00 per load (plus tax).”"
+     },
+     "tires": {
+      "answer": "yes",
+      "evidence": "City of Albuquerque Trash Drop Off page (https://www.cabq.gov/solidwaste/trash-collection/trash-drop-off, fetched 2026-12-01): “Up to 5 tires (auto/small truck) per customer at all locations.”"
+     },
+     "paint": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "e_waste": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "batteries": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "motor_oil": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "household_chemicals": {
+      "answer": "no",
+      "evidence": "City of Albuquerque Trash Drop Off page (https://www.cabq.gov/solidwaste/trash-collection/trash-drop-off, fetched 2026-12-01): Prohibited Items: “Do not dispose of the following items: Hazardous waste, medical waste, infectious waste…” “Check if you can dispose of household hazardous waste at the HHWCC.”"
+     },
+     "quantity_limits": {
+      "answer": "yes",
+      "evidence": "City of Albuquerque Trash Drop Off page (https://www.cabq.gov/solidwaste/trash-collection/trash-drop-off, fetched 2026-12-01): “Up to 5 tires (auto/small truck) per customer at all locations.” “Up to 3 mattresses per residential or small commercial customer are allowed”; “Up to 5 pallets per customer”"
+     },
+     "businesses_accepted": {
+      "answer": "yes",
+      "evidence": "Small commercial haulers — City of Albuquerque Trash Drop Off page (https://www.cabq.gov/solidwaste/trash-collection/trash-drop-off, fetched 2026-12-01): “The Solid Waste Management Department provides three convenience centers in the City where residents and small commercial haulers can drop-off trash.” City of Albuquerque Convenience Center Fee and Rule Changes 2026 page (https://www.cabq.gov/solidwaste/trash-collection/convenience-center-rule-changes-2026, fetched 2026-12-01): “$5.00 per load (plus tax) for residents and businesses within Albuquerque city limits”"
+     }
+    },
+    "operator": "City of Albuquerque Solid Waste Management Department",
+    "source_notice": "",
+    "questions_reviewed": "2026-12-01"
+   },
+   {
+    "name": "Montessa Park Convenience Center",
+    "address": "3512 Los Picaros SE, Albuquerque, NM",
+    "hours": "Fri–Sun 8am–5pm; no vehicles admitted after 4:30pm (closed only Christmas and New Year's Day)",
+    "accepts": "Household trash, yard waste and large items from residents and small commercial haulers. Item limits: up to 5 tires (auto/small truck) per customer; 2 appliances with refrigerant intact (1 at Don Reservoir); up to 3 mattresses; up to 5 pallets; 9 cubic feet (2 wheelbarrow loads) of concrete, dirt, rock, gravel or brick; 3 automotive parts (bumpers, fenders, grills only). Not accepted: hazardous waste, medical or infectious waste, dead animals, ammunition or firearms, hot or smoldering waste, construction or demolition debris (including drywall and carpet), roofing, waste with free liquids, fire extinguishers, compressed gas cylinders, roll-off containers, artificial turf, railroad ties, root balls",
+    "fees": "City residents $5.00 per load (plus tax); non-city residents $12.00 per load (plus tax). Unsecured (untarped) loads: $10.54 per load for city residents and businesses, $24.00 for non-residents. 1 load = 4×8×2 ft. Cash, check, Mastercard, Visa and American Express",
+    "notes": "City of Albuquerque Solid Waste Management Department convenience center for residents and small commercial haulers. Proof of residency for the city rate: utility bill, driver's license or ID card. Vehicles must be rated under two tons. Over-limit tires, mattresses or pallets go to Cerro Colorado Landfill. Household hazardous waste goes to the City's HHW collection center. Fee and rule changes: https://www.cabq.gov/solidwaste/trash-collection/convenience-center-rule-changes-2026. No recyclables accepted. Trailers up to 40 ft combined length. Rio Bravo west to Broadway, south to Bobby Foster Road. 505-768-3930",
+    "source": "https://www.cabq.gov/solidwaste/trash-collection/trash-drop-off",
+    "checked": "2026-12-01",
+    "slug": "montessa-park-convenience-center",
+    "questions": {
+     "residents_only": {
+      "answer": "no",
+      "evidence": "City of Albuquerque Trash Drop Off page (https://www.cabq.gov/solidwaste/trash-collection/trash-drop-off, fetched 2026-12-01): “Non-city residents can use all Convenience Centers for $12.00 per load (plus tax).”"
+     },
+     "id_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "appointment_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "fee_charged": {
+      "answer": "yes",
+      "evidence": "City of Albuquerque Trash Drop Off page (https://www.cabq.gov/solidwaste/trash-collection/trash-drop-off, fetched 2026-12-01): “City residents can use all Convenience Centers for $5.00 per load (plus tax).” “Non-city residents can use all Convenience Centers for $12.00 per load (plus tax).”"
+     },
+     "tires": {
+      "answer": "yes",
+      "evidence": "City of Albuquerque Trash Drop Off page (https://www.cabq.gov/solidwaste/trash-collection/trash-drop-off, fetched 2026-12-01): “Up to 5 tires (auto/small truck) per customer at all locations.”"
+     },
+     "paint": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "e_waste": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "batteries": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "motor_oil": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "household_chemicals": {
+      "answer": "no",
+      "evidence": "City of Albuquerque Trash Drop Off page (https://www.cabq.gov/solidwaste/trash-collection/trash-drop-off, fetched 2026-12-01): Prohibited Items: “Do not dispose of the following items: Hazardous waste, medical waste, infectious waste…” “Check if you can dispose of household hazardous waste at the HHWCC.”"
+     },
+     "quantity_limits": {
+      "answer": "yes",
+      "evidence": "City of Albuquerque Trash Drop Off page (https://www.cabq.gov/solidwaste/trash-collection/trash-drop-off, fetched 2026-12-01): “Up to 5 tires (auto/small truck) per customer at all locations.” “Up to 3 mattresses per residential or small commercial customer are allowed”; “Up to 5 pallets per customer”"
+     },
+     "businesses_accepted": {
+      "answer": "yes",
+      "evidence": "Small commercial haulers — City of Albuquerque Trash Drop Off page (https://www.cabq.gov/solidwaste/trash-collection/trash-drop-off, fetched 2026-12-01): “The Solid Waste Management Department provides three convenience centers in the City where residents and small commercial haulers can drop-off trash.” City of Albuquerque Convenience Center Fee and Rule Changes 2026 page (https://www.cabq.gov/solidwaste/trash-collection/convenience-center-rule-changes-2026, fetched 2026-12-01): “$5.00 per load (plus tax) for residents and businesses within Albuquerque city limits”"
+     }
+    },
+    "operator": "City of Albuquerque Solid Waste Management Department",
+    "source_notice": "",
+    "questions_reviewed": "2026-12-01"
    }
   ],
   "note": ""
@@ -7715,6 +7971,70 @@
     "operator": "not stated by source",
     "source_notice": "",
     "questions_reviewed": "2026-11-02"
+   },
+   {
+    "name": "Los Reales Landfill (residential self-haul)",
+    "address": "5300 E Los Reales Rd, Tucson, AZ 85756",
+    "hours": "Mon–Sat 6am–5pm; closed Sundays, New Year's Day, Thanksgiving and Christmas",
+    "accepts": "Passenger tires (limit 10); green waste, wooden pallets, mattresses, furniture, rugs, concrete/asphalt, construction debris; refrigerant appliances (fee). Not accepted: explosives, ammunition, regulated hazardous waste, PCBs, universal waste, radioactive materials, bulk liquids, raw septage, intact automobiles, lead-acid batteries, waste oil",
+    "fees": "Covered load under 2,000 lb $18; covered load over 2,000 lb $38 per ton; uncovered loads +$10; tires $5 each (passenger only, limit 10) plus other fees; refrigerant appliances $20 each; all loads +$2 environmental fee. Card or mobile pay only (Visa, Mastercard, Discover)",
+    "notes": "City of Tucson's only active landfill, serving Tucson and Pima County residents, businesses and commercial haulers. South of Los Reales Rd at Craycroft Rd (turn south on Craycroft off I-10). The campus also has a neighborhood recycling center and the separate HHW facility. 520-791-4183",
+    "source": "https://www.tucsonaz.gov/Departments/Environmental-Services/Los-Reales-Sustainability-Campus/Residential-Self-Hauler-Rates",
+    "checked": "2026-12-01",
+    "slug": "los-reales-landfill",
+    "questions": {
+     "residents_only": {
+      "answer": "no",
+      "evidence": "City of Tucson Los Reales Sustainability Campus Residential/Self-Hauler Rates page (https://www.tucsonaz.gov/Departments/Environmental-Services/Los-Reales-Sustainability-Campus/Residential-Self-Hauler-Rates, read 2026-12-01): “Los Reales is a regional landfill and serves the residents and businesses of Tucson and Pima County.” “Los Reales is open to private, commercial haulers, and residential self-haulers.”"
+     },
+     "id_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "appointment_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "fee_charged": {
+      "answer": "yes",
+      "evidence": "City of Tucson Los Reales Sustainability Campus Residential/Self-Hauler Rates page (https://www.tucsonaz.gov/Departments/Environmental-Services/Los-Reales-Sustainability-Campus/Residential-Self-Hauler-Rates, read 2026-12-01): “Covered load less than 2000 pounds - $18”; “All loads get an added $2 Environmental Fee”"
+     },
+     "tires": {
+      "answer": "yes",
+      "evidence": "City of Tucson Los Reales Sustainability Campus Residential/Self-Hauler Rates page (https://www.tucsonaz.gov/Departments/Environmental-Services/Los-Reales-Sustainability-Campus/Residential-Self-Hauler-Rates, read 2026-12-01): Rates: “Tires, $5 each (limit of 10 tires, passenger tires only), in addition to any other applicable fees”"
+     },
+     "paint": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "e_waste": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "batteries": {
+      "answer": "no",
+      "evidence": "Lead-acid batteries — City of Tucson Los Reales Sustainability Campus Residential/Self-Hauler Rates page (https://www.tucsonaz.gov/Departments/Environmental-Services/Los-Reales-Sustainability-Campus/Residential-Self-Hauler-Rates, read 2026-12-01): Non-Accepted Landfill Waste: “Lead acid batteries”."
+     },
+     "motor_oil": {
+      "answer": "no",
+      "evidence": "City of Tucson Los Reales Sustainability Campus Residential/Self-Hauler Rates page (https://www.tucsonaz.gov/Departments/Environmental-Services/Los-Reales-Sustainability-Campus/Residential-Self-Hauler-Rates, read 2026-12-01): Non-Accepted Landfill Waste: “Waste oil”."
+     },
+     "household_chemicals": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "quantity_limits": {
+      "answer": "yes",
+      "evidence": "City of Tucson Los Reales Sustainability Campus Residential/Self-Hauler Rates page (https://www.tucsonaz.gov/Departments/Environmental-Services/Los-Reales-Sustainability-Campus/Residential-Self-Hauler-Rates, read 2026-12-01): “Tires, $5 each (limit of 10 tires, passenger tires only), in addition to any other applicable fees”"
+     },
+     "businesses_accepted": {
+      "answer": "yes",
+      "evidence": "City of Tucson Los Reales Sustainability Campus Residential/Self-Hauler Rates page (https://www.tucsonaz.gov/Departments/Environmental-Services/Los-Reales-Sustainability-Campus/Residential-Self-Hauler-Rates, read 2026-12-01): “Los Reales is open to private, commercial haulers, and residential self-haulers.”"
+     }
+    },
+    "operator": "City of Tucson",
+    "source_notice": "",
+    "questions_reviewed": "2026-12-01"
    }
   ],
   "note": ""
@@ -9564,7 +9884,7 @@
     "fees": "Free",
     "notes": "City of Cleveland residents only",
     "source": "https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste",
-    "checked": "2026-11-30",
+    "checked": "2026-12-01",
     "slug": "carr-center-division-of-waste",
     "questions": {
      "residents_only": {
@@ -9628,7 +9948,7 @@
     "fees": "Free for qualifying resident drop-offs; fee may apply beyond tire/dump limits",
     "notes": "City of Cleveland residents only; proof of residency required for drop-off",
     "source": "https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste",
-    "checked": "2026-11-30",
+    "checked": "2026-12-01",
     "slug": "ridge-road-transfer-station",
     "questions": {
      "residents_only": {
@@ -13220,7 +13540,7 @@
     "fees": "Fees apply to some items (e.g. computers/laptops with hard drives $5, LCD TV $25, CRT TV $28–$35, LCD monitor $10); many items free. Credit or debit cards only (no cash or checks)",
     "notes": "Central Virginia Waste Management Authority (CVWMA) contractor Securis runs this monthly event; CVWMA says it is open to all residents of Central Virginia. Item list and fee table: https://securis.com/events/richmond-recycling-events/",
     "source": "https://cvwma.com/cvwma-locations/henrico-2/",
-    "checked": "2026-11-30",
+    "checked": "2026-12-01",
     "slug": "securis-first-saturday-electronics-recycling-henrico",
     "questions": {
      "residents_only": {
@@ -13860,7 +14180,7 @@
     "fees": "HHW and paper shredding free; CRT TVs $28 (27 inch or less) or $37 (over 27 inch); hard drive, phone and tablet shredding $8–$10.50 per item; other electronics $5.25–$40 per item",
     "notes": "Chesterfield County recycling event for county residents, listed on the CVWMA events calendar (Oct 30, 2027 event: https://cvwma.com/event/chesterfield-county-shred-e-cycle-and-household-household-waste-recycling-event/). Limits: acids, bases and solvents under 5 gallons each; pool chemicals 2 bags or 5 containers, under 3 gallons; pesticides/herbicides 5 containers, under 3 gallons; fertilizers 2 bags; thermostats/thermometers 2",
     "source": "https://cvwma.com/event/chesterfield-county-shred-e-cycle-and-household-hazardous-waste-recycling/",
-    "checked": "2026-11-30",
+    "checked": "2026-12-01",
     "slug": "chesterfield-county-shred-e-cycle-hhw-event-fairgrounds",
     "questions": {
      "residents_only": {
@@ -14623,13 +14943,13 @@
       "evidence": "City of New Orleans Tire Shop Regulations page (https://nola.gov/tire-shop-regulations/, last updated 8/29/2022, fetched 2026-11-30): “They will accept drop-offs of up to 20 tires from non-licensed transporters. Colt will only accept more than 20 tires, at one time, from transport vehicles with valid LDEQ permits permanently displayed on the doors of the vehicles along with the required manifests.”"
      },
      "businesses_accepted": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "yes",
+      "evidence": "Tire shops and auto service centers — City of New Orleans Tire Shop Regulations page (https://nola.gov/tire-shop-regulations/, last updated 8/29/2022): “Colt Tire Scrap Center is the licensed, legal location to dispose of waste tires generated by tire shops and auto service centers.”"
      }
     },
     "operator": "Liberty Tire Recycling (formerly Colt, Inc.); named by the City of New Orleans",
     "source_notice": "",
-    "questions_reviewed": "2026-11-30"
+    "questions_reviewed": "2026-12-01"
    },
    {
     "name": "Kenner Drop-Off Site for Bulk Waste",
@@ -15675,8 +15995,8 @@
     "slug": "waimanalo-gulch-sanitary-landfill",
     "questions": {
      "residents_only": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "no",
+      "evidence": "City and County of Honolulu Department of Environmental Services Waste Drop Off Locations page (https://www.honolulu.gov/env/ref/waste-drop-off-locations/, fetched 2026-12-01): “Waimānalo Gulch Sanitary Landfill (WGSL) BUSINESSES AND RESIDENTS”"
      },
      "id_required": {
       "answer": "not stated by source",
@@ -15695,24 +16015,24 @@
       "evidence": "City and County of Honolulu Department of Environmental Services Landfill page (https://www.honolulu.gov/env/ref/landfill/, fetched 2026-11-30): “The landfill does not accept combustible waste, bulky items, tires, auto batteries, appliances or scrap metals.”"
      },
      "paint": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "no",
+      "evidence": "City and County of Honolulu Department of Environmental Services Waste Drop Off Locations page (https://www.honolulu.gov/env/ref/waste-drop-off-locations/, fetched 2026-12-01): “BUSINESSES AND RESIDENTS Monday to Saturday – 7:00 a.m. to 4:30 p.m. (Closed Christmas and New Year’s days”"
      },
      "e_waste": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "no",
+      "evidence": "City and County of Honolulu Department of Environmental Services Waste Drop Off Locations page (https://www.honolulu.gov/env/ref/waste-drop-off-locations/, fetched 2026-12-01): “BUSINESSES AND RESIDENTS Monday to Saturday – 7:00 a.m. to 4:30 p.m. (Closed Christmas and New Year’s days”"
      },
      "batteries": {
       "answer": "no",
       "evidence": "Auto batteries — City and County of Honolulu Department of Environmental Services Landfill page (https://www.honolulu.gov/env/ref/landfill/, fetched 2026-11-30): “The landfill does not accept combustible waste, bulky items, tires, auto batteries, appliances or scrap metals.”"
      },
      "motor_oil": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "no",
+      "evidence": "City and County of Honolulu Department of Environmental Services Waste Drop Off Locations page (https://www.honolulu.gov/env/ref/waste-drop-off-locations/, fetched 2026-12-01): “BUSINESSES AND RESIDENTS Monday to Saturday – 7:00 a.m. to 4:30 p.m. (Closed Christmas and New Year’s days”"
      },
      "household_chemicals": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "no",
+      "evidence": "City and County of Honolulu Department of Environmental Services Waste Drop Off Locations page (https://www.honolulu.gov/env/ref/waste-drop-off-locations/, fetched 2026-12-01): “BUSINESSES AND RESIDENTS Monday to Saturday – 7:00 a.m. to 4:30 p.m. (Closed Christmas and New Year’s days”"
      },
      "quantity_limits": {
       "answer": "yes",
@@ -15725,7 +16045,7 @@
     },
     "operator": "City and County of Honolulu Department of Environmental Services",
     "source_notice": "",
-    "questions_reviewed": "2026-11-30"
+    "questions_reviewed": "2026-12-01"
    },
    {
     "name": "PVT Landfill (construction & demolition debris)",
@@ -15790,6 +16110,70 @@
     "operator": "PVT Land Company, Ltd.",
     "source_notice": "",
     "questions_reviewed": "2026-11-30"
+   },
+   {
+    "name": "Hawaiian Earth Recycling (green waste & food waste composting)",
+    "address": "65-1101 Wilikina Drive, Wahiawā, HI",
+    "hours": "Mon–Sat 7am–4:30pm; Sun 8am–noon (closed Christmas and New Year's Day)",
+    "accepts": "Green waste and food waste for composting (the City's contracted green waste facility)",
+    "fees": "Businesses are charged a one-time disposal fee or may set up an account",
+    "notes": "City and County of Honolulu's contracted composting facility, open to businesses and residents. Residents are allowed two loads per day at City disposal sites, including this one. (808) 682-5895",
+    "source": "https://www.honolulu.gov/env/ref/waste-drop-off-locations/",
+    "checked": "2026-12-01",
+    "slug": "hawaiian-earth-recycling-wahiawa",
+    "questions": {
+     "residents_only": {
+      "answer": "no",
+      "evidence": "City and County of Honolulu Department of Environmental Services Waste Drop Off Locations page (https://www.honolulu.gov/env/ref/waste-drop-off-locations/, fetched 2026-12-01): The facility is listed for “BUSINESSES AND RESIDENTS”."
+     },
+     "id_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "appointment_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "fee_charged": {
+      "answer": "yes",
+      "evidence": "Businesses — City and County of Honolulu Department of Environmental Services Waste Drop Off Locations page (https://www.honolulu.gov/env/ref/waste-drop-off-locations/, fetched 2026-12-01): “Businesses will be charged a one-time disposal fee or may establish an account with Hawaiian Earth Recycling for recurring disposal.”"
+     },
+     "tires": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "paint": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "e_waste": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "batteries": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "motor_oil": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "household_chemicals": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "quantity_limits": {
+      "answer": "yes",
+      "evidence": "Residents — City and County of Honolulu Department of Environmental Services Waste Drop Off Locations page (https://www.honolulu.gov/env/ref/waste-drop-off-locations/, fetched 2026-12-01): “Residents are allowed two (2) loads per day at the city’s disposal sites, including the city’s green waste contractor, Hawaiian Earth Recycling in Wahiawa.”"
+     },
+     "businesses_accepted": {
+      "answer": "yes",
+      "evidence": "City and County of Honolulu Department of Environmental Services Waste Drop Off Locations page (https://www.honolulu.gov/env/ref/waste-drop-off-locations/, fetched 2026-12-01): Green Waste and Food Waste Composting Facility, “BUSINESSES AND RESIDENTS”: “Businesses will be charged a one-time disposal fee or may establish an account with Hawaiian Earth Recycling for recurring disposal.”"
+     }
+    },
+    "operator": "Hawaiian Earth Recycling (City and County of Honolulu green waste contractor)",
+    "source_notice": "",
+    "questions_reviewed": "2026-12-01"
    }
   ],
   "note": "Household chemical HHW is appointment-only at city drop-off events (200-appointment cap). The final 2026 event was held Sat Nov 7; 2027 dates are TBD. Call (808) 768-3201 or email hhw@honolulu.gov. Source: https://www.honolulu.gov/env/ref/hhw-2/ (checked 2026-11-10)"

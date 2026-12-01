@@ -39,6 +39,11 @@ class Doc(HTMLParser):
         else: self.visible.append(data)
 
 def read(path): return Doc(Path('docs'+path+'index.html').read_text())
+def expected_checked_label(fs):
+    ds=sorted({f['checked'] for f in fs}); a=datetime.date.fromisoformat(ds[0]); b=datetime.date.fromisoformat(ds[-1])
+    if (a.year,a.month)==(b.year,b.month): return f"Checked {a.strftime('%b %Y')}"
+    if a.year==b.year: return f"Checked {a.strftime('%b %-d')}–{b.strftime('%b %-d, %Y')}"
+    return f"Checked {a.strftime('%b %-d, %Y')}–{b.strftime('%b %-d, %Y')}"
 class FacilityTests(unittest.TestCase):
     def test_seed_and_stable_unique_paths(self):
         paths=[]
@@ -50,7 +55,7 @@ class FacilityTests(unittest.TestCase):
                 for k,a in f['questions'].items():
                     self.assertIn(a['answer'],('yes','no',UNKNOWN))
                     if a['answer']!=UNKNOWN: self.assertTrue(a['evidence'],(f['name'],k))
-        self.assertEqual(len(paths),240)
+        self.assertEqual(len(paths),246)
         self.assertEqual(len(set(paths)),len(paths))
     def test_all_facility_pages_and_visible_schema(self):
         sitemap={u.text for u in ET.parse('docs/sitemap.xml').getroot().iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')}
@@ -81,9 +86,9 @@ class FacilityTests(unittest.TestCase):
                     if f['questions'][key]['answer']=='yes':
                         anchor=f'/{ms}/#{slug(m["city"])}-{slug(m["st"])}'
                         self.assertIn(anchor,doc.links); self.assertIn(anchor.split('#')[1],read(f'/{ms}/').ids)
-        self.assertEqual(len(queue),240); self.assertEqual(len(set(queue)),240)
+        self.assertEqual(len(queue),246); self.assertEqual(len(set(queue)),246)
         self.assertTrue(queue[0].startswith(BASE+'/va/richmond/'))
-        self.assertEqual(len(sitemap),339)
+        self.assertEqual(len(sitemap),345)
     def test_state_pages_itemlist_matches_city_links(self):
         states={}
         for m in D: states.setdefault(m['st'],[]).append(m)
@@ -120,7 +125,7 @@ class FacilityTests(unittest.TestCase):
             chk=max(f['checked'] for f in m['facilities'])
             updated=f"Updated {datetime.date.fromisoformat(chk).strftime('%B %-d, %Y')}."
             self.assertIn(updated, text)
-            self.assertIn('Checked Nov 2026', text)
+            self.assertIn(expected_checked_label(m['facilities']), text, city_path(m))
             graph=doc.jsonld[0]['@graph']
             cp=next(x for x in graph if x['@type']=='CollectionPage')
             self.assertEqual(cp.get('dateModified'), chk, city_path(m))
@@ -154,7 +159,7 @@ class FacilityTests(unittest.TestCase):
             cp=next(x for x in doc.jsonld[0]['@graph'] if x['@type']=='CollectionPage')
             self.assertEqual(cp.get('dateModified'), chk, st)
             self.assertEqual(lastmod[BASE+f'/{slug(st)}/'], chk)
-            self.assertIn('Checked Nov 2026', norm(' '.join(doc.visible)))
+            self.assertIn(expected_checked_label([f for m in ms for f in m['facilities']]), norm(' '.join(doc.visible)), st)
         self.assertIn('API for agents: https://api.tossmap.com/llms.txt', Path('docs/llms.txt').read_text())
     def test_material_links_match_explicit_answers(self):
         for path,key in [('paint','paint'),('tires','tires'),('e-waste','e_waste'),('batteries','batteries'),('motor-oil','motor_oil'),('household-chemicals','household_chemicals')]:

@@ -1,67 +1,67 @@
 {
- "generated": "2026-11-30",
- "facilities": 240,
- "indexable_pages": 339,
- "html_files": 394,
+ "generated": "2026-12-01",
+ "facilities": 246,
+ "indexable_pages": 345,
+ "html_files": 400,
  "questions": {
   "residents_only": {
    "yes": 125,
    "not stated by source": 92,
-   "no": 23
+   "no": 29
   },
   "id_required": {
-   "not stated by source": 138,
+   "not stated by source": 144,
    "yes": 102
   },
   "appointment_required": {
-   "not stated by source": 217,
+   "not stated by source": 223,
    "yes": 16,
    "no": 7
   },
   "fee_charged": {
    "no": 119,
    "not stated by source": 65,
-   "yes": 56
+   "yes": 62
   },
   "tires": {
-   "yes": 133,
-   "not stated by source": 72,
+   "yes": 138,
+   "not stated by source": 73,
    "no": 35
   },
   "paint": {
-   "yes": 151,
-   "not stated by source": 61,
-   "no": 28
+   "yes": 152,
+   "not stated by source": 65,
+   "no": 29
   },
   "e_waste": {
-   "yes": 148,
-   "not stated by source": 77,
-   "no": 15
+   "yes": 149,
+   "not stated by source": 81,
+   "no": 16
   },
   "batteries": {
-   "yes": 161,
-   "not stated by source": 43,
-   "no": 36
+   "yes": 162,
+   "not stated by source": 47,
+   "no": 37
   },
   "motor_oil": {
-   "yes": 117,
-   "not stated by source": 116,
-   "no": 7
+   "yes": 119,
+   "not stated by source": 118,
+   "no": 9
   },
   "household_chemicals": {
-   "yes": 139,
-   "not stated by source": 59,
-   "no": 42
+   "yes": 140,
+   "not stated by source": 60,
+   "no": 46
   },
   "quantity_limits": {
-   "yes": 144,
-   "not stated by source": 96
+   "yes": 152,
+   "not stated by source": 94
   },
   "businesses_accepted": {
    "no": 121,
    "not stated by source": 80,
-   "yes": 39
+   "yes": 45
   }
  },
- "operator_recorded": 159
+ "operator_recorded": 165
 }
