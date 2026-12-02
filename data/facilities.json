@@ -2008,8 +2008,8 @@
       "evidence": "Household hazardous waste (paint, chemicals, pesticides, automotive fluids, batteries, bulbs)"
      },
      "e_waste": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "yes",
+      "evidence": "City of San Antonio Household Hazardous Waste page (https://www.sa.gov/Directory/Departments/SWMD/HHW, read 2026-12-02): Accepted Materials include “E-waste”."
      },
      "batteries": {
       "answer": "yes",
@@ -2024,17 +2024,17 @@
       "evidence": "Household hazardous waste (paint, chemicals, pesticides, automotive fluids, batteries, bulbs)"
      },
      "quantity_limits": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "yes",
+      "evidence": "City of San Antonio Household Hazardous Waste page (https://www.sa.gov/Directory/Departments/SWMD/HHW, read 2026-12-02): “Paint and other liquid waste are limited to five 5-gallon cans or 25 1-gallon cans. HHW materials are limited to 220-pounds.”"
      },
      "businesses_accepted": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "no",
+      "evidence": "City of San Antonio Household Hazardous Waste page (https://www.sa.gov/Directory/Departments/SWMD/HHW, read 2026-12-02): Unaccepted Materials: “Commercial or medical waste”"
      }
     },
     "operator": "not stated by source",
     "source_notice": "",
-    "questions_reviewed": "2026-11-02"
+    "questions_reviewed": "2026-12-02"
    },
    {
     "name": "Bulky Waste Collection Center – Bitters",
@@ -2899,6 +2899,70 @@
     "operator": "not stated by source",
     "source_notice": "",
     "questions_reviewed": "2026-11-26"
+   },
+   {
+    "name": "Trail Ridge Landfill",
+    "address": "5110 U.S. Hwy 301 S, Baldwin, FL",
+    "hours": "Mon–Fri 6am–7pm; Sat 6am–1pm; closed Sunday",
+    "accepts": "Regular waste (household garbage and building materials), yard waste, tires (passenger car, truck and other) and appliances. Tires and appliances must be declared at the scale house",
+    "fees": "Mon–Fri: regular waste $30.30/ton, yard waste $25/ton. Saturday residential rate: first 500 lb $1, over 500 lb $30.30/ton. Passenger car tires $1.50 each at the scale house ($13.50 if discarded on the hill); truck tires $10 each; other tires $28 each; appliances $20 each at the scale house. Undeclared tires or appliances carry an additional surcharge",
+    "notes": "The City of Jacksonville's landfill, run by the Solid Waste Division's Disposal Operations, about 4½ miles south of I-10 off U.S. Hwy 301. Small commercial business accounts may take appliances, tires and building materials to Trail Ridge themselves (City FAQ). (904) 748-6015",
+    "source": "https://www.jacksonville.gov/departments/office-of-administrative-services/solid-waste/disposal-operations",
+    "checked": "2026-12-02",
+    "slug": "trail-ridge-landfill",
+    "questions": {
+     "residents_only": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "id_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "appointment_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "fee_charged": {
+      "answer": "yes",
+      "evidence": "City of Jacksonville Disposal Operations page (https://www.jacksonville.gov/departments/office-of-administrative-services/solid-waste/disposal-operations, fetched 2026-12-02): “Regular Waste (household garbage/building materials) - $30.30 / Per Ton Yard Waste - $25 / Per Ton”; Saturday (Residential Rate): “1st 500 Pounds - $1 500+ Pounds - $30.30 / Per Ton”; “Passenger car tires (each) - $ 1.50 at scale house. Discard on hill $13.50 Truck tires (each) - $10.00 Other tires (each) - $28.00”"
+     },
+     "tires": {
+      "answer": "yes",
+      "evidence": "City of Jacksonville Disposal Operations page (https://www.jacksonville.gov/departments/office-of-administrative-services/solid-waste/disposal-operations, fetched 2026-12-02): Fee Schedule for Disposal: White Goods/Tires: “Passenger car tires (each) - $ 1.50 at scale house. Discard on hill $13.50 Truck tires (each) - $10.00 Other tires (each) - $28.00”"
+     },
+     "paint": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "e_waste": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "batteries": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "motor_oil": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "household_chemicals": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "quantity_limits": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "businesses_accepted": {
+      "answer": "yes",
+      "evidence": "Small commercial business accounts — City of Jacksonville Garbage, Recycling & Yard Waste FAQs page (https://www.jacksonville.gov/departments/office-of-administrative-services/solid-waste/garbage%2C-recycling-yard-waste-faqs, fetched 2026-12-02): “Businesses may either arrange for collection and disposal through an independent waste hauler or take items to Trail Ridge Landfill themselves.”"
+     }
+    },
+    "operator": "City of Jacksonville Solid Waste Division (Disposal Operations)",
+    "source_notice": "",
+    "questions_reviewed": "2026-12-02"
    }
   ],
   "note": ""
@@ -2920,12 +2984,12 @@
     "slug": "environmental-collection-center",
     "questions": {
      "residents_only": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "yes",
+      "evidence": "City of Fort Worth Environmental Collection Center page (https://www.fortworthtexas.gov/departments/environmental-services/solidwaste/environmental-collection-center/environmental-collection-center, read 2026-12-02): “The Environmental Collection Center (ECC) is open to Fort Worth residents and participating cities.”"
      },
      "id_required": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "yes",
+      "evidence": "City of Fort Worth Environmental Collection Center page (https://www.fortworthtexas.gov/departments/environmental-services/solidwaste/environmental-collection-center/environmental-collection-center, read 2026-12-02): “Proof of residence (current water bill or valid driver’s license) is required to use the ECC.”"
      },
      "appointment_required": {
       "answer": "not stated by source",
@@ -2960,17 +3024,17 @@
       "evidence": "Automotive fluids, batteries, cleaners/chemicals, paint, lawn & pool chemicals, bulbs, cooking oil"
      },
      "quantity_limits": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "yes",
+      "evidence": "City of Fort Worth Environmental Collection Center page (https://www.fortworthtexas.gov/departments/environmental-services/solidwaste/environmental-collection-center/environmental-collection-center, read 2026-12-02): Accepted waste quantities: “Automotive fluids: 10 gallons; Cleaning chemicals: 10 gallons; Cooking oil: 10 gallons; Lawn/garden/pool chemicals: 20 gallons; Light bulbs: 20 bulbs; Paint and painting supplies: 30 gallons.”"
      },
      "businesses_accepted": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "no",
+      "evidence": "City of Fort Worth Environmental Collection Center page (https://www.fortworthtexas.gov/departments/environmental-services/solidwaste/environmental-collection-center/environmental-collection-center, read 2026-12-02): “The ECC is for residential waste disposal and recycling only. Commercial, business or industrial waste cannot be accepted under Texas regulations.”"
      }
     },
     "operator": "not stated by source",
     "source_notice": "",
-    "questions_reviewed": "2026-11-02"
+    "questions_reviewed": "2026-12-02"
    },
    {
     "name": "Brennan Drop-Off Station",
@@ -3963,6 +4027,134 @@
     "operator": "Rooney Road Recycling Center",
     "source_notice": "",
     "questions_reviewed": "2026-11-30"
+   },
+   {
+    "name": "Blue Star Recyclers (electronics drop-off)",
+    "address": "953 Decatur St, Suite C, Denver, CO 80204",
+    "hours": "Mon–Fri 9am–5pm; Sat 9am–1pm; closed Sunday",
+    "accepts": "Computers (laptops, desktops), tablets and cell phones; TVs and monitors (flat screen, rear projection and CRT); household electronics (printers, keyboards, DVD and VCR players, stereos, video game players, fax machines, AV equipment); small appliances (microwaves, hair dryers, blenders, vacuums, fans and similar); batteries (most types); light bulbs; documents for shredding; VHS and CD media",
+    "fees": "Computers, cell phones and tablets free; mixed electronics and LCD/CRT displays $0.79/lb; projection or wooden console displays $0.89/lb; broken CRT displays $1.10/lb; batteries (most types) $5.00/lb, lithium primary $8.50/lb; bulbs $0.50–$3.50; documents $0.50/lb; media $3.00/lb; certificate of data destruction $12.00 each. Items are weighed and priced at drop-off",
+    "notes": "Nonprofit e-Steward electronics recycler. Denver residents can request the City's E-cycle Coupon (one per household per calendar year) for a discounted rate here; bring the code and proof of address (https://www.denvergov.org/My-Property/Recycle-Compost-Trash/Recycle/Electronic-Recycling). 303-534-1667",
+    "source": "https://bluestarrecyclers.org/electronics-recycling/for-residents/",
+    "checked": "2026-12-02",
+    "slug": "blue-star-recyclers-denver",
+    "questions": {
+     "residents_only": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "id_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "appointment_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "fee_charged": {
+      "answer": "yes",
+      "evidence": "Blue Star Recyclers Residential Electronics Drop-Off page (https://bluestarrecyclers.org/electronics-recycling/for-residents/, read 2026-12-02): Pricing: “Mixed Electronics $0.79 per pound”; “Display LCD/CRT $0.79 per pound”; “Computer/Cell Phone/Tablet Free”."
+     },
+     "tires": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "paint": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "e_waste": {
+      "answer": "yes",
+      "evidence": "Blue Star Recyclers Residential Electronics Drop-Off page (https://bluestarrecyclers.org/electronics-recycling/for-residents/, read 2026-12-02): “All computers and cell phones laptops, desktops and tablets. TV’s and Monitors Flat screen displays, rear projection and cathode ray tube (CRT) displays.”"
+     },
+     "batteries": {
+      "answer": "yes",
+      "evidence": "Blue Star Recyclers Residential Electronics Drop-Off page (https://bluestarrecyclers.org/electronics-recycling/for-residents/, read 2026-12-02): Pricing: “Batteries (most types) $5.00 per pound”"
+     },
+     "motor_oil": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "household_chemicals": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "quantity_limits": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "businesses_accepted": {
+      "answer": "not stated by source",
+      "evidence": ""
+     }
+    },
+    "operator": "Blue Star Recyclers",
+    "source_notice": "",
+    "questions_reviewed": "2026-12-02"
+   },
+   {
+    "name": "Cherry Creek Recycling and Compost Drop-off",
+    "address": "7400 Cherry Creek S Dr, Denver, CO 80231",
+    "hours": "Tue–Fri 9am–noon and 1–4:30pm; Sat 8am–noon and 1–3pm; closed Sundays, Mondays and City holidays (also closed Dec 25–28)",
+    "accepts": "Household recycling and compost materials (everything accepted in Denver's recycling and compost service), including branches up to 4 ft long and 4 in. in diameter. Not accepted: paint or hazardous material, Styrofoam, dirt or sod, commercial or landscaping materials",
+    "fees": "Free for Denver residents",
+    "notes": "City and County of Denver drop-off near S. Quebec St. and E. Cherry Creek South Dr.; enter going south on Cherry Creek South Dr. Denver residents only, with proof of residency; 2 visits per resident per day; common residential vehicles only (no commercial vehicles, box trucks or trailers).",
+    "source": "https://www.denvergov.org/My-Property/Recycle-Compost-Trash/Recycle/Cherry-Creek-Recycling-and-Compost-Drop-off",
+    "checked": "2026-12-02",
+    "slug": "cherry-creek-recycling-and-compost-drop-off",
+    "questions": {
+     "residents_only": {
+      "answer": "yes",
+      "evidence": "City and County of Denver Cherry Creek Recycling and Compost Drop-off page (https://www.denvergov.org/My-Property/Recycle-Compost-Trash/Recycle/Cherry-Creek-Recycling-and-Compost-Drop-off, fetched 2026-12-02): “Denver residents only; proof of residency required.”"
+     },
+     "id_required": {
+      "answer": "yes",
+      "evidence": "Proof of residency — City and County of Denver Cherry Creek Recycling and Compost Drop-off page (https://www.denvergov.org/My-Property/Recycle-Compost-Trash/Recycle/Cherry-Creek-Recycling-and-Compost-Drop-off, fetched 2026-12-02): “Denver residents only; proof of residency required.”"
+     },
+     "appointment_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "fee_charged": {
+      "answer": "no",
+      "evidence": "City and County of Denver Cherry Creek Recycling and Compost Drop-off page (https://www.denvergov.org/My-Property/Recycle-Compost-Trash/Recycle/Cherry-Creek-Recycling-and-Compost-Drop-off, fetched 2026-12-02): “The Cherry Creek Drop-off provides a convenient and free way for Denver residents to keep recycling and compost out of the landfill.”"
+     },
+     "tires": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "paint": {
+      "answer": "no",
+      "evidence": "City and County of Denver Cherry Creek Recycling and Compost Drop-off page (https://www.denvergov.org/My-Property/Recycle-Compost-Trash/Recycle/Cherry-Creek-Recycling-and-Compost-Drop-off, fetched 2026-12-02): “No paint or hazardous material accepted.”"
+     },
+     "e_waste": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "batteries": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "motor_oil": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "household_chemicals": {
+      "answer": "no",
+      "evidence": "City and County of Denver Cherry Creek Recycling and Compost Drop-off page (https://www.denvergov.org/My-Property/Recycle-Compost-Trash/Recycle/Cherry-Creek-Recycling-and-Compost-Drop-off, fetched 2026-12-02): “No paint or hazardous material accepted.”"
+     },
+     "quantity_limits": {
+      "answer": "yes",
+      "evidence": "City and County of Denver Cherry Creek Recycling and Compost Drop-off page (https://www.denvergov.org/My-Property/Recycle-Compost-Trash/Recycle/Cherry-Creek-Recycling-and-Compost-Drop-off, fetched 2026-12-02): “2 visits allowed per resident, per day.” “Branches must be no more than 4ft in length, 4in in diameter, and may be up to truck roof level.”"
+     },
+     "businesses_accepted": {
+      "answer": "no",
+      "evidence": "City and County of Denver Cherry Creek Recycling and Compost Drop-off page (https://www.denvergov.org/My-Property/Recycle-Compost-Trash/Recycle/Cherry-Creek-Recycling-and-Compost-Drop-off, fetched 2026-12-02): “No commercial vehicles or aftermarket truck bed side walls. No commercial use or landscaping materials.”"
+     }
+    },
+    "operator": "City and County of Denver Solid Waste Management",
+    "source_notice": "",
+    "questions_reviewed": "2026-12-02"
    }
   ],
   "note": "Denver's own program is at-your-door pickup ($15, once per year; 1-800-449-7587). Source: https://denvergov.org/My-Property/Recycle-Compost-Trash/Recycle/Household-Hazardous-Waste/Household-Hazardous-Waste-At-Your-Door-Collection"
@@ -4588,7 +4780,7 @@
     "fees": "Free",
     "notes": "DC residents only; register in advance on Eventbrite; bring proof of residency and registration. The Nov 14 event has been held; no later 2026–27 date is listed yet.",
     "source": "https://dpw.dc.gov/specialwaste",
-    "checked": "2026-12-01",
+    "checked": "2026-12-02",
     "slug": "dpw-special-waste-collection-event-rfk-stadium-lot-8",
     "questions": {
      "residents_only": {
@@ -6380,7 +6572,7 @@
     "fees": "Free",
     "notes": "Baltimore City residents only; materials in original labeled packaging; no commercial vehicles. 410-396-7250",
     "source": "https://www.baltimorecity.gov/publicworks/recycling-services/household-hazardous-waste-recycling",
-    "checked": "2026-12-01",
+    "checked": "2026-12-02",
     "slug": "sisson-street-residential-recycling-center-hhw-days",
     "questions": {
      "residents_only": {
@@ -7380,36 +7572,36 @@
       "evidence": ""
      },
      "id_required": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "yes",
+      "evidence": "Proof of residency — City of Oklahoma City Household Hazardous Waste Collection Center page (https://www.okc.gov/Services/Water-Trash-Recycling/Household-Hazardous-Waste-Collection-Center, read 2026-12-02): “Please bring your City water bill as proof of residency.”"
      },
      "appointment_required": {
       "answer": "not stated by source",
       "evidence": ""
      },
      "fee_charged": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "no",
+      "evidence": "Oklahoma City residents — City of Oklahoma City Household Hazardous Waste Collection Center page (https://www.okc.gov/Services/Water-Trash-Recycling/Household-Hazardous-Waste-Collection-Center, read 2026-12-02): “is free to Oklahoma City residents.” Other listed municipalities: “can recycle their waste at the facility, but may be charged for the service through their municipality.”"
      },
      "tires": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "no",
+      "evidence": "City of Oklahoma City Household Hazardous Waste Collection Center page (https://www.okc.gov/Services/Water-Trash-Recycling/Household-Hazardous-Waste-Collection-Center, read 2026-12-02): “What We Cannot Take: Ammunition, Explosives, Radioactive waste, Biomedical waste, Commercial hazardous waste, High-pressure cylinders, Tires, Medications, Computer equipment.”"
      },
      "paint": {
       "answer": "yes",
       "evidence": "Household hazardous waste (paint, chemicals, pesticides, automotive fluids, batteries, bulbs)"
      },
      "e_waste": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "no",
+      "evidence": "Computer equipment — City of Oklahoma City Household Hazardous Waste Collection Center page (https://www.okc.gov/Services/Water-Trash-Recycling/Household-Hazardous-Waste-Collection-Center, read 2026-12-02): “What We Cannot Take: Ammunition, Explosives, Radioactive waste, Biomedical waste, Commercial hazardous waste, High-pressure cylinders, Tires, Medications, Computer equipment.” “For information about computer recycling, visit the Oklahoma Department of Environmental Quality website.”"
      },
      "batteries": {
       "answer": "yes",
       "evidence": "Household hazardous waste (paint, chemicals, pesticides, automotive fluids, batteries, bulbs)"
      },
      "motor_oil": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "yes",
+      "evidence": "City of Oklahoma City Household Hazardous Waste Collection Center page (https://www.okc.gov/Services/Water-Trash-Recycling/Household-Hazardous-Waste-Collection-Center, read 2026-12-02): Auto Products: “Oil – used or unused”"
      },
      "household_chemicals": {
       "answer": "yes",
@@ -7420,13 +7612,13 @@
       "evidence": ""
      },
      "businesses_accepted": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "no",
+      "evidence": "Commercial hazardous waste — City of Oklahoma City Household Hazardous Waste Collection Center page (https://www.okc.gov/Services/Water-Trash-Recycling/Household-Hazardous-Waste-Collection-Center, read 2026-12-02): “What We Cannot Take: Ammunition, Explosives, Radioactive waste, Biomedical waste, Commercial hazardous waste, High-pressure cylinders, Tires, Medications, Computer equipment.”"
      }
     },
     "operator": "not stated by source",
     "source_notice": "",
-    "questions_reviewed": "2026-11-02"
+    "questions_reviewed": "2026-12-02"
    }
   ],
   "note": ""
@@ -7635,6 +7827,70 @@
     "operator": "Shelby County",
     "source_notice": "",
     "questions_reviewed": "2026-11-26"
+   },
+   {
+    "name": "Collins Yard Convenience Center",
+    "address": "304 Collins St, Memphis, TN 38112",
+    "hours": "Fri–Sun 9am–3pm",
+    "accepts": "One load of bulk waste (clutter and debris from home and yard); up to 10 rimless tires per day. Prohibited: fuel tanks/drums, motor oil, hazardous or toxic waste, paint/paint thinner, antifreeze, pool chemicals, commercial waste, pesticides/herbicides, batteries, liquids of any kind, animal carcasses",
+    "fees": "",
+    "notes": "City of Memphis Solid Waste convenience center (Memphis City Beautiful Clean City Guide). Memphis residents only; ID required as proof of residency. No commercial haulers, contractors or U-Hauls; single-axle trailers only; one trip per day per citizen or address. Additional or larger tires: Liberty Tire Recycling Center, 3000 Elvis Presley Blvd, (901) 396-5448, for a nominal fee.",
+    "source": "https://www.memphistn.gov/wp-content/uploads/2025/03/Memphis-Clean-City-Guide-2025-for-Web-and-Email.pdf",
+    "checked": "2026-12-02",
+    "slug": "collins-yard-convenience-center",
+    "questions": {
+     "residents_only": {
+      "answer": "yes",
+      "evidence": "City of Memphis / Memphis City Beautiful Clean City Guide 2025 PDF (https://www.memphistn.gov/wp-content/uploads/2025/03/Memphis-Clean-City-Guide-2025-for-Web-and-Email.pdf, fetched 2026-12-02): “Memphis Residents only.”"
+     },
+     "id_required": {
+      "answer": "yes",
+      "evidence": "City of Memphis / Memphis City Beautiful Clean City Guide 2025 PDF (https://www.memphistn.gov/wp-content/uploads/2025/03/Memphis-Clean-City-Guide-2025-for-Web-and-Email.pdf, fetched 2026-12-02): “Must present ID as proof of residency.”"
+     },
+     "appointment_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "fee_charged": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "tires": {
+      "answer": "yes",
+      "evidence": "City of Memphis / Memphis City Beautiful Clean City Guide 2025 PDF (https://www.memphistn.gov/wp-content/uploads/2025/03/Memphis-Clean-City-Guide-2025-for-Web-and-Email.pdf, fetched 2026-12-02): Tire Disposal: “Memphis residents can take up to 10 rimless tires to the Collins Yard Convenience Center at 304 Collins St.”"
+     },
+     "paint": {
+      "answer": "no",
+      "evidence": "City of Memphis / Memphis City Beautiful Clean City Guide 2025 PDF (https://www.memphistn.gov/wp-content/uploads/2025/03/Memphis-Clean-City-Guide-2025-for-Web-and-Email.pdf, fetched 2026-12-02): Collins Yard PROHIBITED ITEMS include “Paint/paint Thinner”."
+     },
+     "e_waste": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "batteries": {
+      "answer": "no",
+      "evidence": "City of Memphis / Memphis City Beautiful Clean City Guide 2025 PDF (https://www.memphistn.gov/wp-content/uploads/2025/03/Memphis-Clean-City-Guide-2025-for-Web-and-Email.pdf, fetched 2026-12-02): Collins Yard PROHIBITED ITEMS include “Batteries”."
+     },
+     "motor_oil": {
+      "answer": "no",
+      "evidence": "City of Memphis / Memphis City Beautiful Clean City Guide 2025 PDF (https://www.memphistn.gov/wp-content/uploads/2025/03/Memphis-Clean-City-Guide-2025-for-Web-and-Email.pdf, fetched 2026-12-02): Collins Yard PROHIBITED ITEMS include “Motor Oil”."
+     },
+     "household_chemicals": {
+      "answer": "no",
+      "evidence": "City of Memphis / Memphis City Beautiful Clean City Guide 2025 PDF (https://www.memphistn.gov/wp-content/uploads/2025/03/Memphis-Clean-City-Guide-2025-for-Web-and-Email.pdf, fetched 2026-12-02): Collins Yard PROHIBITED ITEMS include “Hazardous Or Toxic Waste”."
+     },
+     "quantity_limits": {
+      "answer": "yes",
+      "evidence": "City of Memphis / Memphis City Beautiful Clean City Guide 2025 PDF (https://www.memphistn.gov/wp-content/uploads/2025/03/Memphis-Clean-City-Guide-2025-for-Web-and-Email.pdf, fetched 2026-12-02): “One trip per day/per citizen or address. Maximum of 10 rimless tires per day.”"
+     },
+     "businesses_accepted": {
+      "answer": "no",
+      "evidence": "City of Memphis / Memphis City Beautiful Clean City Guide 2025 PDF (https://www.memphistn.gov/wp-content/uploads/2025/03/Memphis-Clean-City-Guide-2025-for-Web-and-Email.pdf, fetched 2026-12-02): “No Commercial Haulers, Contractors, or U-Hauls.”"
+     }
+    },
+    "operator": "City of Memphis Solid Waste Management Division",
+    "source_notice": "",
+    "questions_reviewed": "2026-12-02"
    }
   ],
   "note": ""
@@ -9051,6 +9307,70 @@
     "operator": "not stated by source",
     "source_notice": "",
     "questions_reviewed": "2026-11-26"
+   },
+   {
+    "name": "The M.e.t. Central Tulsa Recycling Center",
+    "address": "3825 S. 79th E. Ave, Tulsa, OK 74145",
+    "hours": "Daily 9:30am–3:30pm (hours from Sept 21, 2026)",
+    "accepts": "#1 and #2 plastic bottles, plastic bags, glass bottles, newspaper, office paper, magazines, phone books, flattened cardboard, aluminum cans, motor oil (5 gallon limit), cooking oil (5 gallon limit), antifreeze (5 gallon limit), eyeglasses, batteries (household and auto), electronic waste (free: cameras, computer batteries, towers, copiers/scanners, fax machines, keyboards/mice, laptops, microwaves, phones, printers, power cords, small appliances, UPS systems, VCR/DVD players; monitors and TVs for a fee). Not accepted: air conditioners, large appliances, items over 50 lb, light bulbs, vape devices, refrigerators",
+    "fees": "Monitors and televisions require a small fee paid online before drop-off; other listed electronics are free",
+    "notes": "The Metropolitan Environmental Trust (The M.e.t.) recycling center, at its new location; operating agency Show, Inc. E-waste rules: https://www.metrecycle.com/electronic-waste. M.e.t. office (918) 584-0584",
+    "source": "https://www.metrecycle.com/central-tulsa",
+    "checked": "2026-12-02",
+    "slug": "the-met-central-tulsa-recycling-center",
+    "questions": {
+     "residents_only": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "id_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "appointment_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "fee_charged": {
+      "answer": "yes",
+      "evidence": "Monitors and TVs — The M.e.t. Electronic Waste page (https://www.metrecycle.com/electronic-waste, fetched 2026-12-02): “Acceptable for a Small Fee: These items are costly to safely dispose of so we require that anyone wishing to drop these items off at one of our centers help cover the cost of disposal by paying online here . • Monitors • Televisions”"
+     },
+     "tires": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "paint": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "e_waste": {
+      "answer": "yes",
+      "evidence": "The M.e.t. Central Tulsa page (https://www.metrecycle.com/central-tulsa, fetched 2026-12-02): Accepts: “Electronic Waste”. The M.e.t. Electronic Waste page (https://www.metrecycle.com/electronic-waste, fetched 2026-12-02): “We accept Electronic Waste at our Broken Arrow , Central Tulsa , Claremore , Downtown Tulsa , Glenpool , and Sand Springs recycling centers.”"
+     },
+     "batteries": {
+      "answer": "yes",
+      "evidence": "The M.e.t. Central Tulsa page (https://www.metrecycle.com/central-tulsa, fetched 2026-12-02): Accepts: “Batteries (household & auto)”"
+     },
+     "motor_oil": {
+      "answer": "yes",
+      "evidence": "The M.e.t. Central Tulsa page (https://www.metrecycle.com/central-tulsa, fetched 2026-12-02): Accepts: “Motor Oil (5 gallon limit)”"
+     },
+     "household_chemicals": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "quantity_limits": {
+      "answer": "yes",
+      "evidence": "The M.e.t. Central Tulsa page (https://www.metrecycle.com/central-tulsa, fetched 2026-12-02): “Motor Oil (5 gallon limit) Cooking Oil (5 gallon limit) Antifreeze (5 gallon limit)”. The M.e.t. Electronic Waste page (https://www.metrecycle.com/electronic-waste, fetched 2026-12-02): Currently, we CANNOT accept: “Items over 50 lbs.”"
+     },
+     "businesses_accepted": {
+      "answer": "not stated by source",
+      "evidence": ""
+     }
+    },
+    "operator": "The Metropolitan Environmental Trust (The M.e.t.); operating agency Show, Inc.",
+    "source_notice": "",
+    "questions_reviewed": "2026-12-02"
    }
   ],
   "note": ""
@@ -9323,6 +9643,70 @@
     "operator": "not stated by source",
     "source_notice": "",
     "questions_reviewed": "2026-11-02"
+   },
+   {
+    "name": "Resource Recovery Center (tires & e-cycling)",
+    "address": "1989 Jake Sears Road, Virginia Beach, VA",
+    "hours": "Tue–Sat 7am–4:30pm",
+    "accepts": "Tires (up to 4 automobile or light truck tires per visit, with or without rims); electronics (calculators, cameras, cell phones, computer monitors, computers, DVD players, scanners, tablets, e-readers, fax machines, laptops, MP3 players, radios, televisions, TTYs; no CRT-containing electronics); cooking grease and oil; metals and appliances; clean concrete, brick and stone; brush and branches (under 4 ft long and 6 in. diameter); oyster shells; porcelain toilets and sinks; wooden pallets",
+    "fees": "Free for Virginia Beach residents",
+    "notes": "City of Virginia Beach Resource Recovery Center at the Landfill; tell the gate attendant you are dropping off for the Resource Recovery Center. Proof of residency and vehicle-type and trailer restrictions apply. Household hazardous waste is handled separately at the same site. (757) 385-4650",
+    "source": "https://pw.virginiabeach.gov/trash-recycling/landfill-and-rrc/resource-recovery-center",
+    "checked": "2026-12-02",
+    "slug": "virginia-beach-resource-recovery-center",
+    "questions": {
+     "residents_only": {
+      "answer": "yes",
+      "evidence": "City of Virginia Beach Resource Recovery Center page (https://pw.virginiabeach.gov/trash-recycling/landfill-and-rrc/resource-recovery-center, fetched 2026-12-02): “The Resource Recovery Center offers Virginia Beach residents free disposal or recycling of materials that should not be co-mingled with waste deposited in the landfill.” “Visitors to the Landfill and Resource Recovery Center are expected to abide by documented policies including proof of residency, restrictions on vehicle type, and trailers.”"
+     },
+     "id_required": {
+      "answer": "yes",
+      "evidence": "Proof of residency — City of Virginia Beach Resource Recovery Center page (https://pw.virginiabeach.gov/trash-recycling/landfill-and-rrc/resource-recovery-center, fetched 2026-12-02): “Visitors to the Landfill and Resource Recovery Center are expected to abide by documented policies including proof of residency, restrictions on vehicle type, and trailers.”"
+     },
+     "appointment_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "fee_charged": {
+      "answer": "no",
+      "evidence": "City of Virginia Beach Resource Recovery Center page (https://pw.virginiabeach.gov/trash-recycling/landfill-and-rrc/resource-recovery-center, fetched 2026-12-02): “The Resource Recovery Center offers Virginia Beach residents free disposal or recycling of materials that should not be co-mingled with waste deposited in the landfill.”"
+     },
+     "tires": {
+      "answer": "yes",
+      "evidence": "City of Virginia Beach Resource Recovery Center page (https://pw.virginiabeach.gov/trash-recycling/landfill-and-rrc/resource-recovery-center, fetched 2026-12-02): Accepted Items: “Tires Up to four automobile or light truck tires (with or without rims) can be disposed of per visit.”"
+     },
+     "paint": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "e_waste": {
+      "answer": "yes",
+      "evidence": "City of Virginia Beach Resource Recovery Center page (https://pw.virginiabeach.gov/trash-recycling/landfill-and-rrc/resource-recovery-center, fetched 2026-12-02): Accepted Items: “Electronics (e-cycling) Calculators, cameras, cell phones, computer monitors, computers, DVD players, electronic scanners, electronic tablets, e-readers, facsimile machines, laptops, MP3 players, radios, televisions, and teletypewriters (TTY).” “Cathode-ray tube (CRT) containing electronics are not accepted.”"
+     },
+     "batteries": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "motor_oil": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "household_chemicals": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "quantity_limits": {
+      "answer": "yes",
+      "evidence": "City of Virginia Beach Resource Recovery Center page (https://pw.virginiabeach.gov/trash-recycling/landfill-and-rrc/resource-recovery-center, fetched 2026-12-02): “Tires Up to four automobile or light truck tires (with or without rims) can be disposed of per visit.” Brush & tree branches: “Branches and limbs less than four feet in length and less than six inches in diameter.”"
+     },
+     "businesses_accepted": {
+      "answer": "not stated by source",
+      "evidence": ""
+     }
+    },
+    "operator": "City of Virginia Beach Public Works (Landfill & Resource Recovery Center)",
+    "source_notice": "",
+    "questions_reviewed": "2026-12-02"
    }
   ],
   "note": ""
@@ -9884,7 +10268,7 @@
     "fees": "Free",
     "notes": "City of Cleveland residents only",
     "source": "https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste",
-    "checked": "2026-12-01",
+    "checked": "2026-12-02",
     "slug": "carr-center-division-of-waste",
     "questions": {
      "residents_only": {
@@ -9948,7 +10332,7 @@
     "fees": "Free for qualifying resident drop-offs; fee may apply beyond tire/dump limits",
     "notes": "City of Cleveland residents only; proof of residency required for drop-off",
     "source": "https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste",
-    "checked": "2026-12-01",
+    "checked": "2026-12-02",
     "slug": "ridge-road-transfer-station",
     "questions": {
      "residents_only": {
@@ -13540,7 +13924,7 @@
     "fees": "Fees apply to some items (e.g. computers/laptops with hard drives $5, LCD TV $25, CRT TV $28–$35, LCD monitor $10); many items free. Credit or debit cards only (no cash or checks)",
     "notes": "Central Virginia Waste Management Authority (CVWMA) contractor Securis runs this monthly event; CVWMA says it is open to all residents of Central Virginia. Item list and fee table: https://securis.com/events/richmond-recycling-events/",
     "source": "https://cvwma.com/cvwma-locations/henrico-2/",
-    "checked": "2026-12-01",
+    "checked": "2026-12-02",
     "slug": "securis-first-saturday-electronics-recycling-henrico",
     "questions": {
      "residents_only": {
@@ -14180,7 +14564,7 @@
     "fees": "HHW and paper shredding free; CRT TVs $28 (27 inch or less) or $37 (over 27 inch); hard drive, phone and tablet shredding $8–$10.50 per item; other electronics $5.25–$40 per item",
     "notes": "Chesterfield County recycling event for county residents, listed on the CVWMA events calendar (Oct 30, 2027 event: https://cvwma.com/event/chesterfield-county-shred-e-cycle-and-household-household-waste-recycling-event/). Limits: acids, bases and solvents under 5 gallons each; pool chemicals 2 bags or 5 containers, under 3 gallons; pesticides/herbicides 5 containers, under 3 gallons; fertilizers 2 bags; thermostats/thermometers 2",
     "source": "https://cvwma.com/event/chesterfield-county-shred-e-cycle-and-household-hazardous-waste-recycling/",
-    "checked": "2026-12-01",
+    "checked": "2026-12-02",
     "slug": "chesterfield-county-shred-e-cycle-hhw-event-fairgrounds",
     "questions": {
      "residents_only": {
@@ -14491,6 +14875,70 @@
     "operator": "Dinwiddie County",
     "source_notice": "",
     "questions_reviewed": "2026-11-28"
+   },
+   {
+    "name": "Henrico County E-Cycling & Paper Shredding Event (Western Government Center)",
+    "address": "Henrico County Western Government Center, 4301 E. Parham Road, Henrico, VA 23228",
+    "hours": "Event: Sat Dec 12, 2026, 10am–1pm",
+    "accepts": "Electronics: TVs, monitors, computer equipment, holiday light strands, smartphones, tablets, small appliances and other electronic devices; personal papers for shredding (in paper bags or cardboard boxes). Not accepted: loose batteries, lightbulbs, thermostats, mercury-containing devices, smoke detectors, anything containing chemicals, liquids, powders, oils or Freon",
+    "fees": "Some fees apply",
+    "notes": "Henrico County electronics recycling and paper shredding event for county residents, organized by the Henrico County Police Department and Henrico County Public Utilities and listed on the CVWMA events calendar.",
+    "source": "https://cvwma.com/event/henrico-county-e-cycling-and-paper-shredding-event/",
+    "checked": "2026-12-02",
+    "slug": "henrico-county-e-cycling-shredding-event-western-government-center",
+    "questions": {
+     "residents_only": {
+      "answer": "yes",
+      "evidence": "CVWMA event page for the Dec 12, 2026 Henrico County E-Cycling and Paper Shredding Event (https://cvwma.com/event/henrico-county-e-cycling-and-paper-shredding-event/, fetched 2026-12-02): “Henrico County will host an electronics recycling and paper shredding event for county residents on Saturday, Dec. 12, from 10 a.m. until 1 p.m., at the Western Government Center, 4301 E. Parham Road.”"
+     },
+     "id_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "appointment_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "fee_charged": {
+      "answer": "yes",
+      "evidence": "CVWMA event page for the Dec 12, 2026 Henrico County E-Cycling and Paper Shredding Event (https://cvwma.com/event/henrico-county-e-cycling-and-paper-shredding-event/, fetched 2026-12-02): “Some fees apply.”"
+     },
+     "tires": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "paint": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "e_waste": {
+      "answer": "yes",
+      "evidence": "CVWMA event page for the Dec 12, 2026 Henrico County E-Cycling and Paper Shredding Event (https://cvwma.com/event/henrico-county-e-cycling-and-paper-shredding-event/, fetched 2026-12-02): “TVs, monitors, computer equipment, holiday light strands, smartphones, tablets, small appliances and other electronics devices will be accepted.”"
+     },
+     "batteries": {
+      "answer": "no",
+      "evidence": "Loose batteries — CVWMA event page for the Dec 12, 2026 Henrico County E-Cycling and Paper Shredding Event (https://cvwma.com/event/henrico-county-e-cycling-and-paper-shredding-event/, fetched 2026-12-02): “NOT ACCEPTED : Loose batteries; lightbulbs; thermostats; mercury-containing devices; smoke detectors; anything containing chemicals, liquids, powders, oils or Freon”"
+     },
+     "motor_oil": {
+      "answer": "no",
+      "evidence": "CVWMA event page for the Dec 12, 2026 Henrico County E-Cycling and Paper Shredding Event (https://cvwma.com/event/henrico-county-e-cycling-and-paper-shredding-event/, fetched 2026-12-02): “NOT ACCEPTED : Loose batteries; lightbulbs; thermostats; mercury-containing devices; smoke detectors; anything containing chemicals, liquids, powders, oils or Freon”"
+     },
+     "household_chemicals": {
+      "answer": "no",
+      "evidence": "CVWMA event page for the Dec 12, 2026 Henrico County E-Cycling and Paper Shredding Event (https://cvwma.com/event/henrico-county-e-cycling-and-paper-shredding-event/, fetched 2026-12-02): “NOT ACCEPTED : Loose batteries; lightbulbs; thermostats; mercury-containing devices; smoke detectors; anything containing chemicals, liquids, powders, oils or Freon”"
+     },
+     "quantity_limits": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "businesses_accepted": {
+      "answer": "not stated by source",
+      "evidence": ""
+     }
+    },
+    "operator": "Henrico County (Police Department and Department of Public Utilities)",
+    "source_notice": "",
+    "questions_reviewed": "2026-12-02"
    }
   ],
   "note": ""

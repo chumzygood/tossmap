@@ -1038,6 +1038,65 @@ for m in M:
     for f in m["facilities"]:
         if f["name"] in REVERIFIED01: f["checked"]=D01
 
+# --- Dec 2 2026 daily pass additions (each verified against cited official source on 2026-12-02) ---
+D02="2026-12-02"
+add("Jacksonville",
+  F("Trail Ridge Landfill","5110 U.S. Hwy 301 S, Baldwin, FL",
+    "Mon–Fri 6am–7pm; Sat 6am–1pm; closed Sunday",
+    "https://www.jacksonville.gov/departments/office-of-administrative-services/solid-waste/disposal-operations",
+    "Regular waste (household garbage and building materials), yard waste, tires (passenger car, truck and other) and appliances. Tires and appliances must be declared at the scale house",
+    "Mon–Fri: regular waste $30.30/ton, yard waste $25/ton. Saturday residential rate: first 500 lb $1, over 500 lb $30.30/ton. Passenger car tires $1.50 each at the scale house ($13.50 if discarded on the hill); truck tires $10 each; other tires $28 each; appliances $20 each at the scale house. Undeclared tires or appliances carry an additional surcharge",
+    "The City of Jacksonville's landfill, run by the Solid Waste Division's Disposal Operations, about 4½ miles south of I-10 off U.S. Hwy 301. Small commercial business accounts may take appliances, tires and building materials to Trail Ridge themselves (City FAQ). (904) 748-6015",D02))
+add("Memphis",
+  F("Collins Yard Convenience Center","304 Collins St, Memphis, TN 38112",
+    "Fri–Sun 9am–3pm",
+    "https://www.memphistn.gov/wp-content/uploads/2025/03/Memphis-Clean-City-Guide-2025-for-Web-and-Email.pdf",
+    "One load of bulk waste (clutter and debris from home and yard); up to 10 rimless tires per day. Prohibited: fuel tanks/drums, motor oil, hazardous or toxic waste, paint/paint thinner, antifreeze, pool chemicals, commercial waste, pesticides/herbicides, batteries, liquids of any kind, animal carcasses",
+    "",
+    "City of Memphis Solid Waste convenience center (Memphis City Beautiful Clean City Guide). Memphis residents only; ID required as proof of residency. No commercial haulers, contractors or U-Hauls; single-axle trailers only; one trip per day per citizen or address. Additional or larger tires: Liberty Tire Recycling Center, 3000 Elvis Presley Blvd, (901) 396-5448, for a nominal fee.",D02))
+add("Denver",
+  F("Blue Star Recyclers (electronics drop-off)","953 Decatur St, Suite C, Denver, CO 80204",
+    "Mon–Fri 9am–5pm; Sat 9am–1pm; closed Sunday",
+    "https://bluestarrecyclers.org/electronics-recycling/for-residents/",
+    "Computers (laptops, desktops), tablets and cell phones; TVs and monitors (flat screen, rear projection and CRT); household electronics (printers, keyboards, DVD and VCR players, stereos, video game players, fax machines, AV equipment); small appliances (microwaves, hair dryers, blenders, vacuums, fans and similar); batteries (most types); light bulbs; documents for shredding; VHS and CD media",
+    "Computers, cell phones and tablets free; mixed electronics and LCD/CRT displays $0.79/lb; projection or wooden console displays $0.89/lb; broken CRT displays $1.10/lb; batteries (most types) $5.00/lb, lithium primary $8.50/lb; bulbs $0.50–$3.50; documents $0.50/lb; media $3.00/lb; certificate of data destruction $12.00 each. Items are weighed and priced at drop-off",
+    "Nonprofit e-Steward electronics recycler. Denver residents can request the City's E-cycle Coupon (one per household per calendar year) for a discounted rate here; bring the code and proof of address (https://www.denvergov.org/My-Property/Recycle-Compost-Trash/Recycle/Electronic-Recycling). 303-534-1667",D02),
+  F("Cherry Creek Recycling and Compost Drop-off","7400 Cherry Creek S Dr, Denver, CO 80231",
+    "Tue–Fri 9am–noon and 1–4:30pm; Sat 8am–noon and 1–3pm; closed Sundays, Mondays and City holidays (also closed Dec 25–28)",
+    "https://www.denvergov.org/My-Property/Recycle-Compost-Trash/Recycle/Cherry-Creek-Recycling-and-Compost-Drop-off",
+    "Household recycling and compost materials (everything accepted in Denver's recycling and compost service), including branches up to 4 ft long and 4 in. in diameter. Not accepted: paint or hazardous material, Styrofoam, dirt or sod, commercial or landscaping materials",
+    "Free for Denver residents",
+    "City and County of Denver drop-off near S. Quebec St. and E. Cherry Creek South Dr.; enter going south on Cherry Creek South Dr. Denver residents only, with proof of residency; 2 visits per resident per day; common residential vehicles only (no commercial vehicles, box trucks or trailers).",D02))
+add("Tulsa",
+  F("The M.e.t. Central Tulsa Recycling Center","3825 S. 79th E. Ave, Tulsa, OK 74145",
+    "Daily 9:30am–3:30pm (hours from Sept 21, 2026)",
+    "https://www.metrecycle.com/central-tulsa",
+    "#1 and #2 plastic bottles, plastic bags, glass bottles, newspaper, office paper, magazines, phone books, flattened cardboard, aluminum cans, motor oil (5 gallon limit), cooking oil (5 gallon limit), antifreeze (5 gallon limit), eyeglasses, batteries (household and auto), electronic waste (free: cameras, computer batteries, towers, copiers/scanners, fax machines, keyboards/mice, laptops, microwaves, phones, printers, power cords, small appliances, UPS systems, VCR/DVD players; monitors and TVs for a fee). Not accepted: air conditioners, large appliances, items over 50 lb, light bulbs, vape devices, refrigerators",
+    "Monitors and televisions require a small fee paid online before drop-off; other listed electronics are free",
+    "The Metropolitan Environmental Trust (The M.e.t.) recycling center, at its new location; operating agency Show, Inc. E-waste rules: https://www.metrecycle.com/electronic-waste. M.e.t. office (918) 584-0584",D02))
+add("Virginia Beach",
+  F("Resource Recovery Center (tires & e-cycling)","1989 Jake Sears Road, Virginia Beach, VA",
+    "Tue–Sat 7am–4:30pm",
+    "https://pw.virginiabeach.gov/trash-recycling/landfill-and-rrc/resource-recovery-center",
+    "Tires (up to 4 automobile or light truck tires per visit, with or without rims); electronics (calculators, cameras, cell phones, computer monitors, computers, DVD players, scanners, tablets, e-readers, fax machines, laptops, MP3 players, radios, televisions, TTYs; no CRT-containing electronics); cooking grease and oil; metals and appliances; clean concrete, brick and stone; brush and branches (under 4 ft long and 6 in. diameter); oyster shells; porcelain toilets and sinks; wooden pallets",
+    "Free for Virginia Beach residents",
+    "City of Virginia Beach Resource Recovery Center at the Landfill; tell the gate attendant you are dropping off for the Resource Recovery Center. Proof of residency and vehicle-type and trailer restrictions apply. Household hazardous waste is handled separately at the same site. (757) 385-4650",D02))
+add("Richmond",
+  F("Henrico County E-Cycling & Paper Shredding Event (Western Government Center)","Henrico County Western Government Center, 4301 E. Parham Road, Henrico, VA 23228",
+    "Event: Sat Dec 12, 2026, 10am–1pm",
+    "https://cvwma.com/event/henrico-county-e-cycling-and-paper-shredding-event/",
+    "Electronics: TVs, monitors, computer equipment, holiday light strands, smartphones, tablets, small appliances and other electronic devices; personal papers for shredding (in paper bags or cardboard boxes). Not accepted: loose batteries, lightbulbs, thermostats, mercury-containing devices, smoke detectors, anything containing chemicals, liquids, powders, oils or Freon",
+    "Some fees apply",
+    "Henrico County electronics recycling and paper shredding event for county residents, organized by the Henrico County Police Department and Henrico County Public Utilities and listed on the CVWMA events calendar.",D02))
+# Re-verified against the official page on 2026-12-02 (event dates unchanged: Baltimore Dec 4–5, Cleveland first Friday Dec 4,
+# CVWMA/Securis Dec 5, DC Dec 12 on DPW's Eventbrite list, Chesterfield Mar 13 and Oct 30, 2027). No listed event has passed yet.
+REVERIFIED02={"Sisson Street Residential Recycling Center (HHW days)","DPW Special Waste Collection Event – RFK Stadium Lot 8",
+  "Carr Center (Division of Waste)","Ridge Road Transfer Station","Securis First Saturday Electronics Recycling (CVWMA)",
+  "Chesterfield County Shred, E-Cycle & HHW Recycling Event (Fairgrounds)"}
+for m in M:
+    for f in m["facilities"]:
+        if f["name"] in REVERIFIED02: f["checked"]=D02
+
 # Stable facility URLs and reviewed answers live in a separate source-backed seed file.
 # A changed listing invalidates old answers instead of silently carrying them forward.
 import hashlib, re

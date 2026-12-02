@@ -1,8 +1,8 @@
 # TossMap
 
-> Every TossMap listing is verified against an official government or facility-operator source. Each of the 246 sites includes that source link and a last-checked date. The data is unique because it is a source-backed, dated record — not an unverified aggregate. TossMap does not operate the listed facilities.
+> Every TossMap listing is verified against an official government or facility-operator source. Each of the 253 sites includes that source link and a last-checked date. The data is unique because it is a source-backed, dated record — not an unverified aggregate. TossMap does not operate the listed facilities.
 
-TossMap lists 246 drop-off sites across 54 US metro areas in 31 states. Listings include accepted materials, addresses, hours, fees and eligibility notes when the official source provides them. Rules and hours can change. Confirm with the linked operator before driving; a listing does not guarantee acceptance, availability or free service. Do not treat household waste listings as permission to bring commercial waste.
+TossMap lists 253 drop-off sites across 54 US metro areas in 31 states. Listings include accepted materials, addresses, hours, fees and eligibility notes when the official source provides them. Rules and hours can change. Confirm with the linked operator before driving; a listing does not guarantee acceptance, availability or free service. Do not treat household waste listings as permission to bring commercial waste.
 
 A complete plain-text dump of every listing is in [llms-full.txt](https://tossmap.com/llms-full.txt).
 API for agents: https://api.tossmap.com/llms.txt — paid per call in USDC via x402; free coverage checks and 3 free searches/day.
@@ -11,10 +11,10 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 ## Find a drop-off
 - [Cities and materials](https://tossmap.com/): directory index
 - [Paint](https://tossmap.com/paint/): 152 official listings in 50 metro areas
-- [Electronics (e-waste)](https://tossmap.com/e-waste/): 149 official listings in 34 metro areas
-- [Tires](https://tossmap.com/tires/): 138 official listings in 30 metro areas
-- [Batteries](https://tossmap.com/batteries/): 162 official listings in 52 metro areas
-- [Motor oil](https://tossmap.com/motor-oil/): 119 official listings in 32 metro areas
+- [Electronics (e-waste)](https://tossmap.com/e-waste/): 154 official listings in 36 metro areas
+- [Tires](https://tossmap.com/tires/): 141 official listings in 33 metro areas
+- [Batteries](https://tossmap.com/batteries/): 164 official listings in 52 metro areas
+- [Motor oil](https://tossmap.com/motor-oil/): 121 official listings in 34 metro areas
 - [Household chemicals](https://tossmap.com/household-chemicals/): 140 official listings in 48 metro areas
 
 ## Cities
@@ -147,6 +147,8 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 - [Northeast (Fair Oaks) Transfer Station — Dallas, TX](https://tossmap.com/tx/dallas/northeast-fair-oaks-transfer-station/)
 - [Southwest (Westmoreland) Transfer Station — Dallas, TX](https://tossmap.com/tx/dallas/southwest-westmoreland-transfer-station/)
 - [Rooney Road Recycling Center — Denver, CO](https://tossmap.com/co/denver/rooney-road-recycling-center/)
+- [Blue Star Recyclers (electronics drop-off) — Denver, CO](https://tossmap.com/co/denver/blue-star-recyclers-denver/)
+- [Cherry Creek Recycling and Compost Drop-off — Denver, CO](https://tossmap.com/co/denver/cherry-creek-recycling-and-compost-drop-off/)
 - [ERG Environmental Services (Wayne County HHW) — Detroit, MI](https://tossmap.com/mi/detroit/erg-environmental-services-wayne-county-hhw/)
 - [Citizen Collection Station – Northeast — El Paso, TX](https://tossmap.com/tx/el-paso/citizen-collection-station-northeast/)
 - [Citizen Collection Station – Central — El Paso, TX](https://tossmap.com/tx/el-paso/citizen-collection-station-central/)
@@ -190,6 +192,7 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 - [ToxDrop – Traders Point Collection Facility — Indianapolis, IN](https://tossmap.com/in/indianapolis/toxdrop-traders-point-collection-facility/)
 - [ToxDrop – Perry Township Government Center — Indianapolis, IN](https://tossmap.com/in/indianapolis/toxdrop-perry-township-government-center/)
 - [Household Hazardous Waste Facility — Jacksonville, FL](https://tossmap.com/fl/jacksonville/household-hazardous-waste-facility/)
+- [Trail Ridge Landfill — Jacksonville, FL](https://tossmap.com/fl/jacksonville/trail-ridge-landfill/)
 - [Household Hazardous Waste Facility — Kansas City, MO](https://tossmap.com/mo/kansas-city/household-hazardous-waste-facility/)
 - [KCMO Waste Tire Drop-Off (Environmental Campus) — Kansas City, MO](https://tossmap.com/mo/kansas-city/kcmo-waste-tire-drop-off-environmental-campus/)
 - [Republic Services HHW – North Las Vegas — Las Vegas, NV](https://tossmap.com/nv/las-vegas/republic-services-hhw-north-las-vegas/)
@@ -203,6 +206,7 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 - [Haz Bin — Louisville, KY](https://tossmap.com/ky/louisville/haz-bin/)
 - [Waste Reduction Center — Louisville, KY](https://tossmap.com/ky/louisville/waste-reduction-center/)
 - [Shelby County HHW Facility — Memphis, TN](https://tossmap.com/tn/memphis/shelby-county-hhw-facility/)
+- [Collins Yard Convenience Center — Memphis, TN](https://tossmap.com/tn/memphis/collins-yard-convenience-center/)
 - [Home Chemical Collection Center – West Dade — Miami, FL](https://tossmap.com/fl/miami/home-chemical-collection-center-west-dade/)
 - [Home Chemical Collection Center – South Dade — Miami, FL](https://tossmap.com/fl/miami/home-chemical-collection-center-south-dade/)
 - [Golden Glades Trash and Recycling Center — Miami, FL](https://tossmap.com/fl/miami/golden-glades-trash-and-recycling-center/)
@@ -281,6 +285,7 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 - [Hopewell Citizen's Convenience Center — Richmond, VA](https://tossmap.com/va/richmond/hopewell-citizens-convenience-center/)
 - [Charles City County Munford Road Convenience Center — Richmond, VA](https://tossmap.com/va/richmond/charles-city-munford-road-convenience-center/)
 - [Dinwiddie Convenience Center — Richmond, VA](https://tossmap.com/va/richmond/dinwiddie-convenience-center/)
+- [Henrico County E-Cycling & Paper Shredding Event (Western Government Center) — Richmond, VA](https://tossmap.com/va/richmond/henrico-county-e-cycling-shredding-event-western-government-center/)
 - [Agua Mansa Permanent HHW Facility — Riverside, CA](https://tossmap.com/ca/riverside/agua-mansa-permanent-hhw-facility/)
 - [Lake Elsinore HHW Facility — Riverside, CA](https://tossmap.com/ca/riverside/lake-elsinore-hhw-facility/)
 - [Palm Springs HHW Facility — Riverside, CA](https://tossmap.com/ca/riverside/palm-springs-hhw-facility/)
@@ -315,7 +320,9 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 - [Los Reales Sustainability Campus HHW — Tucson, AZ](https://tossmap.com/az/tucson/los-reales-sustainability-campus-hhw/)
 - [Los Reales Landfill (residential self-haul) — Tucson, AZ](https://tossmap.com/az/tucson/los-reales-landfill/)
 - [Household Pollutant Collection Facility — Tulsa, OK](https://tossmap.com/ok/tulsa/household-pollutant-collection-facility/)
+- [The M.e.t. Central Tulsa Recycling Center — Tulsa, OK](https://tossmap.com/ok/tulsa/the-met-central-tulsa-recycling-center/)
 - [Landfill & Resource Recovery Center HHW — Virginia Beach, VA](https://tossmap.com/va/virginia-beach/landfill-resource-recovery-center-hhw/)
+- [Resource Recovery Center (tires & e-cycling) — Virginia Beach, VA](https://tossmap.com/va/virginia-beach/virginia-beach-resource-recovery-center/)
 - [Fort Totten Transfer Station (tires) — Washington, DC](https://tossmap.com/dc/washington/fort-totten-transfer-station-tires/)
 - [DPW Special Waste Collection Event – RFK Stadium Lot 8 — Washington, DC](https://tossmap.com/dc/washington/dpw-special-waste-collection-event-rfk-stadium-lot-8/)
 - [Fairfax County I-66 Transfer Station (HHW & e-waste) — Washington, DC](https://tossmap.com/dc/washington/fairfax-county-i-66-transfer-station-hhw-e-waste/)
