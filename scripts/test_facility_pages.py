@@ -383,7 +383,9 @@ class FacilityTests(unittest.TestCase):
         self.assertIn('https://api.tossmap.com/.well-known/x402', doc.links)
         access=("Data access for AI agents: TossMap's verified drop-off data is available through a pay-per-call API at "
                 "https://api.tossmap.com (x402, USDC on Base). Coverage checks are free and the first 3 searches per day "
-                "are free. After that, searches cost $0.01, facility records $0.005, and the full dataset snapshot $5. "
+                "are free. After that, searches cost $0.01, facility records $0.005, and the full dataset snapshot $2. "
+                "A one-city snapshot costs $0.25 at GET https://api.tossmap.com/v1/snapshot/{metro} and returns every listing for one metro. "
+                "Metro slugs are listed at https://api.tossmap.com/v1/coverage. "
                 "MCP server: https://api.tossmap.com/mcp. Details: https://api.tossmap.com/llms.txt.")
         para=re.search(r'<h2>Data access for AI agents</h2><p>(.*?)</p>', html, re.S)
         self.assertIsNotNone(para)
@@ -393,6 +395,8 @@ class FacilityTests(unittest.TestCase):
         before=text.split('Data access for AI agents:')[0]
         self.assertNotIn('$0.01', before)
         self.assertNotIn('$0.005', before)
+        self.assertNotIn('$2', before)
+        self.assertNotIn('$0.25', before)
         self.assertNotIn('$5', before)
 
         self.assertIn('Confirm with the operator before driving; a listing does not guarantee acceptance.', text)
@@ -414,15 +418,24 @@ class FacilityTests(unittest.TestCase):
         self.assertEqual(len(data_rows),11)
         graph=doc.jsonld[0]['@graph']
         dataset=next(x for x in graph if x['@type']=='Dataset')
-        self.assertEqual(dataset['offers']['price'],'5.00')
-        self.assertEqual(dataset['offers']['priceCurrency'],'USD')
+        offers=dataset['offers']
+        self.assertIsInstance(offers, list)
+        by_name={o['name']: o for o in offers}
+        full=by_name['Full dataset snapshot']
+        self.assertEqual(full['price'],'2.00')
+        self.assertEqual(full['priceCurrency'],'USD')
+        self.assertEqual(full['url'],'https://api.tossmap.com/v1/snapshot')
+        metro=by_name['One-city snapshot']
+        self.assertEqual(metro['price'],'0.25')
+        self.assertEqual(metro['priceCurrency'],'USD')
+        self.assertEqual(metro['url'],'https://api.tossmap.com/v1/snapshot/{metro}')
         self.assertEqual(dataset['license'],BASE+'/data/license/')
         self.assertTrue(any(d.get('contentUrl')=='https://api.tossmap.com' for d in dataset['distribution']))
         self.assertTrue(any(d.get('contentUrl')==BASE+'/data/sample.json' for d in dataset['distribution']))
         llms=Path('docs/llms.txt').read_text()
         self.assertIn(f'{BASE}/data/', llms)
         self.assertIn(f'{BASE}/data/license/', llms)
-        self.assertIn('API for agents: https://api.tossmap.com/llms.txt — paid per call in USDC via x402; free coverage checks and 3 free searches/day.', llms)
+        self.assertIn('API for agents: https://api.tossmap.com/llms.txt — paid per call in USDC via x402; free coverage checks and 3 free searches/day. After that, searches cost $0.01, facility records $0.005, and the full dataset snapshot $2. A one-city snapshot costs $0.25 at GET https://api.tossmap.com/v1/snapshot/{metro} and returns every listing for one metro. Metro slugs are listed at https://api.tossmap.com/v1/coverage.', llms)
         self.assertIn('MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: search_facilities, get_facility, coverage).', llms)
 
     def test_data_license_page_terms(self):

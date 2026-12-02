@@ -594,7 +594,7 @@ def write_llms(matidx):
            f"> Every TossMap listing is verified against an official government or facility-operator source. Each of the {n} sites includes that source link and a last-checked date. The data is unique because it is a source-backed, dated record — not an unverified aggregate. TossMap does not operate the listed facilities.","",
            f"TossMap lists {n} drop-off sites across {len(D)} US metro areas in {nstates} states. Listings include accepted materials, addresses, hours, fees and eligibility notes when the official source provides them. Rules and hours can change. Confirm with the linked operator before driving; a listing does not guarantee acceptance, availability or free service. Do not treat household waste listings as permission to bring commercial waste.","",
            f"A complete plain-text dump of every listing is in [llms-full.txt]({BASE}/llms-full.txt).",
-           "API for agents: https://api.tossmap.com/llms.txt — paid per call in USDC via x402; free coverage checks and 3 free searches/day.",
+           "API for agents: https://api.tossmap.com/llms.txt — paid per call in USDC via x402; free coverage checks and 3 free searches/day. After that, searches cost $0.01, facility records $0.005, and the full dataset snapshot $2. A one-city snapshot costs $0.25 at GET https://api.tossmap.com/v1/snapshot/{metro} and returns every listing for one metro. Metro slugs are listed at https://api.tossmap.com/v1/coverage.",
            "MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: search_facilities, get_facility, coverage).","",
            "## Find a drop-off",
            f"- [Cities and materials]({BASE}/): directory index"]
@@ -1220,7 +1220,9 @@ def write_data_page():
     # Access wording is prescribed and must appear once, in this section only.
     access=("Data access for AI agents: TossMap's verified drop-off data is available through a pay-per-call API at "
             "https://api.tossmap.com (x402, USDC on Base). Coverage checks are free and the first 3 searches per day "
-            "are free. After that, searches cost $0.01, facility records $0.005, and the full dataset snapshot $5. "
+            "are free. After that, searches cost $0.01, facility records $0.005, and the full dataset snapshot $2. "
+            "A one-city snapshot costs $0.25 at GET https://api.tossmap.com/v1/snapshot/{metro} and returns every listing for one metro. "
+            "Metro slugs are listed at https://api.tossmap.com/v1/coverage. "
             "MCP server: https://api.tossmap.com/mcp. Details: https://api.tossmap.com/llms.txt.")
     mat_lis="".join(f"<li><a href=\"/{s}/\">{e(nm)}</a>: {nmat} listings in {nmat_metros} metro{'s' if nmat_metros!=1 else ''}</li>"
                     for s,nm,nmat,nmat_metros in mat_counts)
@@ -1323,17 +1325,28 @@ def write_data_page():
         "distribution":[
             {"@type":"DataDownload","name":"Free 10-listing sample (JSON)","encodingFormat":"application/json","contentUrl":BASE+"/data/sample.json"},
             {"@type":"DataDownload","name":"Free 10-listing sample (CSV)","encodingFormat":"text/csv","contentUrl":BASE+"/data/sample.csv"},
-            {"@type":"DataDownload","name":"TossMap API","encodingFormat":"application/json","contentUrl":"https://api.tossmap.com","description":"Pay-per-call API, including GET /v1/snapshot for the full dataset. See https://api.tossmap.com/llms.txt."},
+            {"@type":"DataDownload","name":"TossMap API","encodingFormat":"application/json","contentUrl":"https://api.tossmap.com","description":"Pay-per-call API, including GET /v1/snapshot for the full dataset and GET /v1/snapshot/{metro} for one metro. See https://api.tossmap.com/llms.txt."},
         ],
-        "offers":{
-            "@type":"Offer",
-            "name":"Full dataset snapshot",
-            "price":"5.00",
-            "priceCurrency":"USD",
-            "description":"Full dataset snapshot via GET https://api.tossmap.com/v1/snapshot",
-            "url":"https://api.tossmap.com/v1/snapshot",
-            "availability":"https://schema.org/InStock",
-        },
+        "offers":[
+            {
+                "@type":"Offer",
+                "name":"Full dataset snapshot",
+                "price":"2.00",
+                "priceCurrency":"USD",
+                "description":"Full dataset snapshot via GET https://api.tossmap.com/v1/snapshot",
+                "url":"https://api.tossmap.com/v1/snapshot",
+                "availability":"https://schema.org/InStock",
+            },
+            {
+                "@type":"Offer",
+                "name":"One-city snapshot",
+                "price":"0.25",
+                "priceCurrency":"USD",
+                "description":"One-city snapshot via GET https://api.tossmap.com/v1/snapshot/{metro}. Returns every listing for one metro. Metro slugs are listed at https://api.tossmap.com/v1/coverage.",
+                "url":"https://api.tossmap.com/v1/snapshot/{metro}",
+                "availability":"https://schema.org/InStock",
+            },
+        ],
     }
     webpage={"@type":"WebPage","@id":BASE+"/data/#page","url":BASE+"/data/","name":title,"description":desc,
              "isPartOf":{"@id":BASE+"/#website"},"publisher":{"@id":ORG_ID},"inLanguage":"en-US",
