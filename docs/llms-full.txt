@@ -1,6 +1,6 @@
 # TossMap — full facility listings
 
-Every listing below is verified against an official government or facility-operator source and includes that source URL and a last-checked date. TossMap lists 253 drop-off sites across 54 US metro areas in 31 states. TossMap does not operate these facilities. Rules and hours can change; confirm with the official source before driving.
+Every listing below is verified against an official government or facility-operator source and includes that source URL and a last-checked date. TossMap lists 259 drop-off sites across 54 US metro areas in 31 states. TossMap does not operate these facilities. Rules and hours can change; confirm with the official source before driving.
 
 A shorter index is in https://tossmap.com/llms.txt.
 
@@ -63,6 +63,36 @@ Fees: Residential (Free, No Appointment Needed). Businesses (Fees May Apply, App
 Official source: https://cleanupfresnocounty.com/drop-off-locations/
 Last checked: 2026-11-02
 TossMap page: https://tossmap.com/ca/fresno/environmental-compliance-center/
+
+Name: Cedar Avenue Recycling & Transfer Station (CARTS) – tires & e-waste
+City/state: Fresno, CA
+Address: 3457 S Cedar Ave, Fresno, CA 93725
+Materials accepted: Solid waste (garbage), green/yard waste, commingled recyclables, clean metal, wood/brush, electronic waste, appliances (with or without refrigerants), construction and demolition debris, mattresses and box springs (max 10 per day), bulky items and furniture, tires (auto with or without rim, truck, tractor; bulk loads of 10 or more). No household hazardous waste
+Hours: Mon–Fri 7am–5pm; Sat 7am–2:30pm; closed Sunday
+Fees: Every load: $16 environmental fee plus $10 fuel surcharge. Solid waste and green waste $92 (1-ton minimum charge rate); electronic waste $25 each or $400/ton; appliances with refrigerants $45, other appliances $20; auto tire $25 without rim or $30 with rim, truck tire $40, tractor tire $55, bulk tire load (10 or more) $410/ton; mattresses free (max 10/day); clean metal free
+Official source: https://www.cagliaenvironmental.com/disposal-costs
+Last checked: 2026-12-03
+TossMap page: https://tossmap.com/ca/fresno/cedar-avenue-recycling-transfer-station-carts/
+
+Name: American Avenue Disposal Site (tires)
+City/state: Fresno, CA
+Address: 18950 W American Ave, Kerman, CA 93630
+Materials accepted: Used tires; large appliances (without freon), stoves, washers/dryers, water heaters, mattresses and metal; solid waste and yard waste
+Hours: Mon–Fri 7am–3pm; Sat 8am–2:30pm
+Fees: Tire rates start at $2.45 per passenger vehicle tire (Fresno County rate sheet)
+Official source: https://cleanupfresnocounty.com/special-handling/
+Last checked: 2026-12-03
+TossMap page: https://tossmap.com/ca/fresno/american-avenue-disposal-site/
+
+Name: City of Clovis HHW Drop-Off Center
+City/state: Fresno, CA
+Address: 79 N. Sunnyside, Clovis, CA 93611
+Materials accepted: Antifreeze (up to 5 gallons), used motor oil (up to 5 gallons), household and automotive batteries (up to 5 gallons), household paint (up to 20 gallons per visit), fluorescent light bulbs/tubes (up to 4 per visit). Not accepted: spray paint, aerosol products, household, yard or pool chemicals
+Hours: Tue–Sat 9am–1pm
+Fees: Free
+Official source: https://cleanupfresnocounty.com/drop-off-locations/
+Last checked: 2026-12-03
+TossMap page: https://tossmap.com/ca/fresno/city-of-clovis-hhw-drop-off-center/
 
 ### Los Angeles, CA
 
@@ -234,6 +264,16 @@ Official source: https://www.recology.com/recology-san-francisco/hazardous-waste
 Last checked: 2026-11-26
 TossMap page: https://tossmap.com/ca/san-francisco/recology-sf-household-hazardous-waste-facility/
 
+Name: Recology SF Transfer Station public area (tires & e-waste)
+City/state: San Francisco, CA
+Address: 501 Tunnel Ave (enter on Recycle Road), San Francisco, CA 94134
+Materials accepted: Tires (passenger/light truck and truck, with or without rims; loads of 10 or more only from a registered tire hauler with certification and a manifest); electronics (TVs of all sizes including CRT, plasma and LCD; computer monitors; laptops and other LCD devices; small electronic devices and corded appliances); batteries; fluorescent tubes and CFLs; washers, dryers, stoves, dishwashers and refrigerators; mattresses and box springs; general refuse, construction and demolition debris, green waste and inerts. No hazardous waste at the public drop-off area (household hazardous waste goes to the separate HHW facility on the same site)
+Hours: Mon–Fri 7am–4:30pm; Sat–Sun 7:30am–4pm; closed Christmas Day and New Year's Day
+Fees: $60 minimum disposal fee per load; general refuse $274.57/ton. Tires: passenger or light truck $19.36 each without rim or $23.10 with rim, truck $37.46 without rim or $47.46 with rim, each as a surcharge plus weight. TVs, computer monitors, laptops and small electronics: no charge (separate loads of non-commercial, California-origin devices). Batteries: first 5 gallons per month free, then $3.93/lb. Fluorescent tubes/CFLs: first 30 per month free, then $4.49 each. $20 extra for loads not properly covered. Visa, MasterCard and cash; no checks
+Official source: https://www.recology.com/recology-san-francisco/sf-transfer-station/
+Last checked: 2026-12-03
+TossMap page: https://tossmap.com/ca/san-francisco/recology-sf-transfer-station-public-disposal-recycling-area/
+
 ### San Jose, CA
 
 Name: Santa Clara County HHW – San Jose
@@ -301,7 +341,7 @@ Materials accepted: HHW (paints, chemicals, batteries, CFLs, motor oil, auto flu
 Hours: Event: Sat Dec 12, 2026, 8am–2pm (registration required; no entry after 2pm)
 Fees: Free
 Official source: https://dpw.dc.gov/specialwaste
-Last checked: 2026-12-02
+Last checked: 2026-12-03
 TossMap page: https://tossmap.com/dc/washington/dpw-special-waste-collection-event-rfk-stadium-lot-8/
 
 Name: Fairfax County I-66 Transfer Station (HHW & e-waste)
@@ -746,6 +786,16 @@ Official source: https://www.chicago.gov/city/en/depts/env/supp_info/environment
 Last checked: 2026-11-28
 TossMap page: https://tossmap.com/il/chicago/household-chemicals-computer-recycling-facility/
 
+Name: Naperville Household Hazardous Waste Facility
+City/state: Chicago, IL
+Address: 156 Fort Hill Drive, Naperville, IL 60540
+Materials accepted: Aerosol cans (with product inside), asbestos (triple-bagged, up to 50 lb), automotive fluids (oil, gasoline, antifreeze), batteries (automotive, marine, sump pump, lithium, household/alkaline), e-cigarettes and vapes, fire extinguishers, flammables, fluorescent bulbs and CFLs (sealed, unbroken), household cleaners, drain openers and pool chemicals, mercury, oil-based paints and stains, peanut oil, poisons, pesticides and fertilizers, propane tanks up to 20 lb, solvents and strippers, thermostats, unknown hazardous substances. Not accepted: latex paint, tires, ammunition, explosives, compressed gas other than propane, helium tanks, medications, sharps, smoke detectors, radioactive materials, empty containers, trash
+Hours: Sat & Sun 9am–2pm; no appointment (closed Easter Sunday, Independence Day and the day after Christmas in 2026)
+Fees: Free (no charge to Illinois residents)
+Official source: https://www.naperville.il.us/379/Household-Hazardous-Waste-Facility
+Last checked: 2026-12-03
+TossMap page: https://tossmap.com/il/chicago/naperville-household-hazardous-waste-facility/
+
 ## Indiana
 
 ### Indianapolis, IN
@@ -889,7 +939,7 @@ Materials accepted: Automotive fluids, batteries, household cleaners, fungicides
 Hours: Collection days: Dec 4–5, 2026, 9am–5pm (Nov 6–7 already held)
 Fees: Free
 Official source: https://www.baltimorecity.gov/publicworks/recycling-services/household-hazardous-waste-recycling
-Last checked: 2026-12-02
+Last checked: 2026-12-03
 TossMap page: https://tossmap.com/md/baltimore/sisson-street-residential-recycling-center-hhw-days/
 
 Name: Eastern Residential Recycling Center
@@ -979,6 +1029,16 @@ Fees: for a fee
 Official source: https://www.waynecountymi.gov/Government/Departments/Environmental-Services/Land-Resource-Management
 Last checked: 2026-11-02
 TossMap page: https://tossmap.com/mi/detroit/erg-environmental-services-wayne-county-hhw/
+
+Name: SOCRRA Recycling Drop-off Center (HHW & electronics)
+City/state: Detroit, MI
+Address: 995 Coolidge, Troy, MI 48084
+Materials accepted: Household hazardous waste: motor oil and oil filters, automotive batteries, brake/transmission fluids, gasoline (in a fire-marshal-approved container), pesticides, insecticides, herbicides, fungicides, fertilizer, old medication, household cleaners, ammonia, bleach, wood/metal cleaners and polishes, oil paints (not latex), adhesives and glues, paint thinner/remover, caulk, furniture strippers, rechargeable batteries, CFLs, 4 ft and 8 ft fluorescent tubes, LED lights, cooking oil, sharps in sealed rigid containers. Also electronics recycling, paper shredding and Styrofoam recycling. Not accepted: unlabeled or unknown waste, radioactive materials, explosives, spill clean-up waste, business or industrial hazardous waste
+Hours: By appointment only; no access after 3pm; closed New Year's Day, Memorial Day, Independence Day, Labor Day, Thanksgiving and Christmas Day
+Fees: not listed
+Official source: https://www.socrra.org/household-hazardous-waste-2
+Last checked: 2026-12-03
+TossMap page: https://tossmap.com/mi/detroit/socrra-recycling-drop-off-center-troy/
 
 ## Minnesota
 
@@ -1315,7 +1375,7 @@ Materials accepted: E-waste: computers and cell phones (Mon–Fri; no TVs). HHW 
 Hours: Recycling, shredding & computer/cell-phone disposal: Mon–Fri 9am–3pm. HHW: first Friday of each month only, 9am–3pm (next: Fri Dec 4, 2026)
 Fees: Free
 Official source: https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste
-Last checked: 2026-12-02
+Last checked: 2026-12-03
 TossMap page: https://tossmap.com/oh/cleveland/carr-center-division-of-waste/
 
 Name: Ridge Road Transfer Station
@@ -1325,7 +1385,7 @@ Materials accepted: Passenger tires without rims (residents; up to 4 free dumps/
 Hours: Recycling: Mon–Sat 9am–3pm. Regular waste disposal: Sat 9am–3pm. HHW: first Friday of each month only, 9am–3pm (next: Fri Dec 4, 2026). Bulky/tire drop-off for residents (limits apply)
 Fees: Free for qualifying resident drop-offs; fee may apply beyond tire/dump limits
 Official source: https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste
-Last checked: 2026-12-02
+Last checked: 2026-12-03
 TossMap page: https://tossmap.com/oh/cleveland/ridge-road-transfer-station/
 
 Name: Cuyahoga County Solid Waste District HQ (electronics drop-off bins)
@@ -2461,7 +2521,7 @@ Materials accepted: Electronics: computers, laptops, monitors and TVs (including
 Hours: First Saturday of each month, 10am–2pm (next: Sat Dec 5, 2026)
 Fees: Fees apply to some items (e.g. computers/laptops with hard drives $5, LCD TV $25, CRT TV $28–$35, LCD monitor $10); many items free. Credit or debit cards only (no cash or checks)
 Official source: https://cvwma.com/cvwma-locations/henrico-2/
-Last checked: 2026-12-02
+Last checked: 2026-12-03
 TossMap page: https://tossmap.com/va/richmond/securis-first-saturday-electronics-recycling-henrico/
 
 Name: Hanover Route 301 Transfer Station
@@ -2561,7 +2621,7 @@ Materials accepted: Household hazardous waste (no fee): acids, drain cleaner, bl
 Hours: Event: Sat Mar 13, 2027, 9am–noon. Next listed date: Sat Oct 30, 2027, 9am–noon
 Fees: HHW and paper shredding free; CRT TVs $28 (27 inch or less) or $37 (over 27 inch); hard drive, phone and tablet shredding $8–$10.50 per item; other electronics $5.25–$40 per item
 Official source: https://cvwma.com/event/chesterfield-county-shred-e-cycle-and-household-hazardous-waste-recycling/
-Last checked: 2026-12-02
+Last checked: 2026-12-03
 TossMap page: https://tossmap.com/va/richmond/chesterfield-county-shred-e-cycle-hhw-event-fairgrounds/
 
 Name: Colonial Heights Recycling Center
@@ -2607,11 +2667,11 @@ TossMap page: https://tossmap.com/va/richmond/dinwiddie-convenience-center/
 Name: Henrico County E-Cycling & Paper Shredding Event (Western Government Center)
 City/state: Richmond, VA
 Address: Henrico County Western Government Center, 4301 E. Parham Road, Henrico, VA 23228
-Materials accepted: Electronics: TVs, monitors, computer equipment, holiday light strands, smartphones, tablets, small appliances and other electronic devices; personal papers for shredding (in paper bags or cardboard boxes). Not accepted: loose batteries, lightbulbs, thermostats, mercury-containing devices, smoke detectors, anything containing chemicals, liquids, powders, oils or Freon
+Materials accepted: Electronics: computer systems and accessories, printers, copiers, scanners, fax machines, VCRs, camcorders, stereos, microwave ovens, holiday light strands and more; CRT, LCD, plasma and projection TVs (fee). Personal papers for shredding (in paper bags or cardboard boxes; limit 2 boxes or 3 paper grocery bags per vehicle; keep electronics out of paper bags). Not accepted: alkaline batteries, lightbulbs, air conditioning units, refrigerators, dehumidifiers, anything containing chemicals or material that would cause injury or illness
 Hours: Event: Sat Dec 12, 2026, 10am–1pm
-Fees: Some fees apply
+Fees: TVs: $28–$40 each depending on type and size (credit/debit card accepted)
 Official source: https://cvwma.com/event/henrico-county-e-cycling-and-paper-shredding-event/
-Last checked: 2026-12-02
+Last checked: 2026-12-03
 TossMap page: https://tossmap.com/va/richmond/henrico-county-e-cycling-shredding-event-western-government-center/
 
 ### Virginia Beach, VA

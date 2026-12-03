@@ -1097,6 +1097,67 @@ for m in M:
     for f in m["facilities"]:
         if f["name"] in REVERIFIED02: f["checked"]=D02
 
+# --- Dec 3 2026 daily pass additions (each verified against cited official source on 2026-12-03) ---
+D03="2026-12-03"
+add("San Francisco",
+  F("Recology SF Transfer Station public area (tires & e-waste)","501 Tunnel Ave (enter on Recycle Road), San Francisco, CA 94134",
+    "Mon–Fri 7am–4:30pm; Sat–Sun 7:30am–4pm; closed Christmas Day and New Year's Day",
+    "https://www.recology.com/recology-san-francisco/sf-transfer-station/",
+    "Tires (passenger/light truck and truck, with or without rims; loads of 10 or more only from a registered tire hauler with certification and a manifest); electronics (TVs of all sizes including CRT, plasma and LCD; computer monitors; laptops and other LCD devices; small electronic devices and corded appliances); batteries; fluorescent tubes and CFLs; washers, dryers, stoves, dishwashers and refrigerators; mattresses and box springs; general refuse, construction and demolition debris, green waste and inerts. No hazardous waste at the public drop-off area (household hazardous waste goes to the separate HHW facility on the same site)",
+    "$60 minimum disposal fee per load; general refuse $274.57/ton. Tires: passenger or light truck $19.36 each without rim or $23.10 with rim, truck $37.46 without rim or $47.46 with rim, each as a surcharge plus weight. TVs, computer monitors, laptops and small electronics: no charge (separate loads of non-commercial, California-origin devices). Batteries: first 5 gallons per month free, then $3.93/lb. Fluorescent tubes/CFLs: first 30 per month free, then $4.49 each. $20 extra for loads not properly covered. Visa, MasterCard and cash; no checks",
+    "Recology San Francisco's transfer station public disposal and recycling area. SF Environment lists it as open to all city residents and businesses, and as the place to take tires (https://www.sfenvironment.org/sfrecycles/item/tires). Recology's FAQ: up to 30 electronic items per month free when delivered without other material, $1.50 per piece beyond that. 415-330-1400",D03))
+add("Fresno",
+  F("Cedar Avenue Recycling & Transfer Station (CARTS) – tires & e-waste","3457 S Cedar Ave, Fresno, CA 93725",
+    "Mon–Fri 7am–5pm; Sat 7am–2:30pm; closed Sunday",
+    "https://www.cagliaenvironmental.com/disposal-costs",
+    "Solid waste (garbage), green/yard waste, commingled recyclables, clean metal, wood/brush, electronic waste, appliances (with or without refrigerants), construction and demolition debris, mattresses and box springs (max 10 per day), bulky items and furniture, tires (auto with or without rim, truck, tractor; bulk loads of 10 or more). No household hazardous waste",
+    "Every load: $16 environmental fee plus $10 fuel surcharge. Solid waste and green waste $92 (1-ton minimum charge rate); electronic waste $25 each or $400/ton; appliances with refrigerants $45, other appliances $20; auto tire $25 without rim or $30 with rim, truck tire $40, tractor tire $55, bulk tire load (10 or more) $410/ton; mattresses free (max 10/day); clean metal free",
+    "Run by Caglia Environmental and listed by Fresno County Public Works and Planning for tires and e-waste (https://cleanupfresnocounty.com/special-handling/). More than 9 tires requires a tire manifest. Household hazardous waste goes to the Fresno County Environmental Compliance Center. (559) 233-1158",D03),
+  F("American Avenue Disposal Site (tires)","18950 W American Ave, Kerman, CA 93630",
+    "Mon–Fri 7am–3pm; Sat 8am–2:30pm",
+    "https://cleanupfresnocounty.com/special-handling/",
+    "Used tires; large appliances (without freon), stoves, washers/dryers, water heaters, mattresses and metal; solid waste and yard waste",
+    "Tire rates start at $2.45 per passenger vehicle tire (Fresno County rate sheet)",
+    "Fresno County's landfill (Fresno County Department of Public Works and Planning). Hours from the County's permitted-facilities list (https://cleanupfresnocounty.com/permitted-facilities/). Hauling more than nine tires needs an exemption letter from the Fresno County Department of Health. (559) 600-4259",D03),
+  F("City of Clovis HHW Drop-Off Center","79 N. Sunnyside, Clovis, CA 93611",
+    "Tue–Sat 9am–1pm",
+    "https://cleanupfresnocounty.com/drop-off-locations/",
+    "Antifreeze (up to 5 gallons), used motor oil (up to 5 gallons), household and automotive batteries (up to 5 gallons), household paint (up to 20 gallons per visit), fluorescent light bulbs/tubes (up to 4 per visit). Not accepted: spray paint, aerosol products, household, yard or pool chemicals",
+    "Free",
+    "City of Clovis household hazardous waste drop-off, listed by Fresno County Public Works and Planning. Residential waste only; no commercial or business waste. Stay in your vehicle; staff unload. 559-324-2604",D03))
+add("Chicago",
+  F("Naperville Household Hazardous Waste Facility","156 Fort Hill Drive, Naperville, IL 60540",
+    "Sat & Sun 9am–2pm; no appointment (closed Easter Sunday, Independence Day and the day after Christmas in 2026)",
+    "https://www.naperville.il.us/379/Household-Hazardous-Waste-Facility",
+    "Aerosol cans (with product inside), asbestos (triple-bagged, up to 50 lb), automotive fluids (oil, gasoline, antifreeze), batteries (automotive, marine, sump pump, lithium, household/alkaline), e-cigarettes and vapes, fire extinguishers, flammables, fluorescent bulbs and CFLs (sealed, unbroken), household cleaners, drain openers and pool chemicals, mercury, oil-based paints and stains, peanut oil, poisons, pesticides and fertilizers, propane tanks up to 20 lb, solvents and strippers, thermostats, unknown hazardous substances. Not accepted: latex paint, tires, ammunition, explosives, compressed gas other than propane, helium tanks, medications, sharps, smoke detectors, radioactive materials, empty containers, trash",
+    "Free (no charge to Illinois residents)",
+    "City of Naperville facility, one of the Illinois EPA long-term household hazardous waste collection locations (https://epa.illinois.gov/topics/waste-management/waste-disposal/household-hazardous-waste/collections.html). Open to all Illinois residents; business waste not accepted. Each visit is limited to what fits in two facility rolling carts. 630-420-6095",D03))
+add("Detroit",
+  F("SOCRRA Recycling Drop-off Center (HHW & electronics)","995 Coolidge, Troy, MI 48084",
+    "By appointment only; no access after 3pm; closed New Year's Day, Memorial Day, Independence Day, Labor Day, Thanksgiving and Christmas Day",
+    "https://www.socrra.org/household-hazardous-waste-2",
+    "Household hazardous waste: motor oil and oil filters, automotive batteries, brake/transmission fluids, gasoline (in a fire-marshal-approved container), pesticides, insecticides, herbicides, fungicides, fertilizer, old medication, household cleaners, ammonia, bleach, wood/metal cleaners and polishes, oil paints (not latex), adhesives and glues, paint thinner/remover, caulk, furniture strippers, rechargeable batteries, CFLs, 4 ft and 8 ft fluorescent tubes, LED lights, cooking oil, sharps in sealed rigid containers. Also electronics recycling, paper shredding and Styrofoam recycling. Not accepted: unlabeled or unknown waste, radioactive materials, explosives, spill clean-up waste, business or industrial hazardous waste",
+    "",
+    "Southeastern Oakland County Resource Recovery Authority (SOCRRA). Only for residents of SOCRRA's 12 member communities plus Bingham Farms, the City of Bloomfield Hills and Franklin Village; Rochester and Rochester Hills residents need a printed voucher bought from their city. ID must be shown; residency verified by the attendant. Schedule at (248) 288-5150 or online. Locations and hours (ZIP 48084 from this page): https://www.socrra.org/locations-hours-and-rates",D03))
+# Henrico County e-cycling event page was rewritten on CVWMA (re-read 2026-12-03): host is now the Henrico County Solid Waste
+# Division; accepted items, TV fees, paper limits and the not-accepted list changed. Same date, time and place.
+for m in M:
+    for f in m["facilities"]:
+        if f["name"]=="Henrico County E-Cycling & Paper Shredding Event (Western Government Center)":
+            f["accepts"]="Electronics: computer systems and accessories, printers, copiers, scanners, fax machines, VCRs, camcorders, stereos, microwave ovens, holiday light strands and more; CRT, LCD, plasma and projection TVs (fee). Personal papers for shredding (in paper bags or cardboard boxes; limit 2 boxes or 3 paper grocery bags per vehicle; keep electronics out of paper bags). Not accepted: alkaline batteries, lightbulbs, air conditioning units, refrigerators, dehumidifiers, anything containing chemicals or material that would cause injury or illness"
+            f["fees"]="TVs: $28–$40 each depending on type and size (credit/debit card accepted)"
+            f["notes"]="Henrico County electronics recycling and paper shredding event for county residents, hosted by the Henrico County Solid Waste Division (event organizers listed: Henrico County Police Department and Henrico County Public Utilities) and listed on the CVWMA events calendar."
+# Re-verified against the official page on 2026-12-03 (event dates unchanged: Baltimore Dec 4–5, Cleveland first Friday Dec 4,
+# CVWMA/Securis Dec 5, DC Dec 12 (still the only upcoming date on DPW's Eventbrite list), Henrico Dec 12, Chesterfield Mar 13
+# and Oct 30, 2027). No listed event has passed yet.
+REVERIFIED03={"Sisson Street Residential Recycling Center (HHW days)","DPW Special Waste Collection Event – RFK Stadium Lot 8",
+  "Carr Center (Division of Waste)","Ridge Road Transfer Station","Securis First Saturday Electronics Recycling (CVWMA)",
+  "Chesterfield County Shred, E-Cycle & HHW Recycling Event (Fairgrounds)",
+  "Henrico County E-Cycling & Paper Shredding Event (Western Government Center)"}
+for m in M:
+    for f in m["facilities"]:
+        if f["name"] in REVERIFIED03: f["checked"]=D03
+
 # Stable facility URLs and reviewed answers live in a separate source-backed seed file.
 # A changed listing invalidates old answers instead of silently carrying them forward.
 import hashlib, re

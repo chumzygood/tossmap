@@ -2546,8 +2546,8 @@
   "listing_fingerprint": "5d51f8f052380203fb25bf63f118c4c7b23c09a7078c4a9fa9eb97797747610b",
   "questions": {
    "residents_only": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "City of Indianapolis Household Hazardous Waste (ToxDrop) Drop-off Sites page (https://www.indy.gov/activity/hazardous-waste-dropoff-sites, read 2026-12-03): “ToxDrop services are only for residents of Marion County and do not accept commercial waste.”"
    },
    "id_required": {
     "answer": "not stated by source",
@@ -2578,22 +2578,23 @@
     "evidence": "Household hazardous waste (paint, chemicals, pesticides, automotive fluids, batteries, bulbs); electronics"
    },
    "motor_oil": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "City of Indianapolis Household Hazardous Waste (ToxDrop) Drop-off Sites page (https://www.indy.gov/activity/hazardous-waste-dropoff-sites, read 2026-12-03): Acceptable household hazardous waste includes “Used motor oil”."
    },
    "household_chemicals": {
     "answer": "yes",
     "evidence": "Household hazardous waste (paint, chemicals, pesticides, automotive fluids, batteries, bulbs); electronics"
    },
    "quantity_limits": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "City of Indianapolis Household Hazardous Waste (ToxDrop) Drop-off Sites page (https://www.indy.gov/activity/hazardous-waste-dropoff-sites, read 2026-12-03): “You can dispose of 20 gallons of liquid waste or 75 pounds of solid waste per visit. … “You can dispose of up to five computer systems per visit.”"
    },
    "businesses_accepted": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "no",
+    "evidence": "City of Indianapolis Household Hazardous Waste (ToxDrop) Drop-off Sites page (https://www.indy.gov/activity/hazardous-waste-dropoff-sites, read 2026-12-03): “ToxDrop services are only for residents of Marion County and do not accept commercial waste.”"
    }
-  }
+  },
+  "questions_reviewed": "2026-12-03"
  },
  "IN|Indianapolis|ToxDrop – Perry Township Government Center": {
   "slug": "toxdrop-perry-township-government-center",
@@ -2603,8 +2604,8 @@
   "listing_fingerprint": "74b0971ba55b78797b16782b76336c4bdbdda561ca9911a0ccc37ccddb88153f",
   "questions": {
    "residents_only": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "City of Indianapolis Household Hazardous Waste (ToxDrop) Drop-off Sites page (https://www.indy.gov/activity/hazardous-waste-dropoff-sites, read 2026-12-03): “ToxDrop services are only for residents of Marion County and do not accept commercial waste.”"
    },
    "id_required": {
     "answer": "not stated by source",
@@ -2635,22 +2636,23 @@
     "evidence": "Household hazardous waste (paint, chemicals, pesticides, automotive fluids, batteries, bulbs); electronics"
    },
    "motor_oil": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "City of Indianapolis Household Hazardous Waste (ToxDrop) Drop-off Sites page (https://www.indy.gov/activity/hazardous-waste-dropoff-sites, read 2026-12-03): Acceptable household hazardous waste includes “Used motor oil”."
    },
    "household_chemicals": {
     "answer": "yes",
     "evidence": "Household hazardous waste (paint, chemicals, pesticides, automotive fluids, batteries, bulbs); electronics"
    },
    "quantity_limits": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "City of Indianapolis Household Hazardous Waste (ToxDrop) Drop-off Sites page (https://www.indy.gov/activity/hazardous-waste-dropoff-sites, read 2026-12-03): “You can dispose of 20 gallons of liquid waste or 75 pounds of solid waste per visit. … “You can dispose of up to five computer systems per visit.”"
    },
    "businesses_accepted": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "no",
+    "evidence": "City of Indianapolis Household Hazardous Waste (ToxDrop) Drop-off Sites page (https://www.indy.gov/activity/hazardous-waste-dropoff-sites, read 2026-12-03): “ToxDrop services are only for residents of Marion County and do not accept commercial waste.”"
    }
-  }
+  },
+  "questions_reviewed": "2026-12-03"
  },
  "CA|San Francisco|Recology SF Household Hazardous Waste Facility": {
   "slug": "recology-sf-household-hazardous-waste-facility",
@@ -3001,7 +3003,7 @@
   "slug": "dpw-special-waste-collection-event-rfk-stadium-lot-8",
   "operator": "not stated by source",
   "source": "https://dpw.dc.gov/specialwaste",
-  "source_checked": "2026-12-02",
+  "source_checked": "2026-12-03",
   "listing_fingerprint": "3cce5280546fd7f5402893d06e443c3764c18a67cf9478d558cfd5acacd92962",
   "questions": {
    "residents_only": {
@@ -3752,7 +3754,7 @@
   "slug": "sisson-street-residential-recycling-center-hhw-days",
   "operator": "not stated by source",
   "source": "https://www.baltimorecity.gov/publicworks/recycling-services/household-hazardous-waste-recycling",
-  "source_checked": "2026-12-02",
+  "source_checked": "2026-12-03",
   "listing_fingerprint": "318c7d7e979e297128ceb0a17516118269fdaa7fcbac89846caa312d1448952b",
   "questions": {
    "residents_only": {
@@ -4858,8 +4860,8 @@
   "listing_fingerprint": "9a1f89ee1e473eccc8f8128cd99b3b0997de79e6526c12be5187e81054b320ec",
   "questions": {
    "residents_only": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "St. Louis Household Hazardous Waste (HHWSTL) Facility Locations page (https://www.hhwstl.com/locations, fetched 2026-12-03): Eligibility: “HAZARDOUS WASTE FROM HOUSEHOLDS IN SAINT LOUIS COUNTY, SAINT LOUIS CITY, AND JEFFERSON COUNTY ONLY.”"
    },
    "id_required": {
     "answer": "yes",
@@ -4870,8 +4872,8 @@
     "evidence": "Thu–Fri 8:30am–12pm & 1–5:30pm; select Sats; Reservation + proof of address"
    },
    "fee_charged": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "St. Louis Household Hazardous Waste (HHWSTL) Facility Locations page (https://www.hhwstl.com/locations, fetched 2026-12-03): Cost Confirmation: “The first 50 pounds of hazardous waste are free. Anything over 50 pounds is $1.70 per pound. There is a 500 pound total limit. All residents will pay the full cost to recycle latex paint - $0.50 per pound.”"
    },
    "tires": {
     "answer": "not stated by source",
@@ -4898,14 +4900,15 @@
     "evidence": "Household hazardous waste (paint, chemicals, pesticides, automotive fluids, batteries, bulbs)"
    },
    "quantity_limits": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "St. Louis Household Hazardous Waste (HHWSTL) Facility Locations page (https://www.hhwstl.com/locations, fetched 2026-12-03): “There is a 500 pound total limit.” “Each household is allotted one drop off per day.”"
    },
    "businesses_accepted": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "no",
+    "evidence": "St. Louis Household Hazardous Waste (HHWSTL) Facility Locations page (https://www.hhwstl.com/locations, fetched 2026-12-03): “WE CANNOT ACCEPT WASTE FROM A BUSINESS, PLACE OF WORSHIP, OR SCHOOL.”"
    }
-  }
+  },
+  "questions_reviewed": "2026-12-03"
  },
  "MO|St. Louis|St. Louis County HHW – North": {
   "slug": "st-louis-county-hhw-north",
@@ -4915,8 +4918,8 @@
   "listing_fingerprint": "cb25a51e93cb21ca53f40960b4d7b6b3d40b1792bfac10eafe86fa3a7d166950",
   "questions": {
    "residents_only": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "St. Louis Household Hazardous Waste (HHWSTL) Facility Locations page (https://www.hhwstl.com/locations, fetched 2026-12-03): Eligibility: “HAZARDOUS WASTE FROM HOUSEHOLDS IN SAINT LOUIS COUNTY, SAINT LOUIS CITY, AND JEFFERSON COUNTY ONLY.”"
    },
    "id_required": {
     "answer": "yes",
@@ -4927,8 +4930,8 @@
     "evidence": "Wed 8:30am–12pm & 1–5:30pm; select Sats; Reservation + proof of address"
    },
    "fee_charged": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "St. Louis Household Hazardous Waste (HHWSTL) Facility Locations page (https://www.hhwstl.com/locations, fetched 2026-12-03): Cost Confirmation: “The first 50 pounds of hazardous waste are free. Anything over 50 pounds is $1.70 per pound. There is a 500 pound total limit. All residents will pay the full cost to recycle latex paint - $0.50 per pound.”"
    },
    "tires": {
     "answer": "not stated by source",
@@ -4955,14 +4958,15 @@
     "evidence": "Household hazardous waste (paint, chemicals, pesticides, automotive fluids, batteries, bulbs)"
    },
    "quantity_limits": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "St. Louis Household Hazardous Waste (HHWSTL) Facility Locations page (https://www.hhwstl.com/locations, fetched 2026-12-03): “There is a 500 pound total limit.” “Each household is allotted one drop off per day.”"
    },
    "businesses_accepted": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "no",
+    "evidence": "St. Louis Household Hazardous Waste (HHWSTL) Facility Locations page (https://www.hhwstl.com/locations, fetched 2026-12-03): “WE CANNOT ACCEPT WASTE FROM A BUSINESS, PLACE OF WORSHIP, OR SCHOOL.”"
    }
-  }
+  },
+  "questions_reviewed": "2026-12-03"
  },
  "MI|Detroit|ERG Environmental Services (Wayne County HHW)": {
   "slug": "erg-environmental-services-wayne-county-hhw",
@@ -5152,8 +5156,8 @@
   "listing_fingerprint": "20c0b0db50322e38349ffb0d18f431a8e385cbf674bbfbaabe7b6f928168089c",
   "questions": {
    "residents_only": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "Riverside County Department of Waste Resources Household Hazardous Waste page, Permanent HHW Collection Facility (PHHWCF) lists (https://rcwaste.org/household-hazardous-waste, read 2026-12-03): “Riverside County operates permanent HHW facilities that offer service on a regular basis and temporary 1-day and 2-day HHW events throughout the year that provide residents of Riverside County a FREE and environmentally safe way to properly dispose or recycle hazardous household waste.” PHHWCF Unacceptable Items include “Government, Business, Real Estate, Non-Profit, or Out-of-County Hazardous Waste”."
    },
    "id_required": {
     "answer": "not stated by source",
@@ -5164,20 +5168,20 @@
     "evidence": ""
    },
    "fee_charged": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "no",
+    "evidence": "Riverside County Department of Waste Resources Household Hazardous Waste page, Permanent HHW Collection Facility (PHHWCF) lists (https://rcwaste.org/household-hazardous-waste, read 2026-12-03): “Regional Permanent & Temporary HHW Collection Facilities **FREE**” “Riverside County operates permanent HHW facilities that offer service on a regular basis and temporary 1-day and 2-day HHW events throughout the year that provide residents of Riverside County a FREE and environmentally safe way to properly dispose or recycle hazardous household waste.”"
    },
    "tires": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "no",
+    "evidence": "Riverside County Department of Waste Resources Household Hazardous Waste page, Permanent HHW Collection Facility (PHHWCF) lists (https://rcwaste.org/household-hazardous-waste, read 2026-12-03): PHHWCF Unacceptable Items include “Tires”."
    },
    "paint": {
     "answer": "yes",
     "evidence": "Household hazardous waste (paint, chemicals, pesticides, automotive fluids, batteries, bulbs)"
    },
    "e_waste": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "Riverside County Department of Waste Resources Household Hazardous Waste page, Permanent HHW Collection Facility (PHHWCF) lists (https://rcwaste.org/household-hazardous-waste, read 2026-12-03): PHHWCF Accepted Items include “Electronic Waste/TVs/Computers”."
    },
    "batteries": {
     "answer": "yes",
@@ -5192,15 +5196,15 @@
     "evidence": "Household hazardous waste (paint, chemicals, pesticides, automotive fluids, batteries, bulbs)"
    },
    "quantity_limits": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "Riverside County Department of Waste Resources Household Hazardous Waste page, Permanent HHW Collection Facility (PHHWCF) lists (https://rcwaste.org/household-hazardous-waste, read 2026-12-03): PHHWCF Unacceptable Items include “Containers larger than 5 gallons or weighing more than 50 pounds”."
    },
    "businesses_accepted": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "no",
+    "evidence": "Riverside County Department of Waste Resources Household Hazardous Waste page, Permanent HHW Collection Facility (PHHWCF) lists (https://rcwaste.org/household-hazardous-waste, read 2026-12-03): PHHWCF Unacceptable Items include “Government, Business, Real Estate, Non-Profit, or Out-of-County Hazardous Waste”."
    }
   },
-  "questions_reviewed": "2026-11-10"
+  "questions_reviewed": "2026-12-03"
  },
  "CA|Riverside|Palm Springs HHW Facility": {
   "slug": "palm-springs-hhw-facility",
@@ -5210,8 +5214,8 @@
   "listing_fingerprint": "20c0b0db50322e38349ffb0d18f431a8e385cbf674bbfbaabe7b6f928168089c",
   "questions": {
    "residents_only": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "Riverside County Department of Waste Resources Household Hazardous Waste page, Permanent HHW Collection Facility (PHHWCF) lists (https://rcwaste.org/household-hazardous-waste, read 2026-12-03): “Riverside County operates permanent HHW facilities that offer service on a regular basis and temporary 1-day and 2-day HHW events throughout the year that provide residents of Riverside County a FREE and environmentally safe way to properly dispose or recycle hazardous household waste.” PHHWCF Unacceptable Items include “Government, Business, Real Estate, Non-Profit, or Out-of-County Hazardous Waste”."
    },
    "id_required": {
     "answer": "not stated by source",
@@ -5222,20 +5226,20 @@
     "evidence": ""
    },
    "fee_charged": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "no",
+    "evidence": "Riverside County Department of Waste Resources Household Hazardous Waste page, Permanent HHW Collection Facility (PHHWCF) lists (https://rcwaste.org/household-hazardous-waste, read 2026-12-03): “Regional Permanent & Temporary HHW Collection Facilities **FREE**” “Riverside County operates permanent HHW facilities that offer service on a regular basis and temporary 1-day and 2-day HHW events throughout the year that provide residents of Riverside County a FREE and environmentally safe way to properly dispose or recycle hazardous household waste.”"
    },
    "tires": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "no",
+    "evidence": "Riverside County Department of Waste Resources Household Hazardous Waste page, Permanent HHW Collection Facility (PHHWCF) lists (https://rcwaste.org/household-hazardous-waste, read 2026-12-03): PHHWCF Unacceptable Items include “Tires”."
    },
    "paint": {
     "answer": "yes",
     "evidence": "Household hazardous waste (paint, chemicals, pesticides, automotive fluids, batteries, bulbs)"
    },
    "e_waste": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "Riverside County Department of Waste Resources Household Hazardous Waste page, Permanent HHW Collection Facility (PHHWCF) lists (https://rcwaste.org/household-hazardous-waste, read 2026-12-03): PHHWCF Accepted Items include “Electronic Waste/TVs/Computers”."
    },
    "batteries": {
     "answer": "yes",
@@ -5250,15 +5254,15 @@
     "evidence": "Household hazardous waste (paint, chemicals, pesticides, automotive fluids, batteries, bulbs)"
    },
    "quantity_limits": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "Riverside County Department of Waste Resources Household Hazardous Waste page, Permanent HHW Collection Facility (PHHWCF) lists (https://rcwaste.org/household-hazardous-waste, read 2026-12-03): PHHWCF Unacceptable Items include “Containers larger than 5 gallons or weighing more than 50 pounds”."
    },
    "businesses_accepted": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "no",
+    "evidence": "Riverside County Department of Waste Resources Household Hazardous Waste page, Permanent HHW Collection Facility (PHHWCF) lists (https://rcwaste.org/household-hazardous-waste, read 2026-12-03): PHHWCF Unacceptable Items include “Government, Business, Real Estate, Non-Profit, or Out-of-County Hazardous Waste”."
    }
   },
-  "questions_reviewed": "2026-11-10"
+  "questions_reviewed": "2026-12-03"
  },
  "VA|Virginia Beach|Landfill & Resource Recovery Center HHW": {
   "slug": "landfill-resource-recovery-center-hhw",
@@ -5786,7 +5790,7 @@
   "slug": "carr-center-division-of-waste",
   "operator": "not stated by source",
   "source": "https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste",
-  "source_checked": "2026-12-02",
+  "source_checked": "2026-12-03",
   "listing_fingerprint": "4ad530d9788cd4468e8e8f28795e0091f72248f4a84bdbdf24a8f26c2820a956",
   "questions": {
    "residents_only": {
@@ -5844,7 +5848,7 @@
   "slug": "ridge-road-transfer-station",
   "operator": "not stated by source",
   "source": "https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste",
-  "source_checked": "2026-12-02",
+  "source_checked": "2026-12-03",
   "listing_fingerprint": "8faa0e6a7049ca9f7444519102fe20c5f240cf2b0cd08cad06684154e484b398",
   "questions": {
    "residents_only": {
@@ -9435,7 +9439,7 @@
   "slug": "securis-first-saturday-electronics-recycling-henrico",
   "operator": "Securis (Central Virginia Waste Management Authority electronics recycling contractor)",
   "source": "https://cvwma.com/cvwma-locations/henrico-2/",
-  "source_checked": "2026-12-02",
+  "source_checked": "2026-12-03",
   "listing_fingerprint": "ba331cf93621b0fcfe1009a66b9e2d7768fedbe6fbc3f0775b3af0115ac76ad2",
   "questions": {
    "residents_only": {
@@ -12277,7 +12281,7 @@
   "slug": "chesterfield-county-shred-e-cycle-hhw-event-fairgrounds",
   "operator": "Chesterfield County",
   "source": "https://cvwma.com/event/chesterfield-county-shred-e-cycle-and-household-hazardous-waste-recycling/",
-  "source_checked": "2026-12-02",
+  "source_checked": "2026-12-03",
   "listing_fingerprint": "181e5c1855c0eb3f37249601216b3aadde7dbcbc434785fc43ab372833777af9",
   "questions": {
    "residents_only": {
@@ -14595,14 +14599,14 @@
  },
  "VA|Richmond|Henrico County E-Cycling & Paper Shredding Event (Western Government Center)": {
   "slug": "henrico-county-e-cycling-shredding-event-western-government-center",
-  "operator": "Henrico County (Police Department and Department of Public Utilities)",
+  "operator": "Henrico County Solid Waste Division (organizers listed: Henrico County Police Department and Henrico County Public Utilities)",
   "source": "https://cvwma.com/event/henrico-county-e-cycling-and-paper-shredding-event/",
-  "source_checked": "2026-12-02",
-  "listing_fingerprint": "eb17c49514157f05ea29fa6e831406ec0c0f839649058d0c5b7c39c1e87bdec9",
+  "source_checked": "2026-12-03",
+  "listing_fingerprint": "7bf0078baa2b21918a89c7c74d67fbe4ffe35eaee24f29af9c72e6169201a4df",
   "questions": {
    "residents_only": {
     "answer": "yes",
-    "evidence": "CVWMA event page for the Dec 12, 2026 Henrico County E-Cycling and Paper Shredding Event (https://cvwma.com/event/henrico-county-e-cycling-and-paper-shredding-event/, fetched 2026-12-02): “Henrico County will host an electronics recycling and paper shredding event for county residents on Saturday, Dec. 12, from 10 a.m. until 1 p.m., at the Western Government Center, 4301 E. Parham Road.”"
+    "evidence": "CVWMA event page for the Dec 12, 2026 Henrico County E-Cycling and Paper Shredding Event (https://cvwma.com/event/henrico-county-e-cycling-and-paper-shredding-event/, fetched 2026-12-03): “The Henrico County Solid Waste Division will host an electronics recycling and paper shredding event for county residents on Saturday, Dec. 12, from 10 a.m. until 1 p.m., at the Western Government Center, 4301 E. Parham Road.”"
    },
    "id_required": {
     "answer": "not stated by source",
@@ -14614,7 +14618,7 @@
    },
    "fee_charged": {
     "answer": "yes",
-    "evidence": "CVWMA event page for the Dec 12, 2026 Henrico County E-Cycling and Paper Shredding Event (https://cvwma.com/event/henrico-county-e-cycling-and-paper-shredding-event/, fetched 2026-12-02): “Some fees apply.”"
+    "evidence": "CVWMA event page for the Dec 12, 2026 Henrico County E-Cycling and Paper Shredding Event (https://cvwma.com/event/henrico-county-e-cycling-and-paper-shredding-event/, fetched 2026-12-03): “There will be a fee for each TV based on type and size. Fees range from $28-$40 per TV.”"
    },
    "tires": {
     "answer": "not stated by source",
@@ -14626,29 +14630,377 @@
    },
    "e_waste": {
     "answer": "yes",
-    "evidence": "CVWMA event page for the Dec 12, 2026 Henrico County E-Cycling and Paper Shredding Event (https://cvwma.com/event/henrico-county-e-cycling-and-paper-shredding-event/, fetched 2026-12-02): “TVs, monitors, computer equipment, holiday light strands, smartphones, tablets, small appliances and other electronics devices will be accepted.”"
+    "evidence": "CVWMA event page for the Dec 12, 2026 Henrico County E-Cycling and Paper Shredding Event (https://cvwma.com/event/henrico-county-e-cycling-and-paper-shredding-event/, fetched 2026-12-03): “Accepted items include computer systems and accessories, printers, copiers, scanners, fax machines, VCRs, camcorders, stereos, microwave ovens, holiday light strands and more.” “CRT, LCD, plasma and projection TVs are also accepted.”"
    },
    "batteries": {
     "answer": "no",
-    "evidence": "Loose batteries — CVWMA event page for the Dec 12, 2026 Henrico County E-Cycling and Paper Shredding Event (https://cvwma.com/event/henrico-county-e-cycling-and-paper-shredding-event/, fetched 2026-12-02): “NOT ACCEPTED : Loose batteries; lightbulbs; thermostats; mercury-containing devices; smoke detectors; anything containing chemicals, liquids, powders, oils or Freon”"
+    "evidence": "Alkaline batteries — CVWMA event page for the Dec 12, 2026 Henrico County E-Cycling and Paper Shredding Event (https://cvwma.com/event/henrico-county-e-cycling-and-paper-shredding-event/, fetched 2026-12-03): “NOT ACCEPTED : Alkaline batteries, lightbulbs, air conditioning units, refrigerators, dehumidifiers, anything containing chemicals or material that would cause injury or illness.”"
    },
    "motor_oil": {
-    "answer": "no",
-    "evidence": "CVWMA event page for the Dec 12, 2026 Henrico County E-Cycling and Paper Shredding Event (https://cvwma.com/event/henrico-county-e-cycling-and-paper-shredding-event/, fetched 2026-12-02): “NOT ACCEPTED : Loose batteries; lightbulbs; thermostats; mercury-containing devices; smoke detectors; anything containing chemicals, liquids, powders, oils or Freon”"
+    "answer": "not stated by source",
+    "evidence": ""
    },
    "household_chemicals": {
     "answer": "no",
-    "evidence": "CVWMA event page for the Dec 12, 2026 Henrico County E-Cycling and Paper Shredding Event (https://cvwma.com/event/henrico-county-e-cycling-and-paper-shredding-event/, fetched 2026-12-02): “NOT ACCEPTED : Loose batteries; lightbulbs; thermostats; mercury-containing devices; smoke detectors; anything containing chemicals, liquids, powders, oils or Freon”"
+    "evidence": "CVWMA event page for the Dec 12, 2026 Henrico County E-Cycling and Paper Shredding Event (https://cvwma.com/event/henrico-county-e-cycling-and-paper-shredding-event/, fetched 2026-12-03): “NOT ACCEPTED : Alkaline batteries, lightbulbs, air conditioning units, refrigerators, dehumidifiers, anything containing chemicals or material that would cause injury or illness.”"
    },
    "quantity_limits": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "CVWMA event page for the Dec 12, 2026 Henrico County E-Cycling and Paper Shredding Event (https://cvwma.com/event/henrico-county-e-cycling-and-paper-shredding-event/, fetched 2026-12-03): Paper shredding: “Limit 2 boxes or 3 paper grocery bags per vehicle.”"
    },
    "businesses_accepted": {
     "answer": "not stated by source",
     "evidence": ""
    }
   },
-  "questions_reviewed": "2026-12-02"
+  "questions_reviewed": "2026-12-03"
+ },
+ "IL|Chicago|Naperville Household Hazardous Waste Facility": {
+  "slug": "naperville-household-hazardous-waste-facility",
+  "operator": "City of Naperville (Illinois EPA long-term HHW collection location)",
+  "source": "https://www.naperville.il.us/379/Household-Hazardous-Waste-Facility",
+  "source_checked": "2026-12-03",
+  "listing_fingerprint": "674fee81d1719d9a942410b49967bd29bd98632110595b5090fa92f532f72679",
+  "questions": {
+   "residents_only": {
+    "answer": "yes",
+    "evidence": "Illinois residents (any county or city) — City of Naperville Household Hazardous Waste Facility page (https://www.naperville.il.us/379/Household-Hazardous-Waste-Facility, fetched 2026-12-03): “The Household Hazardous Waste facility is available to all Illinois residents at no charge.”"
+   },
+   "id_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "appointment_required": {
+    "answer": "no",
+    "evidence": "City of Naperville Household Hazardous Waste Facility page (https://www.naperville.il.us/379/Household-Hazardous-Waste-Facility, fetched 2026-12-03): “No appointment required”"
+   },
+   "fee_charged": {
+    "answer": "no",
+    "evidence": "City of Naperville Household Hazardous Waste Facility page (https://www.naperville.il.us/379/Household-Hazardous-Waste-Facility, fetched 2026-12-03): “The Household Hazardous Waste facility is available to all Illinois residents at no charge.”"
+   },
+   "tires": {
+    "answer": "no",
+    "evidence": "City of Naperville Household Hazardous Waste Facility page (https://www.naperville.il.us/379/Household-Hazardous-Waste-Facility, fetched 2026-12-03): Not Accepted Items include “Tires”."
+   },
+   "paint": {
+    "answer": "yes",
+    "evidence": "City of Naperville Household Hazardous Waste Facility page (https://www.naperville.il.us/379/Household-Hazardous-Waste-Facility, fetched 2026-12-03): Accepted Items: “Paints and stains (oil-based only)”; Not Accepted: “Latex Paint”."
+   },
+   "e_waste": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "batteries": {
+    "answer": "yes",
+    "evidence": "City of Naperville Household Hazardous Waste Facility page (https://www.naperville.il.us/379/Household-Hazardous-Waste-Facility, fetched 2026-12-03): Accepted Items: “Batteries (automotive, marine, sump pump, lithium, and household/alkaline).”"
+   },
+   "motor_oil": {
+    "answer": "yes",
+    "evidence": "City of Naperville Household Hazardous Waste Facility page (https://www.naperville.il.us/379/Household-Hazardous-Waste-Facility, fetched 2026-12-03): Accepted Items: “Automotive fluids (including oil, gasoline, and antifreeze).”"
+   },
+   "household_chemicals": {
+    "answer": "yes",
+    "evidence": "City of Naperville Household Hazardous Waste Facility page (https://www.naperville.il.us/379/Household-Hazardous-Waste-Facility, fetched 2026-12-03): Accepted Items: “Household cleaners, drain openers and pool chemicals”"
+   },
+   "quantity_limits": {
+    "answer": "yes",
+    "evidence": "City of Naperville Household Hazardous Waste Facility page (https://www.naperville.il.us/379/Household-Hazardous-Waste-Facility, fetched 2026-12-03): “Each visit is limited to the amount that fits in two facility rolling carts.”"
+   },
+   "businesses_accepted": {
+    "answer": "no",
+    "evidence": "City of Naperville Household Hazardous Waste Facility page (https://www.naperville.il.us/379/Household-Hazardous-Waste-Facility, fetched 2026-12-03): “Business waste is not accepted.”"
+   }
+  },
+  "questions_reviewed": "2026-12-03"
+ },
+ "CA|San Francisco|Recology SF Transfer Station public area (tires & e-waste)": {
+  "slug": "recology-sf-transfer-station-public-disposal-recycling-area",
+  "operator": "Recology San Francisco",
+  "source": "https://www.recology.com/recology-san-francisco/sf-transfer-station/",
+  "source_checked": "2026-12-03",
+  "listing_fingerprint": "20efd457ddaef86b986f685d3e24ae33dade108bc98212aacd1f232544f5aee8",
+  "questions": {
+   "residents_only": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "id_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "appointment_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "fee_charged": {
+    "answer": "yes",
+    "evidence": "Recology San Francisco SF Transfer Station page (https://www.recology.com/recology-san-francisco/sf-transfer-station/, fetched 2026-12-03): “Minimum disposal fee of $60 per load applies to all loads.” “Passenger or Light Truck Tire, no rim Loads of 10 or more tires will not be accepted unless the hauler is a registered tire hauler and provides proof of certification and a manifest. $19.36 each as surcharge plus weight”"
+   },
+   "tires": {
+    "answer": "yes",
+    "evidence": "Recology San Francisco SF Transfer Station page (https://www.recology.com/recology-san-francisco/sf-transfer-station/, fetched 2026-12-03): “Passenger or Light Truck Tire, no rim Loads of 10 or more tires will not be accepted unless the hauler is a registered tire hauler and provides proof of certification and a manifest. $19.36 each as surcharge plus weight”"
+   },
+   "paint": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "e_waste": {
+    "answer": "yes",
+    "evidence": "Recology San Francisco SF Transfer Station page (https://www.recology.com/recology-san-francisco/sf-transfer-station/, fetched 2026-12-03): “TVs All sizes; CRT, Plasma, and LCD. No charge Computer Monitors All sizes and types. No charge Laptop Computers, other LCD devices No charge Small Electronic Devices & Corded Appliances No charge”"
+   },
+   "batteries": {
+    "answer": "yes",
+    "evidence": "Recology San Francisco SF Transfer Station page (https://www.recology.com/recology-san-francisco/sf-transfer-station/, fetched 2026-12-03): “Batteries First 5 gallons per month are free. After first 5 gallons per month, $3.93/lb”"
+   },
+   "motor_oil": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "household_chemicals": {
+    "answer": "no",
+    "evidence": "SF Environment bulky items page (https://www.sfenvironment.org/bulky-items, fetched 2026-12-03): Drop off at a public reuse and recycling area: “No hazardous waste allowed” (household hazardous waste goes to Recology's separate Household Hazardous Waste Facility)."
+   },
+   "quantity_limits": {
+    "answer": "yes",
+    "evidence": "Recology San Francisco SF Transfer Station page (https://www.recology.com/recology-san-francisco/sf-transfer-station/, fetched 2026-12-03): “Loads of 10 or more tires will not be accepted unless the hauler is a registered tire hauler and provides proof of certification and a manifest.” Recology San Francisco FAQ (https://www.recology.com/recology-san-francisco/faq/, fetched 2026-12-03): “You can dispose of up to 30 electronic items per month for free if they are delivered without any other type of material. More than 30 items are charged at a rate of $1.50 per piece.”"
+   },
+   "businesses_accepted": {
+    "answer": "yes",
+    "evidence": "SF Environment bulky items page (https://www.sfenvironment.org/bulky-items, fetched 2026-12-03): Drop off at a public reuse and recycling area (Recology's transfer station, 501 Tunnel Avenue): “Open to all city residents and businesses”"
+   }
+  },
+  "questions_reviewed": "2026-12-03"
+ },
+ "MI|Detroit|SOCRRA Recycling Drop-off Center (HHW & electronics)": {
+  "slug": "socrra-recycling-drop-off-center-troy",
+  "operator": "Southeastern Oakland County Resource Recovery Authority (SOCRRA)",
+  "source": "https://www.socrra.org/household-hazardous-waste-2",
+  "source_checked": "2026-12-03",
+  "listing_fingerprint": "6da7f7d97de71aa5b1af0d373435bb25a79de80b04602a6b30b973a833d6eb4c",
+  "questions": {
+   "residents_only": {
+    "answer": "yes",
+    "evidence": "SOCRRA Locations, Hours, and Rates page (https://www.socrra.org/locations-hours-and-rates, fetched 2026-12-03): “The Drop-off Center is available by appointment only and ONLY to residents of our 12 SOCRRA communities as well as residents of Bingham Farms ... City of Bloomfield Hills (not the Township) ... Franklin Village .”"
+   },
+   "id_required": {
+    "answer": "yes",
+    "evidence": "SOCRRA Household Hazardous Waste page (https://www.socrra.org/household-hazardous-waste-2, fetched 2026-12-03): “ID must be presented when dropping off HHW” SOCRRA Locations, Hours, and Rates page (https://www.socrra.org/locations-hours-and-rates, fetched 2026-12-03): “Residency will be verified by attendant.”"
+   },
+   "appointment_required": {
+    "answer": "yes",
+    "evidence": "SOCRRA Locations, Hours, and Rates page (https://www.socrra.org/locations-hours-and-rates, fetched 2026-12-03): “The Drop-off Center is available by appointment only and ONLY to residents of our 12 SOCRRA communities as well as residents of Bingham Farms”"
+   },
+   "fee_charged": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "tires": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "paint": {
+    "answer": "yes",
+    "evidence": "SOCRRA Household Hazardous Waste page (https://www.socrra.org/household-hazardous-waste-2, fetched 2026-12-03): Household Hazardous Waste Examples: “Workshop/Paint Products (not latex)”, “Oil Paints”"
+   },
+   "e_waste": {
+    "answer": "yes",
+    "evidence": "SOCRRA Locations, Hours, and Rates page (https://www.socrra.org/locations-hours-and-rates, fetched 2026-12-03): “Recycling Drop-off Center includes the paper shredder, household hazardous waste, electronics recycling and styrofoam recycling”"
+   },
+   "batteries": {
+    "answer": "yes",
+    "evidence": "SOCRRA Household Hazardous Waste page (https://www.socrra.org/household-hazardous-waste-2, fetched 2026-12-03): Household Hazardous Waste Examples: “Automotive Batteries”, “Rechargeable Batteries”"
+   },
+   "motor_oil": {
+    "answer": "yes",
+    "evidence": "SOCRRA Household Hazardous Waste page (https://www.socrra.org/household-hazardous-waste-2, fetched 2026-12-03): Household Hazardous Waste Examples: “Motor Oil/Filters”"
+   },
+   "household_chemicals": {
+    "answer": "yes",
+    "evidence": "SOCRRA Household Hazardous Waste page (https://www.socrra.org/household-hazardous-waste-2, fetched 2026-12-03): Household Hazardous Waste Examples: “Any Household Cleaners Ammonia Bleach”"
+   },
+   "quantity_limits": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "businesses_accepted": {
+    "answer": "no",
+    "evidence": "SOCRRA Household Hazardous Waste page (https://www.socrra.org/household-hazardous-waste-2, fetched 2026-12-03): NOT ACCEPTED: “hazardous waste generated by a business or industry.”"
+   }
+  },
+  "questions_reviewed": "2026-12-03"
+ },
+ "CA|Fresno|Cedar Avenue Recycling & Transfer Station (CARTS) – tires & e-waste": {
+  "slug": "cedar-avenue-recycling-transfer-station-carts",
+  "operator": "Caglia Environmental",
+  "source": "https://www.cagliaenvironmental.com/disposal-costs",
+  "source_checked": "2026-12-03",
+  "listing_fingerprint": "d446c9d2ccafd31a169714ce31cd95c31c2f6c4e8aa8d35d8f2f08ffa7eb1266",
+  "questions": {
+   "residents_only": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "id_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "appointment_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "fee_charged": {
+    "answer": "yes",
+    "evidence": "Caglia Environmental Disposal Costs for Fresno County page (https://www.cagliaenvironmental.com/disposal-costs, fetched 2026-12-03): “All incoming loads are subject to an environmental fee of $16.00 and a fuel surcharge of $10.00.” “Electronic Waste (Each)/Electronic Waste (Ton) $25.00 / $400.00”"
+   },
+   "tires": {
+    "answer": "yes",
+    "evidence": "Caglia Environmental Disposal Costs for Fresno County page (https://www.cagliaenvironmental.com/disposal-costs, fetched 2026-12-03): “TIRES RATE Auto Tire without Rim $25.00 Auto Tire with Rim $30.00 Truck Tire $40.00 Tractor Tire $55.00 Bulk Tire Load (10 or More Tires) $410.00 / TON”"
+   },
+   "paint": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "e_waste": {
+    "answer": "yes",
+    "evidence": "Caglia Environmental Disposal Costs for Fresno County page (https://www.cagliaenvironmental.com/disposal-costs, fetched 2026-12-03): “Electronic Waste (Each)/Electronic Waste (Ton) $25.00 / $400.00”"
+   },
+   "batteries": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "motor_oil": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "household_chemicals": {
+    "answer": "no",
+    "evidence": "Caglia Environmental Disposal Costs for Fresno County page (https://www.cagliaenvironmental.com/disposal-costs, fetched 2026-12-03): “WE DO NOT ACCEPT HOUSEHOLD HAZARDOUS WASTE (HHW).”"
+   },
+   "quantity_limits": {
+    "answer": "yes",
+    "evidence": "Caglia Environmental Disposal Costs for Fresno County page (https://www.cagliaenvironmental.com/disposal-costs, fetched 2026-12-03): “IF YOU BRING IN MORE THAN 9 TIRES, YOU ARE REQUIRED TO PROVIDE A TIRE MANIFEST.” “Mattresses/Box Springs (Max 10/Day) FREE”"
+   },
+   "businesses_accepted": {
+    "answer": "not stated by source",
+    "evidence": ""
+   }
+  },
+  "questions_reviewed": "2026-12-03"
+ },
+ "CA|Fresno|American Avenue Disposal Site (tires)": {
+  "slug": "american-avenue-disposal-site",
+  "operator": "Fresno County Department of Public Works and Planning",
+  "source": "https://cleanupfresnocounty.com/special-handling/",
+  "source_checked": "2026-12-03",
+  "listing_fingerprint": "c04795a088db0e98b82fe0adbc02199eb0a49c858417b7ab8b8502a2d8a08d1f",
+  "questions": {
+   "residents_only": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "id_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "appointment_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "fee_charged": {
+    "answer": "yes",
+    "evidence": "Fresno County Public Works and Planning Special Handling page (https://cleanupfresnocounty.com/special-handling/, fetched 2026-12-03): “Fresno County residents can dispose of used tires at the American Avenue Disposal Site at 18950 W. American Ave, Kerman, CA. Rates start at $2.45 per passenger vehicle tire.”"
+   },
+   "tires": {
+    "answer": "yes",
+    "evidence": "Fresno County Public Works and Planning Special Handling page (https://cleanupfresnocounty.com/special-handling/, fetched 2026-12-03): “Fresno County residents can dispose of used tires at the American Avenue Disposal Site at 18950 W. American Ave, Kerman, CA. Rates start at $2.45 per passenger vehicle tire.”"
+   },
+   "paint": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "e_waste": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "batteries": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "motor_oil": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "household_chemicals": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "quantity_limits": {
+    "answer": "yes",
+    "evidence": "Fresno County Public Works and Planning Special Handling page (https://cleanupfresnocounty.com/special-handling/, fetched 2026-12-03): “If you need to haul more than nine tires, you must contact the Fresno County Department of Health for an exemption letter.”"
+   },
+   "businesses_accepted": {
+    "answer": "not stated by source",
+    "evidence": ""
+   }
+  },
+  "questions_reviewed": "2026-12-03"
+ },
+ "CA|Fresno|City of Clovis HHW Drop-Off Center": {
+  "slug": "city-of-clovis-hhw-drop-off-center",
+  "operator": "City of Clovis",
+  "source": "https://cleanupfresnocounty.com/drop-off-locations/",
+  "source_checked": "2026-12-03",
+  "listing_fingerprint": "26c9b3d662d3d0667837ce780cce1d48447c1fde62d18c29c26067b084a70a59",
+  "questions": {
+   "residents_only": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "id_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "appointment_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "fee_charged": {
+    "answer": "no",
+    "evidence": "Fresno County Public Works and Planning HHW drop-off locations page, City of Clovis HHW Drop-Off Center section (https://cleanupfresnocounty.com/drop-off-locations/, fetched 2026-12-03): “The City of Clovis offers a convenient and secure location for residents to safely dispose of household hazardous items for free.”"
+   },
+   "tires": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "paint": {
+    "answer": "yes",
+    "evidence": "Fresno County Public Works and Planning HHW drop-off locations page, City of Clovis HHW Drop-Off Center section (https://cleanupfresnocounty.com/drop-off-locations/, fetched 2026-12-03): Accepted Items: “Household Paint (up to 20 gallons per visit)”"
+   },
+   "e_waste": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "batteries": {
+    "answer": "yes",
+    "evidence": "Fresno County Public Works and Planning HHW drop-off locations page, City of Clovis HHW Drop-Off Center section (https://cleanupfresnocounty.com/drop-off-locations/, fetched 2026-12-03): Accepted Items: “Household & Automotive Batteries (up to 5 gallons)”"
+   },
+   "motor_oil": {
+    "answer": "yes",
+    "evidence": "Fresno County Public Works and Planning HHW drop-off locations page, City of Clovis HHW Drop-Off Center section (https://cleanupfresnocounty.com/drop-off-locations/, fetched 2026-12-03): Accepted Items: “Used Motor Oil (up to 5 gallons)”"
+   },
+   "household_chemicals": {
+    "answer": "no",
+    "evidence": "Fresno County Public Works and Planning HHW drop-off locations page, City of Clovis HHW Drop-Off Center section (https://cleanupfresnocounty.com/drop-off-locations/, fetched 2026-12-03): Not Accepted Items: “Spray Paint Aerosol Products Household, Yard, or Pool Chemicals”"
+   },
+   "quantity_limits": {
+    "answer": "yes",
+    "evidence": "Fresno County Public Works and Planning HHW drop-off locations page, City of Clovis HHW Drop-Off Center section (https://cleanupfresnocounty.com/drop-off-locations/, fetched 2026-12-03): “Accepted Items Antifreeze (up to 5 gallons) Used Motor Oil (up to 5 gallons) Household & Automotive Batteries (up to 5 gallons) Household Paint (up to 20 gallons per visit) Fluorescent Light Bulbs / Tubes (up to 4 per visit)”"
+   },
+   "businesses_accepted": {
+    "answer": "no",
+    "evidence": "Fresno County Public Works and Planning HHW drop-off locations page, City of Clovis HHW Drop-Off Center section (https://cleanupfresnocounty.com/drop-off-locations/, fetched 2026-12-03): “NOTE: This drop-off location only accepts residential waste. Commercial or business waste will not be accepted.”"
+   }
+  },
+  "questions_reviewed": "2026-12-03"
  }
 }
