@@ -43,7 +43,10 @@ https://tossmap.com/tx/san-antonio/bulky-waste-collection-center-frio-city-road/
 https://tossmap.com/tx/san-antonio/bulky-waste-collection-center-culebra/
 https://tossmap.com/tx/san-antonio/bulky-waste-collection-center-rigsby-road/
 https://tossmap.com/ga/atlanta/charm-center-for-hard-to-recycle-materials/
+https://tossmap.com/ga/atlanta/seminole-road-landfill-dekalb-county/
+https://tossmap.com/ga/atlanta/cobb-county-transfer-station/
 https://tossmap.com/ma/boston/zero-waste-day-drop-off-millennium-park/
+https://tossmap.com/ma/boston/cambridge-dpw-recycling-center/
 https://tossmap.com/oh/cleveland/carr-center-division-of-waste/
 https://tossmap.com/oh/cleveland/ridge-road-transfer-station/
 https://tossmap.com/oh/cleveland/cuyahoga-county-solid-waste-district-hq-electronics-drop-off-bins/
@@ -191,10 +194,18 @@ https://tossmap.com/nc/charlotte/compost-central-disposal-recycling-center/
 https://tossmap.com/nc/charlotte/foxhole-disposal-recycling-center/
 https://tossmap.com/nc/charlotte/hickory-grove-disposal-recycling-center/
 https://tossmap.com/nc/charlotte/north-mecklenburg-disposal-recycling-center/
+https://tossmap.com/oh/columbus/swaco-household-hazardous-waste-drop-off/
+https://tossmap.com/oh/columbus/swaco-recycling-convenience-center/
+https://tossmap.com/oh/columbus/alum-creek-waste-and-reuse-convenience-center/
+https://tossmap.com/oh/columbus/georgesville-waste-and-reuse-convenience-center/
 https://tossmap.com/ca/fresno/environmental-compliance-center/
 https://tossmap.com/ca/fresno/cedar-avenue-recycling-transfer-station-carts/
 https://tossmap.com/ca/fresno/american-avenue-disposal-site/
 https://tossmap.com/ca/fresno/city-of-clovis-hhw-drop-off-center/
+https://tossmap.com/or/portland/metro-central-hazardous-waste/
+https://tossmap.com/or/portland/metro-south-hazardous-waste/
+https://tossmap.com/or/portland/metro-central-transfer-station/
+https://tossmap.com/or/portland/metro-south-transfer-station/
 https://tossmap.com/ca/sacramento/north-area-recovery-station-hhw-drop-off/
 https://tossmap.com/ca/sacramento/kiefer-landfill-tires-e-waste-abop/
 https://tossmap.com/ca/sacramento/elk-grove-special-waste-collection-center/
@@ -219,8 +230,6 @@ https://tossmap.com/ca/riverside/palm-springs-hhw-facility/
 https://tossmap.com/ut/salt-lake-city/salt-lake-county-hhw-collection-center/
 https://tossmap.com/ut/salt-lake-city/trans-jordan-landfill-hhw/
 https://tossmap.com/ut/salt-lake-city/salt-lake-valley-landfill-hhw/
-https://tossmap.com/oh/columbus/swaco-household-hazardous-waste-drop-off/
-https://tossmap.com/oh/columbus/swaco-recycling-convenience-center/
 https://tossmap.com/mi/detroit/erg-environmental-services-wayne-county-hhw/
 https://tossmap.com/mi/detroit/socrra-recycling-drop-off-center-troy/
 https://tossmap.com/in/indianapolis/toxdrop-traders-point-collection-facility/
@@ -237,8 +246,6 @@ https://tossmap.com/wi/milwaukee/mmsd-south-drop-off-center/
 https://tossmap.com/wi/milwaukee/mmsd-13th-street-drop-off/
 https://tossmap.com/mn/minneapolis/hennepin-county-drop-off-brooklyn-park/
 https://tossmap.com/mn/minneapolis/hennepin-county-drop-off-bloomington/
-https://tossmap.com/or/portland/metro-central-hazardous-waste/
-https://tossmap.com/or/portland/metro-south-hazardous-waste/
 https://tossmap.com/ca/san-diego/hhw-transfer-facility-miramar-landfill/
 https://tossmap.com/ca/san-diego/miramar-recycling-center/
 https://tossmap.com/ca/san-francisco/recology-sf-household-hazardous-waste-facility/

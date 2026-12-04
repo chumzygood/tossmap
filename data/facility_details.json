@@ -2736,24 +2736,24 @@
     "evidence": "Hazardous waste disposal is free for households. Businesses must apply for a permit, make an appointment, and pay a fee to dispose of hazardous waste"
    },
    "tires": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "no",
+    "evidence": "Metro household hazardous waste page (https://www.oregonmetro.gov/waste-disposal-and-prevention/need-get-rid-something/household-hazardous-waste, fetched 2026-12-04): What we cannot take: “Waste that is acceptable by the main transfer stations ( Metro Central and Metro South ) must be disposed of there.” Tires go to the main transfer station: Metro Central transfer station page (https://www.oregonmetro.gov/waste-disposal-and-prevention/need-get-rid-something/metro-central-transfer-station, fetched 2026-12-04): “We accept tires from passenger vehicles and motorcycles.”"
    },
    "paint": {
     "answer": "yes",
     "evidence": "Household hazardous waste (paint, chemicals, pesticides, automotive fluids, batteries, bulbs)"
    },
    "e_waste": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "no",
+    "evidence": "Metro household hazardous waste page (https://www.oregonmetro.gov/waste-disposal-and-prevention/need-get-rid-something/household-hazardous-waste, fetched 2026-12-04): What we cannot take: “Waste that is acceptable by the main transfer stations ( Metro Central and Metro South ) must be disposed of there.” Electronics go to the main transfer station: Metro Central transfer station page (https://www.oregonmetro.gov/waste-disposal-and-prevention/need-get-rid-something/metro-central-transfer-station, fetched 2026-12-04): “Metro is an Oregon E-Cycles location.”"
    },
    "batteries": {
     "answer": "yes",
     "evidence": "Household hazardous waste (paint, chemicals, pesticides, automotive fluids, batteries, bulbs)"
    },
    "motor_oil": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "Metro Central transfer station page (https://www.oregonmetro.gov/waste-disposal-and-prevention/need-get-rid-something/metro-central-transfer-station, fetched 2026-12-04): “Household hazardous waste Motor oil, paint, and other hazardous waste is accepted at our co-located hazardous waste facilities, which have different hours and requirements.” Metro household hazardous waste page (https://www.oregonmetro.gov/waste-disposal-and-prevention/need-get-rid-something/household-hazardous-waste, fetched 2026-12-04): What we take includes “Automotive products”."
    },
    "household_chemicals": {
     "answer": "yes",
@@ -2767,7 +2767,8 @@
     "answer": "yes",
     "evidence": "Businesses must apply for a permit, make an appointment, and pay a fee to dispose of hazardous waste"
    }
-  }
+  },
+  "questions_reviewed": "2026-12-04"
  },
  "OR|Portland|Metro South Hazardous Waste": {
   "slug": "metro-south-hazardous-waste",
@@ -2793,24 +2794,24 @@
     "evidence": "Hazardous waste disposal is free for households. Businesses must apply for a permit, make an appointment, and pay a fee to dispose of hazardous waste"
    },
    "tires": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "no",
+    "evidence": "Metro household hazardous waste page (https://www.oregonmetro.gov/waste-disposal-and-prevention/need-get-rid-something/household-hazardous-waste, fetched 2026-12-04): What we cannot take: “Waste that is acceptable by the main transfer stations ( Metro Central and Metro South ) must be disposed of there.” Tires go to the main transfer station: Metro South transfer station page (https://www.oregonmetro.gov/waste-disposal-and-prevention/need-get-rid-something/metro-south-transfer-station, fetched 2026-12-04): “We accept tires from passenger vehicles and motorcycles.”"
    },
    "paint": {
     "answer": "yes",
     "evidence": "Household hazardous waste (paint, chemicals, pesticides, automotive fluids, batteries, bulbs)"
    },
    "e_waste": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "no",
+    "evidence": "Metro household hazardous waste page (https://www.oregonmetro.gov/waste-disposal-and-prevention/need-get-rid-something/household-hazardous-waste, fetched 2026-12-04): What we cannot take: “Waste that is acceptable by the main transfer stations ( Metro Central and Metro South ) must be disposed of there.” Electronics go to the main transfer station: Metro South transfer station page (https://www.oregonmetro.gov/waste-disposal-and-prevention/need-get-rid-something/metro-south-transfer-station, fetched 2026-12-04): “Metro is an Oregon E-Cycles location.”"
    },
    "batteries": {
     "answer": "yes",
     "evidence": "Household hazardous waste (paint, chemicals, pesticides, automotive fluids, batteries, bulbs)"
    },
    "motor_oil": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "Metro South transfer station page (https://www.oregonmetro.gov/waste-disposal-and-prevention/need-get-rid-something/metro-south-transfer-station, fetched 2026-12-04): “Household hazardous waste Motor oil, paint, and other hazardous waste is accepted at our co-located hazardous waste facilities, which have different hours and requirements.” Metro household hazardous waste page (https://www.oregonmetro.gov/waste-disposal-and-prevention/need-get-rid-something/household-hazardous-waste, fetched 2026-12-04): What we take includes “Automotive products”."
    },
    "household_chemicals": {
     "answer": "yes",
@@ -2824,7 +2825,8 @@
     "answer": "yes",
     "evidence": "Businesses must apply for a permit, make an appointment, and pay a fee to dispose of hazardous waste"
    }
-  }
+  },
+  "questions_reviewed": "2026-12-04"
  },
  "TN|Nashville|East Convenience Center": {
   "slug": "east-convenience-center",
@@ -3003,7 +3005,7 @@
   "slug": "dpw-special-waste-collection-event-rfk-stadium-lot-8",
   "operator": "not stated by source",
   "source": "https://dpw.dc.gov/specialwaste",
-  "source_checked": "2026-12-03",
+  "source_checked": "2026-12-04",
   "listing_fingerprint": "3cce5280546fd7f5402893d06e443c3764c18a67cf9478d558cfd5acacd92962",
   "questions": {
    "residents_only": {
@@ -3754,7 +3756,7 @@
   "slug": "sisson-street-residential-recycling-center-hhw-days",
   "operator": "not stated by source",
   "source": "https://www.baltimorecity.gov/publicworks/recycling-services/household-hazardous-waste-recycling",
-  "source_checked": "2026-12-03",
+  "source_checked": "2026-12-04",
   "listing_fingerprint": "318c7d7e979e297128ceb0a17516118269fdaa7fcbac89846caa312d1448952b",
   "questions": {
    "residents_only": {
@@ -5329,8 +5331,8 @@
   "listing_fingerprint": "784d270a0304921371c7556cdb0182f00c5ebfc38bd2ffb82a308d69acb3d12f",
   "questions": {
    "residents_only": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "City of Pittsburgh Electronic Waste and Household Hazardous Waste Disposal page (https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Drop-Off-Info-Additional-Resources/Electronic-Waste-and-Household-Hazardous-Waste-Disposal, read 2026-12-04): “City of Pittsburgh residents can make appointments to recycle their electronics through our vendor, Noble Environmental, starting in 2026.”"
    },
    "id_required": {
     "answer": "not stated by source",
@@ -5341,8 +5343,8 @@
     "evidence": "By appointment; Appointment required"
    },
    "fee_charged": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "City of Pittsburgh Electronic Waste and Household Hazardous Waste Disposal page (https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Drop-Off-Info-Additional-Resources/Electronic-Waste-and-Household-Hazardous-Waste-Disposal, read 2026-12-04): “Fees apply based on material type and quantity or weight.”"
    },
    "tires": {
     "answer": "not stated by source",
@@ -5376,7 +5378,8 @@
     "answer": "not stated by source",
     "evidence": ""
    }
-  }
+  },
+  "questions_reviewed": "2026-12-04"
  },
  "CA|Fresno|Environmental Compliance Center": {
   "slug": "environmental-compliance-center",
@@ -5790,7 +5793,7 @@
   "slug": "carr-center-division-of-waste",
   "operator": "not stated by source",
   "source": "https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste",
-  "source_checked": "2026-12-03",
+  "source_checked": "2026-12-04",
   "listing_fingerprint": "4ad530d9788cd4468e8e8f28795e0091f72248f4a84bdbdf24a8f26c2820a956",
   "questions": {
    "residents_only": {
@@ -5848,7 +5851,7 @@
   "slug": "ridge-road-transfer-station",
   "operator": "not stated by source",
   "source": "https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste",
-  "source_checked": "2026-12-03",
+  "source_checked": "2026-12-04",
   "listing_fingerprint": "8faa0e6a7049ca9f7444519102fe20c5f240cf2b0cd08cad06684154e484b398",
   "questions": {
    "residents_only": {
@@ -9439,7 +9442,7 @@
   "slug": "securis-first-saturday-electronics-recycling-henrico",
   "operator": "Securis (Central Virginia Waste Management Authority electronics recycling contractor)",
   "source": "https://cvwma.com/cvwma-locations/henrico-2/",
-  "source_checked": "2026-12-03",
+  "source_checked": "2026-12-04",
   "listing_fingerprint": "ba331cf93621b0fcfe1009a66b9e2d7768fedbe6fbc3f0775b3af0115ac76ad2",
   "questions": {
    "residents_only": {
@@ -12281,7 +12284,7 @@
   "slug": "chesterfield-county-shred-e-cycle-hhw-event-fairgrounds",
   "operator": "Chesterfield County",
   "source": "https://cvwma.com/event/chesterfield-county-shred-e-cycle-and-household-hazardous-waste-recycling/",
-  "source_checked": "2026-12-03",
+  "source_checked": "2026-12-04",
   "listing_fingerprint": "181e5c1855c0eb3f37249601216b3aadde7dbcbc434785fc43ab372833777af9",
   "questions": {
    "residents_only": {
@@ -14601,7 +14604,7 @@
   "slug": "henrico-county-e-cycling-shredding-event-western-government-center",
   "operator": "Henrico County Solid Waste Division (organizers listed: Henrico County Police Department and Henrico County Public Utilities)",
   "source": "https://cvwma.com/event/henrico-county-e-cycling-and-paper-shredding-event/",
-  "source_checked": "2026-12-03",
+  "source_checked": "2026-12-04",
   "listing_fingerprint": "7bf0078baa2b21918a89c7c74d67fbe4ffe35eaee24f29af9c72e6169201a4df",
   "questions": {
    "residents_only": {
@@ -15002,5 +15005,411 @@
    }
   },
   "questions_reviewed": "2026-12-03"
+ },
+ "OH|Columbus|Alum Creek Waste and Reuse Convenience Center": {
+  "slug": "alum-creek-waste-and-reuse-convenience-center",
+  "operator": "City of Columbus",
+  "source": "https://www.columbus.gov/Services/Trash-Recycling-Bulk-Collection/How-to-Dispose-or-Recycle/Other-Recycling-Options/Waste-and-Reuse-Convenience-Centers",
+  "source_checked": "2026-12-04",
+  "listing_fingerprint": "112d7827f2796a517c5ec7f2cafa955ed88a178d4cda14afea58d2e88b270418",
+  "questions": {
+   "residents_only": {
+    "answer": "yes",
+    "evidence": "City of Columbus Waste and Reuse Convenience Centers page (https://www.columbus.gov/Services/Trash-Recycling-Bulk-Collection/How-to-Dispose-or-Recycle/Other-Recycling-Options/Waste-and-Reuse-Convenience-Centers, read 2026-12-04): “These sites are only open to Columbus residents for materials generated at their residences and they are not available to any commercial businesses or landscape companies.”"
+   },
+   "id_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "appointment_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "fee_charged": {
+    "answer": "no",
+    "evidence": "City of Columbus Waste and Reuse Convenience Centers page (https://www.columbus.gov/Services/Trash-Recycling-Bulk-Collection/How-to-Dispose-or-Recycle/Other-Recycling-Options/Waste-and-Reuse-Convenience-Centers, read 2026-12-04): “The drive-up, self-service centers provide a convenient and accessible location for central Ohio residents to recycle a wide range of materials, free of charge to residents.”"
+   },
+   "tires": {
+    "answer": "no",
+    "evidence": "City of Columbus Waste and Reuse Convenience Centers page (https://www.columbus.gov/Services/Trash-Recycling-Bulk-Collection/How-to-Dispose-or-Recycle/Other-Recycling-Options/Waste-and-Reuse-Convenience-Centers, read 2026-12-04): Not Accepted: “Tires, auto parts or motor oil”"
+   },
+   "paint": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "e_waste": {
+    "answer": "yes",
+    "evidence": "City of Columbus Waste and Reuse Convenience Centers page (https://www.columbus.gov/Services/Trash-Recycling-Bulk-Collection/How-to-Dispose-or-Recycle/Other-Recycling-Options/Waste-and-Reuse-Convenience-Centers, read 2026-12-04): Accepted Items, Electronics: “Desktop computers, notebook computers, printers, faxes, copiers, scanners”, “Cell phones and tablets”"
+   },
+   "batteries": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "motor_oil": {
+    "answer": "no",
+    "evidence": "City of Columbus Waste and Reuse Convenience Centers page (https://www.columbus.gov/Services/Trash-Recycling-Bulk-Collection/How-to-Dispose-or-Recycle/Other-Recycling-Options/Waste-and-Reuse-Convenience-Centers, read 2026-12-04): Not Accepted: “Tires, auto parts or motor oil”"
+   },
+   "household_chemicals": {
+    "answer": "no",
+    "evidence": "City of Columbus Waste and Reuse Convenience Centers page (https://www.columbus.gov/Services/Trash-Recycling-Bulk-Collection/How-to-Dispose-or-Recycle/Other-Recycling-Options/Waste-and-Reuse-Convenience-Centers, read 2026-12-04): Not Accepted: “Hazardous, flammable or explosive materials”"
+   },
+   "quantity_limits": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "businesses_accepted": {
+    "answer": "no",
+    "evidence": "City of Columbus Waste and Reuse Convenience Centers page (https://www.columbus.gov/Services/Trash-Recycling-Bulk-Collection/How-to-Dispose-or-Recycle/Other-Recycling-Options/Waste-and-Reuse-Convenience-Centers, read 2026-12-04): “These sites are only open to Columbus residents for materials generated at their residences and they are not available to any commercial businesses or landscape companies.”"
+   }
+  },
+  "questions_reviewed": "2026-12-04"
+ },
+ "OH|Columbus|Georgesville Waste and Reuse Convenience Center": {
+  "slug": "georgesville-waste-and-reuse-convenience-center",
+  "operator": "City of Columbus",
+  "source": "https://www.columbus.gov/Services/Trash-Recycling-Bulk-Collection/How-to-Dispose-or-Recycle/Other-Recycling-Options/Waste-and-Reuse-Convenience-Centers",
+  "source_checked": "2026-12-04",
+  "listing_fingerprint": "112d7827f2796a517c5ec7f2cafa955ed88a178d4cda14afea58d2e88b270418",
+  "questions": {
+   "residents_only": {
+    "answer": "yes",
+    "evidence": "City of Columbus Waste and Reuse Convenience Centers page (https://www.columbus.gov/Services/Trash-Recycling-Bulk-Collection/How-to-Dispose-or-Recycle/Other-Recycling-Options/Waste-and-Reuse-Convenience-Centers, read 2026-12-04): “These sites are only open to Columbus residents for materials generated at their residences and they are not available to any commercial businesses or landscape companies.”"
+   },
+   "id_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "appointment_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "fee_charged": {
+    "answer": "no",
+    "evidence": "City of Columbus Waste and Reuse Convenience Centers page (https://www.columbus.gov/Services/Trash-Recycling-Bulk-Collection/How-to-Dispose-or-Recycle/Other-Recycling-Options/Waste-and-Reuse-Convenience-Centers, read 2026-12-04): “The drive-up, self-service centers provide a convenient and accessible location for central Ohio residents to recycle a wide range of materials, free of charge to residents.”"
+   },
+   "tires": {
+    "answer": "no",
+    "evidence": "City of Columbus Waste and Reuse Convenience Centers page (https://www.columbus.gov/Services/Trash-Recycling-Bulk-Collection/How-to-Dispose-or-Recycle/Other-Recycling-Options/Waste-and-Reuse-Convenience-Centers, read 2026-12-04): Not Accepted: “Tires, auto parts or motor oil”"
+   },
+   "paint": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "e_waste": {
+    "answer": "yes",
+    "evidence": "City of Columbus Waste and Reuse Convenience Centers page (https://www.columbus.gov/Services/Trash-Recycling-Bulk-Collection/How-to-Dispose-or-Recycle/Other-Recycling-Options/Waste-and-Reuse-Convenience-Centers, read 2026-12-04): Accepted Items, Electronics: “Desktop computers, notebook computers, printers, faxes, copiers, scanners”, “Cell phones and tablets”"
+   },
+   "batteries": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "motor_oil": {
+    "answer": "no",
+    "evidence": "City of Columbus Waste and Reuse Convenience Centers page (https://www.columbus.gov/Services/Trash-Recycling-Bulk-Collection/How-to-Dispose-or-Recycle/Other-Recycling-Options/Waste-and-Reuse-Convenience-Centers, read 2026-12-04): Not Accepted: “Tires, auto parts or motor oil”"
+   },
+   "household_chemicals": {
+    "answer": "no",
+    "evidence": "City of Columbus Waste and Reuse Convenience Centers page (https://www.columbus.gov/Services/Trash-Recycling-Bulk-Collection/How-to-Dispose-or-Recycle/Other-Recycling-Options/Waste-and-Reuse-Convenience-Centers, read 2026-12-04): Not Accepted: “Hazardous, flammable or explosive materials”"
+   },
+   "quantity_limits": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "businesses_accepted": {
+    "answer": "no",
+    "evidence": "City of Columbus Waste and Reuse Convenience Centers page (https://www.columbus.gov/Services/Trash-Recycling-Bulk-Collection/How-to-Dispose-or-Recycle/Other-Recycling-Options/Waste-and-Reuse-Convenience-Centers, read 2026-12-04): “These sites are only open to Columbus residents for materials generated at their residences and they are not available to any commercial businesses or landscape companies.”"
+   }
+  },
+  "questions_reviewed": "2026-12-04"
+ },
+ "OR|Portland|Metro Central Transfer Station (tires & e-waste)": {
+  "slug": "metro-central-transfer-station",
+  "operator": "Metro (Oregon regional government)",
+  "source": "https://www.oregonmetro.gov/waste-disposal-and-prevention/need-get-rid-something/metro-central-transfer-station",
+  "source_checked": "2026-12-04",
+  "listing_fingerprint": "d0e7a2137f22d8d302fcd77f79b111080c144153cc1f21ccd9f5c859c7f0cf0a",
+  "questions": {
+   "residents_only": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "id_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "appointment_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "fee_charged": {
+    "answer": "yes",
+    "evidence": "Metro Central transfer station page (https://www.oregonmetro.gov/waste-disposal-and-prevention/need-get-rid-something/metro-central-transfer-station, fetched 2026-12-04): “$30 for first tire, $2 (without rims) or $4 (with rims) for each additional tire”"
+   },
+   "tires": {
+    "answer": "yes",
+    "evidence": "Metro Central transfer station page (https://www.oregonmetro.gov/waste-disposal-and-prevention/need-get-rid-something/metro-central-transfer-station, fetched 2026-12-04): “We accept tires from passenger vehicles and motorcycles. Limit of 15 tires per customer per day.” “$30 for first tire, $2 (without rims) or $4 (with rims) for each additional tire”"
+   },
+   "paint": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "e_waste": {
+    "answer": "yes",
+    "evidence": "Metro Central transfer station page (https://www.oregonmetro.gov/waste-disposal-and-prevention/need-get-rid-something/metro-central-transfer-station, fetched 2026-12-04): “We accept the following items and materials for no charge from residential customers.” Electronics: “Metro is an Oregon E-Cycles location. We accept desktop and laptop computers, printers, televisions, monitors, tablets, keyboards and computer mice. Limit of seven items per day per person.”"
+   },
+   "batteries": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "motor_oil": {
+    "answer": "yes",
+    "evidence": "Metro Central transfer station page (https://www.oregonmetro.gov/waste-disposal-and-prevention/need-get-rid-something/metro-central-transfer-station, fetched 2026-12-04): “We accept the following items and materials for no charge from residential customers.” “Motor oil and antifreeze Must be in gallon or smaller unbreakable containers with screw-on lids. Limit 20 gallons per customer per day.”"
+   },
+   "household_chemicals": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "quantity_limits": {
+    "answer": "yes",
+    "evidence": "Metro Central transfer station page (https://www.oregonmetro.gov/waste-disposal-and-prevention/need-get-rid-something/metro-central-transfer-station, fetched 2026-12-04): “We accept tires from passenger vehicles and motorcycles. Limit of 15 tires per customer per day.” “Metro is an Oregon E-Cycles location. We accept desktop and laptop computers, printers, televisions, monitors, tablets, keyboards and computer mice. Limit of seven items per day per person.” “Motor oil and antifreeze Must be in gallon or smaller unbreakable containers with screw-on lids. Limit 20 gallons per customer per day.”"
+   },
+   "businesses_accepted": {
+    "answer": "yes",
+    "evidence": "Metro Central transfer station page (https://www.oregonmetro.gov/waste-disposal-and-prevention/need-get-rid-something/metro-central-transfer-station, fetched 2026-12-04): “Commercial account customers 2 a.m. to 5 p.m. Monday through Friday”"
+   }
+  },
+  "questions_reviewed": "2026-12-04"
+ },
+ "OR|Portland|Metro South Transfer Station (tires & e-waste)": {
+  "slug": "metro-south-transfer-station",
+  "operator": "Metro (Oregon regional government)",
+  "source": "https://www.oregonmetro.gov/waste-disposal-and-prevention/need-get-rid-something/metro-south-transfer-station",
+  "source_checked": "2026-12-04",
+  "listing_fingerprint": "0a039a01202e9681a0aec5b148628f87b30eab1348701d74ddaa60836199413c",
+  "questions": {
+   "residents_only": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "id_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "appointment_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "fee_charged": {
+    "answer": "yes",
+    "evidence": "Metro South transfer station page (https://www.oregonmetro.gov/waste-disposal-and-prevention/need-get-rid-something/metro-south-transfer-station, fetched 2026-12-04): “$30 for first tire, $2 (without rims) or $4 (with rims) for each additional tire”"
+   },
+   "tires": {
+    "answer": "yes",
+    "evidence": "Metro South transfer station page (https://www.oregonmetro.gov/waste-disposal-and-prevention/need-get-rid-something/metro-south-transfer-station, fetched 2026-12-04): “We accept tires from passenger vehicles and motorcycles. Limit of 15 tires per customer per day.” “$30 for first tire, $2 (without rims) or $4 (with rims) for each additional tire”"
+   },
+   "paint": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "e_waste": {
+    "answer": "yes",
+    "evidence": "Metro South transfer station page (https://www.oregonmetro.gov/waste-disposal-and-prevention/need-get-rid-something/metro-south-transfer-station, fetched 2026-12-04): “We accept the following items and materials for no charge from residential customers.” Electronics: “Metro is an Oregon E-Cycles location. We accept desktop and laptop computers, printers, televisions, monitors, tablets, keyboards and computer mice. Limit of seven items per day per person.”"
+   },
+   "batteries": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "motor_oil": {
+    "answer": "yes",
+    "evidence": "Metro South transfer station page (https://www.oregonmetro.gov/waste-disposal-and-prevention/need-get-rid-something/metro-south-transfer-station, fetched 2026-12-04): “We accept the following items and materials for no charge from residential customers.” “Motor oil and antifreeze Must be in gallon or smaller unbreakable containers with screw-on lids. Limit 20 gallons per customer per day.”"
+   },
+   "household_chemicals": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "quantity_limits": {
+    "answer": "yes",
+    "evidence": "Metro South transfer station page (https://www.oregonmetro.gov/waste-disposal-and-prevention/need-get-rid-something/metro-south-transfer-station, fetched 2026-12-04): “We accept tires from passenger vehicles and motorcycles. Limit of 15 tires per customer per day.” “Metro is an Oregon E-Cycles location. We accept desktop and laptop computers, printers, televisions, monitors, tablets, keyboards and computer mice. Limit of seven items per day per person.” “Motor oil and antifreeze Must be in gallon or smaller unbreakable containers with screw-on lids. Limit 20 gallons per customer per day.”"
+   },
+   "businesses_accepted": {
+    "answer": "yes",
+    "evidence": "Metro South transfer station page (https://www.oregonmetro.gov/waste-disposal-and-prevention/need-get-rid-something/metro-south-transfer-station, fetched 2026-12-04): “Commercial account customers 3 a.m. to 5 p.m. Monday through Friday”"
+   }
+  },
+  "questions_reviewed": "2026-12-04"
+ },
+ "MA|Boston|Cambridge DPW Recycling Center (electronics & batteries)": {
+  "slug": "cambridge-dpw-recycling-center",
+  "operator": "City of Cambridge Department of Public Works",
+  "source": "https://www.cambridgema.gov/services/recyclingcenter",
+  "source_checked": "2026-12-04",
+  "listing_fingerprint": "6e417b51e4c1b0f05d388e18e4b8ebfd9b062d192557ec9667523bb51cd1f23b",
+  "questions": {
+   "residents_only": {
+    "answer": "yes",
+    "evidence": "Cambridge residents (plus Cambridge small businesses and non-profits with 50 or fewer employees) — City of Cambridge DPW Recycling Center page (https://www.cambridgema.gov/services/recyclingcenter, fetched 2026-12-04): “Open to all Cambridge residents.” “The Recycle Center is open to Cambridge residents, small businesses and non-profit organizations in Cambridge with 50 employees or fewer.”"
+   },
+   "id_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "appointment_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "fee_charged": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "tires": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "paint": {
+    "answer": "no",
+    "evidence": "City of Cambridge DPW Recycling Center page (https://www.cambridgema.gov/services/recyclingcenter, fetched 2026-12-04): Items NOT Accepted: “Paints: Oil Based & Latex”"
+   },
+   "e_waste": {
+    "answer": "yes",
+    "evidence": "City of Cambridge DPW Recycling Center page (https://www.cambridgema.gov/services/recyclingcenter, fetched 2026-12-04): Accepted Items: “Electronics (small appliances, computers, cell p hones , string lights, and other small electronics)”"
+   },
+   "batteries": {
+    "answer": "yes",
+    "evidence": "City of Cambridge DPW Recycling Center page (https://www.cambridgema.gov/services/recyclingcenter, fetched 2026-12-04): Accepted Items: “Batteries (please sort alkaline batteries from other batteries)”"
+   },
+   "motor_oil": {
+    "answer": "no",
+    "evidence": "City of Cambridge DPW Recycling Center page (https://www.cambridgema.gov/services/recyclingcenter, fetched 2026-12-04): Items NOT Accepted: “Waste Fuels: Antifreeze, Gasoline, Kerosene, Sterno, Motor Oil”"
+   },
+   "household_chemicals": {
+    "answer": "no",
+    "evidence": "City of Cambridge DPW Recycling Center page (https://www.cambridgema.gov/services/recyclingcenter, fetched 2026-12-04): Items NOT Accepted: “Chemical Liquids: Cleaners, Glues, Removers, Car Fluids, Insecticides, Pesticides”"
+   },
+   "quantity_limits": {
+    "answer": "yes",
+    "evidence": "City of Cambridge DPW Recycling Center page (https://www.cambridgema.gov/services/recyclingcenter, fetched 2026-12-04): “Please contact DPW if you plan on bringing more than 50 items for disposal at the Recycle Center .”"
+   },
+   "businesses_accepted": {
+    "answer": "yes",
+    "evidence": "Cambridge small businesses and non-profits with 50 or fewer employees only — City of Cambridge DPW Recycling Center page (https://www.cambridgema.gov/services/recyclingcenter, fetched 2026-12-04): “The Recycle Center is open to Cambridge residents, small businesses and non-profit organizations in Cambridge with 50 employees or fewer.”"
+   }
+  },
+  "questions_reviewed": "2026-12-04"
+ },
+ "GA|Atlanta|Seminole Road Landfill (tires)": {
+  "slug": "seminole-road-landfill-dekalb-county",
+  "operator": "DeKalb County Department of Solid Waste Management",
+  "source": "https://dekalbcountyga.gov/departments/public-works/solid-waste-management/bulky-items-and-special-collections",
+  "source_checked": "2026-12-04",
+  "listing_fingerprint": "a6b5a10e84676e8753b881e3c58c15bcef7fe9eb3c37f906755272240d14e49e",
+  "questions": {
+   "residents_only": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "id_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "appointment_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "fee_charged": {
+    "answer": "yes",
+    "evidence": "DeKalb County Bulky Items & Special Collections page, Alternative Disposal Options (https://dekalbcountyga.gov/departments/public-works/solid-waste-management/bulky-items-and-special-collections, fetched 2026-12-04): “Tires accepted ($3.50/ tires under 18 inches; $16/ tires over 18 inches; $30/ tires with rims)” DeKalb County 2026 Landfill, Transfer Station & Animal Crematory Fees (PDF, fetched 2026-12-04): “Minimum processing fee $14.70 each”"
+   },
+   "tires": {
+    "answer": "yes",
+    "evidence": "DeKalb County Bulky Items & Special Collections page, Alternative Disposal Options (https://dekalbcountyga.gov/departments/public-works/solid-waste-management/bulky-items-and-special-collections, fetched 2026-12-04): “Tires accepted ($3.50/ tires under 18 inches; $16/ tires over 18 inches; $30/ tires with rims)”"
+   },
+   "paint": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "e_waste": {
+    "answer": "yes",
+    "evidence": "DeKalb County Solid Waste Management Recycling Program page (https://dekalbcountyga.gov/departments/public-works/solid-waste-management/recycling-program, fetched 2026-12-04): Special Recycling Programs: “Electronics Recycling Seminole Road Landfill drop-off”"
+   },
+   "batteries": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "motor_oil": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "household_chemicals": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "quantity_limits": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "businesses_accepted": {
+    "answer": "not stated by source",
+    "evidence": ""
+   }
+  },
+  "questions_reviewed": "2026-12-04"
+ },
+ "GA|Atlanta|Cobb County Transfer Station (tires & electronics)": {
+  "slug": "cobb-county-transfer-station",
+  "operator": "GFL Environmental for Cobb County",
+  "source": "https://www.cobbcounty.gov/swb/waste-disposal",
+  "source_checked": "2026-12-04",
+  "listing_fingerprint": "cff241c0e9b5089ad839661e4fc53e7e6c8a4960fbfee0470fd8e7623833b375",
+  "questions": {
+   "residents_only": {
+    "answer": "no",
+    "evidence": "Cobb County Sustainability, Waste, and Beautification Waste Disposal page (https://www.cobbcounty.gov/swb/waste-disposal, fetched 2026-12-04): Out-of-county customers pay a higher rate: “Out-of-county residents: $70.00 min / $70.00 per ton In-county residents: $14.00 / 0-400 lbs. ; $0.03 per lb. over 400 lbs.”"
+   },
+   "id_required": {
+    "answer": "yes",
+    "evidence": "Cobb County Sustainability, Waste, and Beautification Waste Disposal page (https://www.cobbcounty.gov/swb/waste-disposal, fetched 2026-12-04): For the in-county rate: “Valid Georgia driver's licenses are the only proof of residence accepted by GFL Environmental.”"
+   },
+   "appointment_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "fee_charged": {
+    "answer": "yes",
+    "evidence": "Cobb County Sustainability, Waste, and Beautification Waste Disposal page (https://www.cobbcounty.gov/swb/waste-disposal, fetched 2026-12-04): “Out-of-county residents: $70.00 min / $70.00 per ton In-county residents: $14.00 / 0-400 lbs. ; $0.03 per lb. over 400 lbs.” “ITEMS RATES Tires $15.00 each Mattress $16.00 each Propane Tanks $15.00 each Paint $8.00 per can * Freon $5.00 * Per gallon can, no matter how much is in the paint can.”"
+   },
+   "tires": {
+    "answer": "yes",
+    "evidence": "Cobb County Sustainability, Waste, and Beautification Waste Disposal page (https://www.cobbcounty.gov/swb/waste-disposal, fetched 2026-12-04): Disposable Items include “Tires”; “ITEMS RATES Tires $15.00 each Mattress $16.00 each Propane Tanks $15.00 each Paint $8.00 per can * Freon $5.00 * Per gallon can, no matter how much is in the paint can.”"
+   },
+   "paint": {
+    "answer": "yes",
+    "evidence": "Cobb County Sustainability, Waste, and Beautification Waste Disposal page (https://www.cobbcounty.gov/swb/waste-disposal, fetched 2026-12-04): “ITEMS RATES Tires $15.00 each Mattress $16.00 each Propane Tanks $15.00 each Paint $8.00 per can * Freon $5.00 * Per gallon can, no matter how much is in the paint can.”"
+   },
+   "e_waste": {
+    "answer": "yes",
+    "evidence": "Keep Cobb Beautiful Recyclable Items page (https://www.cobbcounty.gov/keep-cobb-beautiful/recycling/recyclable-items, fetched 2026-12-04): “Electronics Electronics may be dropped off for a fee* at: Cobb County Transfer Station 1897 County Services Parkway, Marietta (770) 485-8940” Cobb County Sustainability, Waste, and Beautification Waste Disposal page (https://www.cobbcounty.gov/swb/waste-disposal, fetched 2026-12-04): Disposable Items include “Electronics”."
+   },
+   "batteries": {
+    "answer": "yes",
+    "evidence": "Keep Cobb Beautiful Recyclable Items page (https://www.cobbcounty.gov/keep-cobb-beautiful/recycling/recyclable-items, fetched 2026-12-04): Electronics items accepted include “Rechargeable Batteries”."
+   },
+   "motor_oil": {
+    "answer": "yes",
+    "evidence": "Cobb County Sustainability, Waste, and Beautification Waste Disposal page (https://www.cobbcounty.gov/swb/waste-disposal, fetched 2026-12-04): “Disposable Items Aluminum Scrap Antifreeze Carpet Padding Construction Debris Electronics Used Motor Oil Refrigerators and Freon Containing Appliances Tires”"
+   },
+   "household_chemicals": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "quantity_limits": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "businesses_accepted": {
+    "answer": "not stated by source",
+    "evidence": ""
+   }
+  },
+  "questions_reviewed": "2026-12-04"
  }
 }

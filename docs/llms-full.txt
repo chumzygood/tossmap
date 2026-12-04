@@ -1,6 +1,6 @@
 # TossMap — full facility listings
 
-Every listing below is verified against an official government or facility-operator source and includes that source URL and a last-checked date. TossMap lists 259 drop-off sites across 54 US metro areas in 31 states. TossMap does not operate these facilities. Rules and hours can change; confirm with the official source before driving.
+Every listing below is verified against an official government or facility-operator source and includes that source URL and a last-checked date. TossMap lists 266 drop-off sites across 54 US metro areas in 31 states. TossMap does not operate these facilities. Rules and hours can change; confirm with the official source before driving.
 
 A shorter index is in https://tossmap.com/llms.txt.
 
@@ -341,7 +341,7 @@ Materials accepted: HHW (paints, chemicals, batteries, CFLs, motor oil, auto flu
 Hours: Event: Sat Dec 12, 2026, 8am–2pm (registration required; no entry after 2pm)
 Fees: Free
 Official source: https://dpw.dc.gov/specialwaste
-Last checked: 2026-12-03
+Last checked: 2026-12-04
 TossMap page: https://tossmap.com/dc/washington/dpw-special-waste-collection-event-rfk-stadium-lot-8/
 
 Name: Fairfax County I-66 Transfer Station (HHW & e-waste)
@@ -587,6 +587,26 @@ Fees: Fees vary by item
 Official source: https://livethrive.org/charm/location/
 Last checked: 2026-11-02
 TossMap page: https://tossmap.com/ga/atlanta/charm-center-for-hard-to-recycle-materials/
+
+Name: Seminole Road Landfill (tires)
+City/state: Atlanta, GA
+Address: 4203 Clevemont Road, Ellenwood, GA 30294
+Materials accepted: Tires; self-haul waste with pay-per-weight pricing; construction materials; appliances containing Freon; electronics recycling drop-off (County recycling-program page)
+Hours: Mon–Fri 8am–5pm; Sat 8am–4pm (the County's recycling-program page lists Sat 8am–3:30pm; call ahead)
+Fees: Tires: $3.50 each under 18 inches, $16 each over 18 inches, $30 each with rims. 2026 County fee schedule: minimum processing fee $14.70; appliances containing Freon $50.40 each; minimum scale fee $16.50 (0–250 lb), rising by weight to $99.80/ton over 1,999 lb
+Official source: https://dekalbcountyga.gov/departments/public-works/solid-waste-management/bulky-items-and-special-collections
+Last checked: 2026-12-04
+TossMap page: https://tossmap.com/ga/atlanta/seminole-road-landfill-dekalb-county/
+
+Name: Cobb County Transfer Station (tires & electronics)
+City/state: Atlanta, GA
+Address: 1897 County Services Parkway, Marietta, GA 30008
+Materials accepted: Household solid waste and construction/demolition debris; tires; mattresses; propane tanks; paint; aluminum scrap; antifreeze; carpet padding; used motor oil; refrigerators and Freon-containing appliances; electronics for recycling (computers, CPUs, monitors, laptops, keyboards, printers, copiers, fax machines, scanners, phones, cell phones, cameras, stereos, VCRs, microwave ovens, rechargeable batteries, UPS battery back-ups and other listed devices). Televisions are not recycled and are charged regular tipping-floor fees
+Hours: Mon–Fri 7am–5pm; Sat 7am–4pm; closed Sunday and county holidays
+Fees: Cobb County residents: $14 minimum for the first 400 lb of household waste or C&D debris, then $0.03/lb; out-of-county: $70 minimum / $70 per ton. Tires $15 each; mattresses $16 each; propane tanks $15 each; paint $8 per gallon can (however full); Freon $5. Electronics recycling fee: call (770) 485-8940
+Official source: https://www.cobbcounty.gov/swb/waste-disposal
+Last checked: 2026-12-04
+TossMap page: https://tossmap.com/ga/atlanta/cobb-county-transfer-station/
 
 ## Hawaii
 
@@ -939,7 +959,7 @@ Materials accepted: Automotive fluids, batteries, household cleaners, fungicides
 Hours: Collection days: Dec 4–5, 2026, 9am–5pm (Nov 6–7 already held)
 Fees: Free
 Official source: https://www.baltimorecity.gov/publicworks/recycling-services/household-hazardous-waste-recycling
-Last checked: 2026-12-03
+Last checked: 2026-12-04
 TossMap page: https://tossmap.com/md/baltimore/sisson-street-residential-recycling-center-hhw-days/
 
 Name: Eastern Residential Recycling Center
@@ -1015,6 +1035,16 @@ Fees: Free
 Official source: https://www.boston.gov/departments/public-works/zero-waste-day
 Last checked: 2026-11-26
 TossMap page: https://tossmap.com/ma/boston/zero-waste-day-drop-off-millennium-park/
+
+Name: Cambridge DPW Recycling Center (electronics & batteries)
+City/state: Boston, MA
+Address: 147 Hampshire St, Cambridge, MA
+Materials accepted: Electronics (small appliances, computers, cell phones, string lights and other small electronics); batteries (sort alkaline from other batteries); fluorescent bulbs; mercury items (thermometers, thermostats); plastic bags; books; scrap metal items (no sealed containers, no appliances); bulky plastics; printer cartridges; blue-cart recyclables. Not accepted: trash, propane tanks, fire extinguishers, chemical liquids (cleaners, glues, removers, car fluids, insecticides, pesticides), waste fuels (antifreeze, gasoline, kerosene, Sterno, motor oil), oil-based and latex paint
+Hours: Tue 4–7:30pm; Thu 4–7:30pm; Sat 9am–4pm
+Fees: not listed
+Official source: https://www.cambridgema.gov/services/recyclingcenter
+Last checked: 2026-12-04
+TossMap page: https://tossmap.com/ma/boston/cambridge-dpw-recycling-center/
 
 ## Michigan
 
@@ -1375,7 +1405,7 @@ Materials accepted: E-waste: computers and cell phones (Mon–Fri; no TVs). HHW 
 Hours: Recycling, shredding & computer/cell-phone disposal: Mon–Fri 9am–3pm. HHW: first Friday of each month only, 9am–3pm (next: Fri Dec 4, 2026)
 Fees: Free
 Official source: https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste
-Last checked: 2026-12-03
+Last checked: 2026-12-04
 TossMap page: https://tossmap.com/oh/cleveland/carr-center-division-of-waste/
 
 Name: Ridge Road Transfer Station
@@ -1385,7 +1415,7 @@ Materials accepted: Passenger tires without rims (residents; up to 4 free dumps/
 Hours: Recycling: Mon–Sat 9am–3pm. Regular waste disposal: Sat 9am–3pm. HHW: first Friday of each month only, 9am–3pm (next: Fri Dec 4, 2026). Bulky/tire drop-off for residents (limits apply)
 Fees: Free for qualifying resident drop-offs; fee may apply beyond tire/dump limits
 Official source: https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste
-Last checked: 2026-12-03
+Last checked: 2026-12-04
 TossMap page: https://tossmap.com/oh/cleveland/ridge-road-transfer-station/
 
 Name: Cuyahoga County Solid Waste District HQ (electronics drop-off bins)
@@ -1840,6 +1870,26 @@ Official source: https://www.swaco.org/disposal/facilities/recycling-convenience
 Last checked: 2026-11-23
 TossMap page: https://tossmap.com/oh/columbus/swaco-recycling-convenience-center/
 
+Name: Alum Creek Waste and Reuse Convenience Center
+City/state: Columbus, OH
+Address: 2100 Alum Creek Drive, Columbus, OH 43207
+Materials accepted: Electronics (desktop and notebook computers, printers, faxes, copiers, scanners, cell phones, tablets, keyboards, mice and computer accessories); recycling; food scraps; yard waste; good-condition clothing, shoes and furniture; bicycles; scrap metal and non-refrigerant appliances; used cooking oil; poor-condition furniture and mattresses; polystyrene. Not accepted: hazardous, flammable or explosive materials; tires, auto parts or motor oil; construction and demolition waste; refrigerated appliances; drums or cylinders; medical waste; commercial waste
+Hours: Tue–Sat 9am–5pm; closed Sun–Mon, holidays that fall Tue–Sat, and Tuesdays after Monday holidays (closed Fri Dec 25, 2026)
+Fees: Free for Columbus residents
+Official source: https://www.columbus.gov/Services/Trash-Recycling-Bulk-Collection/How-to-Dispose-or-Recycle/Other-Recycling-Options/Waste-and-Reuse-Convenience-Centers
+Last checked: 2026-12-04
+TossMap page: https://tossmap.com/oh/columbus/alum-creek-waste-and-reuse-convenience-center/
+
+Name: Georgesville Waste and Reuse Convenience Center
+City/state: Columbus, OH
+Address: 1550 Georgesville Road, Columbus, OH 43228
+Materials accepted: Electronics (desktop and notebook computers, printers, faxes, copiers, scanners, cell phones, tablets, keyboards, mice and computer accessories); recycling; food scraps; yard waste; good-condition clothing, shoes and furniture; bicycles; scrap metal and non-refrigerant appliances; used cooking oil; poor-condition furniture and mattresses; polystyrene. Not accepted: hazardous, flammable or explosive materials; tires, auto parts or motor oil; construction and demolition waste; refrigerated appliances; drums or cylinders; medical waste; commercial waste
+Hours: Tue–Sat 9am–5pm; closed Sun–Mon, holidays that fall Tue–Sat, and Tuesdays after Monday holidays (closed Fri Dec 25, 2026)
+Fees: Free for Columbus residents
+Official source: https://www.columbus.gov/Services/Trash-Recycling-Bulk-Collection/How-to-Dispose-or-Recycle/Other-Recycling-Options/Waste-and-Reuse-Convenience-Centers
+Last checked: 2026-12-04
+TossMap page: https://tossmap.com/oh/columbus/georgesville-waste-and-reuse-convenience-center/
+
 ## Oklahoma
 
 ### Oklahoma City, OK
@@ -1899,6 +1949,26 @@ Fees: Free for households (up to 35 gal/visit)
 Official source: https://www.oregonmetro.gov/waste-disposal-and-prevention/need-get-rid-something/household-hazardous-waste
 Last checked: 2026-11-02
 TossMap page: https://tossmap.com/or/portland/metro-south-hazardous-waste/
+
+Name: Metro Central Transfer Station (tires & e-waste)
+City/state: Portland, OR
+Address: 6161 NW 61st Ave, Portland, OR 97210
+Materials accepted: Tires from passenger vehicles and motorcycles (limit 15 per customer per day; bicycle, ATV, other small and solid-core tires are charged as garbage; no tractor, heavy-equipment or semi tires); electronics as an Oregon E-Cycles location (desktop and laptop computers, printers, televisions, monitors, tablets, keyboards and mice; intact or broken; limit 7 items per person per day); motor oil and antifreeze (gallon-or-smaller unbreakable containers with screw-on lids; limit 20 gallons per customer per day); metal appliances; coolant appliances (limit 5 per day); recyclables; garbage, wood, yard debris and organics. Not accepted: vehicles, asbestos-containing material, burned materials or wildfire ash, flat/built-up roofing, loads of liquids, petroleum-contaminated soil, radioactive metals, electric-vehicle batteries; mattresses and box springs (up to 4 per customer per day free)
+Hours: General public: daily 8am–5pm; closed Fourth of July, Thanksgiving, Christmas and New Year's Day
+Fees: Tires: $30 for the first tire, then $2 each without rims or $4 each with rims (weighed and charged the garbage rate once the per-tire fee passes the garbage minimum). Free for residential customers: electronics, recyclables, metal appliances, motor oil and antifreeze. Garbage: $51 minimum (loads up to 240 lb) or $176.70/ton plus a $30 staffed-scale transaction fee; coolant appliances $30 each. Cash, cards, Apple/Google Pay and checks; 2% processing fee on credit cards
+Official source: https://www.oregonmetro.gov/waste-disposal-and-prevention/need-get-rid-something/metro-central-transfer-station
+Last checked: 2026-12-04
+TossMap page: https://tossmap.com/or/portland/metro-central-transfer-station/
+
+Name: Metro South Transfer Station (tires & e-waste)
+City/state: Portland, OR
+Address: 2001 Washington St, Oregon City, OR 97045
+Materials accepted: Tires from passenger vehicles and motorcycles (limit 15 per customer per day; bicycle, ATV, other small and solid-core tires are charged as garbage; no tractor, heavy-equipment or semi tires); electronics as an Oregon E-Cycles location (desktop and laptop computers, printers, televisions, monitors, tablets, keyboards and mice; intact or broken; limit 7 items per person per day); motor oil and antifreeze (gallon-or-smaller unbreakable containers with screw-on lids; limit 20 gallons per customer per day); metal appliances; coolant appliances (limit 5 per day); recyclables; garbage, wood, yard debris and organics. Not accepted: vehicles, asbestos-containing material, burned materials or wildfire ash, flat/built-up roofing, loads of liquids, petroleum-contaminated soil, radioactive metals, electric-vehicle batteries
+Hours: General public: daily 8am–5pm; closed Fourth of July, Thanksgiving, Christmas and New Year's Day
+Fees: Tires: $30 for the first tire, then $2 each without rims or $4 each with rims (weighed and charged the garbage rate once the per-tire fee passes the garbage minimum). Free for residential customers: electronics, recyclables, metal appliances, motor oil and antifreeze. Garbage: $51 minimum (loads up to 240 lb) or $176.70/ton plus a $30 staffed-scale transaction fee; coolant appliances $30 each. Cash, cards, Apple/Google Pay and checks; 2% processing fee on credit cards
+Official source: https://www.oregonmetro.gov/waste-disposal-and-prevention/need-get-rid-something/metro-south-transfer-station
+Last checked: 2026-12-04
+TossMap page: https://tossmap.com/or/portland/metro-south-transfer-station/
 
 ## Pennsylvania
 
@@ -2521,7 +2591,7 @@ Materials accepted: Electronics: computers, laptops, monitors and TVs (including
 Hours: First Saturday of each month, 10am–2pm (next: Sat Dec 5, 2026)
 Fees: Fees apply to some items (e.g. computers/laptops with hard drives $5, LCD TV $25, CRT TV $28–$35, LCD monitor $10); many items free. Credit or debit cards only (no cash or checks)
 Official source: https://cvwma.com/cvwma-locations/henrico-2/
-Last checked: 2026-12-03
+Last checked: 2026-12-04
 TossMap page: https://tossmap.com/va/richmond/securis-first-saturday-electronics-recycling-henrico/
 
 Name: Hanover Route 301 Transfer Station
@@ -2621,7 +2691,7 @@ Materials accepted: Household hazardous waste (no fee): acids, drain cleaner, bl
 Hours: Event: Sat Mar 13, 2027, 9am–noon. Next listed date: Sat Oct 30, 2027, 9am–noon
 Fees: HHW and paper shredding free; CRT TVs $28 (27 inch or less) or $37 (over 27 inch); hard drive, phone and tablet shredding $8–$10.50 per item; other electronics $5.25–$40 per item
 Official source: https://cvwma.com/event/chesterfield-county-shred-e-cycle-and-household-hazardous-waste-recycling/
-Last checked: 2026-12-03
+Last checked: 2026-12-04
 TossMap page: https://tossmap.com/va/richmond/chesterfield-county-shred-e-cycle-hhw-event-fairgrounds/
 
 Name: Colonial Heights Recycling Center
@@ -2671,7 +2741,7 @@ Materials accepted: Electronics: computer systems and accessories, printers, cop
 Hours: Event: Sat Dec 12, 2026, 10am–1pm
 Fees: TVs: $28–$40 each depending on type and size (credit/debit card accepted)
 Official source: https://cvwma.com/event/henrico-county-e-cycling-and-paper-shredding-event/
-Last checked: 2026-12-03
+Last checked: 2026-12-04
 TossMap page: https://tossmap.com/va/richmond/henrico-county-e-cycling-shredding-event-western-government-center/
 
 ### Virginia Beach, VA

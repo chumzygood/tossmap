@@ -1158,6 +1158,69 @@ for m in M:
     for f in m["facilities"]:
         if f["name"] in REVERIFIED03: f["checked"]=D03
 
+# --- Dec 4 2026 daily pass additions (each verified against cited official source on 2026-12-04) ---
+D04="2026-12-04"
+MTS_ACC=("Tires from passenger vehicles and motorcycles (limit 15 per customer per day; bicycle, ATV, other small and solid-core tires are charged as garbage; no tractor, heavy-equipment or semi tires); "
+  "electronics as an Oregon E-Cycles location (desktop and laptop computers, printers, televisions, monitors, tablets, keyboards and mice; intact or broken; limit 7 items per person per day); "
+  "motor oil and antifreeze (gallon-or-smaller unbreakable containers with screw-on lids; limit 20 gallons per customer per day); metal appliances; coolant appliances (limit 5 per day); recyclables; garbage, wood, yard debris and organics. "
+  "Not accepted: vehicles, asbestos-containing material, burned materials or wildfire ash, flat/built-up roofing, loads of liquids, petroleum-contaminated soil, radioactive metals, electric-vehicle batteries")
+MTS_FEE=("Tires: $30 for the first tire, then $2 each without rims or $4 each with rims (weighed and charged the garbage rate once the per-tire fee passes the garbage minimum). "
+  "Free for residential customers: electronics, recyclables, metal appliances, motor oil and antifreeze. Garbage: $51 minimum (loads up to 240 lb) or $176.70/ton plus a $30 staffed-scale transaction fee; coolant appliances $30 each. "
+  "Cash, cards, Apple/Google Pay and checks; 2% processing fee on credit cards")
+MTS_NOTE=("Metro (greater Portland regional government) transfer station. Household hazardous waste goes to the co-located Metro hazardous waste facility, which has its own hours (listed separately). "
+  "Fees effective July 1, 2026 per Metro's 2026 transfer-station flyer (https://www.oregonmetro.gov/sites/default/files/2026-06/metro-transfer-stations-what-to-know-2026.pdf). 503-234-3000")
+add("Portland",
+  F("Metro Central Transfer Station (tires & e-waste)","6161 NW 61st Ave, Portland, OR 97210",
+    "General public: daily 8am–5pm; closed Fourth of July, Thanksgiving, Christmas and New Year's Day",
+    "https://www.oregonmetro.gov/waste-disposal-and-prevention/need-get-rid-something/metro-central-transfer-station",
+    MTS_ACC+"; mattresses and box springs (up to 4 per customer per day free)",MTS_FEE,MTS_NOTE,D04),
+  F("Metro South Transfer Station (tires & e-waste)","2001 Washington St, Oregon City, OR 97045",
+    "General public: daily 8am–5pm; closed Fourth of July, Thanksgiving, Christmas and New Year's Day",
+    "https://www.oregonmetro.gov/waste-disposal-and-prevention/need-get-rid-something/metro-south-transfer-station",
+    MTS_ACC,MTS_FEE,MTS_NOTE,D04))
+add("Atlanta",
+  F("Seminole Road Landfill (tires)","4203 Clevemont Road, Ellenwood, GA 30294",
+    "Mon–Fri 8am–5pm; Sat 8am–4pm (the County's recycling-program page lists Sat 8am–3:30pm; call ahead)",
+    "https://dekalbcountyga.gov/departments/public-works/solid-waste-management/bulky-items-and-special-collections",
+    "Tires; self-haul waste with pay-per-weight pricing; construction materials; appliances containing Freon; electronics recycling drop-off (County recycling-program page)",
+    "Tires: $3.50 each under 18 inches, $16 each over 18 inches, $30 each with rims. 2026 County fee schedule: minimum processing fee $14.70; appliances containing Freon $50.40 each; minimum scale fee $16.50 (0–250 lb), rising by weight to $99.80/ton over 1,999 lb",
+    "DeKalb County Department of Solid Waste Management landfill; the County lists it as a self-haul option for residents. DeKalb's bulky-item collection does not take tires. "
+    "Fee schedule: https://dekalbcountyga.gov/sites/default/files/2026-07/2026%20Landfill%2C%20Transfer%20Station%2C%20%26%20Animal%20Crematorium%20Fees%20-%20Final.pdf ; "
+    "electronics drop-off: https://dekalbcountyga.gov/departments/public-works/solid-waste-management/recycling-program . 404-687-4040",D04),
+  F("Cobb County Transfer Station (tires & electronics)","1897 County Services Parkway, Marietta, GA 30008",
+    "Mon–Fri 7am–5pm; Sat 7am–4pm; closed Sunday and county holidays",
+    "https://www.cobbcounty.gov/swb/waste-disposal",
+    "Household solid waste and construction/demolition debris; tires; mattresses; propane tanks; paint; aluminum scrap; antifreeze; carpet padding; used motor oil; refrigerators and Freon-containing appliances; "
+    "electronics for recycling (computers, CPUs, monitors, laptops, keyboards, printers, copiers, fax machines, scanners, phones, cell phones, cameras, stereos, VCRs, microwave ovens, rechargeable batteries, UPS battery back-ups and other listed devices). Televisions are not recycled and are charged regular tipping-floor fees",
+    "Cobb County residents: $14 minimum for the first 400 lb of household waste or C&D debris, then $0.03/lb; out-of-county: $70 minimum / $70 per ton. Tires $15 each; mattresses $16 each; propane tanks $15 each; paint $8 per gallon can (however full); Freon $5. Electronics recycling fee: call (770) 485-8940",
+    "Run by GFL Environmental for Cobb County. A valid Georgia driver's license is the only proof of residence accepted. Electronics list and TV rule from Keep Cobb Beautiful's recyclable-items page (https://www.cobbcounty.gov/keep-cobb-beautiful/recycling/recyclable-items); tell the scale operator you are bringing electronics. (770) 485-8940",D04))
+add("Boston",
+  F("Cambridge DPW Recycling Center (electronics & batteries)","147 Hampshire St, Cambridge, MA",
+    "Tue 4–7:30pm; Thu 4–7:30pm; Sat 9am–4pm",
+    "https://www.cambridgema.gov/services/recyclingcenter",
+    "Electronics (small appliances, computers, cell phones, string lights and other small electronics); batteries (sort alkaline from other batteries); fluorescent bulbs; mercury items (thermometers, thermostats); plastic bags; books; scrap metal items (no sealed containers, no appliances); bulky plastics; printer cartridges; blue-cart recyclables. "
+    "Not accepted: trash, propane tanks, fire extinguishers, chemical liquids (cleaners, glues, removers, car fluids, insecticides, pesticides), waste fuels (antifreeze, gasoline, kerosene, Sterno, motor oil), oil-based and latex paint",
+    "",
+    "City of Cambridge Department of Public Works, in the back right corner of the DPW yard. Open to Cambridge residents, and to Cambridge small businesses and non-profits with 50 or fewer employees; contact DPW before bringing more than 50 items. Neighborhood pop-up events resume in spring 2027. City Hall 617-349-4000",D04))
+CBUS_ACC=("Electronics (desktop and notebook computers, printers, faxes, copiers, scanners, cell phones, tablets, keyboards, mice and computer accessories); recycling; food scraps; yard waste; good-condition clothing, shoes and furniture; bicycles; scrap metal and non-refrigerant appliances; used cooking oil; poor-condition furniture and mattresses; polystyrene. "
+  "Not accepted: hazardous, flammable or explosive materials; tires, auto parts or motor oil; construction and demolition waste; refrigerated appliances; drums or cylinders; medical waste; commercial waste")
+CBUS_HRS="Tue–Sat 9am–5pm; closed Sun–Mon, holidays that fall Tue–Sat, and Tuesdays after Monday holidays (closed Fri Dec 25, 2026)"
+CBUS_SRC="https://www.columbus.gov/Services/Trash-Recycling-Bulk-Collection/How-to-Dispose-or-Recycle/Other-Recycling-Options/Waste-and-Reuse-Convenience-Centers"
+CBUS_NOTE="City of Columbus drive-up, self-service center. Columbus residents only, for materials from their homes; not open to commercial businesses or landscape companies. Household hazardous waste goes to SWACO's facility at 645 E. 8th Ave. 311 or (614) 645-3111"
+add("Columbus",
+  F("Alum Creek Waste and Reuse Convenience Center","2100 Alum Creek Drive, Columbus, OH 43207",CBUS_HRS,CBUS_SRC,CBUS_ACC,"Free for Columbus residents",CBUS_NOTE,D04),
+  F("Georgesville Waste and Reuse Convenience Center","1550 Georgesville Road, Columbus, OH 43228",CBUS_HRS,CBUS_SRC,CBUS_ACC,"Free for Columbus residents",CBUS_NOTE,D04))
+# Re-verified against the official page on 2026-12-04 (event dates unchanged: Baltimore Dec 4–5 (Dec 4 is today),
+# Cleveland first Friday Dec 4 (today), CVWMA/Securis Dec 5, DC Dec 12 (still the only upcoming date on DPW's Eventbrite
+# list), Henrico Dec 12, Chesterfield Mar 13 and Oct 30, 2027). No listed event has passed yet.
+REVERIFIED04={"Sisson Street Residential Recycling Center (HHW days)","DPW Special Waste Collection Event – RFK Stadium Lot 8",
+  "Carr Center (Division of Waste)","Ridge Road Transfer Station","Securis First Saturday Electronics Recycling (CVWMA)",
+  "Chesterfield County Shred, E-Cycle & HHW Recycling Event (Fairgrounds)",
+  "Henrico County E-Cycling & Paper Shredding Event (Western Government Center)"}
+for m in M:
+    for f in m["facilities"]:
+        if f["name"] in REVERIFIED04: f["checked"]=D04
+
 # Stable facility URLs and reviewed answers live in a separate source-backed seed file.
 # A changed listing invalidates old answers instead of silently carrying them forward.
 import hashlib, re

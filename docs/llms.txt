@@ -1,8 +1,8 @@
 # TossMap
 
-> Every TossMap listing is verified against an official government or facility-operator source. Each of the 259 sites includes that source link and a last-checked date. The data is unique because it is a source-backed, dated record — not an unverified aggregate. TossMap does not operate the listed facilities.
+> Every TossMap listing is verified against an official government or facility-operator source. Each of the 266 sites includes that source link and a last-checked date. The data is unique because it is a source-backed, dated record — not an unverified aggregate. TossMap does not operate the listed facilities.
 
-TossMap lists 259 drop-off sites across 54 US metro areas in 31 states. Listings include accepted materials, addresses, hours, fees and eligibility notes when the official source provides them. Rules and hours can change. Confirm with the linked operator before driving; a listing does not guarantee acceptance, availability or free service. Do not treat household waste listings as permission to bring commercial waste.
+TossMap lists 266 drop-off sites across 54 US metro areas in 31 states. Listings include accepted materials, addresses, hours, fees and eligibility notes when the official source provides them. Rules and hours can change. Confirm with the linked operator before driving; a listing does not guarantee acceptance, availability or free service. Do not treat household waste listings as permission to bring commercial waste.
 
 A complete plain-text dump of every listing is in [llms-full.txt](https://tossmap.com/llms-full.txt).
 API for agents: https://api.tossmap.com/llms.txt — paid per call in USDC via x402; free coverage checks and 3 free searches/day. After that, searches cost $0.01, facility records $0.005, and the full dataset snapshot $2. A one-city snapshot costs $0.25 at GET https://api.tossmap.com/v1/snapshot/{metro} and returns every listing for one metro. Metro slugs are listed at https://api.tossmap.com/v1/coverage.
@@ -10,11 +10,11 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 
 ## Find a drop-off
 - [Cities and materials](https://tossmap.com/): directory index
-- [Paint](https://tossmap.com/paint/): 155 official listings in 50 metro areas
-- [Electronics (e-waste)](https://tossmap.com/e-waste/): 159 official listings in 40 metro areas
-- [Tires](https://tossmap.com/tires/): 144 official listings in 35 metro areas
-- [Batteries](https://tossmap.com/batteries/): 168 official listings in 52 metro areas
-- [Motor oil](https://tossmap.com/motor-oil/): 126 official listings in 37 metro areas
+- [Paint](https://tossmap.com/paint/): 156 official listings in 50 metro areas
+- [Electronics (e-waste)](https://tossmap.com/e-waste/): 166 official listings in 41 metro areas
+- [Tires](https://tossmap.com/tires/): 148 official listings in 36 metro areas
+- [Batteries](https://tossmap.com/batteries/): 170 official listings in 53 metro areas
+- [Motor oil](https://tossmap.com/motor-oil/): 131 official listings in 39 metro areas
 - [Household chemicals](https://tossmap.com/household-chemicals/): 142 official listings in 48 metro areas
 
 ## Cities
@@ -79,6 +79,8 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 - [Don Reservoir Convenience Center — Albuquerque, NM](https://tossmap.com/nm/albuquerque/don-reservoir-convenience-center/)
 - [Montessa Park Convenience Center — Albuquerque, NM](https://tossmap.com/nm/albuquerque/montessa-park-convenience-center/)
 - [CHaRM – Center for Hard to Recycle Materials — Atlanta, GA](https://tossmap.com/ga/atlanta/charm-center-for-hard-to-recycle-materials/)
+- [Seminole Road Landfill (tires) — Atlanta, GA](https://tossmap.com/ga/atlanta/seminole-road-landfill-dekalb-county/)
+- [Cobb County Transfer Station (tires & electronics) — Atlanta, GA](https://tossmap.com/ga/atlanta/cobb-county-transfer-station/)
 - [Recycle & Reuse Drop-off Center — Austin, TX](https://tossmap.com/tx/austin/recycle-reuse-drop-off-center/)
 - [Sisson Street Residential Recycling Center (HHW days) — Baltimore, MD](https://tossmap.com/md/baltimore/sisson-street-residential-recycling-center-hhw-days/)
 - [Eastern Residential Recycling Center — Baltimore, MD](https://tossmap.com/md/baltimore/eastern-residential-recycling-center/)
@@ -88,6 +90,7 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 - [Baltimore County Central Acceptance Facility (Cockeysville) — Baltimore, MD](https://tossmap.com/md/baltimore/baltimore-county-central-acceptance-facility-cockeysville/)
 - [Baltimore County Western Acceptance Facility (Halethorpe) — Baltimore, MD](https://tossmap.com/md/baltimore/baltimore-county-western-acceptance-facility-halethorpe/)
 - [Zero Waste Day Drop-Off – Millennium Park — Boston, MA](https://tossmap.com/ma/boston/zero-waste-day-drop-off-millennium-park/)
+- [Cambridge DPW Recycling Center (electronics & batteries) — Boston, MA](https://tossmap.com/ma/boston/cambridge-dpw-recycling-center/)
 - [Compost Central Disposal & Recycling Center — Charlotte, NC](https://tossmap.com/nc/charlotte/compost-central-disposal-recycling-center/)
 - [Foxhole Disposal & Recycling Center — Charlotte, NC](https://tossmap.com/nc/charlotte/foxhole-disposal-recycling-center/)
 - [Hickory Grove Disposal & Recycling Center — Charlotte, NC](https://tossmap.com/nc/charlotte/hickory-grove-disposal-recycling-center/)
@@ -142,6 +145,8 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 - [RET3 Job Corp. (electronics drop-off) — Cleveland, OH](https://tossmap.com/oh/cleveland/ret3-job-corp-electronics-drop-off/)
 - [SWACO Household Hazardous Waste Drop-Off — Columbus, OH](https://tossmap.com/oh/columbus/swaco-household-hazardous-waste-drop-off/)
 - [SWACO Recycling Convenience Center — Columbus, OH](https://tossmap.com/oh/columbus/swaco-recycling-convenience-center/)
+- [Alum Creek Waste and Reuse Convenience Center — Columbus, OH](https://tossmap.com/oh/columbus/alum-creek-waste-and-reuse-convenience-center/)
+- [Georgesville Waste and Reuse Convenience Center — Columbus, OH](https://tossmap.com/oh/columbus/georgesville-waste-and-reuse-convenience-center/)
 - [Dallas County Home Chemical Collection Center — Dallas, TX](https://tossmap.com/tx/dallas/dallas-county-home-chemical-collection-center/)
 - [McCommas Bluff Landfill — Dallas, TX](https://tossmap.com/tx/dallas/mccommas-bluff-landfill/)
 - [Northwest (Bachman) Transfer Station — Dallas, TX](https://tossmap.com/tx/dallas/northwest-bachman-transfer-station/)
@@ -257,6 +262,8 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 - [Noble Environmental HHW & Electronics Drop-off — Pittsburgh, PA](https://tossmap.com/pa/pittsburgh/noble-environmental-hhw-electronics-drop-off/)
 - [Metro Central Hazardous Waste — Portland, OR](https://tossmap.com/or/portland/metro-central-hazardous-waste/)
 - [Metro South Hazardous Waste — Portland, OR](https://tossmap.com/or/portland/metro-south-hazardous-waste/)
+- [Metro Central Transfer Station (tires & e-waste) — Portland, OR](https://tossmap.com/or/portland/metro-central-transfer-station/)
+- [Metro South Transfer Station (tires & e-waste) — Portland, OR](https://tossmap.com/or/portland/metro-south-transfer-station/)
 - [North Wake HHW Facility — Raleigh, NC](https://tossmap.com/nc/raleigh/north-wake-hhw-facility/)
 - [South Wake HHW Facility — Raleigh, NC](https://tossmap.com/nc/raleigh/south-wake-hhw-facility/)
 - [East Wake HHW Facility — Raleigh, NC](https://tossmap.com/nc/raleigh/east-wake-hhw-facility/)
