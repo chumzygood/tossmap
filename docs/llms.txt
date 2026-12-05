@@ -1,8 +1,8 @@
 # TossMap
 
-> Every TossMap listing is verified against an official government or facility-operator source. Each of the 266 sites includes that source link and a last-checked date. The data is unique because it is a source-backed, dated record — not an unverified aggregate. TossMap does not operate the listed facilities.
+> Every TossMap listing is verified against an official government or facility-operator source. Each of the 272 sites includes that source link and a last-checked date. The data is unique because it is a source-backed, dated record — not an unverified aggregate. TossMap does not operate the listed facilities.
 
-TossMap lists 266 drop-off sites across 54 US metro areas in 31 states. Listings include accepted materials, addresses, hours, fees and eligibility notes when the official source provides them. Rules and hours can change. Confirm with the linked operator before driving; a listing does not guarantee acceptance, availability or free service. Do not treat household waste listings as permission to bring commercial waste.
+TossMap lists 272 drop-off sites across 54 US metro areas in 31 states. Listings include accepted materials, addresses, hours, fees and eligibility notes when the official source provides them. Rules and hours can change. Confirm with the linked operator before driving; a listing does not guarantee acceptance, availability or free service. Do not treat household waste listings as permission to bring commercial waste.
 
 A complete plain-text dump of every listing is in [llms-full.txt](https://tossmap.com/llms-full.txt).
 API for agents: https://api.tossmap.com/llms.txt — paid per call in USDC via x402; free coverage checks and 3 free searches/day. After that, searches cost $0.01, facility records $0.005, and the full dataset snapshot $2. A one-city snapshot costs $0.25 at GET https://api.tossmap.com/v1/snapshot/{metro} and returns every listing for one metro. Metro slugs are listed at https://api.tossmap.com/v1/coverage.
@@ -10,11 +10,11 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 
 ## Find a drop-off
 - [Cities and materials](https://tossmap.com/): directory index
-- [Paint](https://tossmap.com/paint/): 156 official listings in 50 metro areas
-- [Electronics (e-waste)](https://tossmap.com/e-waste/): 166 official listings in 41 metro areas
-- [Tires](https://tossmap.com/tires/): 148 official listings in 36 metro areas
-- [Batteries](https://tossmap.com/batteries/): 170 official listings in 53 metro areas
-- [Motor oil](https://tossmap.com/motor-oil/): 131 official listings in 39 metro areas
+- [Paint](https://tossmap.com/paint/): 158 official listings in 50 metro areas
+- [Electronics (e-waste)](https://tossmap.com/e-waste/): 173 official listings in 43 metro areas
+- [Tires](https://tossmap.com/tires/): 157 official listings in 39 metro areas
+- [Batteries](https://tossmap.com/batteries/): 172 official listings in 53 metro areas
+- [Motor oil](https://tossmap.com/motor-oil/): 133 official listings in 39 metro areas
 - [Household chemicals](https://tossmap.com/household-chemicals/): 142 official listings in 48 metro areas
 
 ## Cities
@@ -226,6 +226,8 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 - [Moody Drive Trash and Recycling Center — Miami, FL](https://tossmap.com/fl/miami/moody-drive-trash-and-recycling-center/)
 - [MMSD South Drop Off Center — Milwaukee, WI](https://tossmap.com/wi/milwaukee/mmsd-south-drop-off-center/)
 - [MMSD 13th Street Drop Off — Milwaukee, WI](https://tossmap.com/wi/milwaukee/mmsd-13th-street-drop-off/)
+- [City of Milwaukee Industrial Road Drop Off Center (tires & e-waste) — Milwaukee, WI](https://tossmap.com/wi/milwaukee/city-of-milwaukee-industrial-road-drop-off-center/)
+- [City of Milwaukee Lincoln Avenue Drop Off Center (tires & e-waste) — Milwaukee, WI](https://tossmap.com/wi/milwaukee/city-of-milwaukee-lincoln-avenue-drop-off-center/)
 - [Hennepin County Drop-off – Brooklyn Park — Minneapolis, MN](https://tossmap.com/mn/minneapolis/hennepin-county-drop-off-brooklyn-park/)
 - [Hennepin County Drop-off – Bloomington — Minneapolis, MN](https://tossmap.com/mn/minneapolis/hennepin-county-drop-off-bloomington/)
 - [East Convenience Center — Nashville, TN](https://tossmap.com/tn/nashville/east-convenience-center/)
@@ -260,6 +262,9 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 - [North Gateway Transfer Station — Phoenix, AZ](https://tossmap.com/az/phoenix/north-gateway-transfer-station/)
 - [27th Avenue Transfer Station — Phoenix, AZ](https://tossmap.com/az/phoenix/27th-avenue-transfer-station/)
 - [Noble Environmental HHW & Electronics Drop-off — Pittsburgh, PA](https://tossmap.com/pa/pittsburgh/noble-environmental-hhw-electronics-drop-off/)
+- [East End DPW 2nd Division Drop-Off (tires) — Pittsburgh, PA](https://tossmap.com/pa/pittsburgh/east-end-dpw-2nd-division-drop-off-tires/)
+- [Hazelwood DPW 3rd Division Drop-Off (tires) — Pittsburgh, PA](https://tossmap.com/pa/pittsburgh/hazelwood-dpw-3rd-division-drop-off-tires/)
+- [West End DPW 5th Division Drop-Off (tires) — Pittsburgh, PA](https://tossmap.com/pa/pittsburgh/west-end-dpw-5th-division-drop-off-tires/)
 - [Metro Central Hazardous Waste — Portland, OR](https://tossmap.com/or/portland/metro-central-hazardous-waste/)
 - [Metro South Hazardous Waste — Portland, OR](https://tossmap.com/or/portland/metro-south-hazardous-waste/)
 - [Metro Central Transfer Station (tires & e-waste) — Portland, OR](https://tossmap.com/or/portland/metro-central-transfer-station/)
@@ -298,6 +303,7 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 - [Charles City County Munford Road Convenience Center — Richmond, VA](https://tossmap.com/va/richmond/charles-city-munford-road-convenience-center/)
 - [Dinwiddie Convenience Center — Richmond, VA](https://tossmap.com/va/richmond/dinwiddie-convenience-center/)
 - [Henrico County E-Cycling & Paper Shredding Event (Western Government Center) — Richmond, VA](https://tossmap.com/va/richmond/henrico-county-e-cycling-shredding-event-western-government-center/)
+- [Richmond Bring One for the Chipper (tree, shredding & e-cycling event) — Richmond, VA](https://tossmap.com/va/richmond/richmond-bring-one-for-the-chipper-e-cycling-event/)
 - [Agua Mansa Permanent HHW Facility — Riverside, CA](https://tossmap.com/ca/riverside/agua-mansa-permanent-hhw-facility/)
 - [Lake Elsinore HHW Facility — Riverside, CA](https://tossmap.com/ca/riverside/lake-elsinore-hhw-facility/)
 - [Palm Springs HHW Facility — Riverside, CA](https://tossmap.com/ca/riverside/palm-springs-hhw-facility/)

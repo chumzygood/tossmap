@@ -26,6 +26,7 @@ https://tossmap.com/va/richmond/hopewell-citizens-convenience-center/
 https://tossmap.com/va/richmond/charles-city-munford-road-convenience-center/
 https://tossmap.com/va/richmond/dinwiddie-convenience-center/
 https://tossmap.com/va/richmond/henrico-county-e-cycling-shredding-event-western-government-center/
+https://tossmap.com/va/richmond/richmond-bring-one-for-the-chipper-e-cycling-event/
 https://tossmap.com/pa/philadelphia/sanitation-convenience-center-port-richmond/
 https://tossmap.com/pa/philadelphia/sanitation-convenience-center-northwest-philadelphia/
 https://tossmap.com/pa/philadelphia/sanitation-convenience-center-northeast-philadelphia/
@@ -202,6 +203,14 @@ https://tossmap.com/ca/fresno/environmental-compliance-center/
 https://tossmap.com/ca/fresno/cedar-avenue-recycling-transfer-station-carts/
 https://tossmap.com/ca/fresno/american-avenue-disposal-site/
 https://tossmap.com/ca/fresno/city-of-clovis-hhw-drop-off-center/
+https://tossmap.com/wi/milwaukee/mmsd-south-drop-off-center/
+https://tossmap.com/wi/milwaukee/mmsd-13th-street-drop-off/
+https://tossmap.com/wi/milwaukee/city-of-milwaukee-industrial-road-drop-off-center/
+https://tossmap.com/wi/milwaukee/city-of-milwaukee-lincoln-avenue-drop-off-center/
+https://tossmap.com/pa/pittsburgh/noble-environmental-hhw-electronics-drop-off/
+https://tossmap.com/pa/pittsburgh/east-end-dpw-2nd-division-drop-off-tires/
+https://tossmap.com/pa/pittsburgh/hazelwood-dpw-3rd-division-drop-off-tires/
+https://tossmap.com/pa/pittsburgh/west-end-dpw-5th-division-drop-off-tires/
 https://tossmap.com/or/portland/metro-central-hazardous-waste/
 https://tossmap.com/or/portland/metro-south-hazardous-waste/
 https://tossmap.com/or/portland/metro-central-transfer-station/
@@ -242,8 +251,6 @@ https://tossmap.com/nv/las-vegas/republic-services-hhw-north-las-vegas/
 https://tossmap.com/nv/las-vegas/republic-services-hhw-henderson/
 https://tossmap.com/tn/memphis/shelby-county-hhw-facility/
 https://tossmap.com/tn/memphis/collins-yard-convenience-center/
-https://tossmap.com/wi/milwaukee/mmsd-south-drop-off-center/
-https://tossmap.com/wi/milwaukee/mmsd-13th-street-drop-off/
 https://tossmap.com/mn/minneapolis/hennepin-county-drop-off-brooklyn-park/
 https://tossmap.com/mn/minneapolis/hennepin-county-drop-off-bloomington/
 https://tossmap.com/ca/san-diego/hhw-transfer-facility-miramar-landfill/
@@ -262,5 +269,4 @@ https://tossmap.com/tx/austin/recycle-reuse-drop-off-center/
 https://tossmap.com/oh/cincinnati/cincinnati-recycling-reuse-hub/
 https://tossmap.com/ok/oklahoma-city/household-hazardous-waste-collection-center/
 https://tossmap.com/ne/omaha/under-the-sink/
-https://tossmap.com/pa/pittsburgh/noble-environmental-hhw-electronics-drop-off/
 https://tossmap.com/ca/san-jose/santa-clara-county-hhw-san-jose/

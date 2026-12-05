@@ -2144,28 +2144,28 @@
     "evidence": "Mecklenburg residents; no business HHW; tell staff you have hazardous materials"
    },
    "id_required": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "Mecklenburg County Recycling and Disposal Centers page, Full-Service Recycling Centers (https://wipeoutwaste.mecknc.gov/where-can-i-recycle, fetched 2026-12-05): “You will be asked to show your driver's license or other proof that you live within Mecklenburg County.”"
    },
    "appointment_required": {
     "answer": "not stated by source",
     "evidence": ""
    },
    "fee_charged": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "Mecklenburg County Recycling and Disposal Centers page, Full-Service Recycling Centers (https://wipeoutwaste.mecknc.gov/where-can-i-recycle, fetched 2026-12-05): “If you have more than 5 bags, or if you are a commercial entity, you will need to go to the fee booth to be charged. Residential and commercial fees now apply for the disposal of bulky waste, construction and demolition, and yard waste.”"
    },
    "tires": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "Mecklenburg County Recycling and Disposal Centers page, Full-Service Recycling Centers (https://wipeoutwaste.mecknc.gov/where-can-i-recycle, fetched 2026-12-05): Acceptable items include “Tires (5 tire Limit)”."
    },
    "paint": {
     "answer": "yes",
     "evidence": "Household hazardous waste (paint, chemicals, pesticides, automotive fluids, batteries, bulbs)"
    },
    "e_waste": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "Mecklenburg County Recycling and Disposal Centers page, Full-Service Recycling Centers (https://wipeoutwaste.mecknc.gov/where-can-i-recycle, fetched 2026-12-05): “County residents can take their recyclable materials, yard waste, bulky waste, electronic waste, and household hazardous waste to any of the four full-service drop-off centers Monday - Saturday from 7 a.m. - 4 p.m.” Mecklenburg County Electronic Waste Disposal page (https://wipeoutwaste.mecknc.gov/services/electronic-waste-disposal, fetched 2026-12-05): “Mecklenburg County will process residential plug-in type electronics at no cost when you bring them to one of the full service drop off centers. There is a limit of 2 TVs or monitors.”"
    },
    "batteries": {
     "answer": "yes",
@@ -2180,15 +2180,15 @@
     "evidence": "Household hazardous waste (paint, chemicals, pesticides, automotive fluids, batteries, bulbs)"
    },
    "quantity_limits": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "Mecklenburg County Recycling and Disposal Centers page, Full-Service Recycling Centers (https://wipeoutwaste.mecknc.gov/where-can-i-recycle, fetched 2026-12-05): Acceptable items include “Tires (5 tire Limit)” and “Computer Equipment (CPU's, monitors, laptops, printers, peripherals) – Limit 2”. Mecklenburg County Electronic Waste Disposal page (https://wipeoutwaste.mecknc.gov/services/electronic-waste-disposal, fetched 2026-12-05): “There is a limit of 2 TVs or monitors.”"
    },
    "businesses_accepted": {
     "answer": "no",
     "evidence": "Mecklenburg residents; no business HHW; tell staff you have hazardous materials"
    }
   },
-  "questions_reviewed": "2026-11-10"
+  "questions_reviewed": "2026-12-05"
  },
  "NC|Charlotte|Foxhole Disposal & Recycling Center": {
   "slug": "foxhole-disposal-recycling-center",
@@ -2202,28 +2202,28 @@
     "evidence": "Mecklenburg residents; no business HHW; tell staff you have hazardous materials"
    },
    "id_required": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "Mecklenburg County Recycling and Disposal Centers page, Full-Service Recycling Centers (https://wipeoutwaste.mecknc.gov/where-can-i-recycle, fetched 2026-12-05): “You will be asked to show your driver's license or other proof that you live within Mecklenburg County.”"
    },
    "appointment_required": {
     "answer": "not stated by source",
     "evidence": ""
    },
    "fee_charged": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "Mecklenburg County Recycling and Disposal Centers page, Full-Service Recycling Centers (https://wipeoutwaste.mecknc.gov/where-can-i-recycle, fetched 2026-12-05): “If you have more than 5 bags, or if you are a commercial entity, you will need to go to the fee booth to be charged. Residential and commercial fees now apply for the disposal of bulky waste, construction and demolition, and yard waste.”"
    },
    "tires": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "Mecklenburg County Recycling and Disposal Centers page, Full-Service Recycling Centers (https://wipeoutwaste.mecknc.gov/where-can-i-recycle, fetched 2026-12-05): Acceptable items include “Tires (5 tire Limit)”."
    },
    "paint": {
     "answer": "yes",
     "evidence": "Household hazardous waste (paint, chemicals, pesticides, automotive fluids, batteries, bulbs)"
    },
    "e_waste": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "Mecklenburg County Recycling and Disposal Centers page, Full-Service Recycling Centers (https://wipeoutwaste.mecknc.gov/where-can-i-recycle, fetched 2026-12-05): “County residents can take their recyclable materials, yard waste, bulky waste, electronic waste, and household hazardous waste to any of the four full-service drop-off centers Monday - Saturday from 7 a.m. - 4 p.m.” Mecklenburg County Electronic Waste Disposal page (https://wipeoutwaste.mecknc.gov/services/electronic-waste-disposal, fetched 2026-12-05): “Mecklenburg County will process residential plug-in type electronics at no cost when you bring them to one of the full service drop off centers. There is a limit of 2 TVs or monitors.”"
    },
    "batteries": {
     "answer": "yes",
@@ -2238,15 +2238,15 @@
     "evidence": "Household hazardous waste (paint, chemicals, pesticides, automotive fluids, batteries, bulbs)"
    },
    "quantity_limits": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "Mecklenburg County Recycling and Disposal Centers page, Full-Service Recycling Centers (https://wipeoutwaste.mecknc.gov/where-can-i-recycle, fetched 2026-12-05): Acceptable items include “Tires (5 tire Limit)” and “Computer Equipment (CPU's, monitors, laptops, printers, peripherals) – Limit 2”. Mecklenburg County Electronic Waste Disposal page (https://wipeoutwaste.mecknc.gov/services/electronic-waste-disposal, fetched 2026-12-05): “There is a limit of 2 TVs or monitors.”"
    },
    "businesses_accepted": {
     "answer": "no",
     "evidence": "Mecklenburg residents; no business HHW; tell staff you have hazardous materials"
    }
   },
-  "questions_reviewed": "2026-11-10"
+  "questions_reviewed": "2026-12-05"
  },
  "NC|Charlotte|Hickory Grove Disposal & Recycling Center": {
   "slug": "hickory-grove-disposal-recycling-center",
@@ -2260,28 +2260,28 @@
     "evidence": "Mecklenburg residents; no business HHW; tell staff you have hazardous materials"
    },
    "id_required": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "Mecklenburg County Recycling and Disposal Centers page, Full-Service Recycling Centers (https://wipeoutwaste.mecknc.gov/where-can-i-recycle, fetched 2026-12-05): “You will be asked to show your driver's license or other proof that you live within Mecklenburg County.”"
    },
    "appointment_required": {
     "answer": "not stated by source",
     "evidence": ""
    },
    "fee_charged": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "Mecklenburg County Recycling and Disposal Centers page, Full-Service Recycling Centers (https://wipeoutwaste.mecknc.gov/where-can-i-recycle, fetched 2026-12-05): “If you have more than 5 bags, or if you are a commercial entity, you will need to go to the fee booth to be charged. Residential and commercial fees now apply for the disposal of bulky waste, construction and demolition, and yard waste.”"
    },
    "tires": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "Mecklenburg County Recycling and Disposal Centers page, Full-Service Recycling Centers (https://wipeoutwaste.mecknc.gov/where-can-i-recycle, fetched 2026-12-05): Acceptable items include “Tires (5 tire Limit)”."
    },
    "paint": {
     "answer": "yes",
     "evidence": "Household hazardous waste (paint, chemicals, pesticides, automotive fluids, batteries, bulbs)"
    },
    "e_waste": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "Mecklenburg County Recycling and Disposal Centers page, Full-Service Recycling Centers (https://wipeoutwaste.mecknc.gov/where-can-i-recycle, fetched 2026-12-05): “County residents can take their recyclable materials, yard waste, bulky waste, electronic waste, and household hazardous waste to any of the four full-service drop-off centers Monday - Saturday from 7 a.m. - 4 p.m.” Mecklenburg County Electronic Waste Disposal page (https://wipeoutwaste.mecknc.gov/services/electronic-waste-disposal, fetched 2026-12-05): “Mecklenburg County will process residential plug-in type electronics at no cost when you bring them to one of the full service drop off centers. There is a limit of 2 TVs or monitors.”"
    },
    "batteries": {
     "answer": "yes",
@@ -2296,15 +2296,15 @@
     "evidence": "Household hazardous waste (paint, chemicals, pesticides, automotive fluids, batteries, bulbs)"
    },
    "quantity_limits": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "Mecklenburg County Recycling and Disposal Centers page, Full-Service Recycling Centers (https://wipeoutwaste.mecknc.gov/where-can-i-recycle, fetched 2026-12-05): Acceptable items include “Tires (5 tire Limit)” and “Computer Equipment (CPU's, monitors, laptops, printers, peripherals) – Limit 2”. Mecklenburg County Electronic Waste Disposal page (https://wipeoutwaste.mecknc.gov/services/electronic-waste-disposal, fetched 2026-12-05): “There is a limit of 2 TVs or monitors.”"
    },
    "businesses_accepted": {
     "answer": "no",
     "evidence": "Mecklenburg residents; no business HHW; tell staff you have hazardous materials"
    }
   },
-  "questions_reviewed": "2026-11-10"
+  "questions_reviewed": "2026-12-05"
  },
  "NC|Charlotte|North Mecklenburg Disposal & Recycling Center": {
   "slug": "north-mecklenburg-disposal-recycling-center",
@@ -2318,28 +2318,28 @@
     "evidence": "Mecklenburg residents; no business HHW; tell staff you have hazardous materials"
    },
    "id_required": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "Mecklenburg County Recycling and Disposal Centers page, Full-Service Recycling Centers (https://wipeoutwaste.mecknc.gov/where-can-i-recycle, fetched 2026-12-05): “You will be asked to show your driver's license or other proof that you live within Mecklenburg County.”"
    },
    "appointment_required": {
     "answer": "not stated by source",
     "evidence": ""
    },
    "fee_charged": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "Mecklenburg County Recycling and Disposal Centers page, Full-Service Recycling Centers (https://wipeoutwaste.mecknc.gov/where-can-i-recycle, fetched 2026-12-05): “If you have more than 5 bags, or if you are a commercial entity, you will need to go to the fee booth to be charged. Residential and commercial fees now apply for the disposal of bulky waste, construction and demolition, and yard waste.”"
    },
    "tires": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "Mecklenburg County Recycling and Disposal Centers page, Full-Service Recycling Centers (https://wipeoutwaste.mecknc.gov/where-can-i-recycle, fetched 2026-12-05): Acceptable items include “Tires (5 tire Limit)”."
    },
    "paint": {
     "answer": "yes",
     "evidence": "Household hazardous waste (paint, chemicals, pesticides, automotive fluids, batteries, bulbs)"
    },
    "e_waste": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "Mecklenburg County Recycling and Disposal Centers page, Full-Service Recycling Centers (https://wipeoutwaste.mecknc.gov/where-can-i-recycle, fetched 2026-12-05): “County residents can take their recyclable materials, yard waste, bulky waste, electronic waste, and household hazardous waste to any of the four full-service drop-off centers Monday - Saturday from 7 a.m. - 4 p.m.” Mecklenburg County Electronic Waste Disposal page (https://wipeoutwaste.mecknc.gov/services/electronic-waste-disposal, fetched 2026-12-05): “Mecklenburg County will process residential plug-in type electronics at no cost when you bring them to one of the full service drop off centers. There is a limit of 2 TVs or monitors.”"
    },
    "batteries": {
     "answer": "yes",
@@ -2354,15 +2354,15 @@
     "evidence": "Household hazardous waste (paint, chemicals, pesticides, automotive fluids, batteries, bulbs)"
    },
    "quantity_limits": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "Mecklenburg County Recycling and Disposal Centers page, Full-Service Recycling Centers (https://wipeoutwaste.mecknc.gov/where-can-i-recycle, fetched 2026-12-05): Acceptable items include “Tires (5 tire Limit)” and “Computer Equipment (CPU's, monitors, laptops, printers, peripherals) – Limit 2”. Mecklenburg County Electronic Waste Disposal page (https://wipeoutwaste.mecknc.gov/services/electronic-waste-disposal, fetched 2026-12-05): “There is a limit of 2 TVs or monitors.”"
    },
    "businesses_accepted": {
     "answer": "no",
     "evidence": "Mecklenburg residents; no business HHW; tell staff you have hazardous materials"
    }
   },
-  "questions_reviewed": "2026-11-10"
+  "questions_reviewed": "2026-12-05"
  },
  "WA|Seattle|North Seattle HHW Facility": {
   "slug": "north-seattle-hhw-facility",
@@ -3005,7 +3005,7 @@
   "slug": "dpw-special-waste-collection-event-rfk-stadium-lot-8",
   "operator": "not stated by source",
   "source": "https://dpw.dc.gov/specialwaste",
-  "source_checked": "2026-12-04",
+  "source_checked": "2026-12-05",
   "listing_fingerprint": "3cce5280546fd7f5402893d06e443c3764c18a67cf9478d558cfd5acacd92962",
   "questions": {
    "residents_only": {
@@ -3756,7 +3756,7 @@
   "slug": "sisson-street-residential-recycling-center-hhw-days",
   "operator": "not stated by source",
   "source": "https://www.baltimorecity.gov/publicworks/recycling-services/household-hazardous-waste-recycling",
-  "source_checked": "2026-12-04",
+  "source_checked": "2026-12-05",
   "listing_fingerprint": "318c7d7e979e297128ceb0a17516118269fdaa7fcbac89846caa312d1448952b",
   "questions": {
    "residents_only": {
@@ -5793,8 +5793,8 @@
   "slug": "carr-center-division-of-waste",
   "operator": "not stated by source",
   "source": "https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste",
-  "source_checked": "2026-12-04",
-  "listing_fingerprint": "4ad530d9788cd4468e8e8f28795e0091f72248f4a84bdbdf24a8f26c2820a956",
+  "source_checked": "2026-12-05",
+  "listing_fingerprint": "a82b43ef53a8a0f9dab0b736360e7012ca151d09ae3e6d271888bb5dd88f031f",
   "questions": {
    "residents_only": {
     "answer": "yes",
@@ -5851,8 +5851,8 @@
   "slug": "ridge-road-transfer-station",
   "operator": "not stated by source",
   "source": "https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste",
-  "source_checked": "2026-12-04",
-  "listing_fingerprint": "8faa0e6a7049ca9f7444519102fe20c5f240cf2b0cd08cad06684154e484b398",
+  "source_checked": "2026-12-05",
+  "listing_fingerprint": "b151d3e796f34cfb5bcff26658fd3882889dc431e3a6f2ddb735d00569ef3389",
   "questions": {
    "residents_only": {
     "answer": "yes",
@@ -9442,7 +9442,7 @@
   "slug": "securis-first-saturday-electronics-recycling-henrico",
   "operator": "Securis (Central Virginia Waste Management Authority electronics recycling contractor)",
   "source": "https://cvwma.com/cvwma-locations/henrico-2/",
-  "source_checked": "2026-12-04",
+  "source_checked": "2026-12-05",
   "listing_fingerprint": "ba331cf93621b0fcfe1009a66b9e2d7768fedbe6fbc3f0775b3af0115ac76ad2",
   "questions": {
    "residents_only": {
@@ -12284,7 +12284,7 @@
   "slug": "chesterfield-county-shred-e-cycle-hhw-event-fairgrounds",
   "operator": "Chesterfield County",
   "source": "https://cvwma.com/event/chesterfield-county-shred-e-cycle-and-household-hazardous-waste-recycling/",
-  "source_checked": "2026-12-04",
+  "source_checked": "2026-12-05",
   "listing_fingerprint": "181e5c1855c0eb3f37249601216b3aadde7dbcbc434785fc43ab372833777af9",
   "questions": {
    "residents_only": {
@@ -14604,7 +14604,7 @@
   "slug": "henrico-county-e-cycling-shredding-event-western-government-center",
   "operator": "Henrico County Solid Waste Division (organizers listed: Henrico County Police Department and Henrico County Public Utilities)",
   "source": "https://cvwma.com/event/henrico-county-e-cycling-and-paper-shredding-event/",
-  "source_checked": "2026-12-04",
+  "source_checked": "2026-12-05",
   "listing_fingerprint": "7bf0078baa2b21918a89c7c74d67fbe4ffe35eaee24f29af9c72e6169201a4df",
   "questions": {
    "residents_only": {
@@ -15411,5 +15411,353 @@
    }
   },
   "questions_reviewed": "2026-12-04"
+ },
+ "WI|Milwaukee|City of Milwaukee Industrial Road Drop Off Center (tires & e-waste)": {
+  "slug": "city-of-milwaukee-industrial-road-drop-off-center",
+  "operator": "City of Milwaukee Department of Public Works",
+  "source": "https://city.milwaukee.gov/sanitation/DropOff",
+  "source_checked": "2026-12-05",
+  "listing_fingerprint": "1374e05999e99dae5f88431823bdc7969513e332825c590b474a3df5c9084c0f",
+  "questions": {
+   "residents_only": {
+    "answer": "yes",
+    "evidence": "City of Milwaukee Drop Off Centers page (https://city.milwaukee.gov/sanitation/DropOff, read 2026-12-05): “The Drop Off Centers are available to City of Milwaukee residents and property owners.”"
+   },
+   "id_required": {
+    "answer": "yes",
+    "evidence": "City of Milwaukee Drop Off Centers page (https://city.milwaukee.gov/sanitation/DropOff, read 2026-12-05): “Current State or City-issued photo identification is required.”"
+   },
+   "appointment_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "fee_charged": {
+    "answer": "yes",
+    "evidence": "City of Milwaukee Drop Off Centers page (https://city.milwaukee.gov/sanitation/DropOff, read 2026-12-05): Fee table: “1-3 yd3 Pickup Truck | $20” “Televisions Maximum of 3 | $5 each”"
+   },
+   "tires": {
+    "answer": "yes",
+    "evidence": "City of Milwaukee Drop Off Centers page (https://city.milwaukee.gov/sanitation/DropOff, read 2026-12-05): “These Items Are Recycled Antifreeze Appliances Paper Products Car Batteries Concrete Cooking Oil Electronics (TVs maximum of 3, $5 per TV) Large corrugated cardboard Motor Oil and Filters Recyclables normally accepted curbside Scrap Metal Tires (maximum of 5 passenger tires)” “The fee for tires is currently waived, with a limit of 5 tires accepted per party.”"
+   },
+   "paint": {
+    "answer": "yes",
+    "evidence": "City of Milwaukee Recycling Directory (https://city.milwaukee.gov/recycle/what/Recycling-Directory, read 2026-12-05): “Paint (latex) Consider donating unopened paint to charity. Accepted curbside in green garbage cart or at Drop Off Centers.” (latex paint; oil-based paint goes to Household Hazardous Waste Sites)"
+   },
+   "e_waste": {
+    "answer": "yes",
+    "evidence": "City of Milwaukee Drop Off Centers page (https://city.milwaukee.gov/sanitation/DropOff, read 2026-12-05): Recycled items include “Electronics (TVs maximum of 3, $5 per TV)”. City of Milwaukee Recycling Directory (https://city.milwaukee.gov/recycle/what/Recycling-Directory, read 2026-12-05): “Drop Off Centers will accept up to three TVs per visit with a recycling fee of $5 per TV. All other electronics listed on the Drop Off Center website are accepted free of charge.”"
+   },
+   "batteries": {
+    "answer": "yes",
+    "evidence": "City of Milwaukee Drop Off Centers page (https://city.milwaukee.gov/sanitation/DropOff, read 2026-12-05): Recycled items include “Car Batteries”."
+   },
+   "motor_oil": {
+    "answer": "yes",
+    "evidence": "City of Milwaukee Drop Off Centers page (https://city.milwaukee.gov/sanitation/DropOff, read 2026-12-05): Recycled items include “Motor Oil and Filters”."
+   },
+   "household_chemicals": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "quantity_limits": {
+    "answer": "yes",
+    "evidence": "City of Milwaukee Drop Off Centers page (https://city.milwaukee.gov/sanitation/DropOff, read 2026-12-05): “The fee for tires is currently waived, with a limit of 5 tires accepted per party.” “Electronics (TVs maximum of 3, $5 per TV)”"
+   },
+   "businesses_accepted": {
+    "answer": "not stated by source",
+    "evidence": ""
+   }
+  },
+  "questions_reviewed": "2026-12-05"
+ },
+ "WI|Milwaukee|City of Milwaukee Lincoln Avenue Drop Off Center (tires & e-waste)": {
+  "slug": "city-of-milwaukee-lincoln-avenue-drop-off-center",
+  "operator": "City of Milwaukee Department of Public Works",
+  "source": "https://city.milwaukee.gov/sanitation/DropOff",
+  "source_checked": "2026-12-05",
+  "listing_fingerprint": "4f2e02e18ba387104d78e8f0eea7926f99aecc3a17747303e37d00b878cc5635",
+  "questions": {
+   "residents_only": {
+    "answer": "yes",
+    "evidence": "City of Milwaukee Drop Off Centers page (https://city.milwaukee.gov/sanitation/DropOff, read 2026-12-05): “The Drop Off Centers are available to City of Milwaukee residents and property owners.”"
+   },
+   "id_required": {
+    "answer": "yes",
+    "evidence": "City of Milwaukee Drop Off Centers page (https://city.milwaukee.gov/sanitation/DropOff, read 2026-12-05): “Current State or City-issued photo identification is required.”"
+   },
+   "appointment_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "fee_charged": {
+    "answer": "yes",
+    "evidence": "City of Milwaukee Drop Off Centers page (https://city.milwaukee.gov/sanitation/DropOff, read 2026-12-05): Fee table: “1-3 yd3 Pickup Truck | $20” “Televisions Maximum of 3 | $5 each”"
+   },
+   "tires": {
+    "answer": "yes",
+    "evidence": "City of Milwaukee Drop Off Centers page (https://city.milwaukee.gov/sanitation/DropOff, read 2026-12-05): “These Items Are Recycled Antifreeze Appliances Paper Products Car Batteries Concrete Cooking Oil Electronics (TVs maximum of 3, $5 per TV) Large corrugated cardboard Motor Oil and Filters Recyclables normally accepted curbside Scrap Metal Tires (maximum of 5 passenger tires)” “The fee for tires is currently waived, with a limit of 5 tires accepted per party.”"
+   },
+   "paint": {
+    "answer": "yes",
+    "evidence": "City of Milwaukee Recycling Directory (https://city.milwaukee.gov/recycle/what/Recycling-Directory, read 2026-12-05): “Paint (latex) Consider donating unopened paint to charity. Accepted curbside in green garbage cart or at Drop Off Centers.” (latex paint; oil-based paint goes to Household Hazardous Waste Sites)"
+   },
+   "e_waste": {
+    "answer": "yes",
+    "evidence": "City of Milwaukee Drop Off Centers page (https://city.milwaukee.gov/sanitation/DropOff, read 2026-12-05): Recycled items include “Electronics (TVs maximum of 3, $5 per TV)”. City of Milwaukee Recycling Directory (https://city.milwaukee.gov/recycle/what/Recycling-Directory, read 2026-12-05): “Drop Off Centers will accept up to three TVs per visit with a recycling fee of $5 per TV. All other electronics listed on the Drop Off Center website are accepted free of charge.”"
+   },
+   "batteries": {
+    "answer": "yes",
+    "evidence": "City of Milwaukee Drop Off Centers page (https://city.milwaukee.gov/sanitation/DropOff, read 2026-12-05): Recycled items include “Car Batteries”."
+   },
+   "motor_oil": {
+    "answer": "yes",
+    "evidence": "City of Milwaukee Drop Off Centers page (https://city.milwaukee.gov/sanitation/DropOff, read 2026-12-05): Recycled items include “Motor Oil and Filters”."
+   },
+   "household_chemicals": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "quantity_limits": {
+    "answer": "yes",
+    "evidence": "City of Milwaukee Drop Off Centers page (https://city.milwaukee.gov/sanitation/DropOff, read 2026-12-05): “The fee for tires is currently waived, with a limit of 5 tires accepted per party.” “Electronics (TVs maximum of 3, $5 per TV)”"
+   },
+   "businesses_accepted": {
+    "answer": "not stated by source",
+    "evidence": ""
+   }
+  },
+  "questions_reviewed": "2026-12-05"
+ },
+ "PA|Pittsburgh|East End DPW 2nd Division Drop-Off (tires)": {
+  "slug": "east-end-dpw-2nd-division-drop-off-tires",
+  "operator": "City of Pittsburgh Department of Public Works",
+  "source": "https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Drop-Off-Info-Additional-Resources/Recycling-Drop-Off-Locations",
+  "source_checked": "2026-12-05",
+  "listing_fingerprint": "fe10f739efd5e62413f599b338dd3af55ed1b43b43e8410dfb117bb2d9becfc5",
+  "questions": {
+   "residents_only": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "id_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "appointment_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "fee_charged": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "tires": {
+    "answer": "yes",
+    "evidence": "City of Pittsburgh Recycling Drop-Off Locations page (https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Drop-Off-Info-Additional-Resources/Recycling-Drop-Off-Locations, read 2026-12-05): “Public Works Divisions (2nd, 3rd, 5th) These sites accept curbside recyclables, yard debris, tires, and scrap metal.” “Tires: Accepted at the Divisions. Two (2) tires, rims removed, are allowed per day, per resident.” Site entry: “East End (Dept. of Public Works - 2nd Division) Address: 6814 Hamilton Ave, Pittsburgh, PA 15208 Phone: 412-665-3610 Drop-Off Hours: Monday - Saturday: 8 AM - 1:30 PM”"
+   },
+   "paint": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "e_waste": {
+    "answer": "no",
+    "evidence": "City of Pittsburgh Recycling Drop-Off Locations page (https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Drop-Off-Info-Additional-Resources/Recycling-Drop-Off-Locations, read 2026-12-05): Unacceptable materials listed include “electronics, hazardous waste, Styrofoam, batteries”; “While these items are not accepted at the drop-offs, please visit our webpage for waste disposal resources.”"
+   },
+   "batteries": {
+    "answer": "no",
+    "evidence": "City of Pittsburgh Recycling Drop-Off Locations page (https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Drop-Off-Info-Additional-Resources/Recycling-Drop-Off-Locations, read 2026-12-05): Unacceptable materials listed include “electronics, hazardous waste, Styrofoam, batteries”; “While these items are not accepted at the drop-offs, please visit our webpage for waste disposal resources.”"
+   },
+   "motor_oil": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "household_chemicals": {
+    "answer": "no",
+    "evidence": "City of Pittsburgh Recycling Drop-Off Locations page (https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Drop-Off-Info-Additional-Resources/Recycling-Drop-Off-Locations, read 2026-12-05): Unacceptable materials listed include “electronics, hazardous waste, Styrofoam, batteries”; “While these items are not accepted at the drop-offs, please visit our webpage for waste disposal resources.”"
+   },
+   "quantity_limits": {
+    "answer": "yes",
+    "evidence": "City of Pittsburgh Recycling Drop-Off Locations page (https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Drop-Off-Info-Additional-Resources/Recycling-Drop-Off-Locations, read 2026-12-05): “Tires: Accepted at the Divisions. Two (2) tires, rims removed, are allowed per day, per resident.”"
+   },
+   "businesses_accepted": {
+    "answer": "not stated by source",
+    "evidence": ""
+   }
+  },
+  "questions_reviewed": "2026-12-05"
+ },
+ "PA|Pittsburgh|Hazelwood DPW 3rd Division Drop-Off (tires)": {
+  "slug": "hazelwood-dpw-3rd-division-drop-off-tires",
+  "operator": "City of Pittsburgh Department of Public Works",
+  "source": "https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Drop-Off-Info-Additional-Resources/Recycling-Drop-Off-Locations",
+  "source_checked": "2026-12-05",
+  "listing_fingerprint": "e85936383a5fa86b82835cc91789e5ae6759b6a620085589888084f67d20db62",
+  "questions": {
+   "residents_only": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "id_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "appointment_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "fee_charged": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "tires": {
+    "answer": "yes",
+    "evidence": "City of Pittsburgh Recycling Drop-Off Locations page (https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Drop-Off-Info-Additional-Resources/Recycling-Drop-Off-Locations, read 2026-12-05): “Public Works Divisions (2nd, 3rd, 5th) These sites accept curbside recyclables, yard debris, tires, and scrap metal.” “Tires: Accepted at the Divisions. Two (2) tires, rims removed, are allowed per day, per resident.” Site entry: “Hazelwood (Dept. of Public Works - 3rd Division) Address: 40 Melanchton St, Pittsburgh, PA 15207 Phone: 412-422-6545 Drop-Off Hours: Monday - Friday: 8 AM - 1:30 PM”"
+   },
+   "paint": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "e_waste": {
+    "answer": "no",
+    "evidence": "City of Pittsburgh Recycling Drop-Off Locations page (https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Drop-Off-Info-Additional-Resources/Recycling-Drop-Off-Locations, read 2026-12-05): Unacceptable materials listed include “electronics, hazardous waste, Styrofoam, batteries”; “While these items are not accepted at the drop-offs, please visit our webpage for waste disposal resources.”"
+   },
+   "batteries": {
+    "answer": "no",
+    "evidence": "City of Pittsburgh Recycling Drop-Off Locations page (https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Drop-Off-Info-Additional-Resources/Recycling-Drop-Off-Locations, read 2026-12-05): Unacceptable materials listed include “electronics, hazardous waste, Styrofoam, batteries”; “While these items are not accepted at the drop-offs, please visit our webpage for waste disposal resources.”"
+   },
+   "motor_oil": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "household_chemicals": {
+    "answer": "no",
+    "evidence": "City of Pittsburgh Recycling Drop-Off Locations page (https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Drop-Off-Info-Additional-Resources/Recycling-Drop-Off-Locations, read 2026-12-05): Unacceptable materials listed include “electronics, hazardous waste, Styrofoam, batteries”; “While these items are not accepted at the drop-offs, please visit our webpage for waste disposal resources.”"
+   },
+   "quantity_limits": {
+    "answer": "yes",
+    "evidence": "City of Pittsburgh Recycling Drop-Off Locations page (https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Drop-Off-Info-Additional-Resources/Recycling-Drop-Off-Locations, read 2026-12-05): “Tires: Accepted at the Divisions. Two (2) tires, rims removed, are allowed per day, per resident.”"
+   },
+   "businesses_accepted": {
+    "answer": "not stated by source",
+    "evidence": ""
+   }
+  },
+  "questions_reviewed": "2026-12-05"
+ },
+ "PA|Pittsburgh|West End DPW 5th Division Drop-Off (tires)": {
+  "slug": "west-end-dpw-5th-division-drop-off-tires",
+  "operator": "City of Pittsburgh Department of Public Works",
+  "source": "https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Drop-Off-Info-Additional-Resources/Recycling-Drop-Off-Locations",
+  "source_checked": "2026-12-05",
+  "listing_fingerprint": "9cdd88cc10e25109a2b92b9e29b747c66c14ad5693a61567d0cbd1481e0355b0",
+  "questions": {
+   "residents_only": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "id_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "appointment_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "fee_charged": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "tires": {
+    "answer": "yes",
+    "evidence": "City of Pittsburgh Recycling Drop-Off Locations page (https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Drop-Off-Info-Additional-Resources/Recycling-Drop-Off-Locations, read 2026-12-05): “Public Works Divisions (2nd, 3rd, 5th) These sites accept curbside recyclables, yard debris, tires, and scrap metal.” “Tires: Accepted at the Divisions. Two (2) tires, rims removed, are allowed per day, per resident.” Site entry: “West End (Dept. of Public Works - 5th Division) Address: 1330 Hassler St, Pittsburgh, PA 15220 Phone: 412-937-3054 Drop-Off Hours: Monday - Friday: 8 AM - 2 PM Saturday: 7 AM - 3 PM”"
+   },
+   "paint": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "e_waste": {
+    "answer": "no",
+    "evidence": "City of Pittsburgh Recycling Drop-Off Locations page (https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Drop-Off-Info-Additional-Resources/Recycling-Drop-Off-Locations, read 2026-12-05): Unacceptable materials listed include “electronics, hazardous waste, Styrofoam, batteries”; “While these items are not accepted at the drop-offs, please visit our webpage for waste disposal resources.”"
+   },
+   "batteries": {
+    "answer": "no",
+    "evidence": "City of Pittsburgh Recycling Drop-Off Locations page (https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Drop-Off-Info-Additional-Resources/Recycling-Drop-Off-Locations, read 2026-12-05): Unacceptable materials listed include “electronics, hazardous waste, Styrofoam, batteries”; “While these items are not accepted at the drop-offs, please visit our webpage for waste disposal resources.”"
+   },
+   "motor_oil": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "household_chemicals": {
+    "answer": "no",
+    "evidence": "City of Pittsburgh Recycling Drop-Off Locations page (https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Drop-Off-Info-Additional-Resources/Recycling-Drop-Off-Locations, read 2026-12-05): Unacceptable materials listed include “electronics, hazardous waste, Styrofoam, batteries”; “While these items are not accepted at the drop-offs, please visit our webpage for waste disposal resources.”"
+   },
+   "quantity_limits": {
+    "answer": "yes",
+    "evidence": "City of Pittsburgh Recycling Drop-Off Locations page (https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Drop-Off-Info-Additional-Resources/Recycling-Drop-Off-Locations, read 2026-12-05): “Tires: Accepted at the Divisions. Two (2) tires, rims removed, are allowed per day, per resident.”"
+   },
+   "businesses_accepted": {
+    "answer": "not stated by source",
+    "evidence": ""
+   }
+  },
+  "questions_reviewed": "2026-12-05"
+ },
+ "VA|Richmond|Richmond Bring One for the Chipper (tree, shredding & e-cycling event)": {
+  "slug": "richmond-bring-one-for-the-chipper-e-cycling-event",
+  "operator": "City of Richmond Department of Public Works and Clean City Commission",
+  "source": "https://www.rva.gov/press-releases-and-announcements-public-works/news/bring-one-chipper-richmonds-annual-christmas",
+  "source_checked": "2026-12-05",
+  "listing_fingerprint": "7c34d31d4e67523857bd7810dc7b31a0260334a079b4ebb975ee10dfd4b62052",
+  "questions": {
+   "residents_only": {
+    "answer": "yes",
+    "evidence": "City of Richmond DPW news release, posted Dec 3, 2026 (https://www.rva.gov/press-releases-and-announcements-public-works/news/bring-one-chipper-richmonds-annual-christmas, fetched 2026-12-05): “The city offers this free event for Richmond residents” CVWMA event page (https://cvwma.com/event/richmonds-bring-one-for-the-chipper/, read 2026-12-05): “This drive-through event is for city residents only.”"
+   },
+   "id_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "appointment_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "fee_charged": {
+    "answer": "yes",
+    "evidence": "City of Richmond DPW news release, posted Dec 3, 2026 (https://www.rva.gov/press-releases-and-announcements-public-works/news/bring-one-chipper-richmonds-annual-christmas, fetched 2026-12-05): “Electronics (various fees apply)” CVWMA event page (https://cvwma.com/event/richmonds-bring-one-for-the-chipper/, read 2026-12-05): “Fees apply for certain items. Credit or debit accepted. Televisions – $23-$37 based on type and size”"
+   },
+   "tires": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "paint": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "e_waste": {
+    "answer": "yes",
+    "evidence": "City of Richmond DPW news release, posted Dec 3, 2026 (https://www.rva.gov/press-releases-and-announcements-public-works/news/bring-one-chipper-richmonds-annual-christmas, fetched 2026-12-05): “Electronics (various fees apply) Computer systems (hard drive or CPU) and accessories (cables, wires, keyboards, mice, speakers, etc.) VCRs, camcorders, stereos, and all phones Televisions, computer monitors and printers”"
+   },
+   "batteries": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "motor_oil": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "household_chemicals": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "quantity_limits": {
+    "answer": "yes",
+    "evidence": "City of Richmond DPW news release, posted Dec 3, 2026 (https://www.rva.gov/press-releases-and-announcements-public-works/news/bring-one-chipper-richmonds-annual-christmas, fetched 2026-12-05): “Paper Shredding (no charge) Up to five (5) paper bags or boxes of paper documents”"
+   },
+   "businesses_accepted": {
+    "answer": "no",
+    "evidence": "City of Richmond DPW news release, posted Dec 3, 2026 (https://www.rva.gov/press-releases-and-announcements-public-works/news/bring-one-chipper-richmonds-annual-christmas, fetched 2026-12-05): “Note: No commercial or business items will be accepted.”"
+   }
+  },
+  "questions_reviewed": "2026-12-05"
  }
 }

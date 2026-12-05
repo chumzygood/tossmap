@@ -1221,6 +1221,56 @@ for m in M:
     for f in m["facilities"]:
         if f["name"] in REVERIFIED04: f["checked"]=D04
 
+# --- Dec 5 2026 daily pass additions (each verified against cited official source on 2026-12-05) ---
+D05="2026-12-05"
+PGH_SRC="https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Drop-Off-Info-Additional-Resources/Recycling-Drop-Off-Locations"
+PGH_ACC=("Tires (two tires per day per resident, rims removed); curbside recyclables; yard waste; Christmas trees; scrap metal (red roll-off dumpsters). "
+  "Electronics, hazardous waste and batteries are not accepted at the City drop-off sites")
+PGH_FEE=("Yard waste: free for cars and SUVs; $22 for trucks, vans and vehicles towing trailers; $54 for dump trucks and large box vans (DPW Director approval required). "
+  "Checks and money orders payable to \"Treasurer, City of Pittsburgh\" only; no cash or card")
+PGH_NOTE=("City of Pittsburgh Department of Public Works division yard. Glass goes to the Strip District or Construction Junction drop-offs. "
+  "Electronics and household hazardous waste go to the City's Noble Environmental appointment program (listed separately).")
+add("Pittsburgh",
+  F("East End DPW 2nd Division Drop-Off (tires)","6814 Hamilton Ave, Pittsburgh, PA 15208","Mon–Sat 8am–1:30pm",PGH_SRC,PGH_ACC,PGH_FEE,PGH_NOTE+" 412-665-3610",D05),
+  F("Hazelwood DPW 3rd Division Drop-Off (tires)","40 Melanchton St, Pittsburgh, PA 15207","Mon–Fri 8am–1:30pm",PGH_SRC,PGH_ACC,PGH_FEE,PGH_NOTE+" 412-422-6545",D05),
+  F("West End DPW 5th Division Drop-Off (tires)","1330 Hassler St, Pittsburgh, PA 15220","Mon–Fri 8am–2pm; Sat 7am–3pm",PGH_SRC,PGH_ACC,PGH_FEE,PGH_NOTE+" 412-937-3054",D05))
+MKE_SRC="https://city.milwaukee.gov/sanitation/DropOff"
+MKE_HRS="Winter (Nov 29, 2026–Apr 4, 2027): Tue–Sat 7am–3pm. Summer (Apr 5–Nov 27, 2027): Tue–Sun 7am–3pm. Closed City holidays (observed and actual)"
+MKE_ACC=("Tires (maximum 5 passenger tires); electronics (TVs maximum 3); motor oil and filters; antifreeze; car batteries; cooking oil; appliances; scrap metal; concrete; large cardboard and curbside recyclables; "
+  "brush, grass, garden debris, leaves and logs; garbage, old furniture and mattresses; construction or remodeling debris")
+MKE_FEE=("Tire fee currently waived (limit 5 per party). TVs $5 each (maximum 3); other listed electronics free. Load-size fees: under 1 cubic yard (passenger car) free; 1–3 yd³ $20; 3–6 yd³ $30; 6–10 yd³ $50; 10–18 yd³ $90. "
+  "Normal recyclables and scrap metal free regardless of volume. Cash, debit and major credit cards")
+MKE_NOTE=("City of Milwaukee Department of Public Works self-help drop-off center for City of Milwaukee residents and property owners; current state- or City-issued photo ID required "
+  "(a property tax bill or recent utility bill in the same name if the ID shows an address outside the City). No staff help unloading. Box trucks or trailers over 16 ft, dump trucks, flatbeds and semis are refused. "
+  "Household hazardous waste goes to MMSD's Home Hazmat sites. Electronics fee detail: https://city.milwaukee.gov/recycle/what/Recycling-Directory . 414-286-CITY (2489)")
+add("Milwaukee",
+  F("City of Milwaukee Industrial Road Drop Off Center (tires & e-waste)","6660 N Industrial Road, Milwaukee, WI",MKE_HRS,MKE_SRC,MKE_ACC,MKE_FEE,MKE_NOTE,D05),
+  F("City of Milwaukee Lincoln Avenue Drop Off Center (tires & e-waste)","3879 W Lincoln Avenue, Milwaukee, WI 53215",MKE_HRS,MKE_SRC,MKE_ACC,MKE_FEE,
+    MKE_NOTE+" MMSD's household hazardous waste drop-off at this address has its own hours (listed separately).",D05))
+add("Richmond",
+  F("Richmond Bring One for the Chipper (tree, shredding & e-cycling event)","1710 Robin Hood Road, Richmond, VA 23220",
+    "Event: Sat Jan 9, 2027, 10am–2pm (drive-through)",
+    "https://www.rva.gov/press-releases-and-announcements-public-works/news/bring-one-chipper-richmonds-annual-christmas",
+    "Electronics: computer systems (hard drive or CPU) and accessories (cables, wires, keyboards, mice, speakers), VCRs, camcorders, stereos, all phones, televisions, computer monitors, printers and other electronic equipment (almost anything with a plug); "
+    "paper documents for shredding (up to 5 paper bags or boxes; remove staples and clips); real Christmas trees (remove lights and decorations)",
+    "Tree recycling and paper shredding free. Electronics: many items free; fees for some (CVWMA event listing): TVs $23–$37 by type and size; monitors $10 LCD, $21 CRT; hard drives $6; cell phones and tablets $6 (removable battery) or $10 (internal battery); printers $5.25 under 25 lb, $16 over 25 lb; floor-model copiers $40. Credit or debit accepted",
+    "City of Richmond Department of Public Works and the Clean City Commission, 18th annual event, for Richmond residents only; no commercial or business items. Fee list also on CVWMA's event page: https://cvwma.com/event/richmonds-bring-one-for-the-chipper/ . AskPublicWorks@rva.gov",D05))
+# Re-verified against the official pages on 2026-12-05: Baltimore Dec 4–5 (Dec 5 is today; city page lists no 2027 dates yet),
+# Cleveland first-Friday HHW (Dec 4 session has passed; the City page gives no specific next date, and Jan 1 2027 is New Year's Day,
+# so no next date is stated), CVWMA/Securis Dec 5 (today; Securis lists no 2027 schedule yet), DC Dec 12 (still the only upcoming
+# date on DPW's Eventbrite collection), Henrico Dec 12, Chesterfield Mar 13 and Oct 30, 2027 (CVWMA calendar).
+for m in M:
+    for f in m["facilities"]:
+        if f["name"] in ("Carr Center (Division of Waste)","Ridge Road Transfer Station"):
+            f["hours"]=f["hours"].replace("(next: Fri Dec 4, 2026)","(the Dec 4, 2026 session has passed; the City page does not give the next date)")
+REVERIFIED05={"Sisson Street Residential Recycling Center (HHW days)","DPW Special Waste Collection Event – RFK Stadium Lot 8",
+  "Carr Center (Division of Waste)","Ridge Road Transfer Station","Securis First Saturday Electronics Recycling (CVWMA)",
+  "Chesterfield County Shred, E-Cycle & HHW Recycling Event (Fairgrounds)",
+  "Henrico County E-Cycling & Paper Shredding Event (Western Government Center)"}
+for m in M:
+    for f in m["facilities"]:
+        if f["name"] in REVERIFIED05: f["checked"]=D05
+
 # Stable facility URLs and reviewed answers live in a separate source-backed seed file.
 # A changed listing invalidates old answers instead of silently carrying them forward.
 import hashlib, re

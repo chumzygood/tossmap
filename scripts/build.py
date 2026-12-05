@@ -63,6 +63,15 @@ def crumbs(items):
 # Hand-written titles/metas for pages that get Search Console impressions (Nov 24 review). Every claim is checked against the listing data;
 # keep titles near 60 chars and metas near 155. Pages not listed here use the generated templates.
 SEO_OVERRIDE={
+ # Dec 5 2026: shorten the four longest facility titles (69-70 characters) to under 60.
+ "/ca/fresno/cedar-avenue-recycling-transfer-station-carts/":("Cedar Avenue Recycling & Transfer Station (CARTS), Fresno CA",
+   "Cedar Avenue Recycling & Transfer Station – tires & e-waste in Fresno, CA: hours, fees, rules and official source. Takes electronics and tires."),
+ "/md/baltimore/quarantine-road-landfill-residential-recycling-center/":("Quarantine Road Landfill & Recycling Center, Baltimore MD",
+   "Quarantine Road Landfill & Residential Recycling Center in Baltimore, MD: hours, fees, rules and official source. Takes electronics, tires and motor oil."),
+ "/dc/washington/dpw-special-waste-collection-event-rfk-stadium-lot-8/":("DPW Special Waste Event, RFK Stadium Lot 8, Washington DC",
+   "DPW Special Waste Collection Event – RFK Stadium Lot 8 in Washington, DC: date, hours, accepted materials, registration and official source."),
+ "/va/richmond/chesterfield-county-shred-e-cycle-hhw-event-fairgrounds/":("Chesterfield Shred, E-Cycle & HHW Event, Richmond VA",
+   "Chesterfield County Shred, E-Cycle & HHW Recycling Event in the Richmond, VA area: dates, hours, accepted materials and official source."),
  "/or/portland/":("Portland, OR battery, paint & hazardous waste disposal | TossMap",
    "Battery, paint and household hazardous waste disposal in Portland, OR: Metro Central (NW 61st Ave) and Metro South (Oregon City). Hours, limits, fees, sources."),
  "/tx/dallas/":("Dallas tire, e-waste, paint & battery drop-off sites | TossMap",
