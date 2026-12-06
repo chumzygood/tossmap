@@ -1,8 +1,8 @@
 # TossMap
 
-> Every TossMap listing is verified against an official government or facility-operator source. Each of the 272 sites includes that source link and a last-checked date. The data is unique because it is a source-backed, dated record — not an unverified aggregate. TossMap does not operate the listed facilities.
+> Every TossMap listing is verified against an official government or facility-operator source. Each of the 277 sites includes that source link and a last-checked date. The data is unique because it is a source-backed, dated record — not an unverified aggregate. TossMap does not operate the listed facilities.
 
-TossMap lists 272 drop-off sites across 54 US metro areas in 31 states. Listings include accepted materials, addresses, hours, fees and eligibility notes when the official source provides them. Rules and hours can change. Confirm with the linked operator before driving; a listing does not guarantee acceptance, availability or free service. Do not treat household waste listings as permission to bring commercial waste.
+TossMap lists 277 drop-off sites across 54 US metro areas in 31 states. Listings include accepted materials, addresses, hours, fees and eligibility notes when the official source provides them. Rules and hours can change. Confirm with the linked operator before driving; a listing does not guarantee acceptance, availability or free service. Do not treat household waste listings as permission to bring commercial waste.
 
 A complete plain-text dump of every listing is in [llms-full.txt](https://tossmap.com/llms-full.txt).
 API for agents: https://api.tossmap.com/llms.txt — paid per call in USDC via x402; free coverage checks and 3 free searches/day. After that, searches cost $0.01, facility records $0.005, and the full dataset snapshot $2. A one-city snapshot costs $0.25 at GET https://api.tossmap.com/v1/snapshot/{metro} and returns every listing for one metro. Metro slugs are listed at https://api.tossmap.com/v1/coverage.
@@ -10,12 +10,12 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 
 ## Find a drop-off
 - [Cities and materials](https://tossmap.com/): directory index
-- [Paint](https://tossmap.com/paint/): 158 official listings in 50 metro areas
-- [Electronics (e-waste)](https://tossmap.com/e-waste/): 173 official listings in 43 metro areas
-- [Tires](https://tossmap.com/tires/): 157 official listings in 39 metro areas
-- [Batteries](https://tossmap.com/batteries/): 172 official listings in 53 metro areas
-- [Motor oil](https://tossmap.com/motor-oil/): 133 official listings in 39 metro areas
-- [Household chemicals](https://tossmap.com/household-chemicals/): 142 official listings in 48 metro areas
+- [Paint](https://tossmap.com/paint/): 163 official listings in 50 metro areas
+- [Electronics (e-waste)](https://tossmap.com/e-waste/): 179 official listings in 46 metro areas
+- [Tires](https://tossmap.com/tires/): 158 official listings in 40 metro areas
+- [Batteries](https://tossmap.com/batteries/): 177 official listings in 53 metro areas
+- [Motor oil](https://tossmap.com/motor-oil/): 138 official listings in 40 metro areas
+- [Household chemicals](https://tossmap.com/household-chemicals/): 146 official listings in 48 metro areas
 
 ## Cities
 - [Albuquerque, NM](https://tossmap.com/nm/albuquerque/)
@@ -205,6 +205,8 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 - [Trail Ridge Landfill — Jacksonville, FL](https://tossmap.com/fl/jacksonville/trail-ridge-landfill/)
 - [Household Hazardous Waste Facility — Kansas City, MO](https://tossmap.com/mo/kansas-city/household-hazardous-waste-facility/)
 - [KCMO Waste Tire Drop-Off (Environmental Campus) — Kansas City, MO](https://tossmap.com/mo/kansas-city/kcmo-waste-tire-drop-off-environmental-campus/)
+- [Johnson County Household Hazardous Waste Facility (Overland Park) — Kansas City, MO](https://tossmap.com/mo/kansas-city/johnson-county-household-hazardous-waste-facility/)
+- [City of Olathe Household Hazardous Waste Facility — Kansas City, MO](https://tossmap.com/mo/kansas-city/city-of-olathe-household-hazardous-waste-facility/)
 - [Republic Services HHW – North Las Vegas — Las Vegas, NV](https://tossmap.com/nv/las-vegas/republic-services-hhw-north-las-vegas/)
 - [Republic Services HHW – Henderson — Las Vegas, NV](https://tossmap.com/nv/las-vegas/republic-services-hhw-henderson/)
 - [S.A.F.E. Center – Nicole Bernson — Los Angeles, CA](https://tossmap.com/ca/los-angeles/s-a-f-e-center-nicole-bernson/)
@@ -230,6 +232,7 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 - [City of Milwaukee Lincoln Avenue Drop Off Center (tires & e-waste) — Milwaukee, WI](https://tossmap.com/wi/milwaukee/city-of-milwaukee-lincoln-avenue-drop-off-center/)
 - [Hennepin County Drop-off – Brooklyn Park — Minneapolis, MN](https://tossmap.com/mn/minneapolis/hennepin-county-drop-off-brooklyn-park/)
 - [Hennepin County Drop-off – Bloomington — Minneapolis, MN](https://tossmap.com/mn/minneapolis/hennepin-county-drop-off-bloomington/)
+- [Ramsey County Environmental Center (HHW & electronics) — Minneapolis, MN](https://tossmap.com/mn/minneapolis/ramsey-county-environmental-center/)
 - [East Convenience Center — Nashville, TN](https://tossmap.com/tn/nashville/east-convenience-center/)
 - [Ezell Pike Convenience Center — Nashville, TN](https://tossmap.com/tn/nashville/ezell-pike-convenience-center/)
 - [Omohundro Convenience Center — Nashville, TN](https://tossmap.com/tn/nashville/omohundro-convenience-center/)
@@ -324,6 +327,8 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 - [Recology SF Household Hazardous Waste Facility — San Francisco, CA](https://tossmap.com/ca/san-francisco/recology-sf-household-hazardous-waste-facility/)
 - [Recology SF Transfer Station public area (tires & e-waste) — San Francisco, CA](https://tossmap.com/ca/san-francisco/recology-sf-transfer-station-public-disposal-recycling-area/)
 - [Santa Clara County HHW – San Jose — San Jose, CA](https://tossmap.com/ca/san-jose/santa-clara-county-hhw-san-jose/)
+- [SMaRT Station Recycling Center (tires & e-waste, Sunnyvale) — San Jose, CA](https://tossmap.com/ca/san-jose/smart-station-recycling-center-sunnyvale/)
+- [Palo Alto Household Hazardous Waste Station — San Jose, CA](https://tossmap.com/ca/san-jose/palo-alto-household-hazardous-waste-station/)
 - [North Seattle HHW Facility — Seattle, WA](https://tossmap.com/wa/seattle/north-seattle-hhw-facility/)
 - [South Seattle HHW Facility — Seattle, WA](https://tossmap.com/wa/seattle/south-seattle-hhw-facility/)
 - [North Transfer Station (Seattle Public Utilities) — Seattle, WA](https://tossmap.com/wa/seattle/north-transfer-station-seattle-public-utilities/)

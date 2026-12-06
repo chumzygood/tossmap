@@ -1271,6 +1271,72 @@ for m in M:
     for f in m["facilities"]:
         if f["name"] in REVERIFIED05: f["checked"]=D05
 
+# --- Dec 6 2026 daily pass additions (each verified against cited official source on 2026-12-06) ---
+D06="2026-12-06"
+add("San Jose",
+  F("SMaRT Station Recycling Center (tires & e-waste, Sunnyvale)","301 Carl Road, Sunnyvale, CA 94089",
+    "Daily 8am–5pm; closed Thanksgiving, Christmas and New Year's Day",
+    "https://www.sunnyvale.ca.gov/homes-streets-and-property/recycling-and-garbage/smart-station-recycling-center",
+    "Self-haul garbage and materials, including tires, household discards, appliances, plumbing fixtures, furniture, green waste, construction and demolition debris, concrete, dirt, sod, clean wood, asphalt, brick and pavers. "
+    "Residents of Sunnyvale and Mountain View only: electronics (computers, TVs and monitors, limit four), small appliances, microwave ovens, carbon monoxide alarms, household and auto batteries, fluorescent bulbs and tubes (limit 20), "
+    "mercury thermostats, thermometers and CFLs, paint in original containers (Mon–Fri, PaintCare guidelines), used motor oil, oil filters and antifreeze (limit 10 gallons), cooking oil, sharps, holiday lights and textiles. "
+    "Not accepted: hazardous waste, liquids, treated wood",
+    "Garbage and self-haul materials (including tires): fees apply, set by material per cubic yard or per large item (City disposal rates). Listed recyclables accepted at no charge from eligible residents and businesses. $15 for uncovered loads",
+    "City of Sunnyvale Materials Recovery and Transfer Station. Self-haul garbage is open to Cupertino, Los Altos, Los Altos Hills, Milpitas, Mountain View, Palo Alto, Santa Clara and Sunnyvale; free recycling and the residents-only items are for Mountain View and Sunnyvale. "
+    "Bring a valid driver's license showing proof of residency (or a business license showing the operating location). Household hazardous waste goes to the County HHW program by appointment. 408-752-8530",D06),
+  F("Palo Alto Household Hazardous Waste Station","2501 Embarcadero Way, Palo Alto, CA",
+    "Every Saturday 9–11am; first Friday of each month 3–5pm. Holiday closures: Sat Dec 26, 2026; Fri Jan 1 and Sat Jan 2, 2027",
+    "https://www.cityofpaloalto.org/Departments/Public-Works/Zero-Waste/What-Goes-Where/Household-Hazardous-Waste",
+    "Paints (latex and oil-based), aerosols, thinners and solvents, propane/butane/MAPP and helium cylinders, lubricants; motor oil, oil filters, antifreeze, gasoline, automotive batteries, brake cleaners; fluorescent and LED bulbs; household and lithium batteries; "
+    "small electronics with embedded batteries (cell phones, tablets, toothbrushes); mercury items; cleaners; cooking oil; medications (no controlled substances); sharps; pesticides, fertilizers, pool chemicals; fire extinguishers; nicotine vapes; asbestos (wetted, double-bagged, 2 bags max); road flares. "
+    "Not accepted: electronics without embedded batteries (TVs, monitors, microwaves), cylinders over 5 gallons, radioactive or infectious waste, explosives, fireworks, ammunition, treated wood",
+    "Fees not stated on the City page",
+    "City of Palo Alto Zero Waste HHW Station, for Palo Alto residents only: show proof of residency (driver's license or vehicle registration). The County of Santa Clara asks Palo Alto residents not to book a County HHW appointment and to use this station. "
+    "Limit 15 gallons or 125 lb per visit, in containers of 5 gallons or less; stay in your vehicle while staff unload the trunk. (650) 496-5910",D06))
+add("Minneapolis",
+  F("Ramsey County Environmental Center (HHW & electronics)","1700 Kent Street, Roseville, MN 55113",
+    "Tue–Fri 11am–6pm; Sat 9am–4pm; closed Sun–Mon, County holidays and Christmas Eve",
+    "https://www.ramseycountymn.gov/residents/recycling-waste/environmental-center",
+    "Household hazardous waste: antifreeze, batteries (all types), bug and weed killers, cleaners, cooking oil, electrical cords and string lights, fluorescent and LED lights, gasoline, mercury products, empty needles and syringes, paint, propane tanks, used motor oil and filters, vaping devices. "
+    "Electronics: cable boxes, cell phones and tablets, chargers and accessories, computers and laptops, gaming consoles, printers and scanners, speakers, TVs and monitors, VCRs; small appliances; scrap metal; household recycling; food scraps; plastic bags and film",
+    "Free for residents of Ramsey, Anoka, Carver, Dakota, Hennepin, Scott and Washington counties",
+    "Ramsey County's year-round drop-off; it replaced the County's Bay West and mobile HHW collection sites. HHW, electronics and small appliances use the Driveway #2 drive-through: stay in your vehicle and staff unload. "
+    "Business waste: call 651-266-1199. A 24/7 used motor oil and filter shed is at 1352 Ben Franklin Road, Arden Hills. Recycling & Disposal Hotline 651-633-3279. Item lists: Ramsey County 2026 Recycling Guide, https://www.ramseyrecycles.com/wp-content/uploads/2026/03/2026-recycling-guide.pdf",D06))
+add("Kansas City",
+  F("Johnson County Household Hazardous Waste Facility (Overland Park)","11231 Mastin St., Overland Park, KS 66210",
+    "By appointment only: Mon, Wed & Thu 8am–3pm (closed noon–1pm); also the second Saturday of each month, March–October, 8–11:30am",
+    "https://www.jocogov.org/department/environment/hazardous-materials/schedule-drop",
+    "Adhesives, aerosols, arts and crafts materials, automotive fluids, batteries (alkaline, lead-acid, lithium-ion, rechargeable), cleaning products, cooking oil, fluorescent bulbs and tubes, gasoline, ink cartridges, lawn and garden chemicals, motor oil (limit 5 gallons per month), "
+    "1–3 lb oxygen, helium, CO2 and propane cylinders, paint (latex and oil-based), photo chemicals, pool chemicals, solvents, wood preservatives. Not accepted: electronics, tires, fire extinguishers, most compressed gas cylinders",
+    "No charge for Johnson County residents. Re-blended latex paint for sale, $20–35 per 5-gallon bucket. Businesses, churches and schools apply separately and pay disposal fees",
+    "Johnson County Department of Health and Environment facility for Johnson County residents only; stay in your car while staff unload. Gate opens at 8am; press the call button for your appointment. Free Store (10 items per person). "
+    "The City of Olathe HHW facility also accepts materials from any Johnson County resident. Accepted items: https://www.jocogov.org/department/environment/hazardous-materials/accepted-items . 913-715-6907",D06),
+  F("City of Olathe Household Hazardous Waste Facility","1420 S Robinson Dr., Olathe, KS 66061",
+    "By appointment only: Wed–Fri 10am–6pm; Sat 8am–2pm. Monthly no-appointment HHW drop-off event (next: Sat Dec 12, 2026, 8am–2pm; electronic waste not accepted at the event)",
+    "https://www.olatheks.gov/government/utilities/trash-recycling-yard-waste/household-hazardous-waste",
+    "Aerosol cans, antifreeze and motor oil, household cleaners, cooking oil, diesel, gasoline and kerosene, fertilizers, fluorescent bulbs (non-PCB), latex and oil-based paints (up to 25 gallons), stains and varnish, thinners and solvents, pesticides, batteries (car, lithium, nickel-cadmium), propane tanks; "
+    "electronic waste at appointments only, for Olathe residents only (photo ID required). Not accepted: tires, ammunition, explosives, smoke detectors, fire extinguishers, medical waste, Freon items, oxygen tanks",
+    "No charge for Johnson County residents",
+    "City of Olathe year-round HHW program for Johnson County residents only; business waste is not accepted. Liquids must be in containers of 5 gallons or less and labeled if not in the original container; containers are not returned. "
+    "Product Re-Use Store next door at 1436 S Robinson Dr. (Mon–Fri 10am–3pm). 913-971-9311",D06))
+# Re-verified against the official pages on 2026-12-06: Baltimore Sisson Street Dec 4–5 has been held (the City page lists no 2027 dates),
+# CVWMA/Securis Dec 5 has been held (Securis's published schedule is 2026 only; no 2027 dates yet, so no next date is given),
+# Cleveland first-Friday HHW (City page still gives no specific next date), DC Dec 12 (DPW special waste page), Henrico Dec 12 and
+# Bring One for the Chipper Jan 9 2027 (CVWMA Henrico page upcoming events), Chesterfield Mar 13 / Oct 30 2027 (unchanged).
+for m in M:
+    for f in m["facilities"]:
+        if f["name"]=="Sisson Street Residential Recycling Center (HHW days)":
+            f["hours"]="Collection days: Dec 4–5, 2026, 9am–5pm (held; this was the last 2026 session, and the City page lists no 2027 dates yet)"
+        if f["name"]=="Securis First Saturday Electronics Recycling (CVWMA)":
+            f["hours"]="First Saturday of each month, 10am–2pm (the Dec 5, 2026 event has been held; Securis's published schedule covers 2026 only and lists no 2027 dates yet)"
+REVERIFIED06={"Sisson Street Residential Recycling Center (HHW days)","DPW Special Waste Collection Event – RFK Stadium Lot 8",
+  "Carr Center (Division of Waste)","Ridge Road Transfer Station","Securis First Saturday Electronics Recycling (CVWMA)",
+  "Henrico County E-Cycling & Paper Shredding Event (Western Government Center)",
+  "Richmond Bring One for the Chipper (tree, shredding & e-cycling event)"}
+for m in M:
+    for f in m["facilities"]:
+        if f["name"] in REVERIFIED06: f["checked"]=D06
+
 # Stable facility URLs and reviewed answers live in a separate source-backed seed file.
 # A changed listing invalidates old answers instead of silently carrying them forward.
 import hashlib, re

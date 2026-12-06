@@ -2864,8 +2864,8 @@
       "evidence": "Household hazardous waste (paint, chemicals, pesticides, automotive fluids, batteries, bulbs)"
      },
      "e_waste": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "yes",
+      "evidence": "City of Austin Recycle and Reuse Center page (https://www.austintexas.gov/resource-recovery/locations/recycle-and-reuse-drop-center, fetched 2026-12-06): “Accepted electronics and appliances Air conditioners Cell phones and chargers Computers … Printers and fax machines Stoves Televisions”"
      },
      "batteries": {
       "answer": "yes",
@@ -2890,7 +2890,7 @@
     },
     "operator": "Austin Resource Recovery",
     "source_notice": "",
-    "questions_reviewed": "2026-11-10"
+    "questions_reviewed": "2026-12-06"
    }
   ],
   "note": ""
@@ -5164,7 +5164,7 @@
     "fees": "Free",
     "notes": "DC residents only; register in advance on Eventbrite; bring proof of residency and registration. The Nov 14 event has been held; no later 2026–27 date is listed yet.",
     "source": "https://dpw.dc.gov/specialwaste",
-    "checked": "2026-12-05",
+    "checked": "2026-12-06",
     "slug": "dpw-special-waste-collection-event-rfk-stadium-lot-8",
     "questions": {
      "residents_only": {
@@ -5840,8 +5840,8 @@
     "slug": "hennepin-county-drop-off-brooklyn-park",
     "questions": {
      "residents_only": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "yes",
+      "evidence": "Hennepin County household hazardous waste drop-off page (https://www.hennepincounty.gov/services/environment/hazardous-waste-households/drop-off-household-hazardous-waste-recycling, fetched 2026-12-06): “Household hazardous waste accepted from Hennepin, Anoka, Carver, Dakota, Ramsey, Scott and Washington County households. Residents from Sherburne and Wright counties are not eligible to use our drop-off facilities.” “Proof of residency, such as a driver's license or utility bill, is required.”"
      },
      "id_required": {
       "answer": "yes",
@@ -5890,7 +5890,7 @@
     },
     "operator": "Hennepin County",
     "source_notice": "",
-    "questions_reviewed": "2026-11-26"
+    "questions_reviewed": "2026-12-06"
    },
    {
     "name": "Hennepin County Drop-off – Bloomington",
@@ -5904,8 +5904,8 @@
     "slug": "hennepin-county-drop-off-bloomington",
     "questions": {
      "residents_only": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "yes",
+      "evidence": "Hennepin County household hazardous waste drop-off page (https://www.hennepincounty.gov/services/environment/hazardous-waste-households/drop-off-household-hazardous-waste-recycling, fetched 2026-12-06): “Household hazardous waste accepted from Hennepin, Anoka, Carver, Dakota, Ramsey, Scott and Washington County households. Residents from Sherburne and Wright counties are not eligible to use our drop-off facilities.” “Proof of residency, such as a driver's license or utility bill, is required.”"
      },
      "id_required": {
       "answer": "yes",
@@ -5954,7 +5954,71 @@
     },
     "operator": "Hennepin County",
     "source_notice": "",
-    "questions_reviewed": "2026-11-26"
+    "questions_reviewed": "2026-12-06"
+   },
+   {
+    "name": "Ramsey County Environmental Center (HHW & electronics)",
+    "address": "1700 Kent Street, Roseville, MN 55113",
+    "hours": "Tue–Fri 11am–6pm; Sat 9am–4pm; closed Sun–Mon, County holidays and Christmas Eve",
+    "accepts": "Household hazardous waste: antifreeze, batteries (all types), bug and weed killers, cleaners, cooking oil, electrical cords and string lights, fluorescent and LED lights, gasoline, mercury products, empty needles and syringes, paint, propane tanks, used motor oil and filters, vaping devices. Electronics: cable boxes, cell phones and tablets, chargers and accessories, computers and laptops, gaming consoles, printers and scanners, speakers, TVs and monitors, VCRs; small appliances; scrap metal; household recycling; food scraps; plastic bags and film",
+    "fees": "Free for residents of Ramsey, Anoka, Carver, Dakota, Hennepin, Scott and Washington counties",
+    "notes": "Ramsey County's year-round drop-off; it replaced the County's Bay West and mobile HHW collection sites. HHW, electronics and small appliances use the Driveway #2 drive-through: stay in your vehicle and staff unload. Business waste: call 651-266-1199. A 24/7 used motor oil and filter shed is at 1352 Ben Franklin Road, Arden Hills. Recycling & Disposal Hotline 651-633-3279. Item lists: Ramsey County 2026 Recycling Guide, https://www.ramseyrecycles.com/wp-content/uploads/2026/03/2026-recycling-guide.pdf",
+    "source": "https://www.ramseycountymn.gov/residents/recycling-waste/environmental-center",
+    "checked": "2026-12-06",
+    "slug": "ramsey-county-environmental-center",
+    "questions": {
+     "residents_only": {
+      "answer": "yes",
+      "evidence": "Ramsey County Environmental Center page (https://www.ramseycountymn.gov/residents/recycling-waste/environmental-center, fetched 2026-12-06): “Free for residents of Ramsey, Anoka, Carver, Dakota, Hennepin, Scott and Washington counties.”"
+     },
+     "id_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "appointment_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "fee_charged": {
+      "answer": "no",
+      "evidence": "Ramsey County Environmental Center page (https://www.ramseycountymn.gov/residents/recycling-waste/environmental-center, fetched 2026-12-06): “Free for residents of Ramsey, Anoka, Carver, Dakota, Hennepin, Scott and Washington counties.”"
+     },
+     "tires": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "paint": {
+      "answer": "yes",
+      "evidence": "Ramsey County 2026 Recycling Guide (https://www.ramseyrecycles.com/wp-content/uploads/2026/03/2026-recycling-guide.pdf, fetched 2026-12-06): HHW items accepted: “Paint.”"
+     },
+     "e_waste": {
+      "answer": "yes",
+      "evidence": "Ramsey County Environmental Center page (https://www.ramseycountymn.gov/residents/recycling-waste/environmental-center, fetched 2026-12-06): Items accepted: “Electronics, countertop appliances and small electric items”. Ramsey County 2026 Recycling Guide (https://www.ramseyrecycles.com/wp-content/uploads/2026/03/2026-recycling-guide.pdf, fetched 2026-12-06): Electronic items accepted include “Televisions & monitors.” and “Computers & laptops.”"
+     },
+     "batteries": {
+      "answer": "yes",
+      "evidence": "Ramsey County 2026 Recycling Guide (https://www.ramseyrecycles.com/wp-content/uploads/2026/03/2026-recycling-guide.pdf, fetched 2026-12-06): HHW items accepted: “Batteries (all types).”"
+     },
+     "motor_oil": {
+      "answer": "yes",
+      "evidence": "Ramsey County 2026 Recycling Guide (https://www.ramseyrecycles.com/wp-content/uploads/2026/03/2026-recycling-guide.pdf, fetched 2026-12-06): HHW items accepted: “Used motor oil & filters.”"
+     },
+     "household_chemicals": {
+      "answer": "yes",
+      "evidence": "Ramsey County Environmental Center page (https://www.ramseycountymn.gov/residents/recycling-waste/environmental-center, fetched 2026-12-06): Items accepted: “Household hazardous waste”. Ramsey County 2026 Recycling Guide (https://www.ramseyrecycles.com/wp-content/uploads/2026/03/2026-recycling-guide.pdf, fetched 2026-12-06): HHW items accepted include “Cleaners.” and “Bug & weed killers.”"
+     },
+     "quantity_limits": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "businesses_accepted": {
+      "answer": "not stated by source",
+      "evidence": ""
+     }
+    },
+    "operator": "Ramsey County",
+    "source_notice": "",
+    "questions_reviewed": "2026-12-06"
    }
   ],
   "note": ""
@@ -7143,12 +7207,12 @@
    {
     "name": "Sisson Street Residential Recycling Center (HHW days)",
     "address": "2840 Sisson St, Baltimore, MD 21211",
-    "hours": "Collection days: Dec 4–5, 2026, 9am–5pm (Nov 6–7 already held)",
+    "hours": "Collection days: Dec 4–5, 2026, 9am–5pm (held; this was the last 2026 session, and the City page lists no 2027 dates yet)",
     "accepts": "Automotive fluids, batteries, household cleaners, fungicides/herbicides, insecticides/pesticides, oil paint, thinners, pool chemicals, propane tanks, rust removers, solvents, fire extinguishers, thermometers, fluorescent bulbs",
     "fees": "Free",
     "notes": "Baltimore City residents only; materials in original labeled packaging; no commercial vehicles. 410-396-7250",
     "source": "https://www.baltimorecity.gov/publicworks/recycling-services/household-hazardous-waste-recycling",
-    "checked": "2026-12-05",
+    "checked": "2026-12-06",
     "slug": "sisson-street-residential-recycling-center-hhw-days",
     "questions": {
      "residents_only": {
@@ -7987,6 +8051,134 @@
     "operator": "City of Kansas City, MO",
     "source_notice": "",
     "questions_reviewed": "2026-11-23"
+   },
+   {
+    "name": "Johnson County Household Hazardous Waste Facility (Overland Park)",
+    "address": "11231 Mastin St., Overland Park, KS 66210",
+    "hours": "By appointment only: Mon, Wed & Thu 8am–3pm (closed noon–1pm); also the second Saturday of each month, March–October, 8–11:30am",
+    "accepts": "Adhesives, aerosols, arts and crafts materials, automotive fluids, batteries (alkaline, lead-acid, lithium-ion, rechargeable), cleaning products, cooking oil, fluorescent bulbs and tubes, gasoline, ink cartridges, lawn and garden chemicals, motor oil (limit 5 gallons per month), 1–3 lb oxygen, helium, CO2 and propane cylinders, paint (latex and oil-based), photo chemicals, pool chemicals, solvents, wood preservatives. Not accepted: electronics, tires, fire extinguishers, most compressed gas cylinders",
+    "fees": "No charge for Johnson County residents. Re-blended latex paint for sale, $20–35 per 5-gallon bucket. Businesses, churches and schools apply separately and pay disposal fees",
+    "notes": "Johnson County Department of Health and Environment facility for Johnson County residents only; stay in your car while staff unload. Gate opens at 8am; press the call button for your appointment. Free Store (10 items per person). The City of Olathe HHW facility also accepts materials from any Johnson County resident. Accepted items: https://www.jocogov.org/department/environment/hazardous-materials/accepted-items . 913-715-6907",
+    "source": "https://www.jocogov.org/department/environment/hazardous-materials/schedule-drop",
+    "checked": "2026-12-06",
+    "slug": "johnson-county-household-hazardous-waste-facility",
+    "questions": {
+     "residents_only": {
+      "answer": "yes",
+      "evidence": "Johnson County Schedule a Drop-Off page (https://www.jocogov.org/department/environment/hazardous-materials/schedule-drop, fetched 2026-12-06): “Note: There is no charge to use this drop-off service. Johnson County residents only.”"
+     },
+     "id_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "appointment_required": {
+      "answer": "yes",
+      "evidence": "Johnson County Schedule a Drop-Off page (https://www.jocogov.org/department/environment/hazardous-materials/schedule-drop, fetched 2026-12-06): “By Appointment Only:” “This is for all drop off appointments, free store and purchasing paint.”"
+     },
+     "fee_charged": {
+      "answer": "no",
+      "evidence": "Johnson County Schedule a Drop-Off page (https://www.jocogov.org/department/environment/hazardous-materials/schedule-drop, fetched 2026-12-06): “Note: There is no charge to use this drop-off service. Johnson County residents only.”"
+     },
+     "tires": {
+      "answer": "no",
+      "evidence": "Johnson County HHW Accepted Items page (https://www.jocogov.org/department/environment/hazardous-materials/accepted-items, fetched 2026-12-06): Items no longer accepted: “Tires (can go to ABC Tire Recycling , check with tire shops like Discount, charges may apply)”"
+     },
+     "paint": {
+      "answer": "yes",
+      "evidence": "Johnson County HHW Accepted Items page (https://www.jocogov.org/department/environment/hazardous-materials/accepted-items, fetched 2026-12-06): Common materials accepted: “Paint (latex and oil based)”"
+     },
+     "e_waste": {
+      "answer": "no",
+      "evidence": "Johnson County Schedule a Drop-Off page (https://www.jocogov.org/department/environment/hazardous-materials/schedule-drop, fetched 2026-12-06): “Electronic waste is not accepted at the Johnson County HHW site.”"
+     },
+     "batteries": {
+      "answer": "yes",
+      "evidence": "Johnson County HHW Accepted Items page (https://www.jocogov.org/department/environment/hazardous-materials/accepted-items, fetched 2026-12-06): Common materials accepted: “Batteries (alkaline, lead-acid, lithium-ion, rechargeable, etc.)”"
+     },
+     "motor_oil": {
+      "answer": "yes",
+      "evidence": "Johnson County HHW Accepted Items page (https://www.jocogov.org/department/environment/hazardous-materials/accepted-items, fetched 2026-12-06): Common materials accepted: “Motor oil - limit five gallons per month (NO TRANSFORMER OIL)”"
+     },
+     "household_chemicals": {
+      "answer": "yes",
+      "evidence": "Johnson County HHW Accepted Items page (https://www.jocogov.org/department/environment/hazardous-materials/accepted-items, fetched 2026-12-06): Common materials accepted: “Cleaning products”, “Lawn and garden chemicals”, “Pool chemicals”"
+     },
+     "quantity_limits": {
+      "answer": "yes",
+      "evidence": "Johnson County HHW Accepted Items page (https://www.jocogov.org/department/environment/hazardous-materials/accepted-items, fetched 2026-12-06): “Motor oil - limit five gallons per month (NO TRANSFORMER OIL)”"
+     },
+     "businesses_accepted": {
+      "answer": "yes",
+      "evidence": "Johnson County Schedule a Drop-Off page (https://www.jocogov.org/department/environment/hazardous-materials/schedule-drop, fetched 2026-12-06): “We also accept waste from businesses, churches and schools. Interested parties must apply, and disposal fees will be assessed based on the type of chemical and current disposal methods.”"
+     }
+    },
+    "operator": "Johnson County, Kansas",
+    "source_notice": "",
+    "questions_reviewed": "2026-12-06"
+   },
+   {
+    "name": "City of Olathe Household Hazardous Waste Facility",
+    "address": "1420 S Robinson Dr., Olathe, KS 66061",
+    "hours": "By appointment only: Wed–Fri 10am–6pm; Sat 8am–2pm. Monthly no-appointment HHW drop-off event (next: Sat Dec 12, 2026, 8am–2pm; electronic waste not accepted at the event)",
+    "accepts": "Aerosol cans, antifreeze and motor oil, household cleaners, cooking oil, diesel, gasoline and kerosene, fertilizers, fluorescent bulbs (non-PCB), latex and oil-based paints (up to 25 gallons), stains and varnish, thinners and solvents, pesticides, batteries (car, lithium, nickel-cadmium), propane tanks; electronic waste at appointments only, for Olathe residents only (photo ID required). Not accepted: tires, ammunition, explosives, smoke detectors, fire extinguishers, medical waste, Freon items, oxygen tanks",
+    "fees": "No charge for Johnson County residents",
+    "notes": "City of Olathe year-round HHW program for Johnson County residents only; business waste is not accepted. Liquids must be in containers of 5 gallons or less and labeled if not in the original container; containers are not returned. Product Re-Use Store next door at 1436 S Robinson Dr. (Mon–Fri 10am–3pm). 913-971-9311",
+    "source": "https://www.olatheks.gov/government/utilities/trash-recycling-yard-waste/household-hazardous-waste",
+    "checked": "2026-12-06",
+    "slug": "city-of-olathe-household-hazardous-waste-facility",
+    "questions": {
+     "residents_only": {
+      "answer": "yes",
+      "evidence": "City of Olathe Household Hazardous Waste page (https://www.olatheks.gov/government/utilities/trash-recycling-yard-waste/household-hazardous-waste, read 2026-12-06): “The Olathe HHW facility is for Johnson County residents only. Business waste is not accepted.”"
+     },
+     "id_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "appointment_required": {
+      "answer": "yes",
+      "evidence": "City of Olathe Household Hazardous Waste page (https://www.olatheks.gov/government/utilities/trash-recycling-yard-waste/household-hazardous-waste, read 2026-12-06): Hours: “BY APPOINTMENT ONLY (SCHEDULE BELOW) Wednesday-Friday, 10 a.m. - 6 p.m. Saturday, 8 a.m. - 2 p.m.” Exception: “The Olathe HHW Facility offers weekday appointments and a monthly drop-off event where no appointment is necessary.”"
+     },
+     "fee_charged": {
+      "answer": "no",
+      "evidence": "City of Olathe Household Hazardous Waste page (https://www.olatheks.gov/government/utilities/trash-recycling-yard-waste/household-hazardous-waste, read 2026-12-06): “The City of Olathe operates a year-round program for Johnson County residents to safely dispose of Household Hazardous Waste (HHW) at no charge.”"
+     },
+     "tires": {
+      "answer": "no",
+      "evidence": "City of Olathe Household Hazardous Waste page (https://www.olatheks.gov/government/utilities/trash-recycling-yard-waste/household-hazardous-waste, read 2026-12-06): Prohibited materials include “Tires”."
+     },
+     "paint": {
+      "answer": "yes",
+      "evidence": "City of Olathe Household Hazardous Waste page (https://www.olatheks.gov/government/utilities/trash-recycling-yard-waste/household-hazardous-waste, read 2026-12-06): Accepted: “Latex & Oil Based Paints (Up to 25 gallons)”"
+     },
+     "e_waste": {
+      "answer": "yes",
+      "evidence": "City of Olathe Household Hazardous Waste page (https://www.olatheks.gov/government/utilities/trash-recycling-yard-waste/household-hazardous-waste, read 2026-12-06): Accepted: “Electronic Waste - Accepted at appointments only (Not accepted at monthly drop-off events) - Olathe residents only (Photo ID required)”"
+     },
+     "batteries": {
+      "answer": "yes",
+      "evidence": "City of Olathe Household Hazardous Waste page (https://www.olatheks.gov/government/utilities/trash-recycling-yard-waste/household-hazardous-waste, read 2026-12-06): Accepted: “Batteries (Car/Lithium/Nickel-Cadmium)”"
+     },
+     "motor_oil": {
+      "answer": "yes",
+      "evidence": "City of Olathe Household Hazardous Waste page (https://www.olatheks.gov/government/utilities/trash-recycling-yard-waste/household-hazardous-waste, read 2026-12-06): Accepted: “Antifreeze & Motor Oil”"
+     },
+     "household_chemicals": {
+      "answer": "yes",
+      "evidence": "City of Olathe Household Hazardous Waste page (https://www.olatheks.gov/government/utilities/trash-recycling-yard-waste/household-hazardous-waste, read 2026-12-06): Accepted: “Household Cleaners”, “Pesticides/Insecticides/Fungicides”"
+     },
+     "quantity_limits": {
+      "answer": "yes",
+      "evidence": "City of Olathe Household Hazardous Waste page (https://www.olatheks.gov/government/utilities/trash-recycling-yard-waste/household-hazardous-waste, read 2026-12-06): “Latex & Oil Based Paints (Up to 25 gallons)” “All liquid/chemical waste must not exceed five gallons.”"
+     },
+     "businesses_accepted": {
+      "answer": "no",
+      "evidence": "City of Olathe Household Hazardous Waste page (https://www.olatheks.gov/government/utilities/trash-recycling-yard-waste/household-hazardous-waste, read 2026-12-06): “The Olathe HHW facility is for Johnson County residents only. Business waste is not accepted.”"
+     }
+    },
+    "operator": "City of Olathe",
+    "source_notice": "",
+    "questions_reviewed": "2026-12-06"
    }
   ],
   "note": ""
@@ -9704,8 +9896,8 @@
       "evidence": "Household hazardous waste (paint, chemicals, pesticides, automotive fluids, batteries, bulbs)"
      },
      "e_waste": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "yes",
+      "evidence": "County of Santa Clara HHW drop-off page (https://hhw.santaclaracounty.gov/drop-household-waste, read 2026-12-06): “The Household Hazardous Waste Program is a free hazardous waste drop-off for County residents.” “Common products include auto fluids, batteries, electronics, fluorescent and LED lightbulbs, garden chemicals, household cleaners, paint, and many other products that require proper disposal to prevent harm to humans and the environment.”"
      },
      "batteries": {
       "answer": "yes",
@@ -9724,13 +9916,141 @@
       "evidence": ""
      },
      "businesses_accepted": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "yes",
+      "evidence": "County of Santa Clara HHW drop-off locations page (https://hhw.santaclaracounty.gov/drop-locations, read 2026-12-06): “Businesses who drop off small quantities of hazardous waste can call (800) 207-8222 to make an appointment.”"
      }
     },
     "operator": "not stated by source",
     "source_notice": "The County no longer publishes the drop-off street address on its website. It says the address is provided after an appointment is booked, to prevent illegal dumping when sites are closed (https://hhw.santaclaracounty.gov/drop-household-waste, checked 2026-11-30).",
-    "questions_reviewed": "2026-11-30"
+    "questions_reviewed": "2026-12-06"
+   },
+   {
+    "name": "SMaRT Station Recycling Center (tires & e-waste, Sunnyvale)",
+    "address": "301 Carl Road, Sunnyvale, CA 94089",
+    "hours": "Daily 8am–5pm; closed Thanksgiving, Christmas and New Year's Day",
+    "accepts": "Self-haul garbage and materials, including tires, household discards, appliances, plumbing fixtures, furniture, green waste, construction and demolition debris, concrete, dirt, sod, clean wood, asphalt, brick and pavers. Residents of Sunnyvale and Mountain View only: electronics (computers, TVs and monitors, limit four), small appliances, microwave ovens, carbon monoxide alarms, household and auto batteries, fluorescent bulbs and tubes (limit 20), mercury thermostats, thermometers and CFLs, paint in original containers (Mon–Fri, PaintCare guidelines), used motor oil, oil filters and antifreeze (limit 10 gallons), cooking oil, sharps, holiday lights and textiles. Not accepted: hazardous waste, liquids, treated wood",
+    "fees": "Garbage and self-haul materials (including tires): fees apply, set by material per cubic yard or per large item (City disposal rates). Listed recyclables accepted at no charge from eligible residents and businesses. $15 for uncovered loads",
+    "notes": "City of Sunnyvale Materials Recovery and Transfer Station. Self-haul garbage is open to Cupertino, Los Altos, Los Altos Hills, Milpitas, Mountain View, Palo Alto, Santa Clara and Sunnyvale; free recycling and the residents-only items are for Mountain View and Sunnyvale. Bring a valid driver's license showing proof of residency (or a business license showing the operating location). Household hazardous waste goes to the County HHW program by appointment. 408-752-8530",
+    "source": "https://www.sunnyvale.ca.gov/homes-streets-and-property/recycling-and-garbage/smart-station-recycling-center",
+    "checked": "2026-12-06",
+    "slug": "smart-station-recycling-center-sunnyvale",
+    "questions": {
+     "residents_only": {
+      "answer": "yes",
+      "evidence": "City of Sunnyvale SMaRT Station Recycling Center page (https://www.sunnyvale.ca.gov/homes-streets-and-property/recycling-and-garbage/smart-station-recycling-center, read 2026-12-06): Service eligibility table: “| Garbage and Self-Haul Materials | Cupertino Los Altos Los Altos Hills Milpitas Mountain View Palo Alto Santa Clara Sunnyvale | Yes |” (and free recycling/residents-only items for Mountain View and Sunnyvale). “A valid driver's license showing proof of residency is required - Or, a business license showing proof of operating location”"
+     },
+     "id_required": {
+      "answer": "yes",
+      "evidence": "City of Sunnyvale SMaRT Station Recycling Center page (https://www.sunnyvale.ca.gov/homes-streets-and-property/recycling-and-garbage/smart-station-recycling-center, read 2026-12-06): “A valid driver's license showing proof of residency is required - Or, a business license showing proof of operating location”"
+     },
+     "appointment_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "fee_charged": {
+      "answer": "yes",
+      "evidence": "City of Sunnyvale SMaRT Station Recycling Center page (https://www.sunnyvale.ca.gov/homes-streets-and-property/recycling-and-garbage/smart-station-recycling-center, read 2026-12-06): “| Garbage and Self-Haul Materials | Cupertino Los Altos Los Altos Hills Milpitas Mountain View Palo Alto Santa Clara Sunnyvale | Yes |” (Fee column: Yes). “Rates are determined by type of material disposed, per cubic yard or per large item.”"
+     },
+     "tires": {
+      "answer": "yes",
+      "evidence": "City of Sunnyvale SMaRT Station Recycling Center page (https://www.sunnyvale.ca.gov/homes-streets-and-property/recycling-and-garbage/smart-station-recycling-center, read 2026-12-06): Accepted waste materials: “Concrete, dirt and sod Clean wood debris Asphalt Brick and pavers Tires”"
+     },
+     "paint": {
+      "answer": "yes",
+      "evidence": "City of Sunnyvale SMaRT Station Recycling Center page (https://www.sunnyvale.ca.gov/homes-streets-and-property/recycling-and-garbage/smart-station-recycling-center, read 2026-12-06): Accepted recyclables, residents only: “Paint in original containers (Monday through Friday) per the PaintCare program guidelines.”"
+     },
+     "e_waste": {
+      "answer": "yes",
+      "evidence": "City of Sunnyvale SMaRT Station Recycling Center page (https://www.sunnyvale.ca.gov/homes-streets-and-property/recycling-and-garbage/smart-station-recycling-center, read 2026-12-06): Accepted recyclables, residents only: “Electronics: computers, TVs and monitors (limit four), small appliances, carbon monoxide alarms”"
+     },
+     "batteries": {
+      "answer": "yes",
+      "evidence": "City of Sunnyvale SMaRT Station Recycling Center page (https://www.sunnyvale.ca.gov/homes-streets-and-property/recycling-and-garbage/smart-station-recycling-center, read 2026-12-06): Accepted recyclables, residents only: “Household and auto batteries”"
+     },
+     "motor_oil": {
+      "answer": "yes",
+      "evidence": "City of Sunnyvale SMaRT Station Recycling Center page (https://www.sunnyvale.ca.gov/homes-streets-and-property/recycling-and-garbage/smart-station-recycling-center, read 2026-12-06): Accepted recyclables, residents only: “Used motor oil,* oil filters and antifreeze* *Limit is 10 gallons in 5-gallon capacity or smaller non-breakable containers with screw-top lids.”"
+     },
+     "household_chemicals": {
+      "answer": "no",
+      "evidence": "City of Sunnyvale SMaRT Station Recycling Center page (https://www.sunnyvale.ca.gov/homes-streets-and-property/recycling-and-garbage/smart-station-recycling-center, read 2026-12-06): “Non-accepted Waste Materials Hazardous Waste Liquids Treated wood”"
+     },
+     "quantity_limits": {
+      "answer": "yes",
+      "evidence": "City of Sunnyvale SMaRT Station Recycling Center page (https://www.sunnyvale.ca.gov/homes-streets-and-property/recycling-and-garbage/smart-station-recycling-center, read 2026-12-06): “Electronics: computers, TVs and monitors (limit four), small appliances, carbon monoxide alarms”; “Fluorescent bulbs and tubes (limit of 20 total)”; “Used motor oil,* oil filters and antifreeze* *Limit is 10 gallons in 5-gallon capacity or smaller non-breakable containers with screw-top lids.”"
+     },
+     "businesses_accepted": {
+      "answer": "yes",
+      "evidence": "City of Sunnyvale SMaRT Station Recycling Center page (https://www.sunnyvale.ca.gov/homes-streets-and-property/recycling-and-garbage/smart-station-recycling-center, read 2026-12-06): “A valid driver's license showing proof of residency is required - Or, a business license showing proof of operating location” “The following items are accepted at no charge from eligible residents and businesses.”"
+     }
+    },
+    "operator": "City of Sunnyvale",
+    "source_notice": "",
+    "questions_reviewed": "2026-12-06"
+   },
+   {
+    "name": "Palo Alto Household Hazardous Waste Station",
+    "address": "2501 Embarcadero Way, Palo Alto, CA",
+    "hours": "Every Saturday 9–11am; first Friday of each month 3–5pm. Holiday closures: Sat Dec 26, 2026; Fri Jan 1 and Sat Jan 2, 2027",
+    "accepts": "Paints (latex and oil-based), aerosols, thinners and solvents, propane/butane/MAPP and helium cylinders, lubricants; motor oil, oil filters, antifreeze, gasoline, automotive batteries, brake cleaners; fluorescent and LED bulbs; household and lithium batteries; small electronics with embedded batteries (cell phones, tablets, toothbrushes); mercury items; cleaners; cooking oil; medications (no controlled substances); sharps; pesticides, fertilizers, pool chemicals; fire extinguishers; nicotine vapes; asbestos (wetted, double-bagged, 2 bags max); road flares. Not accepted: electronics without embedded batteries (TVs, monitors, microwaves), cylinders over 5 gallons, radioactive or infectious waste, explosives, fireworks, ammunition, treated wood",
+    "fees": "Fees not stated on the City page",
+    "notes": "City of Palo Alto Zero Waste HHW Station, for Palo Alto residents only: show proof of residency (driver's license or vehicle registration). The County of Santa Clara asks Palo Alto residents not to book a County HHW appointment and to use this station. Limit 15 gallons or 125 lb per visit, in containers of 5 gallons or less; stay in your vehicle while staff unload the trunk. (650) 496-5910",
+    "source": "https://www.cityofpaloalto.org/Departments/Public-Works/Zero-Waste/What-Goes-Where/Household-Hazardous-Waste",
+    "checked": "2026-12-06",
+    "slug": "palo-alto-household-hazardous-waste-station",
+    "questions": {
+     "residents_only": {
+      "answer": "yes",
+      "evidence": "City of Palo Alto Household Hazardous Waste page (https://www.cityofpaloalto.org/Departments/Public-Works/Zero-Waste/What-Goes-Where/Household-Hazardous-Waste, read 2026-12-06): “The Household Hazardous Waste (HHW) Station provides environmentally safe and convenient weekly household hazardous waste disposal for Palo Alto residents.” “Must show proof of Palo Alto residency (driver's license or vehicle registration)”"
+     },
+     "id_required": {
+      "answer": "yes",
+      "evidence": "City of Palo Alto Household Hazardous Waste page (https://www.cityofpaloalto.org/Departments/Public-Works/Zero-Waste/What-Goes-Where/Household-Hazardous-Waste, read 2026-12-06): “Must show proof of Palo Alto residency (driver's license or vehicle registration)”"
+     },
+     "appointment_required": {
+      "answer": "no",
+      "evidence": "County of Santa Clara HHW drop-off page (https://hhw.santaclaracounty.gov/drop-household-waste, read 2026-12-06): “Palo Alto residents: Please do not make an appointment. See Palo Alto household hazardous waste program information.” City of Palo Alto Household Hazardous Waste page (https://www.cityofpaloalto.org/Departments/Public-Works/Zero-Waste/What-Goes-Where/Household-Hazardous-Waste, read 2026-12-06): Hours: “Every Saturday 9 a.m. to 11 a.m. - First Friday of each month 3 p.m. to 5 p.m.”"
+     },
+     "fee_charged": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "tires": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "paint": {
+      "answer": "yes",
+      "evidence": "City of Palo Alto Household Hazardous Waste page (https://www.cityofpaloalto.org/Departments/Public-Works/Zero-Waste/What-Goes-Where/Household-Hazardous-Waste, read 2026-12-06): Accepted: “Paints (latex & oil based)”"
+     },
+     "e_waste": {
+      "answer": "yes",
+      "evidence": "City of Palo Alto Household Hazardous Waste page (https://www.cityofpaloalto.org/Departments/Public-Works/Zero-Waste/What-Goes-Where/Household-Hazardous-Waste, read 2026-12-06): Accepted: “Small electronics with embedded batteries (cell phones, tablets, toothbrushes, etc.)”. Not accepted: “Electronics without embedded batteries (televisions, monitors, microwave, etc.)”"
+     },
+     "batteries": {
+      "answer": "yes",
+      "evidence": "City of Palo Alto Household Hazardous Waste page (https://www.cityofpaloalto.org/Departments/Public-Works/Zero-Waste/What-Goes-Where/Household-Hazardous-Waste, read 2026-12-06): Accepted: “Batteries (AAA, AA, C, D, 9-volt) ● Lithium and lithium-ion batteries” and “Automotive batteries”"
+     },
+     "motor_oil": {
+      "answer": "yes",
+      "evidence": "City of Palo Alto Household Hazardous Waste page (https://www.cityofpaloalto.org/Departments/Public-Works/Zero-Waste/What-Goes-Where/Household-Hazardous-Waste, read 2026-12-06): Accepted: “Automotive Motor oil ● Motor oil filters ● Antifreeze”"
+     },
+     "household_chemicals": {
+      "answer": "yes",
+      "evidence": "City of Palo Alto Household Hazardous Waste page (https://www.cityofpaloalto.org/Departments/Public-Works/Zero-Waste/What-Goes-Where/Household-Hazardous-Waste, read 2026-12-06): Accepted: “Cleaners (disinfecting, bleach, carpet, window/mirror, ammonia, etc.)”; “Pesticides ● Fertilizers ● Pool chemicals”"
+     },
+     "quantity_limits": {
+      "answer": "yes",
+      "evidence": "City of Palo Alto Household Hazardous Waste page (https://www.cityofpaloalto.org/Departments/Public-Works/Zero-Waste/What-Goes-Where/Household-Hazardous-Waste, read 2026-12-06): “Limit 15 gallons or 125 pounds of household hazardous waste per visit (in no larger than 5-gallon containers).”"
+     },
+     "businesses_accepted": {
+      "answer": "not stated by source",
+      "evidence": ""
+     }
+    },
+    "operator": "City of Palo Alto Public Works (Zero Waste)",
+    "source_notice": "",
+    "questions_reviewed": "2026-12-06"
    }
   ],
   "note": ""
@@ -11420,7 +11740,7 @@
     "fees": "Free",
     "notes": "City of Cleveland residents only",
     "source": "https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste",
-    "checked": "2026-12-05",
+    "checked": "2026-12-06",
     "slug": "carr-center-division-of-waste",
     "questions": {
      "residents_only": {
@@ -11484,7 +11804,7 @@
     "fees": "Free for qualifying resident drop-offs; fee may apply beyond tire/dump limits",
     "notes": "City of Cleveland residents only; proof of residency required for drop-off",
     "source": "https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste",
-    "checked": "2026-12-05",
+    "checked": "2026-12-06",
     "slug": "ridge-road-transfer-station",
     "questions": {
      "residents_only": {
@@ -15071,12 +15391,12 @@
    {
     "name": "Securis First Saturday Electronics Recycling (CVWMA)",
     "address": "8419 Glazebrook Ave, Henrico, VA",
-    "hours": "First Saturday of each month, 10am–2pm (next: Sat Dec 5, 2026)",
+    "hours": "First Saturday of each month, 10am–2pm (the Dec 5, 2026 event has been held; Securis's published schedule covers 2026 only and lists no 2027 dates yet)",
     "accepts": "Electronics: computers, laptops, monitors and TVs (including CRTs), printers, cell phones and tablets, cables, game systems, stereos, networking gear, small household electronics, holiday lights. NOT accepted: alkaline batteries, light bulbs, mercury devices, items containing Freon, any liquids, chemicals, oils or powders",
     "fees": "Fees apply to some items (e.g. computers/laptops with hard drives $5, LCD TV $25, CRT TV $28–$35, LCD monitor $10); many items free. Credit or debit cards only (no cash or checks)",
     "notes": "Central Virginia Waste Management Authority (CVWMA) contractor Securis runs this monthly event; CVWMA says it is open to all residents of Central Virginia. Item list and fee table: https://securis.com/events/richmond-recycling-events/",
     "source": "https://cvwma.com/cvwma-locations/henrico-2/",
-    "checked": "2026-12-05",
+    "checked": "2026-12-06",
     "slug": "securis-first-saturday-electronics-recycling-henrico",
     "questions": {
      "residents_only": {
@@ -16036,7 +16356,7 @@
     "fees": "TVs: $28–$40 each depending on type and size (credit/debit card accepted)",
     "notes": "Henrico County electronics recycling and paper shredding event for county residents, hosted by the Henrico County Solid Waste Division (event organizers listed: Henrico County Police Department and Henrico County Public Utilities) and listed on the CVWMA events calendar.",
     "source": "https://cvwma.com/event/henrico-county-e-cycling-and-paper-shredding-event/",
-    "checked": "2026-12-05",
+    "checked": "2026-12-06",
     "slug": "henrico-county-e-cycling-shredding-event-western-government-center",
     "questions": {
      "residents_only": {
@@ -16100,7 +16420,7 @@
     "fees": "Tree recycling and paper shredding free. Electronics: many items free; fees for some (CVWMA event listing): TVs $23–$37 by type and size; monitors $10 LCD, $21 CRT; hard drives $6; cell phones and tablets $6 (removable battery) or $10 (internal battery); printers $5.25 under 25 lb, $16 over 25 lb; floor-model copiers $40. Credit or debit accepted",
     "notes": "City of Richmond Department of Public Works and the Clean City Commission, 18th annual event, for Richmond residents only; no commercial or business items. Fee list also on CVWMA's event page: https://cvwma.com/event/richmonds-bring-one-for-the-chipper/ . AskPublicWorks@rva.gov",
     "source": "https://www.rva.gov/press-releases-and-announcements-public-works/news/bring-one-chipper-richmonds-annual-christmas",
-    "checked": "2026-12-05",
+    "checked": "2026-12-06",
     "slug": "richmond-bring-one-for-the-chipper-e-cycling-event",
     "questions": {
      "residents_only": {
