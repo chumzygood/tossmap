@@ -83,7 +83,7 @@ SEO_OVERRIDE={
  "/ne/omaha/under-the-sink/":("Under The Sink Omaha: hours, accepted items & fees | TossMap",
    "Under The Sink, 4001 S 120th St, Omaha: household chemical drop-off for Douglas & Sarpy County homes. Paint, batteries, motor oil; Wed–Fri, Sat by appointment."),
  "/oh/cincinnati/cincinnati-recycling-reuse-hub/":("Cincinnati Recycling & Reuse Hub: e-waste & tires | TossMap",
-   "Cincinnati Recycling & Reuse Hub, 911 Evans St: drop off electronics, TVs, car and bike tires, batteries and bulbs. Tue, Thu and Sat hours, item fees, closures."),
+   "Cincinnati Recycling & Reuse Hub, 911 Evans St: electronics, TVs, car and bike tires, batteries and bulbs. Tue, Thu, Sat hours; fees. Closed Dec 22–Jan 1."),
  "/tx/fort-worth/environmental-collection-center/":("Fort Worth Environmental Collection Center hours | TossMap",
    "Fort Worth Environmental Collection Center, 6400 Bridge St: paint, batteries, auto fluids, cleaners and pool chemicals. Thu–Fri 11am–7pm, Sat 9am–3pm."),
  "/ca/los-angeles/ucla-s-a-f-e-collection-center/":("UCLA S.A.F.E. Center: free HHW & e-waste drop-off, LA | TossMap",
@@ -100,6 +100,17 @@ SEO_OVERRIDE={
    "Henrico Springfield Road Public Use Area, 10600 Fords Country Lane, Glen Allen: 7:30am–7pm, $5/trip, free oil, gas, antifreeze, oil-based paint. Residents only."),
  "/fl/jacksonville/":("Jacksonville Household Hazardous Waste Facility: hours | TossMap",
    "Jacksonville Household Hazardous Waste Facility, 2675 Commonwealth Ave: Tue–Sat 8am–5pm, free for Duval residents. Paint, motor oil, batteries, bulbs, e-waste."),
+ # Dec 7 2026 on-page SEO: titles/metas re-checked against official sources the same day.
+ "/tx/el-paso/citizen-collection-station-eastside/":("Citizen Collection Station Eastside, El Paso: hours | TossMap",
+   "Citizen Collection Station Eastside, 3500 Confederate Dr, El Paso: Tue–Sat 8am–4pm. Household hazardous waste, including paint and motor oil (5 gal/month)."),
+ "/oh/columbus/swaco-household-hazardous-waste-drop-off/":("SWACO Household Hazardous Waste Drop-Off Center, Columbus | TossMap",
+   "SWACO household hazardous waste drop-off, 645 E 8th Ave, Columbus: Mon–Fri 9am–5pm, 1st Sat 9am–2pm. Most items free for Franklin County; fee for latex paint."),
+ "/tx/fort-worth/southeast-drop-off-station/":("Southeast Drop-Off Station, Fort Worth: hours, recycling | TossMap",
+   "Southeast Drop-Off Station, 5150 Martin Luther King Fwy: Tue–Fri 8am–5pm, Sat 8am–noon. Tires, TVs, paint, chemicals, batteries, appliances and recycling."),
+ "/hi/honolulu/wahiawa-convenience-center/":("Wahiawa (Wahiawā) Convenience Center, Oahu: hours, limits | TossMap",
+   "Wahiawa (Wahiawā) Convenience Center, 71-129 Wilikina Drive: daily 7am–6pm, closed Christmas and New Year's Day. Residents only; no green waste."),
+ "/ga/atlanta/charm-center-for-hard-to-recycle-materials/":("CHaRM Atlanta, Center for Hard to Recycle Materials: hours | TossMap",
+   "CHaRM Atlanta, Center for Hard to Recycle Materials, 1110 Hill St SE: by appointment Tue and Thu 9am–2pm, Sat 8am–2pm."),
 }
 # City pages whose main facility has a well-known name people search for: H1 and first FAQ name it (data comes from that listing).
 CITY_NAMED={("NE","Omaha"):"Under The Sink"}
@@ -108,6 +119,16 @@ H1_OVERRIDE={
  "/or/portland/metro-south-hazardous-waste/":"Metro South Hazardous Waste drop-off (Oregon City, Portland metro)",
  "/fl/jacksonville/":"Jacksonville Household Hazardous Waste Facility: where to drop off paint, e-waste and chemicals",
  "/ca/san-jose/santa-clara-county-hhw-san-jose/":"Santa Clara County Household Hazardous Waste drop-off, San Jose",
+ "/tx/el-paso/citizen-collection-station-eastside/":"Citizen Collection Station Eastside (El Paso): hazardous waste drop-off",
+ "/tx/fort-worth/southeast-drop-off-station/":"Southeast Drop-Off Station (Fort Worth recycling and drop-off)",
+ "/oh/cincinnati/cincinnati-recycling-reuse-hub/":"Cincinnati Recycling & Reuse Hub: hours, fees and what it takes",
+ "/hi/honolulu/wahiawa-convenience-center/":"Wahiawā (Wahiawa) Convenience Center",
+ "/ga/atlanta/charm-center-for-hard-to-recycle-materials/":"CHaRM: Center for Hard to Recycle Materials (Atlanta)",
+}
+# Optional sourced intro under the H1 (HTML). Used for spelling/disambiguation links only.
+PAGE_INTRO={
+ "/hi/honolulu/wahiawa-convenience-center/":'<p>This City and County of Honolulu drop-off is also written as Wahiawa Convenience Center (without the macron over the last a).</p>',
+ "/hi/honolulu/waimanalo-convenience-center/":'<p>Looking for the <a href="/hi/honolulu/wahiawa-convenience-center/">Wahiawa Convenience Center</a>? That is a separate City and County of Honolulu drop-off on Wilikina Drive, not this Waimānalo site.</p>',
 }
 def fix_mailto(path):
     return "mailto:toolshed@mail.grokbot.com?subject="+quote(f"TossMap fix: {path}", safe="")
@@ -887,7 +908,7 @@ def facility_page(f,m):
         entities.append({"@type":"Question","name":label,"acceptedAnswer":{"@type":"Answer","text":text}})
     materials=" · ".join(f'<a href="/{ms}/">{e(n)}</a>' for ms,n,_ in mats(f))
     others=[o for o in m["facilities"] if o is not f]
-    body=(vis+f'<h1>{e(H1_OVERRIDE.get(fp,f["name"]))}</h1>'+facility_direct_answer(f,m)+facility_overview(f,m)
+    body=(vis+f'<h1>{e(H1_OVERRIDE.get(fp,f["name"]))}</h1>'+facility_direct_answer(f,m)+PAGE_INTRO.get(fp,"")+facility_overview(f,m)
           +(f'<p class="note">{e(f["source_notice"])}</p>' if f.get("source_notice") else "")
           +(f'<p class="note"><strong>Past event:</strong> {e(past_event_note(f))}</p>' if is_past_event(f) else "")
           +'<section class="card"><h2>Before you go</h2><dl>'
