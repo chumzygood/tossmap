@@ -1,6 +1,6 @@
 # TossMap — full facility listings
 
-Every listing below is verified against an official government or facility-operator source and includes that source URL and a last-checked date. TossMap lists 277 drop-off sites across 54 US metro areas in 31 states. TossMap does not operate these facilities. Rules and hours can change; confirm with the official source before driving.
+Every listing below is verified against an official government or facility-operator source and includes that source URL and a last-checked date. TossMap lists 281 drop-off sites across 54 US metro areas in 31 states. TossMap does not operate these facilities. Rules and hours can change; confirm with the official source before driving.
 
 A shorter index is in https://tossmap.com/llms.txt.
 
@@ -27,6 +27,16 @@ Fees: Residents: one load up to 1 ton/month free with city services bill + match
 Official source: https://www.phoenix.gov/administration/departments/publicworks/about-us/transfer-stations.html
 Last checked: 2026-11-15
 TossMap page: https://tossmap.com/az/phoenix/27th-avenue-transfer-station/
+
+Name: Mesa Household Hazardous Materials Facility (tires & e-waste)
+City/state: Phoenix, AZ
+Address: 2412 N. Center St., Bldg. 2, Mesa, AZ 85201
+Materials accepted: Appliances (limit 3 per day) and electronics: computers, monitors, flat-screen and tube TVs, printers, tablets, cell phones, stereos, DVD/VCR players, microwaves. Automotive products: car tires (no rims, limit 5 per day), motor oil, antifreeze, brake, power-steering and transmission fluid, gasoline, diesel, fuel additives, car batteries. Batteries (alkaline, automotive, marine, lithium-ion, rechargeable, cell phone and laptop); compressed gas and aerosols (propane, butane, helium, CO2); household cleaners; light bulbs; paint and craft supplies (latex and oil-based paint, stains, varnish, thinners, solvents, adhesives); pool and garden chemicals (fertilizer, weed killer, pest poison); cooking oil; fire extinguishers; fireworks; road flares; small arms ammunition; smoke detectors; thermometers and thermostats. Not accepted: commercial or industrial waste, construction waste (asbestos, carpet, railroad ties, treated wood), explosives and large ammunition, furniture and mattresses, medication, sharps and medical waste
+Hours: Wed–Sat 7am–2pm; closed Sun–Tue and City holidays (2026–27 closures still ahead: Christmas Eve, Christmas Day, New Year's Day 2027)
+Fees: No additional cost for Mesa residents (funded by the Green & Clean utility fee)
+Official source: https://www.mesaaz.gov/Utilities/Trash-Recycling/Resident-Programs/Household-Hazardous-Materials
+Last checked: 2026-12-07
+TossMap page: https://tossmap.com/az/phoenix/mesa-household-hazardous-materials-facility/
 
 ### Tucson, AZ
 
@@ -252,6 +262,16 @@ Official source: https://www.sandiego.gov/environmental-services/recycling/cente
 Last checked: 2026-12-01
 TossMap page: https://tossmap.com/ca/san-diego/miramar-recycling-center/
 
+Name: Escondido Household Hazardous Waste Disposal Site (HHW & e-waste)
+City/state: San Diego, CA
+Address: 1044 West Washington Avenue, Escondido, CA
+Materials accepted: Household hazardous waste; electronic waste (computer monitors, televisions, CPUs, printers; limit five CRT units per customer, no limit on non-CRT items)
+Hours: Two Saturdays per month, by appointment: 9am–12:30pm for City of Escondido residents; 12:45–2:45pm for unincorporated San Diego County residents
+Fees: E-waste free for City of Escondido residents; other fees not stated on the City page
+Official source: https://escondido.gov/660/Household-Hazardous-Waste
+Last checked: 2026-12-07
+TossMap page: https://tossmap.com/ca/san-diego/escondido-household-hazardous-waste-disposal-site/
+
 ### San Francisco, CA
 
 Name: Recology SF Household Hazardous Waste Facility
@@ -361,7 +381,7 @@ Materials accepted: HHW (paints, chemicals, batteries, CFLs, motor oil, auto flu
 Hours: Event: Sat Dec 12, 2026, 8am–2pm (registration required; no entry after 2pm)
 Fees: Free
 Official source: https://dpw.dc.gov/specialwaste
-Last checked: 2026-12-06
+Last checked: 2026-12-07
 TossMap page: https://tossmap.com/dc/washington/dpw-special-waste-collection-event-rfk-stadium-lot-8/
 
 Name: Fairfax County I-66 Transfer Station (HHW & e-waste)
@@ -836,6 +856,16 @@ Official source: https://www.naperville.il.us/379/Household-Hazardous-Waste-Faci
 Last checked: 2026-12-03
 TossMap page: https://tossmap.com/il/chicago/naperville-household-hazardous-waste-facility/
 
+Name: SWALCO Gurnee Household Chemical Waste Drop-Off
+City/state: Chicago, IL
+Address: 1311 N. Estes Street, Gurnee, IL 60031
+Materials accepted: Automotive fluids (gas, antifreeze, used oil, brake fluid), acids, aerosols, asbestos-containing products, batteries (alkaline, rechargeable, damaged or defective, and non-automotive sealed lead-acid), cooking oils and fats, drain and household cleaners, metal polishes, driveway and deck sealers, paint removers, fertilizer, herbicide, pesticide, insecticide, fluorescent lamps (CFL and tubes), architectural paints (latex, acrylic, water-based, alkyd, oil-based, enamel), mercury items, metal coatings, nail polish and remover, oil-based stains and varnishes, pool chemicals, solvents. Not accepted: agricultural chemicals, pharmaceuticals, automotive and marine lead-acid batteries, bulky asbestos items, business waste, explosives and ammunition, fire extinguishers, fireworks, household electronics, lab chemicals, medical waste and sharps, propane tanks, smoke and CO detectors, tires
+Hours: Year-round drop-off twice a month except December, by appointment only (recent sessions Saturdays 7am–2pm; no December 2026 sessions, and SWALCO's calendar lists no 2027 dates yet)
+Fees: Free for all Illinois residents
+Official source: https://www.swalco.org/165/Household-Chemical-Waste-HCW
+Last checked: 2026-12-07
+TossMap page: https://tossmap.com/il/chicago/swalco-gurnee-household-chemical-waste-drop-off/
+
 ## Indiana
 
 ### Indianapolis, IN
@@ -979,7 +1009,7 @@ Materials accepted: Automotive fluids, batteries, household cleaners, fungicides
 Hours: Collection days: Dec 4–5, 2026, 9am–5pm (held; this was the last 2026 session, and the City page lists no 2027 dates yet)
 Fees: Free
 Official source: https://www.baltimorecity.gov/publicworks/recycling-services/household-hazardous-waste-recycling
-Last checked: 2026-12-06
+Last checked: 2026-12-07
 TossMap page: https://tossmap.com/md/baltimore/sisson-street-residential-recycling-center-hhw-days/
 
 Name: Eastern Residential Recycling Center
@@ -1455,7 +1485,7 @@ Materials accepted: E-waste: computers and cell phones (Mon–Fri; no TVs). HHW 
 Hours: Recycling, shredding & computer/cell-phone disposal: Mon–Fri 9am–3pm. HHW: first Friday of each month only, 9am–3pm (the Dec 4, 2026 session has passed; the City page does not give the next date)
 Fees: Free
 Official source: https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste
-Last checked: 2026-12-06
+Last checked: 2026-12-07
 TossMap page: https://tossmap.com/oh/cleveland/carr-center-division-of-waste/
 
 Name: Ridge Road Transfer Station
@@ -1465,7 +1495,7 @@ Materials accepted: Passenger tires without rims (residents; up to 4 free dumps/
 Hours: Recycling: Mon–Sat 9am–3pm. Regular waste disposal: Sat 9am–3pm. HHW: first Friday of each month only, 9am–3pm (the Dec 4, 2026 session has passed; the City page does not give the next date). Bulky/tire drop-off for residents (limits apply)
 Fees: Free for qualifying resident drop-offs; fee may apply beyond tire/dump limits
 Official source: https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste
-Last checked: 2026-12-06
+Last checked: 2026-12-07
 TossMap page: https://tossmap.com/oh/cleveland/ridge-road-transfer-station/
 
 Name: Cuyahoga County Solid Waste District HQ (electronics drop-off bins)
@@ -1953,6 +1983,16 @@ Fees: not listed
 Official source: https://www.okc.gov/Services/Water-Trash-Recycling/Household-Hazardous-Waste-Collection-Center
 Last checked: 2026-11-02
 TossMap page: https://tossmap.com/ok/oklahoma-city/household-hazardous-waste-collection-center/
+
+Name: City of Norman Household Hazardous Waste Facility
+City/state: Oklahoma City, OK
+Address: 3803 Chautauqua Ave, Norman, OK 73072
+Materials accepted: Adhesives, aerosols, small arms ammunition, automotive products (brake, power-steering and transmission fluid, radiator flushes, refrigerants, fuel additives, degreasers), batteries (alkaline, lithium, Ni-Cd, Ni-MH, lead acid; no swollen or damaged lithium batteries), corrosives (acids, bleach, ammonia, drain cleaners), fireworks, flammable products and solvents, fuels (gasoline, diesel, kerosene, butane, lamp oil), helium tanks, home fire extinguishers, home-generated sharps, household cleaners, light bulbs (fluorescent, CFL, incandescent, LED), lighters and matches, latex and oil-based paints, stains and varnishes, mercury items, oxidizers, pet products (no medicated products), photo chemicals, pesticides, herbicides, fertilizers and other lawn and garden chemicals, pool and spa chemicals, small propane canisters (no BBQ grill tanks), flares, sealers, wood preservatives
+Hours: By appointment only: Wed–Sat 9am–3pm
+Fees: Fees not stated on the City page
+Official source: https://www.normanok.gov/HHWF
+Last checked: 2026-12-07
+TossMap page: https://tossmap.com/ok/oklahoma-city/city-of-norman-household-hazardous-waste-facility/
 
 ### Tulsa, OK
 
@@ -2671,7 +2711,7 @@ Materials accepted: Electronics: computers, laptops, monitors and TVs (including
 Hours: First Saturday of each month, 10am–2pm (the Dec 5, 2026 event has been held; Securis's published schedule covers 2026 only and lists no 2027 dates yet)
 Fees: Fees apply to some items (e.g. computers/laptops with hard drives $5, LCD TV $25, CRT TV $28–$35, LCD monitor $10); many items free. Credit or debit cards only (no cash or checks)
 Official source: https://cvwma.com/cvwma-locations/henrico-2/
-Last checked: 2026-12-06
+Last checked: 2026-12-07
 TossMap page: https://tossmap.com/va/richmond/securis-first-saturday-electronics-recycling-henrico/
 
 Name: Hanover Route 301 Transfer Station
@@ -2821,7 +2861,7 @@ Materials accepted: Electronics: computer systems and accessories, printers, cop
 Hours: Event: Sat Dec 12, 2026, 10am–1pm
 Fees: TVs: $28–$40 each depending on type and size (credit/debit card accepted)
 Official source: https://cvwma.com/event/henrico-county-e-cycling-and-paper-shredding-event/
-Last checked: 2026-12-06
+Last checked: 2026-12-07
 TossMap page: https://tossmap.com/va/richmond/henrico-county-e-cycling-shredding-event-western-government-center/
 
 Name: Richmond Bring One for the Chipper (tree, shredding & e-cycling event)
@@ -2831,7 +2871,7 @@ Materials accepted: Electronics: computer systems (hard drive or CPU) and access
 Hours: Event: Sat Jan 9, 2027, 10am–2pm (drive-through)
 Fees: Tree recycling and paper shredding free. Electronics: many items free; fees for some (CVWMA event listing): TVs $23–$37 by type and size; monitors $10 LCD, $21 CRT; hard drives $6; cell phones and tablets $6 (removable battery) or $10 (internal battery); printers $5.25 under 25 lb, $16 over 25 lb; floor-model copiers $40. Credit or debit accepted
 Official source: https://www.rva.gov/press-releases-and-announcements-public-works/news/bring-one-chipper-richmonds-annual-christmas
-Last checked: 2026-12-06
+Last checked: 2026-12-07
 TossMap page: https://tossmap.com/va/richmond/richmond-bring-one-for-the-chipper-e-cycling-event/
 
 ### Virginia Beach, VA

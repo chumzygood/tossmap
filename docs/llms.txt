@@ -1,8 +1,8 @@
 # TossMap
 
-> Every TossMap listing is verified against an official government or facility-operator source. Each of the 277 sites includes that source link and a last-checked date. The data is unique because it is a source-backed, dated record — not an unverified aggregate. TossMap does not operate the listed facilities.
+> Every TossMap listing is verified against an official government or facility-operator source. Each of the 281 sites includes that source link and a last-checked date. The data is unique because it is a source-backed, dated record — not an unverified aggregate. TossMap does not operate the listed facilities.
 
-TossMap lists 277 drop-off sites across 54 US metro areas in 31 states. Listings include accepted materials, addresses, hours, fees and eligibility notes when the official source provides them. Rules and hours can change. Confirm with the linked operator before driving; a listing does not guarantee acceptance, availability or free service. Do not treat household waste listings as permission to bring commercial waste.
+TossMap lists 281 drop-off sites across 54 US metro areas in 31 states. Listings include accepted materials, addresses, hours, fees and eligibility notes when the official source provides them. Rules and hours can change. Confirm with the linked operator before driving; a listing does not guarantee acceptance, availability or free service. Do not treat household waste listings as permission to bring commercial waste.
 
 A complete plain-text dump of every listing is in [llms-full.txt](https://tossmap.com/llms-full.txt).
 API for agents: https://api.tossmap.com/llms.txt — paid per call in USDC via x402; free coverage checks and 3 free searches/day. After that, searches cost $0.01, facility records $0.005, and the full dataset snapshot $2. A one-city snapshot costs $0.25 at GET https://api.tossmap.com/v1/snapshot/{metro} and returns every listing for one metro. Metro slugs are listed at https://api.tossmap.com/v1/coverage.
@@ -10,12 +10,12 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 
 ## Find a drop-off
 - [Cities and materials](https://tossmap.com/): directory index
-- [Paint](https://tossmap.com/paint/): 163 official listings in 50 metro areas
-- [Electronics (e-waste)](https://tossmap.com/e-waste/): 179 official listings in 46 metro areas
-- [Tires](https://tossmap.com/tires/): 158 official listings in 40 metro areas
-- [Batteries](https://tossmap.com/batteries/): 177 official listings in 53 metro areas
-- [Motor oil](https://tossmap.com/motor-oil/): 138 official listings in 40 metro areas
-- [Household chemicals](https://tossmap.com/household-chemicals/): 146 official listings in 48 metro areas
+- [Paint](https://tossmap.com/paint/): 166 official listings in 51 metro areas
+- [Electronics (e-waste)](https://tossmap.com/e-waste/): 181 official listings in 46 metro areas
+- [Tires](https://tossmap.com/tires/): 159 official listings in 40 metro areas
+- [Batteries](https://tossmap.com/batteries/): 180 official listings in 54 metro areas
+- [Motor oil](https://tossmap.com/motor-oil/): 140 official listings in 41 metro areas
+- [Household chemicals](https://tossmap.com/household-chemicals/): 150 official listings in 49 metro areas
 
 ## Cities
 - [Albuquerque, NM](https://tossmap.com/nm/albuquerque/)
@@ -97,6 +97,7 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 - [North Mecklenburg Disposal & Recycling Center — Charlotte, NC](https://tossmap.com/nc/charlotte/north-mecklenburg-disposal-recycling-center/)
 - [Household Chemicals & Computer Recycling Facility — Chicago, IL](https://tossmap.com/il/chicago/household-chemicals-computer-recycling-facility/)
 - [Naperville Household Hazardous Waste Facility — Chicago, IL](https://tossmap.com/il/chicago/naperville-household-hazardous-waste-facility/)
+- [SWALCO Gurnee Household Chemical Waste Drop-Off — Chicago, IL](https://tossmap.com/il/chicago/swalco-gurnee-household-chemical-waste-drop-off/)
 - [Cincinnati Recycling & Reuse Hub — Cincinnati, OH](https://tossmap.com/oh/cincinnati/cincinnati-recycling-reuse-hub/)
 - [Carr Center (Division of Waste) — Cleveland, OH](https://tossmap.com/oh/cleveland/carr-center-division-of-waste/)
 - [Ridge Road Transfer Station — Cleveland, OH](https://tossmap.com/oh/cleveland/ridge-road-transfer-station/)
@@ -250,6 +251,7 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 - [DSNY Special Waste Drop-Off – Queens — New York, NY](https://tossmap.com/ny/new-york/dsny-special-waste-drop-off-queens/)
 - [DSNY Special Waste Drop-Off – Staten Island — New York, NY](https://tossmap.com/ny/new-york/dsny-special-waste-drop-off-staten-island/)
 - [Household Hazardous Waste Collection Center — Oklahoma City, OK](https://tossmap.com/ok/oklahoma-city/household-hazardous-waste-collection-center/)
+- [City of Norman Household Hazardous Waste Facility — Oklahoma City, OK](https://tossmap.com/ok/oklahoma-city/city-of-norman-household-hazardous-waste-facility/)
 - [Under The Sink — Omaha, NE](https://tossmap.com/ne/omaha/under-the-sink/)
 - [Porter Transfer Station HHW — Orlando, FL](https://tossmap.com/fl/orlando/porter-transfer-station-hhw/)
 - [Orange County Landfill (HHW, electronics & tires) — Orlando, FL](https://tossmap.com/fl/orlando/orange-county-landfill/)
@@ -264,6 +266,7 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 - [Sanitation Convenience Center – West Philadelphia — Philadelphia, PA](https://tossmap.com/pa/philadelphia/sanitation-convenience-center-west-philadelphia/)
 - [North Gateway Transfer Station — Phoenix, AZ](https://tossmap.com/az/phoenix/north-gateway-transfer-station/)
 - [27th Avenue Transfer Station — Phoenix, AZ](https://tossmap.com/az/phoenix/27th-avenue-transfer-station/)
+- [Mesa Household Hazardous Materials Facility (tires & e-waste) — Phoenix, AZ](https://tossmap.com/az/phoenix/mesa-household-hazardous-materials-facility/)
 - [Noble Environmental HHW & Electronics Drop-off — Pittsburgh, PA](https://tossmap.com/pa/pittsburgh/noble-environmental-hhw-electronics-drop-off/)
 - [East End DPW 2nd Division Drop-Off (tires) — Pittsburgh, PA](https://tossmap.com/pa/pittsburgh/east-end-dpw-2nd-division-drop-off-tires/)
 - [Hazelwood DPW 3rd Division Drop-Off (tires) — Pittsburgh, PA](https://tossmap.com/pa/pittsburgh/hazelwood-dpw-3rd-division-drop-off-tires/)
@@ -324,6 +327,7 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 - [Bulky Waste Collection Center – Rigsby Road — San Antonio, TX](https://tossmap.com/tx/san-antonio/bulky-waste-collection-center-rigsby-road/)
 - [HHW Transfer Facility (Miramar Landfill) — San Diego, CA](https://tossmap.com/ca/san-diego/hhw-transfer-facility-miramar-landfill/)
 - [Miramar Recycling Center — San Diego, CA](https://tossmap.com/ca/san-diego/miramar-recycling-center/)
+- [Escondido Household Hazardous Waste Disposal Site (HHW & e-waste) — San Diego, CA](https://tossmap.com/ca/san-diego/escondido-household-hazardous-waste-disposal-site/)
 - [Recology SF Household Hazardous Waste Facility — San Francisco, CA](https://tossmap.com/ca/san-francisco/recology-sf-household-hazardous-waste-facility/)
 - [Recology SF Transfer Station public area (tires & e-waste) — San Francisco, CA](https://tossmap.com/ca/san-francisco/recology-sf-transfer-station-public-disposal-recycling-area/)
 - [Santa Clara County HHW – San Jose — San Jose, CA](https://tossmap.com/ca/san-jose/santa-clara-county-hhw-san-jose/)

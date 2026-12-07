@@ -118,8 +118,10 @@ https://tossmap.com/tx/houston/westpark-consumer-recycling-center/
 https://tossmap.com/tx/houston/ellington-clear-lake-neighborhood-recycling-center/
 https://tossmap.com/az/phoenix/north-gateway-transfer-station/
 https://tossmap.com/az/phoenix/27th-avenue-transfer-station/
+https://tossmap.com/az/phoenix/mesa-household-hazardous-materials-facility/
 https://tossmap.com/il/chicago/household-chemicals-computer-recycling-facility/
 https://tossmap.com/il/chicago/naperville-household-hazardous-waste-facility/
+https://tossmap.com/il/chicago/swalco-gurnee-household-chemical-waste-drop-off/
 https://tossmap.com/hi/honolulu/kapa-a-transfer-station/
 https://tossmap.com/hi/honolulu/kawailoa-transfer-station/
 https://tossmap.com/hi/honolulu/ke-ehi-transfer-station/
@@ -246,6 +248,9 @@ https://tossmap.com/ca/riverside/palm-springs-hhw-facility/
 https://tossmap.com/ut/salt-lake-city/salt-lake-county-hhw-collection-center/
 https://tossmap.com/ut/salt-lake-city/trans-jordan-landfill-hhw/
 https://tossmap.com/ut/salt-lake-city/salt-lake-valley-landfill-hhw/
+https://tossmap.com/ca/san-diego/hhw-transfer-facility-miramar-landfill/
+https://tossmap.com/ca/san-diego/miramar-recycling-center/
+https://tossmap.com/ca/san-diego/escondido-household-hazardous-waste-disposal-site/
 https://tossmap.com/ca/san-jose/santa-clara-county-hhw-san-jose/
 https://tossmap.com/ca/san-jose/smart-station-recycling-center-sunnyvale/
 https://tossmap.com/ca/san-jose/palo-alto-household-hazardous-waste-station/
@@ -259,8 +264,8 @@ https://tossmap.com/nv/las-vegas/republic-services-hhw-north-las-vegas/
 https://tossmap.com/nv/las-vegas/republic-services-hhw-henderson/
 https://tossmap.com/tn/memphis/shelby-county-hhw-facility/
 https://tossmap.com/tn/memphis/collins-yard-convenience-center/
-https://tossmap.com/ca/san-diego/hhw-transfer-facility-miramar-landfill/
-https://tossmap.com/ca/san-diego/miramar-recycling-center/
+https://tossmap.com/ok/oklahoma-city/household-hazardous-waste-collection-center/
+https://tossmap.com/ok/oklahoma-city/city-of-norman-household-hazardous-waste-facility/
 https://tossmap.com/ca/san-francisco/recology-sf-household-hazardous-waste-facility/
 https://tossmap.com/ca/san-francisco/recology-sf-transfer-station-public-disposal-recycling-area/
 https://tossmap.com/mo/st-louis/st-louis-county-hhw-south/
@@ -273,5 +278,4 @@ https://tossmap.com/va/virginia-beach/landfill-resource-recovery-center-hhw/
 https://tossmap.com/va/virginia-beach/virginia-beach-resource-recovery-center/
 https://tossmap.com/tx/austin/recycle-reuse-drop-off-center/
 https://tossmap.com/oh/cincinnati/cincinnati-recycling-reuse-hub/
-https://tossmap.com/ok/oklahoma-city/household-hazardous-waste-collection-center/
 https://tossmap.com/ne/omaha/under-the-sink/

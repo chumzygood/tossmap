@@ -851,6 +851,70 @@
     "operator": "City of Naperville (Illinois EPA long-term HHW collection location)",
     "source_notice": "",
     "questions_reviewed": "2026-12-03"
+   },
+   {
+    "name": "SWALCO Gurnee Household Chemical Waste Drop-Off",
+    "address": "1311 N. Estes Street, Gurnee, IL 60031",
+    "hours": "Year-round drop-off twice a month except December, by appointment only (recent sessions Saturdays 7am–2pm; no December 2026 sessions, and SWALCO's calendar lists no 2027 dates yet)",
+    "accepts": "Automotive fluids (gas, antifreeze, used oil, brake fluid), acids, aerosols, asbestos-containing products, batteries (alkaline, rechargeable, damaged or defective, and non-automotive sealed lead-acid), cooking oils and fats, drain and household cleaners, metal polishes, driveway and deck sealers, paint removers, fertilizer, herbicide, pesticide, insecticide, fluorescent lamps (CFL and tubes), architectural paints (latex, acrylic, water-based, alkyd, oil-based, enamel), mercury items, metal coatings, nail polish and remover, oil-based stains and varnishes, pool chemicals, solvents. Not accepted: agricultural chemicals, pharmaceuticals, automotive and marine lead-acid batteries, bulky asbestos items, business waste, explosives and ammunition, fire extinguishers, fireworks, household electronics, lab chemicals, medical waste and sharps, propane tanks, smoke and CO detectors, tires",
+    "fees": "Free for all Illinois residents",
+    "notes": "Solid Waste Agency of Lake County (SWALCO) Household Chemical Waste program, residential waste only; no business, commercial or institutional waste. Containers larger than a standard 5-gallon bucket are not collected; no more than 20 gallons of any one waste type. Book an appointment through SWALCO; mobile collection events run April–October around Lake County. Item list: https://www.swalco.org/167/HCW-Accepted-Unacceptable-Items . 847-377-4950",
+    "source": "https://www.swalco.org/165/Household-Chemical-Waste-HCW",
+    "checked": "2026-12-07",
+    "slug": "swalco-gurnee-household-chemical-waste-drop-off",
+    "questions": {
+     "residents_only": {
+      "answer": "yes",
+      "evidence": "SWALCO calendar event, Gurnee HCW Drop-Off Oct 31 2026 (https://www.swalco.org/Calendar.aspx?EID=604, fetched 2026-12-07): “HCW events are free for all Illinois residents, and appointments are required.” SWALCO Household Chemical Waste page (https://www.swalco.org/165/Household-Chemical-Waste-HCW, fetched 2026-12-07): “Our program provides Illinois residents with the opportunity to responsibly manage these materials.”"
+     },
+     "id_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "appointment_required": {
+      "answer": "yes",
+      "evidence": "SWALCO Household Chemical Waste page (https://www.swalco.org/165/Household-Chemical-Waste-HCW, fetched 2026-12-07): “Option 1: Year-Round Public Drop Off (Appointments Required) The year-round program offers collections twice a month (except December).” SWALCO calendar event, Gurnee HCW Drop-Off Oct 31 2026 (https://www.swalco.org/Calendar.aspx?EID=604, fetched 2026-12-07): “HCW events are free for all Illinois residents, and appointments are required.”"
+     },
+     "fee_charged": {
+      "answer": "no",
+      "evidence": "SWALCO calendar event, Gurnee HCW Drop-Off Oct 31 2026 (https://www.swalco.org/Calendar.aspx?EID=604, fetched 2026-12-07): “HCW events are free for all Illinois residents, and appointments are required.”"
+     },
+     "tires": {
+      "answer": "no",
+      "evidence": "SWALCO HCW Accepted & Unacceptable Items page (https://www.swalco.org/167/HCW-Accepted-Unacceptable-Items, fetched 2026-12-07): Items Not Accepted include “Tires”"
+     },
+     "paint": {
+      "answer": "yes",
+      "evidence": "SWALCO HCW Accepted & Unacceptable Items page (https://www.swalco.org/167/HCW-Accepted-Unacceptable-Items, fetched 2026-12-07): Accepted: “Interior and exterior architectural paints: latex, acrylic, water-based, alkyd, oil-based, enamel (including textured coatings)”"
+     },
+     "e_waste": {
+      "answer": "no",
+      "evidence": "SWALCO HCW Accepted & Unacceptable Items page (https://www.swalco.org/167/HCW-Accepted-Unacceptable-Items, fetched 2026-12-07): Items Not Accepted include “Household electronics”"
+     },
+     "batteries": {
+      "answer": "yes",
+      "evidence": "SWALCO HCW Accepted & Unacceptable Items page (https://www.swalco.org/167/HCW-Accepted-Unacceptable-Items, fetched 2026-12-07): Accepted: “Batteries: Alkaline, rechargeable, damaged, defective, and non-automotive and non-marine lead acid batteries”. Not accepted: “Automotive and marine lead-acid batteries”"
+     },
+     "motor_oil": {
+      "answer": "yes",
+      "evidence": "SWALCO HCW Accepted & Unacceptable Items page (https://www.swalco.org/167/HCW-Accepted-Unacceptable-Items, fetched 2026-12-07): Accepted: “Automotive fluids: Gas, antifreeze, used oil, brake fluid (can return containers)”"
+     },
+     "household_chemicals": {
+      "answer": "yes",
+      "evidence": "SWALCO HCW Accepted & Unacceptable Items page (https://www.swalco.org/167/HCW-Accepted-Unacceptable-Items, fetched 2026-12-07): Accepted: “Drain cleaners, household cleaners, and metal polishes”, “Fertilizer, herbicide, pesticide, insecticide”, “Pool chemicals”"
+     },
+     "quantity_limits": {
+      "answer": "yes",
+      "evidence": "SWALCO HCW Accepted & Unacceptable Items page (https://www.swalco.org/167/HCW-Accepted-Unacceptable-Items, fetched 2026-12-07): “Containers larger than the standard 5-gallon bucket will not be collected. No more than 20 gallons of any one waste type.”"
+     },
+     "businesses_accepted": {
+      "answer": "no",
+      "evidence": "SWALCO Household Chemical Waste page (https://www.swalco.org/165/Household-Chemical-Waste-HCW, fetched 2026-12-07): “SWALCO’s HCW Program is for residential waste only. No business, commercial, or institutional wastes are accepted.”"
+     }
+    },
+    "operator": "Solid Waste Agency of Lake County (SWALCO)",
+    "source_notice": "",
+    "questions_reviewed": "2026-12-07"
    }
   ],
   "note": ""
@@ -1556,8 +1620,8 @@
       "evidence": ""
      },
      "household_chemicals": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "no",
+      "evidence": "City of Phoenix Transfer Stations page (https://www.phoenix.gov/administration/departments/publicworks/about-us/transfer-stations.html, fetched 2026-12-07): “Prohibited Wastes Regulated hazardous waste (please visit the HHW website for more information about household hazardous waste)”"
      },
      "quantity_limits": {
       "answer": "yes",
@@ -1570,7 +1634,7 @@
     },
     "operator": "not stated by source",
     "source_notice": "",
-    "questions_reviewed": "2026-11-15"
+    "questions_reviewed": "2026-12-07"
    },
    {
     "name": "27th Avenue Transfer Station",
@@ -1620,8 +1684,8 @@
       "evidence": ""
      },
      "household_chemicals": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "no",
+      "evidence": "City of Phoenix Transfer Stations page (https://www.phoenix.gov/administration/departments/publicworks/about-us/transfer-stations.html, fetched 2026-12-07): “Prohibited Wastes Regulated hazardous waste (please visit the HHW website for more information about household hazardous waste)”"
      },
      "quantity_limits": {
       "answer": "yes",
@@ -1634,7 +1698,71 @@
     },
     "operator": "not stated by source",
     "source_notice": "",
-    "questions_reviewed": "2026-11-15"
+    "questions_reviewed": "2026-12-07"
+   },
+   {
+    "name": "Mesa Household Hazardous Materials Facility (tires & e-waste)",
+    "address": "2412 N. Center St., Bldg. 2, Mesa, AZ 85201",
+    "hours": "Wed–Sat 7am–2pm; closed Sun–Tue and City holidays (2026–27 closures still ahead: Christmas Eve, Christmas Day, New Year's Day 2027)",
+    "accepts": "Appliances (limit 3 per day) and electronics: computers, monitors, flat-screen and tube TVs, printers, tablets, cell phones, stereos, DVD/VCR players, microwaves. Automotive products: car tires (no rims, limit 5 per day), motor oil, antifreeze, brake, power-steering and transmission fluid, gasoline, diesel, fuel additives, car batteries. Batteries (alkaline, automotive, marine, lithium-ion, rechargeable, cell phone and laptop); compressed gas and aerosols (propane, butane, helium, CO2); household cleaners; light bulbs; paint and craft supplies (latex and oil-based paint, stains, varnish, thinners, solvents, adhesives); pool and garden chemicals (fertilizer, weed killer, pest poison); cooking oil; fire extinguishers; fireworks; road flares; small arms ammunition; smoke detectors; thermometers and thermostats. Not accepted: commercial or industrial waste, construction waste (asbestos, carpet, railroad ties, treated wood), explosives and large ammunition, furniture and mattresses, medication, sharps and medical waste",
+    "fees": "No additional cost for Mesa residents (funded by the Green & Clean utility fee)",
+    "notes": "City of Mesa HHM facility for Mesa residents who pay the Green & Clean fee; Maricopa County island residents are not eligible. Bring proof of Mesa residency (driver's license with a Mesa address, or a Mesa utility bill or rent receipt with matching photo ID). No business or commercial waste. Drive-through: stay in your vehicle while staff unload; one visit per household per day. Automotive fluids limit 10 gallons per day in containers of 5 gallons or less; paint 20 gallons per day combined. Free Swap Shop inside (10 items per household). 480-644-4463 (voicemail), hhm.info@mesaaz.gov",
+    "source": "https://www.mesaaz.gov/Utilities/Trash-Recycling/Resident-Programs/Household-Hazardous-Materials",
+    "checked": "2026-12-07",
+    "slug": "mesa-household-hazardous-materials-facility",
+    "questions": {
+     "residents_only": {
+      "answer": "yes",
+      "evidence": "City of Mesa Household Hazardous Materials page (https://www.mesaaz.gov/Utilities/Trash-Recycling/Resident-Programs/Household-Hazardous-Materials, read 2026-12-07): Who can use the facility: “Mesa residents who pay the Mesa Green & Clean fee. Customers must provide proof of Mesa residency upon arrival.”"
+     },
+     "id_required": {
+      "answer": "yes",
+      "evidence": "City of Mesa Household Hazardous Materials page (https://www.mesaaz.gov/Utilities/Trash-Recycling/Resident-Programs/Household-Hazardous-Materials, read 2026-12-07): “Proof includes a driver's license with Mesa address OR a Mesa utility bill/rent receipt in your name with matching photo ID.”"
+     },
+     "appointment_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "fee_charged": {
+      "answer": "no",
+      "evidence": "City of Mesa Household Hazardous Materials page (https://www.mesaaz.gov/Utilities/Trash-Recycling/Resident-Programs/Household-Hazardous-Materials, read 2026-12-07): “This drop-off disposal service is funded by Mesa's Green & Clean Utility fee and is available to Mesa residents at no additional cost.”"
+     },
+     "tires": {
+      "answer": "yes",
+      "evidence": "City of Mesa Household Hazardous Materials page (https://www.mesaaz.gov/Utilities/Trash-Recycling/Resident-Programs/Household-Hazardous-Materials, read 2026-12-07): Automotive Products: “Daily Limit: 10 gallons (container size no larger than 5 gallons) Tires - 5.” Accepted: “Car tires (no rims)”, “Tires”"
+     },
+     "paint": {
+      "answer": "yes",
+      "evidence": "City of Mesa Household Hazardous Materials page (https://www.mesaaz.gov/Utilities/Trash-Recycling/Resident-Programs/Household-Hazardous-Materials, read 2026-12-07): Paint & Craft Supplies accepted: “Latex paint”, “Oil-based paint”. “Note: Containers larger than 5 gallons are prohibited. 20 gallon per day combined maximum.”"
+     },
+     "e_waste": {
+      "answer": "yes",
+      "evidence": "City of Mesa Household Hazardous Materials page (https://www.mesaaz.gov/Utilities/Trash-Recycling/Resident-Programs/Household-Hazardous-Materials, read 2026-12-07): Appliances & Electronics accepted include “Computers”, “Flat screen TVs”, “Monitors”, “Printers”, “Projector/tube TVs”, “Tablets”. “Daily Limit: Appliances - 3 Electronics - Average household quantity”"
+     },
+     "batteries": {
+      "answer": "yes",
+      "evidence": "City of Mesa Household Hazardous Materials page (https://www.mesaaz.gov/Utilities/Trash-Recycling/Resident-Programs/Household-Hazardous-Materials, read 2026-12-07): Batteries accepted: “Alkaline (no tape needed), Automotive, Cell phone batteries, Laptop & computer batteries, Lithium-ion, Marine, Rechargeable”"
+     },
+     "motor_oil": {
+      "answer": "yes",
+      "evidence": "City of Mesa Household Hazardous Materials page (https://www.mesaaz.gov/Utilities/Trash-Recycling/Resident-Programs/Household-Hazardous-Materials, read 2026-12-07): Automotive Products accepted: “Motor oil”, “Antifreeze”. “Daily Limit: 10 gallons (container size no larger than 5 gallons) Tires - 5.”"
+     },
+     "household_chemicals": {
+      "answer": "yes",
+      "evidence": "City of Mesa Household Hazardous Materials page (https://www.mesaaz.gov/Utilities/Trash-Recycling/Resident-Programs/Household-Hazardous-Materials, read 2026-12-07): Household Cleaners accepted: “Ammonia, Bleach, Borax…”; Pool & Garden Chemicals: “Bug spray, Fertilizer, Pest & rodent poison, Pool chemicals (liquid, powder, tablet), Weed killer”"
+     },
+     "quantity_limits": {
+      "answer": "yes",
+      "evidence": "City of Mesa Household Hazardous Materials page (https://www.mesaaz.gov/Utilities/Trash-Recycling/Resident-Programs/Household-Hazardous-Materials, read 2026-12-07): “Daily Limit: 10 gallons (container size no larger than 5 gallons) Tires - 5.” “20 gallon per day combined maximum.” (paint) “Limit of one visit per day per household applies.”"
+     },
+     "businesses_accepted": {
+      "answer": "no",
+      "evidence": "City of Mesa Household Hazardous Materials page (https://www.mesaaz.gov/Utilities/Trash-Recycling/Resident-Programs/Household-Hazardous-Materials, read 2026-12-07): “No business-related waste allowed. Household items only. Limits apply.” “Waste from businesses or commercial operations is strictly prohibited.”"
+     }
+    },
+    "operator": "City of Mesa",
+    "source_notice": "",
+    "questions_reviewed": "2026-12-07"
    }
   ],
   "note": "Phoenix has no public HHW drop-off; residential customers get one at-home HHW collection per year. The 27th Ave Transfer Station does not accept HHW. Source: https://www.phoenix.gov/administration/departments/publicworks/residential-trash-recycling/household-hazardous-waste-collection.html"
@@ -2491,6 +2619,70 @@
     "operator": "Allan Company (operates the facility for the City of San Diego)",
     "source_notice": "",
     "questions_reviewed": "2026-12-01"
+   },
+   {
+    "name": "Escondido Household Hazardous Waste Disposal Site (HHW & e-waste)",
+    "address": "1044 West Washington Avenue, Escondido, CA",
+    "hours": "Two Saturdays per month, by appointment: 9am–12:30pm for City of Escondido residents; 12:45–2:45pm for unincorporated San Diego County residents",
+    "accepts": "Household hazardous waste; electronic waste (computer monitors, televisions, CPUs, printers; limit five CRT units per customer, no limit on non-CRT items)",
+    "fees": "E-waste free for City of Escondido residents; other fees not stated on the City page",
+    "notes": "Operated by Escondido Disposal at the Escondido Disposal Transfer Station, for City of Escondido residents (appointments 760-745-3203) and unincorporated County residents (appointments 877-713-2784 or online via the County: https://www.sandiegocounty.gov/content/sdc/dpw/recycling/hhw/chd_hhwfacilities.html). Residential household hazardous waste only; business waste is not accepted. Bring proof of residency. Limit 15 gallons or 125 lb per trip (excluding e-waste), containers no larger than 5 gallons and clearly labeled. E-waste details: https://www.escondido.gov/655/Electronic-Waste-Disposal . Recycling Hotline 760-839-6216",
+    "source": "https://escondido.gov/660/Household-Hazardous-Waste",
+    "checked": "2026-12-07",
+    "slug": "escondido-household-hazardous-waste-disposal-site",
+    "questions": {
+     "residents_only": {
+      "answer": "yes",
+      "evidence": "City of Escondido Household Hazardous Waste page (https://escondido.gov/660/Household-Hazardous-Waste, fetched 2026-12-07): “City of Escondido residents can use the Household Hazardous Waste Disposal Site operated by Escondido Disposal” “The facility is open two Saturdays per month, from 9:00 a.m. to 12:30 p.m. for City residents and 12:45 to 2:45 p.m. for County residents.” County of San Diego HHW Collection Facilities page (https://www.sandiegocounty.gov/content/sdc/dpw/recycling/hhw/chd_hhwfacilities.html, fetched 2026-12-07): Escondido HHW Facility “for unincorporated residents”"
+     },
+     "id_required": {
+      "answer": "yes",
+      "evidence": "County of San Diego HHW Collection Facilities page (https://www.sandiegocounty.gov/content/sdc/dpw/recycling/hhw/chd_hhwfacilities.html, fetched 2026-12-07): Know before you go: “Bring proof of residency / address.”"
+     },
+     "appointment_required": {
+      "answer": "yes",
+      "evidence": "City of Escondido Household Hazardous Waste page (https://escondido.gov/660/Household-Hazardous-Waste, fetched 2026-12-07): “City residents call 760-745-3203 to schedule an appointment”. County of San Diego HHW Collection Facilities page (https://www.sandiegocounty.gov/content/sdc/dpw/recycling/hhw/chd_hhwfacilities.html, fetched 2026-12-07): Escondido HHW Facility: “Appointments Required Appointments are available from 12:30 pm - 2:45 pm only on select Saturday’s.”"
+     },
+     "fee_charged": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "tires": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "paint": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "e_waste": {
+      "answer": "yes",
+      "evidence": "City of Escondido Electronic Waste Disposal page (https://www.escondido.gov/655/Electronic-Waste-Disposal, fetched 2026-12-07): “you will need to bring it to a household hazardous waste facility for disposal.” “This service is currently offered free of charge to City of Escondido residents at the household hazardous waste facilities in Escondido, Vista, and Poway. There is a limit of five CRT units per customer and no limit for non-CRT items (CPUs, printers, etc.).”"
+     },
+     "batteries": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "motor_oil": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "household_chemicals": {
+      "answer": "yes",
+      "evidence": "City of Escondido Household Hazardous Waste page (https://escondido.gov/660/Household-Hazardous-Waste, fetched 2026-12-07): “The City of Escondido offers a comprehensive household hazardous waste program to its residents to ensure that hazardous materials are disposed of safely and legally.” “The facility is open two Saturdays per month, from 9:00 a.m. to 12:30 p.m. for City residents and 12:45 to 2:45 p.m. for County residents.”"
+     },
+     "quantity_limits": {
+      "answer": "yes",
+      "evidence": "City of Escondido Household Hazardous Waste page (https://escondido.gov/660/Household-Hazardous-Waste, fetched 2026-12-07): “You may not transport more than 15 gallons or 125 pounds at a time (excluding electronic waste). Each container should be no larger than 5 gallons and clearly labeled.” City of Escondido Electronic Waste Disposal page (https://www.escondido.gov/655/Electronic-Waste-Disposal, fetched 2026-12-07): “There is a limit of five CRT units per customer”"
+     },
+     "businesses_accepted": {
+      "answer": "no",
+      "evidence": "City of Escondido Household Hazardous Waste page (https://escondido.gov/660/Household-Hazardous-Waste, fetched 2026-12-07): “This program is for residential household hazardous waste only; business waste is not accepted.”"
+     }
+    },
+    "operator": "Escondido Disposal (for the City of Escondido)",
+    "source_notice": "",
+    "questions_reviewed": "2026-12-07"
    }
   ],
   "note": ""
@@ -5164,7 +5356,7 @@
     "fees": "Free",
     "notes": "DC residents only; register in advance on Eventbrite; bring proof of residency and registration. The Nov 14 event has been held; no later 2026–27 date is listed yet.",
     "source": "https://dpw.dc.gov/specialwaste",
-    "checked": "2026-12-06",
+    "checked": "2026-12-07",
     "slug": "dpw-special-waste-collection-event-rfk-stadium-lot-8",
     "questions": {
      "residents_only": {
@@ -7212,7 +7404,7 @@
     "fees": "Free",
     "notes": "Baltimore City residents only; materials in original labeled packaging; no commercial vehicles. 410-396-7250",
     "source": "https://www.baltimorecity.gov/publicworks/recycling-services/household-hazardous-waste-recycling",
-    "checked": "2026-12-06",
+    "checked": "2026-12-07",
     "slug": "sisson-street-residential-recycling-center-hhw-days",
     "questions": {
      "residents_only": {
@@ -8515,6 +8707,70 @@
     "operator": "not stated by source",
     "source_notice": "",
     "questions_reviewed": "2026-12-02"
+   },
+   {
+    "name": "City of Norman Household Hazardous Waste Facility",
+    "address": "3803 Chautauqua Ave, Norman, OK 73072",
+    "hours": "By appointment only: Wed–Sat 9am–3pm",
+    "accepts": "Adhesives, aerosols, small arms ammunition, automotive products (brake, power-steering and transmission fluid, radiator flushes, refrigerants, fuel additives, degreasers), batteries (alkaline, lithium, Ni-Cd, Ni-MH, lead acid; no swollen or damaged lithium batteries), corrosives (acids, bleach, ammonia, drain cleaners), fireworks, flammable products and solvents, fuels (gasoline, diesel, kerosene, butane, lamp oil), helium tanks, home fire extinguishers, home-generated sharps, household cleaners, light bulbs (fluorescent, CFL, incandescent, LED), lighters and matches, latex and oil-based paints, stains and varnishes, mercury items, oxidizers, pet products (no medicated products), photo chemicals, pesticides, herbicides, fertilizers and other lawn and garden chemicals, pool and spa chemicals, small propane canisters (no BBQ grill tanks), flares, sealers, wood preservatives",
+    "fees": "Fees not stated on the City page",
+    "notes": "City of Norman Division of Environmental Resilience and Sustainability facility, open to Norman residents (City trash-service customers) by appointment with proof of residency. Request an appointment by voicemail at 405-366-5463 or by email to HouseholdHazardousWaste@NormanOK.gov with your name, address, phone and the types and number of items. Keep products in original labeled containers; do not mix. Motor oil, oil filters and antifreeze go to the City's separate self-serve station. Accepted items list: https://www.normanok.gov/sites/default/files/documents/2025-02/Accepted%20Items.pdf",
+    "source": "https://www.normanok.gov/HHWF",
+    "checked": "2026-12-07",
+    "slug": "city-of-norman-household-hazardous-waste-facility",
+    "questions": {
+     "residents_only": {
+      "answer": "yes",
+      "evidence": "City of Norman Household Hazardous Waste Facility page (https://www.normanok.gov/HHWF, fetched 2026-12-07): “The City of Norman’s Household Hazardous Waste Facility (HHWF) is open to Norman residents by appointment and with proof of residency.” City of Norman HHWF Frequently Asked Questions (https://www.normanok.gov/sites/default/files/documents/2025-02/Frequently%20Asked%20Question.pdf, fetched 2026-12-07): “At this time, our permitting guidelines only allow us to accept household hazardous waste from residents within the City’s service area.”"
+     },
+     "id_required": {
+      "answer": "yes",
+      "evidence": "City of Norman Household Hazardous Waste Facility page (https://www.normanok.gov/HHWF, fetched 2026-12-07): “The City of Norman’s Household Hazardous Waste Facility (HHWF) is open to Norman residents by appointment and with proof of residency.”"
+     },
+     "appointment_required": {
+      "answer": "yes",
+      "evidence": "City of Norman Household Hazardous Waste Facility page (https://www.normanok.gov/HHWF, fetched 2026-12-07): “The City of Norman’s Household Hazardous Waste Facility (HHWF) is open to Norman residents by appointment and with proof of residency.” Hours: “Wednesday through Saturday 9:00 AM to 3:00 PM”"
+     },
+     "fee_charged": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "tires": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "paint": {
+      "answer": "yes",
+      "evidence": "City of Norman HHWF Accepted Items (https://www.normanok.gov/sites/default/files/documents/2025-02/Accepted%20Items.pdf, fetched 2026-12-07): “Paints > Acrylic / Latex – such as house paints and craft paints” and “Paints > Oil Based – Wet or Dry – such as paints, stains, varnishes, lacquers, enamels, and hobbies paints”"
+     },
+     "e_waste": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "batteries": {
+      "answer": "yes",
+      "evidence": "City of Norman HHWF Accepted Items (https://www.normanok.gov/sites/default/files/documents/2025-02/Accepted%20Items.pdf, fetched 2026-12-07): “Batteries – such as alkaline, lithium, Ni-Cd, Ni-MH, and lead acid batteries.” “(We cannot accept swollen or damaged Lithium batteries at this time.)”"
+     },
+     "motor_oil": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "household_chemicals": {
+      "answer": "yes",
+      "evidence": "City of Norman HHWF Accepted Items (https://www.normanok.gov/sites/default/files/documents/2025-02/Accepted%20Items.pdf, fetched 2026-12-07): “Household Cleaners – such as glass cleaners, oven cleaners…”; “Poisons – (Both liquid and solid forms) such as pesticides, insecticides, herbicides, fungicides, fertilizers,…”"
+     },
+     "quantity_limits": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "businesses_accepted": {
+      "answer": "not stated by source",
+      "evidence": ""
+     }
+    },
+    "operator": "City of Norman",
+    "source_notice": "",
+    "questions_reviewed": "2026-12-07"
    }
   ],
   "note": ""
@@ -11740,7 +11996,7 @@
     "fees": "Free",
     "notes": "City of Cleveland residents only",
     "source": "https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste",
-    "checked": "2026-12-06",
+    "checked": "2026-12-07",
     "slug": "carr-center-division-of-waste",
     "questions": {
      "residents_only": {
@@ -11804,7 +12060,7 @@
     "fees": "Free for qualifying resident drop-offs; fee may apply beyond tire/dump limits",
     "notes": "City of Cleveland residents only; proof of residency required for drop-off",
     "source": "https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste",
-    "checked": "2026-12-06",
+    "checked": "2026-12-07",
     "slug": "ridge-road-transfer-station",
     "questions": {
      "residents_only": {
@@ -15396,7 +15652,7 @@
     "fees": "Fees apply to some items (e.g. computers/laptops with hard drives $5, LCD TV $25, CRT TV $28–$35, LCD monitor $10); many items free. Credit or debit cards only (no cash or checks)",
     "notes": "Central Virginia Waste Management Authority (CVWMA) contractor Securis runs this monthly event; CVWMA says it is open to all residents of Central Virginia. Item list and fee table: https://securis.com/events/richmond-recycling-events/",
     "source": "https://cvwma.com/cvwma-locations/henrico-2/",
-    "checked": "2026-12-06",
+    "checked": "2026-12-07",
     "slug": "securis-first-saturday-electronics-recycling-henrico",
     "questions": {
      "residents_only": {
@@ -16356,7 +16612,7 @@
     "fees": "TVs: $28–$40 each depending on type and size (credit/debit card accepted)",
     "notes": "Henrico County electronics recycling and paper shredding event for county residents, hosted by the Henrico County Solid Waste Division (event organizers listed: Henrico County Police Department and Henrico County Public Utilities) and listed on the CVWMA events calendar.",
     "source": "https://cvwma.com/event/henrico-county-e-cycling-and-paper-shredding-event/",
-    "checked": "2026-12-06",
+    "checked": "2026-12-07",
     "slug": "henrico-county-e-cycling-shredding-event-western-government-center",
     "questions": {
      "residents_only": {
@@ -16420,7 +16676,7 @@
     "fees": "Tree recycling and paper shredding free. Electronics: many items free; fees for some (CVWMA event listing): TVs $23–$37 by type and size; monitors $10 LCD, $21 CRT; hard drives $6; cell phones and tablets $6 (removable battery) or $10 (internal battery); printers $5.25 under 25 lb, $16 over 25 lb; floor-model copiers $40. Credit or debit accepted",
     "notes": "City of Richmond Department of Public Works and the Clean City Commission, 18th annual event, for Richmond residents only; no commercial or business items. Fee list also on CVWMA's event page: https://cvwma.com/event/richmonds-bring-one-for-the-chipper/ . AskPublicWorks@rva.gov",
     "source": "https://www.rva.gov/press-releases-and-announcements-public-works/news/bring-one-chipper-richmonds-annual-christmas",
-    "checked": "2026-12-06",
+    "checked": "2026-12-07",
     "slug": "richmond-bring-one-for-the-chipper-e-cycling-event",
     "questions": {
      "residents_only": {
@@ -16951,8 +17207,8 @@
       "evidence": "City of Kenner Drop-Off Site for Bulk Waste page (https://www.kenner.la.us/345/Drop-Off-Site-for-Bulk-Waste, fetched 2026-11-30): “The drop-off site is intended for residents to have a convenient place to dispose of their bulky waste…”; “Please arrive early to allow enough time for unloading and verification of residency.”"
      },
      "id_required": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "yes",
+      "evidence": "City of Kenner Drop-Off Site for Bulk Waste page (https://www.kenner.la.us/345/Drop-Off-Site-for-Bulk-Waste, fetched 2026-12-07): “1 drop-off site for residents to dispose of bulky waste and debris on weekends with proof of residency” “Please arrive early to allow enough time for unloading and verification of residency.”"
      },
      "appointment_required": {
       "answer": "not stated by source",
@@ -16997,7 +17253,7 @@
     },
     "operator": "City of Kenner",
     "source_notice": "",
-    "questions_reviewed": "2026-11-30"
+    "questions_reviewed": "2026-12-07"
    }
   ],
   "note": ""

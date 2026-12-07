@@ -1337,6 +1337,59 @@ for m in M:
     for f in m["facilities"]:
         if f["name"] in REVERIFIED06: f["checked"]=D06
 
+# --- Dec 7 2026 daily pass additions (each verified against cited official source on 2026-12-07) ---
+D07="2026-12-07"
+add("Phoenix",
+  F("Mesa Household Hazardous Materials Facility (tires & e-waste)","2412 N. Center St., Bldg. 2, Mesa, AZ 85201",
+    "Wed–Sat 7am–2pm; closed Sun–Tue and City holidays (2026–27 closures still ahead: Christmas Eve, Christmas Day, New Year's Day 2027)",
+    "https://www.mesaaz.gov/Utilities/Trash-Recycling/Resident-Programs/Household-Hazardous-Materials",
+    "Appliances (limit 3 per day) and electronics: computers, monitors, flat-screen and tube TVs, printers, tablets, cell phones, stereos, DVD/VCR players, microwaves. "
+    "Automotive products: car tires (no rims, limit 5 per day), motor oil, antifreeze, brake, power-steering and transmission fluid, gasoline, diesel, fuel additives, car batteries. "
+    "Batteries (alkaline, automotive, marine, lithium-ion, rechargeable, cell phone and laptop); compressed gas and aerosols (propane, butane, helium, CO2); household cleaners; light bulbs; "
+    "paint and craft supplies (latex and oil-based paint, stains, varnish, thinners, solvents, adhesives); pool and garden chemicals (fertilizer, weed killer, pest poison); cooking oil; fire extinguishers; fireworks; road flares; small arms ammunition; smoke detectors; thermometers and thermostats. "
+    "Not accepted: commercial or industrial waste, construction waste (asbestos, carpet, railroad ties, treated wood), explosives and large ammunition, furniture and mattresses, medication, sharps and medical waste",
+    "No additional cost for Mesa residents (funded by the Green & Clean utility fee)",
+    "City of Mesa HHM facility for Mesa residents who pay the Green & Clean fee; Maricopa County island residents are not eligible. Bring proof of Mesa residency (driver's license with a Mesa address, or a Mesa utility bill or rent receipt with matching photo ID). "
+    "No business or commercial waste. Drive-through: stay in your vehicle while staff unload; one visit per household per day. Automotive fluids limit 10 gallons per day in containers of 5 gallons or less; paint 20 gallons per day combined. Free Swap Shop inside (10 items per household). 480-644-4463 (voicemail), hhm.info@mesaaz.gov",D07))
+add("Chicago",
+  F("SWALCO Gurnee Household Chemical Waste Drop-Off","1311 N. Estes Street, Gurnee, IL 60031",
+    "Year-round drop-off twice a month except December, by appointment only (recent sessions Saturdays 7am–2pm; no December 2026 sessions, and SWALCO's calendar lists no 2027 dates yet)",
+    "https://www.swalco.org/165/Household-Chemical-Waste-HCW",
+    "Automotive fluids (gas, antifreeze, used oil, brake fluid), acids, aerosols, asbestos-containing products, batteries (alkaline, rechargeable, damaged or defective, and non-automotive sealed lead-acid), cooking oils and fats, drain and household cleaners, metal polishes, "
+    "driveway and deck sealers, paint removers, fertilizer, herbicide, pesticide, insecticide, fluorescent lamps (CFL and tubes), architectural paints (latex, acrylic, water-based, alkyd, oil-based, enamel), mercury items, metal coatings, nail polish and remover, oil-based stains and varnishes, pool chemicals, solvents. "
+    "Not accepted: agricultural chemicals, pharmaceuticals, automotive and marine lead-acid batteries, bulky asbestos items, business waste, explosives and ammunition, fire extinguishers, fireworks, household electronics, lab chemicals, medical waste and sharps, propane tanks, smoke and CO detectors, tires",
+    "Free for all Illinois residents",
+    "Solid Waste Agency of Lake County (SWALCO) Household Chemical Waste program, residential waste only; no business, commercial or institutional waste. Containers larger than a standard 5-gallon bucket are not collected; no more than 20 gallons of any one waste type. "
+    "Book an appointment through SWALCO; mobile collection events run April–October around Lake County. Item list: https://www.swalco.org/167/HCW-Accepted-Unacceptable-Items . 847-377-4950",D07))
+add("Oklahoma City",
+  F("City of Norman Household Hazardous Waste Facility","3803 Chautauqua Ave, Norman, OK 73072",
+    "By appointment only: Wed–Sat 9am–3pm",
+    "https://www.normanok.gov/HHWF",
+    "Adhesives, aerosols, small arms ammunition, automotive products (brake, power-steering and transmission fluid, radiator flushes, refrigerants, fuel additives, degreasers), batteries (alkaline, lithium, Ni-Cd, Ni-MH, lead acid; no swollen or damaged lithium batteries), corrosives (acids, bleach, ammonia, drain cleaners), fireworks, "
+    "flammable products and solvents, fuels (gasoline, diesel, kerosene, butane, lamp oil), helium tanks, home fire extinguishers, home-generated sharps, household cleaners, light bulbs (fluorescent, CFL, incandescent, LED), lighters and matches, latex and oil-based paints, stains and varnishes, mercury items, oxidizers, pet products (no medicated products), "
+    "photo chemicals, pesticides, herbicides, fertilizers and other lawn and garden chemicals, pool and spa chemicals, small propane canisters (no BBQ grill tanks), flares, sealers, wood preservatives",
+    "Fees not stated on the City page",
+    "City of Norman Division of Environmental Resilience and Sustainability facility, open to Norman residents (City trash-service customers) by appointment with proof of residency. Request an appointment by voicemail at 405-366-5463 or by email to HouseholdHazardousWaste@NormanOK.gov with your name, address, phone and the types and number of items. "
+    "Keep products in original labeled containers; do not mix. Motor oil, oil filters and antifreeze go to the City's separate self-serve station. Accepted items list: https://www.normanok.gov/sites/default/files/documents/2025-02/Accepted%20Items.pdf",D07))
+add("San Diego",
+  F("Escondido Household Hazardous Waste Disposal Site (HHW & e-waste)","1044 West Washington Avenue, Escondido, CA",
+    "Two Saturdays per month, by appointment: 9am–12:30pm for City of Escondido residents; 12:45–2:45pm for unincorporated San Diego County residents",
+    "https://escondido.gov/660/Household-Hazardous-Waste",
+    "Household hazardous waste; electronic waste (computer monitors, televisions, CPUs, printers; limit five CRT units per customer, no limit on non-CRT items)",
+    "E-waste free for City of Escondido residents; other fees not stated on the City page",
+    "Operated by Escondido Disposal at the Escondido Disposal Transfer Station, for City of Escondido residents (appointments 760-745-3203) and unincorporated County residents (appointments 877-713-2784 or online via the County: https://www.sandiegocounty.gov/content/sdc/dpw/recycling/hhw/chd_hhwfacilities.html). "
+    "Residential household hazardous waste only; business waste is not accepted. Bring proof of residency. Limit 15 gallons or 125 lb per trip (excluding e-waste), containers no larger than 5 gallons and clearly labeled. E-waste details: https://www.escondido.gov/655/Electronic-Waste-Disposal . Recycling Hotline 760-839-6216",D07))
+# Re-verified against the official pages on 2026-12-07: DC Dec 12 (DPW Eventbrite collection, only upcoming event), Henrico Dec 12 and
+# Bring One for the Chipper Jan 9 2027 (CVWMA Henrico page + CVWMA event page), Cleveland first-Friday HHW (City page, no specific next date),
+# Securis (published schedule still 2026 only; held text unchanged), Baltimore Sisson (City page still lists Aug–Dec 2026 only; held text unchanged).
+REVERIFIED07={"Sisson Street Residential Recycling Center (HHW days)","DPW Special Waste Collection Event – RFK Stadium Lot 8",
+  "Carr Center (Division of Waste)","Ridge Road Transfer Station","Securis First Saturday Electronics Recycling (CVWMA)",
+  "Henrico County E-Cycling & Paper Shredding Event (Western Government Center)",
+  "Richmond Bring One for the Chipper (tree, shredding & e-cycling event)"}
+for m in M:
+    for f in m["facilities"]:
+        if f["name"] in REVERIFIED07: f["checked"]=D07
+
 # Stable facility URLs and reviewed answers live in a separate source-backed seed file.
 # A changed listing invalidates old answers instead of silently carrying them forward.
 import hashlib, re
