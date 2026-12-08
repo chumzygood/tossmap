@@ -1390,6 +1390,45 @@ for m in M:
     for f in m["facilities"]:
         if f["name"] in REVERIFIED07: f["checked"]=D07
 
+# --- Dec 8 2026 daily pass additions (each verified against cited official source on 2026-12-08) ---
+D08="2026-12-08"
+SJC="https://www.sjcfl.us/garbage-collection/"
+sjacc=("Household hazardous waste: motor oil, oil filters, gasoline, wax, cleaners, soap, pool chemicals, pesticides, insecticides, grout, aerosol cans, antifreeze, adhesives, flea dip, car and appliance batteries, polishes, lubricants, muriatic acid, propane gas cylinders, solvents, thinner, transmission fluid, brake fluid, lighter fluid, fire extinguishers, linseed oil, naval jelly, photo chemicals. "
+  "Obsolete electronics: monitors, televisions, CPUs, laptops, printers, scanners, copiers, fax machines, keyboards, mice, cables, game hardware, UPS units, external drives, modems, phones, radios, stereos, VCRs, speakers, small kitchen appliances, power tools. "
+  "Also tires, latex and oil-based paint, and fluorescent bulbs (for a fee), household garbage, white goods and cardboard")
+sjfee="Fee items (cash or check only): tires $2.75 each for 10 or less, $250 per ton for more than 10; latex paint $4 per gallon; oil-based paint $6 per gallon; fluorescent bulbs $1 (2–4 ft) or $2 (6–8 ft) each; commercial waste $69.57 per ton"
+sjnote=("St. Johns County Solid Waste Division transfer station, open to residents and businesses. Residents bring proof of residence (driver's license with a current St. Johns County address). "
+  "Fuel must be in an approved container, which may need to be left at the drop-off center. Solid Waste Division 904-827-6980, solidwaste@sjcfl.us")
+sjhrs="Mon–Fri 7am–6pm; Sat 7am–1pm; closed Thanksgiving, Christmas and New Year's Day"
+add("Jacksonville",
+  F("St. Johns County Tillman Ridge Transfer Station (HHW, electronics & tires)","3005 Allen Nease Rd, Elkton, FL 32033",sjhrs,SJC,sjacc,sjfee,sjnote,D08),
+  F("St. Johns County Stratton Road Transfer Station (HHW, electronics & tires)","250 North Stratton Rd, St. Augustine, FL 32095",sjhrs,SJC,sjacc,sjfee,sjnote,D08),
+  F("Clay County Rosemary Hill Solid Waste Facility (HHW, electronics & tires)","3545 Rosemary Hill Road, Green Cove Springs, FL 32043",
+    "Mon–Sat 7:30am–5:30pm",
+    "https://www.claycountygov.com/community/garbage-and-recycling/household-hazardous-waste",
+    "Household hazardous waste: automobile oil, oil filters, antifreeze, car and boat batteries, drain cleaners, fluorescent light tubes, liquid paint and paint thinners, pesticides, pool chemicals, polishes and strippers, propane tanks, and products labeled corrosive, flammable, reactive or toxic. "
+    "Electronics: computer monitors and terminals, printers, scanners, fax machines, keyboards, mice, gaming hardware, external drives, modems, cables, cell phones and telephones, stereos, VCRs, digital cameras, radios, tape players. "
+    "Passenger tires (22 inches or smaller)",
+    "Electronics free; up to four passenger tires per month free for residents. Additional tires and business tires: passenger $240 per ton or $2.10 per 20 lb; large and OTR tires $380 per ton or $3.80 per 20 lb. Residents who pay the Solid Waste Assessment may bring 500 lb per month free",
+    "Clay County Household Hazardous Waste Collection Center at the Rosemary Hill facility: Clay County residents only (ID required). Household materials only; business-generated hazardous waste and commercial electronic waste are not accepted. "
+    "HHW limit 25 gallons per day. Electronics details: https://www.claycountygov.com/community/garbage-and-recycling/household-hazardous-waste/electronic-waste-recycling ; tire rules: https://www.claycountygov.com/community/garbage-and-recycling/frequently-asked-questions . (904) 284-6374",D08))
+add("Austin",
+  F("Round Rock Recycling Center HHW Drop-Off (Deepwood)","310 Deepwood Drive, Round Rock, TX 78681",
+    "HHW drop-off Tue–Sat 12pm–4pm. Recycling Center (automotive products daily during regular hours) Mon–Sat 9:30am–6pm; closed Sundays and City holidays",
+    "https://www.roundrocktexas.gov/city-departments/utilities-and-environmental-services/garbage-and-recycling/household-hazardous-waste-disposal/",
+    "Up to 25 gallons per month combined of: adhesives, aerosol cans, automotive waste (oil, antifreeze, batteries), cleaning products, lawn and garden chemicals (fertilizers, herbicides, pesticides), mercury, paint, paint thinner and solvents, poisons, polishes, lacquer and varnishes, pool chemicals, smoke detectors, stain, turpentine. "
+    "Recycling Center also takes antifreeze, brake/transmission/power-steering fluid, car batteries, gasoline (up to 5 gallons, approved container), motor oil (up to 5 gallons), oil filters, rechargeable batteries, fluorescent bulbs. "
+    "Not accepted: more than 25 gallons per month, ammunition, commercial, business or industrial waste, containers larger than 5 gallons, electronics, explosives, fireworks and flares, gas cylinders, medical waste, radioactive materials, sharps, tires, trash, drums",
+    "Free for City of Round Rock residents and HHW voucher holders; $60 per vehicle for non-residents (card or check only)",
+    "City of Round Rock program. Bring a valid driver's license AND a recent City of Round Rock water bill or an HHW voucher (Fern Bluff MUD and Brushy Creek MUD residents can get vouchers). Keep products in original containers, seal and label them, do not bag or mix. Check in with the attendant. 512-218-5554, recycling@roundrocktexas.gov",D08))
+# Re-verified against the official pages on 2026-12-08: DC Dec 12 (DPW Eventbrite collection, only upcoming event), Henrico Dec 12 and
+# Bring One for the Chipper Jan 9 2027 (CVWMA Henrico page + CVWMA event page), Cleveland first-Friday HHW (City page, no specific next date),
+# Securis (published schedule still 2026 only; held text unchanged), Baltimore Sisson (City page still lists Aug–Dec 2026 only; held text unchanged).
+REVERIFIED08=REVERIFIED07
+for m in M:
+    for f in m["facilities"]:
+        if f["name"] in REVERIFIED08: f["checked"]=D08
+
 # Stable facility URLs and reviewed answers live in a separate source-backed seed file.
 # A changed listing invalidates old answers instead of silently carrying them forward.
 import hashlib, re

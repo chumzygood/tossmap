@@ -1,6 +1,6 @@
 # TossMap — full facility listings
 
-Every listing below is verified against an official government or facility-operator source and includes that source URL and a last-checked date. TossMap lists 281 drop-off sites across 54 US metro areas in 31 states. TossMap does not operate these facilities. Rules and hours can change; confirm with the official source before driving.
+Every listing below is verified against an official government or facility-operator source and includes that source URL and a last-checked date. TossMap lists 285 drop-off sites across 54 US metro areas in 31 states. TossMap does not operate these facilities. Rules and hours can change; confirm with the official source before driving.
 
 A shorter index is in https://tossmap.com/llms.txt.
 
@@ -381,7 +381,7 @@ Materials accepted: HHW (paints, chemicals, batteries, CFLs, motor oil, auto flu
 Hours: Event: Sat Dec 12, 2026, 8am–2pm (registration required; no entry after 2pm)
 Fees: Free
 Official source: https://dpw.dc.gov/specialwaste
-Last checked: 2026-12-07
+Last checked: 2026-12-08
 TossMap page: https://tossmap.com/dc/washington/dpw-special-waste-collection-event-rfk-stadium-lot-8/
 
 Name: Fairfax County I-66 Transfer Station (HHW & e-waste)
@@ -427,6 +427,36 @@ Fees: Mon–Fri: regular waste $30.30/ton, yard waste $25/ton. Saturday resident
 Official source: https://www.jacksonville.gov/departments/office-of-administrative-services/solid-waste/disposal-operations
 Last checked: 2026-12-02
 TossMap page: https://tossmap.com/fl/jacksonville/trail-ridge-landfill/
+
+Name: St. Johns County Tillman Ridge Transfer Station (HHW, electronics & tires)
+City/state: Jacksonville, FL
+Address: 3005 Allen Nease Rd, Elkton, FL 32033
+Materials accepted: Household hazardous waste: motor oil, oil filters, gasoline, wax, cleaners, soap, pool chemicals, pesticides, insecticides, grout, aerosol cans, antifreeze, adhesives, flea dip, car and appliance batteries, polishes, lubricants, muriatic acid, propane gas cylinders, solvents, thinner, transmission fluid, brake fluid, lighter fluid, fire extinguishers, linseed oil, naval jelly, photo chemicals. Obsolete electronics: monitors, televisions, CPUs, laptops, printers, scanners, copiers, fax machines, keyboards, mice, cables, game hardware, UPS units, external drives, modems, phones, radios, stereos, VCRs, speakers, small kitchen appliances, power tools. Also tires, latex and oil-based paint, and fluorescent bulbs (for a fee), household garbage, white goods and cardboard
+Hours: Mon–Fri 7am–6pm; Sat 7am–1pm; closed Thanksgiving, Christmas and New Year's Day
+Fees: Fee items (cash or check only): tires $2.75 each for 10 or less, $250 per ton for more than 10; latex paint $4 per gallon; oil-based paint $6 per gallon; fluorescent bulbs $1 (2–4 ft) or $2 (6–8 ft) each; commercial waste $69.57 per ton
+Official source: https://www.sjcfl.us/garbage-collection/
+Last checked: 2026-12-08
+TossMap page: https://tossmap.com/fl/jacksonville/st-johns-county-tillman-ridge-transfer-station/
+
+Name: St. Johns County Stratton Road Transfer Station (HHW, electronics & tires)
+City/state: Jacksonville, FL
+Address: 250 North Stratton Rd, St. Augustine, FL 32095
+Materials accepted: Household hazardous waste: motor oil, oil filters, gasoline, wax, cleaners, soap, pool chemicals, pesticides, insecticides, grout, aerosol cans, antifreeze, adhesives, flea dip, car and appliance batteries, polishes, lubricants, muriatic acid, propane gas cylinders, solvents, thinner, transmission fluid, brake fluid, lighter fluid, fire extinguishers, linseed oil, naval jelly, photo chemicals. Obsolete electronics: monitors, televisions, CPUs, laptops, printers, scanners, copiers, fax machines, keyboards, mice, cables, game hardware, UPS units, external drives, modems, phones, radios, stereos, VCRs, speakers, small kitchen appliances, power tools. Also tires, latex and oil-based paint, and fluorescent bulbs (for a fee), household garbage, white goods and cardboard
+Hours: Mon–Fri 7am–6pm; Sat 7am–1pm; closed Thanksgiving, Christmas and New Year's Day
+Fees: Fee items (cash or check only): tires $2.75 each for 10 or less, $250 per ton for more than 10; latex paint $4 per gallon; oil-based paint $6 per gallon; fluorescent bulbs $1 (2–4 ft) or $2 (6–8 ft) each; commercial waste $69.57 per ton
+Official source: https://www.sjcfl.us/garbage-collection/
+Last checked: 2026-12-08
+TossMap page: https://tossmap.com/fl/jacksonville/st-johns-county-stratton-road-transfer-station/
+
+Name: Clay County Rosemary Hill Solid Waste Facility (HHW, electronics & tires)
+City/state: Jacksonville, FL
+Address: 3545 Rosemary Hill Road, Green Cove Springs, FL 32043
+Materials accepted: Household hazardous waste: automobile oil, oil filters, antifreeze, car and boat batteries, drain cleaners, fluorescent light tubes, liquid paint and paint thinners, pesticides, pool chemicals, polishes and strippers, propane tanks, and products labeled corrosive, flammable, reactive or toxic. Electronics: computer monitors and terminals, printers, scanners, fax machines, keyboards, mice, gaming hardware, external drives, modems, cables, cell phones and telephones, stereos, VCRs, digital cameras, radios, tape players. Passenger tires (22 inches or smaller)
+Hours: Mon–Sat 7:30am–5:30pm
+Fees: Electronics free; up to four passenger tires per month free for residents. Additional tires and business tires: passenger $240 per ton or $2.10 per 20 lb; large and OTR tires $380 per ton or $3.80 per 20 lb. Residents who pay the Solid Waste Assessment may bring 500 lb per month free
+Official source: https://www.claycountygov.com/community/garbage-and-recycling/household-hazardous-waste
+Last checked: 2026-12-08
+TossMap page: https://tossmap.com/fl/jacksonville/clay-county-rosemary-hill-solid-waste-management-facility/
 
 ### Miami, FL
 
@@ -1009,7 +1039,7 @@ Materials accepted: Automotive fluids, batteries, household cleaners, fungicides
 Hours: Collection days: Dec 4–5, 2026, 9am–5pm (held; this was the last 2026 session, and the City page lists no 2027 dates yet)
 Fees: Free
 Official source: https://www.baltimorecity.gov/publicworks/recycling-services/household-hazardous-waste-recycling
-Last checked: 2026-12-07
+Last checked: 2026-12-08
 TossMap page: https://tossmap.com/md/baltimore/sisson-street-residential-recycling-center-hhw-days/
 
 Name: Eastern Residential Recycling Center
@@ -1485,7 +1515,7 @@ Materials accepted: E-waste: computers and cell phones (Mon–Fri; no TVs). HHW 
 Hours: Recycling, shredding & computer/cell-phone disposal: Mon–Fri 9am–3pm. HHW: first Friday of each month only, 9am–3pm (the Dec 4, 2026 session has passed; the City page does not give the next date)
 Fees: Free
 Official source: https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste
-Last checked: 2026-12-07
+Last checked: 2026-12-08
 TossMap page: https://tossmap.com/oh/cleveland/carr-center-division-of-waste/
 
 Name: Ridge Road Transfer Station
@@ -1495,7 +1525,7 @@ Materials accepted: Passenger tires without rims (residents; up to 4 free dumps/
 Hours: Recycling: Mon–Sat 9am–3pm. Regular waste disposal: Sat 9am–3pm. HHW: first Friday of each month only, 9am–3pm (the Dec 4, 2026 session has passed; the City page does not give the next date). Bulky/tire drop-off for residents (limits apply)
 Fees: Free for qualifying resident drop-offs; fee may apply beyond tire/dump limits
 Official source: https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste
-Last checked: 2026-12-07
+Last checked: 2026-12-08
 TossMap page: https://tossmap.com/oh/cleveland/ridge-road-transfer-station/
 
 Name: Cuyahoga County Solid Waste District HQ (electronics drop-off bins)
@@ -2236,6 +2266,16 @@ Official source: https://www.austintexas.gov/resource-recovery/locations/recycle
 Last checked: 2026-11-02
 TossMap page: https://tossmap.com/tx/austin/recycle-reuse-drop-off-center/
 
+Name: Round Rock Recycling Center HHW Drop-Off (Deepwood)
+City/state: Austin, TX
+Address: 310 Deepwood Drive, Round Rock, TX 78681
+Materials accepted: Up to 25 gallons per month combined of: adhesives, aerosol cans, automotive waste (oil, antifreeze, batteries), cleaning products, lawn and garden chemicals (fertilizers, herbicides, pesticides), mercury, paint, paint thinner and solvents, poisons, polishes, lacquer and varnishes, pool chemicals, smoke detectors, stain, turpentine. Recycling Center also takes antifreeze, brake/transmission/power-steering fluid, car batteries, gasoline (up to 5 gallons, approved container), motor oil (up to 5 gallons), oil filters, rechargeable batteries, fluorescent bulbs. Not accepted: more than 25 gallons per month, ammunition, commercial, business or industrial waste, containers larger than 5 gallons, electronics, explosives, fireworks and flares, gas cylinders, medical waste, radioactive materials, sharps, tires, trash, drums
+Hours: HHW drop-off Tue–Sat 12pm–4pm. Recycling Center (automotive products daily during regular hours) Mon–Sat 9:30am–6pm; closed Sundays and City holidays
+Fees: Free for City of Round Rock residents and HHW voucher holders; $60 per vehicle for non-residents (card or check only)
+Official source: https://www.roundrocktexas.gov/city-departments/utilities-and-environmental-services/garbage-and-recycling/household-hazardous-waste-disposal/
+Last checked: 2026-12-08
+TossMap page: https://tossmap.com/tx/austin/round-rock-recycling-center-hhw-drop-off/
+
 ### Dallas, TX
 
 Name: Dallas County Home Chemical Collection Center
@@ -2711,7 +2751,7 @@ Materials accepted: Electronics: computers, laptops, monitors and TVs (including
 Hours: First Saturday of each month, 10am–2pm (the Dec 5, 2026 event has been held; Securis's published schedule covers 2026 only and lists no 2027 dates yet)
 Fees: Fees apply to some items (e.g. computers/laptops with hard drives $5, LCD TV $25, CRT TV $28–$35, LCD monitor $10); many items free. Credit or debit cards only (no cash or checks)
 Official source: https://cvwma.com/cvwma-locations/henrico-2/
-Last checked: 2026-12-07
+Last checked: 2026-12-08
 TossMap page: https://tossmap.com/va/richmond/securis-first-saturday-electronics-recycling-henrico/
 
 Name: Hanover Route 301 Transfer Station
@@ -2861,7 +2901,7 @@ Materials accepted: Electronics: computer systems and accessories, printers, cop
 Hours: Event: Sat Dec 12, 2026, 10am–1pm
 Fees: TVs: $28–$40 each depending on type and size (credit/debit card accepted)
 Official source: https://cvwma.com/event/henrico-county-e-cycling-and-paper-shredding-event/
-Last checked: 2026-12-07
+Last checked: 2026-12-08
 TossMap page: https://tossmap.com/va/richmond/henrico-county-e-cycling-shredding-event-western-government-center/
 
 Name: Richmond Bring One for the Chipper (tree, shredding & e-cycling event)
@@ -2871,7 +2911,7 @@ Materials accepted: Electronics: computer systems (hard drive or CPU) and access
 Hours: Event: Sat Jan 9, 2027, 10am–2pm (drive-through)
 Fees: Tree recycling and paper shredding free. Electronics: many items free; fees for some (CVWMA event listing): TVs $23–$37 by type and size; monitors $10 LCD, $21 CRT; hard drives $6; cell phones and tablets $6 (removable battery) or $10 (internal battery); printers $5.25 under 25 lb, $16 over 25 lb; floor-model copiers $40. Credit or debit accepted
 Official source: https://www.rva.gov/press-releases-and-announcements-public-works/news/bring-one-chipper-richmonds-annual-christmas
-Last checked: 2026-12-07
+Last checked: 2026-12-08
 TossMap page: https://tossmap.com/va/richmond/richmond-bring-one-for-the-chipper-e-cycling-event/
 
 ### Virginia Beach, VA

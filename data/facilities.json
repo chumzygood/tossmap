@@ -3083,6 +3083,70 @@
     "operator": "Austin Resource Recovery",
     "source_notice": "",
     "questions_reviewed": "2026-12-06"
+   },
+   {
+    "name": "Round Rock Recycling Center HHW Drop-Off (Deepwood)",
+    "address": "310 Deepwood Drive, Round Rock, TX 78681",
+    "hours": "HHW drop-off Tue–Sat 12pm–4pm. Recycling Center (automotive products daily during regular hours) Mon–Sat 9:30am–6pm; closed Sundays and City holidays",
+    "accepts": "Up to 25 gallons per month combined of: adhesives, aerosol cans, automotive waste (oil, antifreeze, batteries), cleaning products, lawn and garden chemicals (fertilizers, herbicides, pesticides), mercury, paint, paint thinner and solvents, poisons, polishes, lacquer and varnishes, pool chemicals, smoke detectors, stain, turpentine. Recycling Center also takes antifreeze, brake/transmission/power-steering fluid, car batteries, gasoline (up to 5 gallons, approved container), motor oil (up to 5 gallons), oil filters, rechargeable batteries, fluorescent bulbs. Not accepted: more than 25 gallons per month, ammunition, commercial, business or industrial waste, containers larger than 5 gallons, electronics, explosives, fireworks and flares, gas cylinders, medical waste, radioactive materials, sharps, tires, trash, drums",
+    "fees": "Free for City of Round Rock residents and HHW voucher holders; $60 per vehicle for non-residents (card or check only)",
+    "notes": "City of Round Rock program. Bring a valid driver's license AND a recent City of Round Rock water bill or an HHW voucher (Fern Bluff MUD and Brushy Creek MUD residents can get vouchers). Keep products in original containers, seal and label them, do not bag or mix. Check in with the attendant. 512-218-5554, recycling@roundrocktexas.gov",
+    "source": "https://www.roundrocktexas.gov/city-departments/utilities-and-environmental-services/garbage-and-recycling/household-hazardous-waste-disposal/",
+    "checked": "2026-12-08",
+    "slug": "round-rock-recycling-center-hhw-drop-off",
+    "questions": {
+     "residents_only": {
+      "answer": "no",
+      "evidence": "City of Round Rock Household Hazardous Waste Disposal page (https://www.roundrocktexas.gov/city-departments/utilities-and-environmental-services/garbage-and-recycling/household-hazardous-waste-disposal/, fetched 2026-12-08): “FREE for CORR residents and voucher holders $60 for non-residents (card or check only)”"
+     },
+     "id_required": {
+      "answer": "yes",
+      "evidence": "City of Round Rock Household Hazardous Waste Disposal page (https://www.roundrocktexas.gov/city-departments/utilities-and-environmental-services/garbage-and-recycling/household-hazardous-waste-disposal/, fetched 2026-12-08): “Bring driver’s license AND one of the following: Recent CORR water bill HHW Voucher”"
+     },
+     "appointment_required": {
+      "answer": "no",
+      "evidence": "City of Round Rock Household Hazardous Waste Disposal page (https://www.roundrocktexas.gov/city-departments/utilities-and-environmental-services/garbage-and-recycling/household-hazardous-waste-disposal/, fetched 2026-12-08): “Drop them off anytime Tuesday – Saturday, 12-4 p.m.! (up to 25 gallons per month)”"
+     },
+     "fee_charged": {
+      "answer": "yes",
+      "evidence": "Conditional — non-residents. City of Round Rock Household Hazardous Waste Disposal page (https://www.roundrocktexas.gov/city-departments/utilities-and-environmental-services/garbage-and-recycling/household-hazardous-waste-disposal/, fetched 2026-12-08): “FREE for CORR residents and voucher holders $60 for non-residents (card or check only)”"
+     },
+     "tires": {
+      "answer": "no",
+      "evidence": "City of Round Rock Household Hazardous Waste Disposal page (https://www.roundrocktexas.gov/city-departments/utilities-and-environmental-services/garbage-and-recycling/household-hazardous-waste-disposal/, fetched 2026-12-08): “Unacceptable Items LEAVE IT! We cannot accept the following: More than 25 gallons per month Bullets and ammunition Commercial, business, or industrial waste Containers larger than 5 Gal. Electronics Explosives, fireworks, flares Gas cylinders Medical waste Radioactive materials Sharps Tires”"
+     },
+     "paint": {
+      "answer": "yes",
+      "evidence": "City of Round Rock Household Hazardous Waste Disposal page (https://www.roundrocktexas.gov/city-departments/utilities-and-environmental-services/garbage-and-recycling/household-hazardous-waste-disposal/, fetched 2026-12-08): Acceptable Items: “Paint ( Latex Paint Tip ) Paint thinner and solvents”"
+     },
+     "e_waste": {
+      "answer": "no",
+      "evidence": "City of Round Rock Household Hazardous Waste Disposal page (https://www.roundrocktexas.gov/city-departments/utilities-and-environmental-services/garbage-and-recycling/household-hazardous-waste-disposal/, fetched 2026-12-08): “Unacceptable Items LEAVE IT! We cannot accept the following: More than 25 gallons per month Bullets and ammunition Commercial, business, or industrial waste Containers larger than 5 Gal. Electronics Explosives, fireworks, flares Gas cylinders Medical waste Radioactive materials Sharps Tires”"
+     },
+     "batteries": {
+      "answer": "yes",
+      "evidence": "City of Round Rock Household Hazardous Waste Disposal page (https://www.roundrocktexas.gov/city-departments/utilities-and-environmental-services/garbage-and-recycling/household-hazardous-waste-disposal/, fetched 2026-12-08): Acceptable Items: “Automotive waste – oil, antifreeze, batteries, more” City of Round Rock Recycling Center page (https://www.roundrocktexas.gov/city-departments/utilities-and-environmental-services/garbage-and-recycling/recyclingcenter/, fetched 2026-12-08): Other Items: “Batteries – rechargeable”"
+     },
+     "motor_oil": {
+      "answer": "yes",
+      "evidence": "City of Round Rock Household Hazardous Waste Disposal page (https://www.roundrocktexas.gov/city-departments/utilities-and-environmental-services/garbage-and-recycling/household-hazardous-waste-disposal/, fetched 2026-12-08): “Automotive products are accepted from residents daily at the Recycling Center during regular operating hours .” … “Motor oil”"
+     },
+     "household_chemicals": {
+      "answer": "yes",
+      "evidence": "City of Round Rock Household Hazardous Waste Disposal page (https://www.roundrocktexas.gov/city-departments/utilities-and-environmental-services/garbage-and-recycling/household-hazardous-waste-disposal/, fetched 2026-12-08): Acceptable Items: “Cleaning products Lawn/garden chemicals – fertilizers, herbicides, pesticides Mercury”, “Pool chemicals”"
+     },
+     "quantity_limits": {
+      "answer": "yes",
+      "evidence": "City of Round Rock Household Hazardous Waste Disposal page (https://www.roundrocktexas.gov/city-departments/utilities-and-environmental-services/garbage-and-recycling/household-hazardous-waste-disposal/, fetched 2026-12-08): “Materials MUST be limited to 25 gallons or less. Anything over 25 gallons will NOT be accepted.” City of Round Rock Recycling Center page (https://www.roundrocktexas.gov/city-departments/utilities-and-environmental-services/garbage-and-recycling/recyclingcenter/, fetched 2026-12-08): “We can accept up to five (5) gallons of gasoline in an approved gas container (not a milk or other plastic jug) and up to five (5) gallons of oil.”"
+     },
+     "businesses_accepted": {
+      "answer": "no",
+      "evidence": "City of Round Rock Household Hazardous Waste Disposal page (https://www.roundrocktexas.gov/city-departments/utilities-and-environmental-services/garbage-and-recycling/household-hazardous-waste-disposal/, fetched 2026-12-08): We cannot accept the following: “Commercial, business, or industrial waste”"
+     }
+    },
+    "operator": "City of Round Rock",
+    "source_notice": "",
+    "questions_reviewed": "2026-12-08"
    }
   ],
   "note": ""
@@ -3219,6 +3283,198 @@
     "operator": "City of Jacksonville Solid Waste Division (Disposal Operations)",
     "source_notice": "",
     "questions_reviewed": "2026-12-02"
+   },
+   {
+    "name": "St. Johns County Tillman Ridge Transfer Station (HHW, electronics & tires)",
+    "address": "3005 Allen Nease Rd, Elkton, FL 32033",
+    "hours": "Mon–Fri 7am–6pm; Sat 7am–1pm; closed Thanksgiving, Christmas and New Year's Day",
+    "accepts": "Household hazardous waste: motor oil, oil filters, gasoline, wax, cleaners, soap, pool chemicals, pesticides, insecticides, grout, aerosol cans, antifreeze, adhesives, flea dip, car and appliance batteries, polishes, lubricants, muriatic acid, propane gas cylinders, solvents, thinner, transmission fluid, brake fluid, lighter fluid, fire extinguishers, linseed oil, naval jelly, photo chemicals. Obsolete electronics: monitors, televisions, CPUs, laptops, printers, scanners, copiers, fax machines, keyboards, mice, cables, game hardware, UPS units, external drives, modems, phones, radios, stereos, VCRs, speakers, small kitchen appliances, power tools. Also tires, latex and oil-based paint, and fluorescent bulbs (for a fee), household garbage, white goods and cardboard",
+    "fees": "Fee items (cash or check only): tires $2.75 each for 10 or less, $250 per ton for more than 10; latex paint $4 per gallon; oil-based paint $6 per gallon; fluorescent bulbs $1 (2–4 ft) or $2 (6–8 ft) each; commercial waste $69.57 per ton",
+    "notes": "St. Johns County Solid Waste Division transfer station, open to residents and businesses. Residents bring proof of residence (driver's license with a current St. Johns County address). Fuel must be in an approved container, which may need to be left at the drop-off center. Solid Waste Division 904-827-6980, solidwaste@sjcfl.us",
+    "source": "https://www.sjcfl.us/garbage-collection/",
+    "checked": "2026-12-08",
+    "slug": "st-johns-county-tillman-ridge-transfer-station",
+    "questions": {
+     "residents_only": {
+      "answer": "no",
+      "evidence": "St. Johns County Solid Waste Division page (https://www.sjcfl.us/departments/solid-waste-mgmt/, fetched 2026-12-08): “Manages and operates two solid waste transfer stations (Tillman Ridge and Stratton Rd) open to residents and businesses.” St. Johns County FAQ “As a resident of St. Johns County, can I bring my household waste to Tillman Ridge or Stratton Rd transfer station?” (https://www.sjcfl.us/faqs/as-a-resident-of-st-johns-county-can-i-bring-my-household-waste-to-tillman-ridge-or-stratton-rd-transfer-station-what-does-it-cost/, fetched 2026-12-08): “Residents of St. Johns County with proof of residence (driver’s license with your current St. Johns County address) can bring items to either transfer station . (Fees may apply)”"
+     },
+     "id_required": {
+      "answer": "yes",
+      "evidence": "Conditional — residents: St. Johns County FAQ “As a resident of St. Johns County, can I bring my household waste to Tillman Ridge or Stratton Rd transfer station?” (https://www.sjcfl.us/faqs/as-a-resident-of-st-johns-county-can-i-bring-my-household-waste-to-tillman-ridge-or-stratton-rd-transfer-station-what-does-it-cost/, fetched 2026-12-08): “Residents of St. Johns County with proof of residence (driver’s license with your current St. Johns County address) can bring items to either transfer station . (Fees may apply)”"
+     },
+     "appointment_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "fee_charged": {
+      "answer": "yes",
+      "evidence": "Conditional — fees for listed items. St. Johns County Garbage Collection & Drop Off Locations page (https://www.sjcfl.us/garbage-collection/, fetched 2026-12-08): Items Accepted for a Fee: “Tires (More than 10) $250.00 PER TON Tires (10 or less) $2.75 EACH” “Latex Paint $4.00 PER GALLON Oil-based Paint $6.00 PER GALLON *Payment Method: Cash or Check Only” St. Johns County FAQ “As a resident of St. Johns County, can I bring my household waste to Tillman Ridge or Stratton Rd transfer station?” (https://www.sjcfl.us/faqs/as-a-resident-of-st-johns-county-can-i-bring-my-household-waste-to-tillman-ridge-or-stratton-rd-transfer-station-what-does-it-cost/, fetched 2026-12-08): “(Fees may apply)”"
+     },
+     "tires": {
+      "answer": "yes",
+      "evidence": "St. Johns County Garbage Collection & Drop Off Locations page (https://www.sjcfl.us/garbage-collection/, fetched 2026-12-08): Items Accepted for a Fee: “Tires (More than 10) $250.00 PER TON Tires (10 or less) $2.75 EACH”"
+     },
+     "paint": {
+      "answer": "yes",
+      "evidence": "St. Johns County Garbage Collection & Drop Off Locations page (https://www.sjcfl.us/garbage-collection/, fetched 2026-12-08): Items Accepted for a Fee: “Latex Paint $4.00 PER GALLON Oil-based Paint $6.00 PER GALLON *Payment Method: Cash or Check Only”"
+     },
+     "e_waste": {
+      "answer": "yes",
+      "evidence": "St. Johns County Garbage Collection & Drop Off Locations page (https://www.sjcfl.us/garbage-collection/, fetched 2026-12-08): Items Accepted: Obsolete Electronics “Obsolete Electronics include monitors, televisions, CPUs, laptops, printers, scanners, copiers, fax machines…”"
+     },
+     "batteries": {
+      "answer": "yes",
+      "evidence": "St. Johns County Garbage Collection & Drop Off Locations page (https://www.sjcfl.us/garbage-collection/, fetched 2026-12-08): “Household Hazardous Waste can be dropped off at either transfer station. Items include motor oil, oil filters, gasoline, wax, cleaners, soap, pool chemicals, pesticides, insecticides, grout, aerosol cans, antifreeze, adhesives, flea dip, car & appliance batteries…”"
+     },
+     "motor_oil": {
+      "answer": "yes",
+      "evidence": "St. Johns County Garbage Collection & Drop Off Locations page (https://www.sjcfl.us/garbage-collection/, fetched 2026-12-08): “Household Hazardous Waste can be dropped off at either transfer station. Items include motor oil, oil filters…”"
+     },
+     "household_chemicals": {
+      "answer": "yes",
+      "evidence": "St. Johns County Garbage Collection & Drop Off Locations page (https://www.sjcfl.us/garbage-collection/, fetched 2026-12-08): “Household Hazardous Waste can be dropped off at either transfer station. Items include motor oil, oil filters, gasoline, wax, cleaners, soap, pool chemicals, pesticides, insecticides, grout, aerosol cans, antifreeze, adhesives, flea dip, car & appliance batteries…”"
+     },
+     "quantity_limits": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "businesses_accepted": {
+      "answer": "yes",
+      "evidence": "Conditional — businesses pay the commercial rate. St. Johns County Solid Waste Division page (https://www.sjcfl.us/departments/solid-waste-mgmt/, fetched 2026-12-08): “Manages and operates two solid waste transfer stations (Tillman Ridge and Stratton Rd) open to residents and businesses.” St. Johns County Garbage Collection & Drop Off Locations page (https://www.sjcfl.us/garbage-collection/, fetched 2026-12-08): Items Accepted for a Fee: “Commercial $69.57 PER TON”"
+     }
+    },
+    "operator": "St. Johns County Solid Waste Division",
+    "source_notice": "",
+    "questions_reviewed": "2026-12-08"
+   },
+   {
+    "name": "St. Johns County Stratton Road Transfer Station (HHW, electronics & tires)",
+    "address": "250 North Stratton Rd, St. Augustine, FL 32095",
+    "hours": "Mon–Fri 7am–6pm; Sat 7am–1pm; closed Thanksgiving, Christmas and New Year's Day",
+    "accepts": "Household hazardous waste: motor oil, oil filters, gasoline, wax, cleaners, soap, pool chemicals, pesticides, insecticides, grout, aerosol cans, antifreeze, adhesives, flea dip, car and appliance batteries, polishes, lubricants, muriatic acid, propane gas cylinders, solvents, thinner, transmission fluid, brake fluid, lighter fluid, fire extinguishers, linseed oil, naval jelly, photo chemicals. Obsolete electronics: monitors, televisions, CPUs, laptops, printers, scanners, copiers, fax machines, keyboards, mice, cables, game hardware, UPS units, external drives, modems, phones, radios, stereos, VCRs, speakers, small kitchen appliances, power tools. Also tires, latex and oil-based paint, and fluorescent bulbs (for a fee), household garbage, white goods and cardboard",
+    "fees": "Fee items (cash or check only): tires $2.75 each for 10 or less, $250 per ton for more than 10; latex paint $4 per gallon; oil-based paint $6 per gallon; fluorescent bulbs $1 (2–4 ft) or $2 (6–8 ft) each; commercial waste $69.57 per ton",
+    "notes": "St. Johns County Solid Waste Division transfer station, open to residents and businesses. Residents bring proof of residence (driver's license with a current St. Johns County address). Fuel must be in an approved container, which may need to be left at the drop-off center. Solid Waste Division 904-827-6980, solidwaste@sjcfl.us",
+    "source": "https://www.sjcfl.us/garbage-collection/",
+    "checked": "2026-12-08",
+    "slug": "st-johns-county-stratton-road-transfer-station",
+    "questions": {
+     "residents_only": {
+      "answer": "no",
+      "evidence": "St. Johns County Solid Waste Division page (https://www.sjcfl.us/departments/solid-waste-mgmt/, fetched 2026-12-08): “Manages and operates two solid waste transfer stations (Tillman Ridge and Stratton Rd) open to residents and businesses.” St. Johns County FAQ “As a resident of St. Johns County, can I bring my household waste to Tillman Ridge or Stratton Rd transfer station?” (https://www.sjcfl.us/faqs/as-a-resident-of-st-johns-county-can-i-bring-my-household-waste-to-tillman-ridge-or-stratton-rd-transfer-station-what-does-it-cost/, fetched 2026-12-08): “Residents of St. Johns County with proof of residence (driver’s license with your current St. Johns County address) can bring items to either transfer station . (Fees may apply)”"
+     },
+     "id_required": {
+      "answer": "yes",
+      "evidence": "Conditional — residents: St. Johns County FAQ “As a resident of St. Johns County, can I bring my household waste to Tillman Ridge or Stratton Rd transfer station?” (https://www.sjcfl.us/faqs/as-a-resident-of-st-johns-county-can-i-bring-my-household-waste-to-tillman-ridge-or-stratton-rd-transfer-station-what-does-it-cost/, fetched 2026-12-08): “Residents of St. Johns County with proof of residence (driver’s license with your current St. Johns County address) can bring items to either transfer station . (Fees may apply)”"
+     },
+     "appointment_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "fee_charged": {
+      "answer": "yes",
+      "evidence": "Conditional — fees for listed items. St. Johns County Garbage Collection & Drop Off Locations page (https://www.sjcfl.us/garbage-collection/, fetched 2026-12-08): Items Accepted for a Fee: “Tires (More than 10) $250.00 PER TON Tires (10 or less) $2.75 EACH” “Latex Paint $4.00 PER GALLON Oil-based Paint $6.00 PER GALLON *Payment Method: Cash or Check Only” St. Johns County FAQ “As a resident of St. Johns County, can I bring my household waste to Tillman Ridge or Stratton Rd transfer station?” (https://www.sjcfl.us/faqs/as-a-resident-of-st-johns-county-can-i-bring-my-household-waste-to-tillman-ridge-or-stratton-rd-transfer-station-what-does-it-cost/, fetched 2026-12-08): “(Fees may apply)”"
+     },
+     "tires": {
+      "answer": "yes",
+      "evidence": "St. Johns County Garbage Collection & Drop Off Locations page (https://www.sjcfl.us/garbage-collection/, fetched 2026-12-08): Items Accepted for a Fee: “Tires (More than 10) $250.00 PER TON Tires (10 or less) $2.75 EACH”"
+     },
+     "paint": {
+      "answer": "yes",
+      "evidence": "St. Johns County Garbage Collection & Drop Off Locations page (https://www.sjcfl.us/garbage-collection/, fetched 2026-12-08): Items Accepted for a Fee: “Latex Paint $4.00 PER GALLON Oil-based Paint $6.00 PER GALLON *Payment Method: Cash or Check Only”"
+     },
+     "e_waste": {
+      "answer": "yes",
+      "evidence": "St. Johns County Garbage Collection & Drop Off Locations page (https://www.sjcfl.us/garbage-collection/, fetched 2026-12-08): Items Accepted: Obsolete Electronics “Obsolete Electronics include monitors, televisions, CPUs, laptops, printers, scanners, copiers, fax machines…”"
+     },
+     "batteries": {
+      "answer": "yes",
+      "evidence": "St. Johns County Garbage Collection & Drop Off Locations page (https://www.sjcfl.us/garbage-collection/, fetched 2026-12-08): “Household Hazardous Waste can be dropped off at either transfer station. Items include motor oil, oil filters, gasoline, wax, cleaners, soap, pool chemicals, pesticides, insecticides, grout, aerosol cans, antifreeze, adhesives, flea dip, car & appliance batteries…”"
+     },
+     "motor_oil": {
+      "answer": "yes",
+      "evidence": "St. Johns County Garbage Collection & Drop Off Locations page (https://www.sjcfl.us/garbage-collection/, fetched 2026-12-08): “Household Hazardous Waste can be dropped off at either transfer station. Items include motor oil, oil filters…”"
+     },
+     "household_chemicals": {
+      "answer": "yes",
+      "evidence": "St. Johns County Garbage Collection & Drop Off Locations page (https://www.sjcfl.us/garbage-collection/, fetched 2026-12-08): “Household Hazardous Waste can be dropped off at either transfer station. Items include motor oil, oil filters, gasoline, wax, cleaners, soap, pool chemicals, pesticides, insecticides, grout, aerosol cans, antifreeze, adhesives, flea dip, car & appliance batteries…”"
+     },
+     "quantity_limits": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "businesses_accepted": {
+      "answer": "yes",
+      "evidence": "Conditional — businesses pay the commercial rate. St. Johns County Solid Waste Division page (https://www.sjcfl.us/departments/solid-waste-mgmt/, fetched 2026-12-08): “Manages and operates two solid waste transfer stations (Tillman Ridge and Stratton Rd) open to residents and businesses.” St. Johns County Garbage Collection & Drop Off Locations page (https://www.sjcfl.us/garbage-collection/, fetched 2026-12-08): Items Accepted for a Fee: “Commercial $69.57 PER TON”"
+     }
+    },
+    "operator": "St. Johns County Solid Waste Division",
+    "source_notice": "",
+    "questions_reviewed": "2026-12-08"
+   },
+   {
+    "name": "Clay County Rosemary Hill Solid Waste Facility (HHW, electronics & tires)",
+    "address": "3545 Rosemary Hill Road, Green Cove Springs, FL 32043",
+    "hours": "Mon–Sat 7:30am–5:30pm",
+    "accepts": "Household hazardous waste: automobile oil, oil filters, antifreeze, car and boat batteries, drain cleaners, fluorescent light tubes, liquid paint and paint thinners, pesticides, pool chemicals, polishes and strippers, propane tanks, and products labeled corrosive, flammable, reactive or toxic. Electronics: computer monitors and terminals, printers, scanners, fax machines, keyboards, mice, gaming hardware, external drives, modems, cables, cell phones and telephones, stereos, VCRs, digital cameras, radios, tape players. Passenger tires (22 inches or smaller)",
+    "fees": "Electronics free; up to four passenger tires per month free for residents. Additional tires and business tires: passenger $240 per ton or $2.10 per 20 lb; large and OTR tires $380 per ton or $3.80 per 20 lb. Residents who pay the Solid Waste Assessment may bring 500 lb per month free",
+    "notes": "Clay County Household Hazardous Waste Collection Center at the Rosemary Hill facility: Clay County residents only (ID required). Household materials only; business-generated hazardous waste and commercial electronic waste are not accepted. HHW limit 25 gallons per day. Electronics details: https://www.claycountygov.com/community/garbage-and-recycling/household-hazardous-waste/electronic-waste-recycling ; tire rules: https://www.claycountygov.com/community/garbage-and-recycling/frequently-asked-questions . (904) 284-6374",
+    "source": "https://www.claycountygov.com/community/garbage-and-recycling/household-hazardous-waste",
+    "checked": "2026-12-08",
+    "slug": "clay-county-rosemary-hill-solid-waste-management-facility",
+    "questions": {
+     "residents_only": {
+      "answer": "yes",
+      "evidence": "Clay County Garbage Collection Service FAQ (https://www.claycountygov.com/community/garbage-and-recycling/frequently-asked-questions, read 2026-12-08): Clay County Household Hazardous Waste Collection Center: “Clay County residents only (I.D required)” Clay County Electronic waste recycling page (https://www.claycountygov.com/community/garbage-and-recycling/household-hazardous-waste/electronic-waste-recycling, read 2026-12-08): “These collection sites are available to Clay County residents only.”"
+     },
+     "id_required": {
+      "answer": "yes",
+      "evidence": "Clay County Garbage Collection Service FAQ (https://www.claycountygov.com/community/garbage-and-recycling/frequently-asked-questions, read 2026-12-08): “Clay County residents only (I.D required)”"
+     },
+     "appointment_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "fee_charged": {
+      "answer": "yes",
+      "evidence": "Conditional — tires beyond the free allowance. Clay County Garbage Collection Service FAQ (https://www.claycountygov.com/community/garbage-and-recycling/frequently-asked-questions, read 2026-12-08): “Residents can drop off up to four passenger tires (22” or smaller) each month at the Rosemary Hill Solid Waste Management Facility or one of the Environmental Convenience Centers at no charge.” “For residents with additional tires or businesses, passenger tires (up to 11” wide & 41” tall) are $240 per ton or $2.10 per 20 lbs.” Clay County Electronic waste recycling page (https://www.claycountygov.com/community/garbage-and-recycling/household-hazardous-waste/electronic-waste-recycling, read 2026-12-08): “The following electronic items are accepted for recycling at no charge:”"
+     },
+     "tires": {
+      "answer": "yes",
+      "evidence": "Clay County Garbage Collection Service FAQ (https://www.claycountygov.com/community/garbage-and-recycling/frequently-asked-questions, read 2026-12-08): “Residents can drop off up to four passenger tires (22” or smaller) each month at the Rosemary Hill Solid Waste Management Facility or one of the Environmental Convenience Centers at no charge.”"
+     },
+     "paint": {
+      "answer": "yes",
+      "evidence": "Clay County Household hazardous waste page (https://www.claycountygov.com/community/garbage-and-recycling/household-hazardous-waste, read 2026-12-08): Accepted: “Liquid paint and paint thinners”"
+     },
+     "e_waste": {
+      "answer": "yes",
+      "evidence": "Clay County Electronic waste recycling page (https://www.claycountygov.com/community/garbage-and-recycling/household-hazardous-waste/electronic-waste-recycling, read 2026-12-08): Locations include “Rosemary Hill Solid Waste Management Facility”. Accepted: “Computer monitors and terminals Printers, scanners, and fax machines…”"
+     },
+     "batteries": {
+      "answer": "yes",
+      "evidence": "Clay County Household hazardous waste page (https://www.claycountygov.com/community/garbage-and-recycling/household-hazardous-waste, read 2026-12-08): Accepted: “Car and boat batteries”. Clay County Garbage Collection Service FAQ (https://www.claycountygov.com/community/garbage-and-recycling/frequently-asked-questions, read 2026-12-08): “HHW includes batteries, electronics, motor oil, oil filters, paints, pesticides, pool chemicals, and propane tanks.”"
+     },
+     "motor_oil": {
+      "answer": "yes",
+      "evidence": "Clay County Household hazardous waste page (https://www.claycountygov.com/community/garbage-and-recycling/household-hazardous-waste, read 2026-12-08): Accepted: “Automobile oil Antifreeze”"
+     },
+     "household_chemicals": {
+      "answer": "yes",
+      "evidence": "Clay County Household hazardous waste page (https://www.claycountygov.com/community/garbage-and-recycling/household-hazardous-waste, read 2026-12-08): Accepted: “Drain cleaners Fluorescent light tubes Liquid paint and paint thinners Pesticides Pool chemicals Polishes and strippers”"
+     },
+     "quantity_limits": {
+      "answer": "yes",
+      "evidence": "Clay County Garbage Collection Service FAQ (https://www.claycountygov.com/community/garbage-and-recycling/frequently-asked-questions, read 2026-12-08): “There is a 25-gallon limit per day disposal limit.” “Residents can drop off up to four passenger tires (22” or smaller) each month at the Rosemary Hill Solid Waste Management Facility or one of the Environmental Convenience Centers at no charge.”"
+     },
+     "businesses_accepted": {
+      "answer": "yes",
+      "evidence": "Conditional — business tires only, for a fee. Clay County Household hazardous waste page (https://www.claycountygov.com/community/garbage-and-recycling/household-hazardous-waste, read 2026-12-08): “Business-generated hazardous waste is not accepted.” Clay County Electronic waste recycling page (https://www.claycountygov.com/community/garbage-and-recycling/household-hazardous-waste/electronic-waste-recycling, read 2026-12-08): “Commercial electronic waste is not accepted.” Clay County Garbage Collection Service FAQ (https://www.claycountygov.com/community/garbage-and-recycling/frequently-asked-questions, read 2026-12-08): “For residents with additional tires or businesses, passenger tires (up to 11” wide & 41” tall) are $240 per ton or $2.10 per 20 lbs.”"
+     }
+    },
+    "operator": "Clay County Board of County Commissioners",
+    "source_notice": "",
+    "questions_reviewed": "2026-12-08"
    }
   ],
   "note": ""
@@ -5356,7 +5612,7 @@
     "fees": "Free",
     "notes": "DC residents only; register in advance on Eventbrite; bring proof of residency and registration. The Nov 14 event has been held; no later 2026–27 date is listed yet.",
     "source": "https://dpw.dc.gov/specialwaste",
-    "checked": "2026-12-07",
+    "checked": "2026-12-08",
     "slug": "dpw-special-waste-collection-event-rfk-stadium-lot-8",
     "questions": {
      "residents_only": {
@@ -5428,8 +5684,8 @@
       "evidence": "Conditional — Fairfax County Household Hazardous Waste page (https://www.fairfaxcounty.gov/publicworks/recycling-trash/household-hazardous-waste, fetched 2026-11-24): “FREE disposal of household hazardous waste is available to Fairfax County residents only.” (The facility also serves commercial pay customers for trash.)"
      },
      "id_required": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "yes",
+      "evidence": "Conditional — proof of residency may be requested. Fairfax County I-66 Transfer Station page (https://www.fairfaxcounty.gov/publicworks/recycling-trash/i-66-transfer-station, fetched 2026-12-08), resident hours: “Proof of Fairfax County residency may be required. Acceptable proof is a driver's license, state ID card, property tax bill or utility bill.”"
      },
      "appointment_required": {
       "answer": "not stated by source",
@@ -5474,7 +5730,7 @@
     },
     "operator": "Fairfax County Department of Public Works and Environmental Services",
     "source_notice": "",
-    "questions_reviewed": "2026-11-24"
+    "questions_reviewed": "2026-12-08"
    },
    {
     "name": "Fairfax County I-95 Landfill Complex (HHW & e-waste)",
@@ -5492,8 +5748,8 @@
       "evidence": "Conditional — Fairfax County Household Hazardous Waste page (https://www.fairfaxcounty.gov/publicworks/recycling-trash/household-hazardous-waste, fetched 2026-11-24): “FREE disposal of household hazardous waste is available to Fairfax County residents only.” (The facility also serves commercial pay customers for trash.)"
      },
      "id_required": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "yes",
+      "evidence": "Conditional — proof of residency may be requested. Fairfax County I-95 Landfill Complex page (https://www.fairfaxcounty.gov/publicworks/recycling-trash/i-95-landfill-complex, fetched 2026-12-08), resident hours: “Proof of Fairfax County residency may be required. Acceptable proof is a driver's license, state ID card, property tax bill or utility bill.”"
      },
      "appointment_required": {
       "answer": "not stated by source",
@@ -5538,7 +5794,7 @@
     },
     "operator": "Fairfax County Department of Public Works and Environmental Services",
     "source_notice": "",
-    "questions_reviewed": "2026-11-24"
+    "questions_reviewed": "2026-12-08"
    }
   ],
   "note": "Inside DC there is no permanent HHW or e-cycling drop-off: Fort Totten takes up to 4 tires during regular hours, and HHW and electronics go to registered DPW Special Waste Collection Events. Source: https://dpw.dc.gov/specialwaste. Fairfax County, Virginia residents can use the county's permanent HHW and e-waste drop-offs at the I-66 Transfer Station and I-95 Landfill Complex (Fairfax County residents only)."
@@ -7404,7 +7660,7 @@
     "fees": "Free",
     "notes": "Baltimore City residents only; materials in original labeled packaging; no commercial vehicles. 410-396-7250",
     "source": "https://www.baltimorecity.gov/publicworks/recycling-services/household-hazardous-waste-recycling",
-    "checked": "2026-12-07",
+    "checked": "2026-12-08",
     "slug": "sisson-street-residential-recycling-center-hhw-days",
     "questions": {
      "residents_only": {
@@ -11996,7 +12252,7 @@
     "fees": "Free",
     "notes": "City of Cleveland residents only",
     "source": "https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste",
-    "checked": "2026-12-07",
+    "checked": "2026-12-08",
     "slug": "carr-center-division-of-waste",
     "questions": {
      "residents_only": {
@@ -12060,7 +12316,7 @@
     "fees": "Free for qualifying resident drop-offs; fee may apply beyond tire/dump limits",
     "notes": "City of Cleveland residents only; proof of residency required for drop-off",
     "source": "https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste",
-    "checked": "2026-12-07",
+    "checked": "2026-12-08",
     "slug": "ridge-road-transfer-station",
     "questions": {
      "residents_only": {
@@ -15652,7 +15908,7 @@
     "fees": "Fees apply to some items (e.g. computers/laptops with hard drives $5, LCD TV $25, CRT TV $28–$35, LCD monitor $10); many items free. Credit or debit cards only (no cash or checks)",
     "notes": "Central Virginia Waste Management Authority (CVWMA) contractor Securis runs this monthly event; CVWMA says it is open to all residents of Central Virginia. Item list and fee table: https://securis.com/events/richmond-recycling-events/",
     "source": "https://cvwma.com/cvwma-locations/henrico-2/",
-    "checked": "2026-12-07",
+    "checked": "2026-12-08",
     "slug": "securis-first-saturday-electronics-recycling-henrico",
     "questions": {
      "residents_only": {
@@ -16612,7 +16868,7 @@
     "fees": "TVs: $28–$40 each depending on type and size (credit/debit card accepted)",
     "notes": "Henrico County electronics recycling and paper shredding event for county residents, hosted by the Henrico County Solid Waste Division (event organizers listed: Henrico County Police Department and Henrico County Public Utilities) and listed on the CVWMA events calendar.",
     "source": "https://cvwma.com/event/henrico-county-e-cycling-and-paper-shredding-event/",
-    "checked": "2026-12-07",
+    "checked": "2026-12-08",
     "slug": "henrico-county-e-cycling-shredding-event-western-government-center",
     "questions": {
      "residents_only": {
@@ -16676,7 +16932,7 @@
     "fees": "Tree recycling and paper shredding free. Electronics: many items free; fees for some (CVWMA event listing): TVs $23–$37 by type and size; monitors $10 LCD, $21 CRT; hard drives $6; cell phones and tablets $6 (removable battery) or $10 (internal battery); printers $5.25 under 25 lb, $16 over 25 lb; floor-model copiers $40. Credit or debit accepted",
     "notes": "City of Richmond Department of Public Works and the Clean City Commission, 18th annual event, for Richmond residents only; no commercial or business items. Fee list also on CVWMA's event page: https://cvwma.com/event/richmonds-bring-one-for-the-chipper/ . AskPublicWorks@rva.gov",
     "source": "https://www.rva.gov/press-releases-and-announcements-public-works/news/bring-one-chipper-richmonds-annual-christmas",
-    "checked": "2026-12-07",
+    "checked": "2026-12-08",
     "slug": "richmond-bring-one-for-the-chipper-e-cycling-event",
     "questions": {
      "residents_only": {

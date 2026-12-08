@@ -1,8 +1,8 @@
 # TossMap
 
-> Every TossMap listing is verified against an official government or facility-operator source. Each of the 281 sites includes that source link and a last-checked date. The data is unique because it is a source-backed, dated record — not an unverified aggregate. TossMap does not operate the listed facilities.
+> Every TossMap listing is verified against an official government or facility-operator source. Each of the 285 sites includes that source link and a last-checked date. The data is unique because it is a source-backed, dated record — not an unverified aggregate. TossMap does not operate the listed facilities.
 
-TossMap lists 281 drop-off sites across 54 US metro areas in 31 states. Listings include accepted materials, addresses, hours, fees and eligibility notes when the official source provides them. Rules and hours can change. Confirm with the linked operator before driving; a listing does not guarantee acceptance, availability or free service. Do not treat household waste listings as permission to bring commercial waste.
+TossMap lists 285 drop-off sites across 54 US metro areas in 31 states. Listings include accepted materials, addresses, hours, fees and eligibility notes when the official source provides them. Rules and hours can change. Confirm with the linked operator before driving; a listing does not guarantee acceptance, availability or free service. Do not treat household waste listings as permission to bring commercial waste.
 
 A complete plain-text dump of every listing is in [llms-full.txt](https://tossmap.com/llms-full.txt).
 API for agents: https://api.tossmap.com/llms.txt — paid per call in USDC via x402; free coverage checks and 3 free searches/day. After that, searches cost $0.01, facility records $0.005, and the full dataset snapshot $2. A one-city snapshot costs $0.25 at GET https://api.tossmap.com/v1/snapshot/{metro} and returns every listing for one metro. Metro slugs are listed at https://api.tossmap.com/v1/coverage.
@@ -10,12 +10,12 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 
 ## Find a drop-off
 - [Cities and materials](https://tossmap.com/): directory index
-- [Paint](https://tossmap.com/paint/): 166 official listings in 51 metro areas
-- [Electronics (e-waste)](https://tossmap.com/e-waste/): 181 official listings in 46 metro areas
-- [Tires](https://tossmap.com/tires/): 159 official listings in 40 metro areas
-- [Batteries](https://tossmap.com/batteries/): 180 official listings in 54 metro areas
-- [Motor oil](https://tossmap.com/motor-oil/): 140 official listings in 41 metro areas
-- [Household chemicals](https://tossmap.com/household-chemicals/): 150 official listings in 49 metro areas
+- [Paint](https://tossmap.com/paint/): 170 official listings in 51 metro areas
+- [Electronics (e-waste)](https://tossmap.com/e-waste/): 184 official listings in 46 metro areas
+- [Tires](https://tossmap.com/tires/): 162 official listings in 40 metro areas
+- [Batteries](https://tossmap.com/batteries/): 184 official listings in 54 metro areas
+- [Motor oil](https://tossmap.com/motor-oil/): 144 official listings in 42 metro areas
+- [Household chemicals](https://tossmap.com/household-chemicals/): 154 official listings in 49 metro areas
 
 ## Cities
 - [Albuquerque, NM](https://tossmap.com/nm/albuquerque/)
@@ -82,6 +82,7 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 - [Seminole Road Landfill (tires) — Atlanta, GA](https://tossmap.com/ga/atlanta/seminole-road-landfill-dekalb-county/)
 - [Cobb County Transfer Station (tires & electronics) — Atlanta, GA](https://tossmap.com/ga/atlanta/cobb-county-transfer-station/)
 - [Recycle & Reuse Drop-off Center — Austin, TX](https://tossmap.com/tx/austin/recycle-reuse-drop-off-center/)
+- [Round Rock Recycling Center HHW Drop-Off (Deepwood) — Austin, TX](https://tossmap.com/tx/austin/round-rock-recycling-center-hhw-drop-off/)
 - [Sisson Street Residential Recycling Center (HHW days) — Baltimore, MD](https://tossmap.com/md/baltimore/sisson-street-residential-recycling-center-hhw-days/)
 - [Eastern Residential Recycling Center — Baltimore, MD](https://tossmap.com/md/baltimore/eastern-residential-recycling-center/)
 - [Northwest Transfer Station (residential drop-off) — Baltimore, MD](https://tossmap.com/md/baltimore/northwest-transfer-station-residential-drop-off/)
@@ -204,6 +205,9 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 - [ToxDrop – Perry Township Government Center — Indianapolis, IN](https://tossmap.com/in/indianapolis/toxdrop-perry-township-government-center/)
 - [Household Hazardous Waste Facility — Jacksonville, FL](https://tossmap.com/fl/jacksonville/household-hazardous-waste-facility/)
 - [Trail Ridge Landfill — Jacksonville, FL](https://tossmap.com/fl/jacksonville/trail-ridge-landfill/)
+- [St. Johns County Tillman Ridge Transfer Station (HHW, electronics & tires) — Jacksonville, FL](https://tossmap.com/fl/jacksonville/st-johns-county-tillman-ridge-transfer-station/)
+- [St. Johns County Stratton Road Transfer Station (HHW, electronics & tires) — Jacksonville, FL](https://tossmap.com/fl/jacksonville/st-johns-county-stratton-road-transfer-station/)
+- [Clay County Rosemary Hill Solid Waste Facility (HHW, electronics & tires) — Jacksonville, FL](https://tossmap.com/fl/jacksonville/clay-county-rosemary-hill-solid-waste-management-facility/)
 - [Household Hazardous Waste Facility — Kansas City, MO](https://tossmap.com/mo/kansas-city/household-hazardous-waste-facility/)
 - [KCMO Waste Tire Drop-Off (Environmental Campus) — Kansas City, MO](https://tossmap.com/mo/kansas-city/kcmo-waste-tire-drop-off-environmental-campus/)
 - [Johnson County Household Hazardous Waste Facility (Overland Park) — Kansas City, MO](https://tossmap.com/mo/kansas-city/johnson-county-household-hazardous-waste-facility/)

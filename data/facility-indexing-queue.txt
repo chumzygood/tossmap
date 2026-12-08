@@ -184,6 +184,11 @@ https://tossmap.com/tx/fort-worth/brennan-drop-off-station/
 https://tossmap.com/tx/fort-worth/southeast-drop-off-station/
 https://tossmap.com/tx/fort-worth/old-hemphill-road-drop-off-station/
 https://tossmap.com/tx/fort-worth/hillshire-north-service-center-drop-off-station/
+https://tossmap.com/fl/jacksonville/household-hazardous-waste-facility/
+https://tossmap.com/fl/jacksonville/trail-ridge-landfill/
+https://tossmap.com/fl/jacksonville/st-johns-county-tillman-ridge-transfer-station/
+https://tossmap.com/fl/jacksonville/st-johns-county-stratton-road-transfer-station/
+https://tossmap.com/fl/jacksonville/clay-county-rosemary-hill-solid-waste-management-facility/
 https://tossmap.com/fl/orlando/porter-transfer-station-hhw/
 https://tossmap.com/fl/orlando/orange-county-landfill/
 https://tossmap.com/fl/orlando/mcleod-road-transfer-station/
@@ -254,12 +259,12 @@ https://tossmap.com/ca/san-diego/escondido-household-hazardous-waste-disposal-si
 https://tossmap.com/ca/san-jose/santa-clara-county-hhw-san-jose/
 https://tossmap.com/ca/san-jose/smart-station-recycling-center-sunnyvale/
 https://tossmap.com/ca/san-jose/palo-alto-household-hazardous-waste-station/
+https://tossmap.com/tx/austin/recycle-reuse-drop-off-center/
+https://tossmap.com/tx/austin/round-rock-recycling-center-hhw-drop-off/
 https://tossmap.com/mi/detroit/erg-environmental-services-wayne-county-hhw/
 https://tossmap.com/mi/detroit/socrra-recycling-drop-off-center-troy/
 https://tossmap.com/in/indianapolis/toxdrop-traders-point-collection-facility/
 https://tossmap.com/in/indianapolis/toxdrop-perry-township-government-center/
-https://tossmap.com/fl/jacksonville/household-hazardous-waste-facility/
-https://tossmap.com/fl/jacksonville/trail-ridge-landfill/
 https://tossmap.com/nv/las-vegas/republic-services-hhw-north-las-vegas/
 https://tossmap.com/nv/las-vegas/republic-services-hhw-henderson/
 https://tossmap.com/tn/memphis/shelby-county-hhw-facility/
@@ -276,6 +281,5 @@ https://tossmap.com/ok/tulsa/household-pollutant-collection-facility/
 https://tossmap.com/ok/tulsa/the-met-central-tulsa-recycling-center/
 https://tossmap.com/va/virginia-beach/landfill-resource-recovery-center-hhw/
 https://tossmap.com/va/virginia-beach/virginia-beach-resource-recovery-center/
-https://tossmap.com/tx/austin/recycle-reuse-drop-off-center/
 https://tossmap.com/oh/cincinnati/cincinnati-recycling-reuse-hub/
 https://tossmap.com/ne/omaha/under-the-sink/
