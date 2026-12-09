@@ -1429,6 +1429,76 @@ for m in M:
     for f in m["facilities"]:
         if f["name"] in REVERIFIED08: f["checked"]=D08
 
+# --- Dec 9 2026 daily pass additions (each verified against cited official source on 2026-12-09) ---
+D09="2026-12-09"
+add("Indianapolis",
+  F("Hamilton County HHW Drop-Off Center (Noblesville)","1717 Pleasant Street, Noblesville, IN 46060",
+    "Tue–Fri 8am–5pm; Sat 8am–1pm; closed Sun, Mon and County Government holidays (including election day and the Saturday before a traditional Monday holiday)",
+    "https://www.hamiltoncounty.in.gov/262/Household-Hazardous-Waste",
+    "Household hazardous waste: household cleaners, automotive wastes (used oil, antifreeze, fuels, car batteries), lawn and garden chemicals, fuels (5-gallon containers or smaller, 20 gallons per month), latex and oil-based paint, stains, varnishes, thinners, aerosols, adhesives, pool and photo chemicals, mercury thermostats and thermometers, grill-size and small propane cylinders, helium cylinders, cooking oil, fire extinguishers, fluorescent and LED lamps, smoke detectors, ink and toner, sharps in approved containers. "
+    "Electronics: computers, monitors, printers, televisions, microwaves, DVD players, cords, vacuums, tablets, cell phones, holiday lights, small kitchen appliances. Freon appliances (refrigerators/freezers emptied, dehumidifiers, window AC). "
+    "Car/truck tires (limit 5 per week, clean and free of water; no racing, agricultural or bicycle tires). Rechargeable batteries (lithium, NiCd, NiMH, lead acid; no alkaline)",
+    "Televisions $20 each; the County pages list no other drop-off fees",
+    "Hamilton County (Indiana) residents only, personal household waste only; no businesses, contractors, schools, municipalities, third-party drop-offs or commercial vehicles. Proof of residency required (valid driver's license, tax ID form or current utility bill with a form of ID). "
+    "Advance registration encouraged but not required. Limit 200 pounds of chemical waste (including paint) per residence per month, containers 5 gallons or smaller; no leaking, unknown or bagged materials. "
+    "Self-serve General Recycling Area on site, same hours. Materials list: https://www.hamiltoncounty.in.gov/270/Materials-Accepted-at-the-HHW-Drop-Off-C . 317-776-4005 (press 1), hhw.center@hamiltoncounty.in.gov",D09))
+scacc=("Year-round recycling: aluminum, appliances (refrigerators, air conditioners and freezers intact; Freon removed on site), rechargeable and intact automotive batteries (no alkaline), cardboard and mixed paper, printer and toner cartridges, clothing and textiles, cooking oil, antifreeze (County residents, 3-gallon containers, 10 gallons per month), "
+  "computers and electronics (CPUs, monitors, keyboards, laptops, printers, copiers, phones, TVs, DVD players, VCRs, stereos, game systems, cords, holiday lights), fluorescent bulbs. "
+  "Seasonal household hazardous waste (May 1–Sep 30, County residents only): aerosols, poison, gas/fuel, herbicides, oil-based paint and stain, pesticides, pool chemicals, sealants, solvents, thermometers and thermostats. "
+  "Not accepted: alkaline batteries, business/government waste, carpet, explosives and ammunition, latex or water-based paint, mattresses, medical waste, plastic bags and film, Styrofoam, smoke detectors, tires, VHS tapes, wet or dirty electronics")
+scfee=("Per-unit electronics fees, e.g. CPU $5, CRT monitor $20, flat-screen monitor $5, flat-screen TV $15, CRT TV $30–$40, console/rear-projection TV $50, printer/copier $10; keyboards, laptops, phones, DVD players and game systems no charge. "
+  "Appliances $15 (microwaves $5). Up to 5 fluorescent bulbs per month free for County residents. HHW $25 for up to 50 pounds, then $1 per pound")
+scnote=("St. Charles County program. HHW is accepted from St. Charles County residents only, residential use only (no commercial or agricultural products), May 1 through September 30, Tuesday–Friday 9am–3pm, no appointment necessary. "
+  "Keep materials in original or labeled containers, do not mix, and stay in your vehicle until assisted. The County may refuse items or change fees without notice. HHW questions 636-949-1800. HHW page: https://www.sccmo.org/918")
+add("St. Louis",
+  F("St. Charles County Recycle Works Central (e-waste & seasonal HHW)","60 Triad South Drive, St. Charles, MO 63304",
+    "Mon–Sat 8:30am–4:30pm; closed County holidays. HHW May–September only, Tue–Fri 9am–3pm",
+    "https://www.sccmo.org/892/Recycle-Works---Central",
+    scacc.replace("cooking oil, antifreeze","cooking oil, motor oil and oil filters (2-gallon containers, 25 quarts per visit), transmission and hydraulic fluid (individuals only), scrap metal (County residents), antifreeze"),
+    scfee,scnote+". 636-949-7900 ext. 4273",D09),
+  F("St. Charles County Recycle Works West (e-waste & seasonal HHW)","2110 E. Pitman Ave., Wentzville, MO 63385",
+    "Mon–Sat 8:30am–4:30pm; closed County holidays. HHW May–September only, Tue–Fri 9am–3pm",
+    "https://www.sccmo.org/877/Recycle-Works-West",
+    scacc,scfee,scnote+". 636-949-7900 ext. 4267",D09))
+add("Omaha",
+  F("River City Recycling & Transfer Station (Omaha bulky drop-off)","6404 South 60th Street, Omaha, NE (just north of Harrison Street)",
+    "Easter to Thanksgiving: Mon–Fri 6am–4pm, Sat 6am–1pm. Thanksgiving to Easter: Mon–Fri 6am–4pm, Sat 7am–11:30am",
+    "https://www.wasteline.org/special-waste-information/bulky-item-disposal/",
+    "Bulky items: auto parts, bicycles and tricycles, boxes, concrete (very limited amounts), countertop appliances, drywall, empty cans/pails/buckets, furniture, lumber, mattresses, swing sets. Tree trunks, branches, brush and yard waste accepted but not subsidized. "
+    "Not accepted: appliances, animal bedding, dead animals, hazardous waste (auto fluids, auto batteries, household and lawn chemicals, paint, turpentine; use Under The Sink), railroad ties",
+    "City of Omaha cost-share: one-time $15 administrative fee per calendar year buys 4 dump vouchers (car load usually 1 voucher, pickup/van/trailer usually 2); loads over 1,500 lb may be charged the scale rate. Residents outside Omaha pay the full cost of disposal. Cashless. Hard hat $12, vest $6 if needed",
+    "Private transfer station under contract with the City of Omaha. Omaha residents must ask for the \"city's cost share program\" before dumping and bring two proofs of residency (one each from: vehicle registration, state-issued ID, OPPD bill, MUD bill; names and street addresses must match). "
+    "Maximum 4 subsidized loads per household per calendar year; loads must be tarped; safety vest and hard hat required outside the vehicle. Staff may refuse items and individuals, such as non-Omaha residents or commercial haulers. 402-889-8721",D09))
+add("Atlanta",
+  F("CHaRM DeKalb – Center for Hard to Recycle Materials","1225 Columbia Dr, Decatur, GA 30032",
+    "Wed 9am–2pm; Sat 8am–2pm, by appointment only (2026 closure dates: Dec 24–28 and Dec 31)",
+    "https://livethrive.org/charm/location/",
+    "Household hazardous waste and other hard-to-recycle materials not accepted at the curb, plus sorted single-stream recycling. Live Thrive lists the items accepted at its two CHaRM locations on its website. Paper shredding only at scheduled shredding events (held at CHaRM DeKalb only)",
+    "Recycling fees apply (operations are paid from grants, sponsorships, donations and recycling fees). Shredding events: $0.50 per pound for residents, $1 per pound for businesses, limit 3 banker's boxes per person",
+    "Live Thrive nonprofit facility for residents and businesses. Appointments required. Next shredding event listed: Jan. 23 at CHaRM DeKalb. Live Thrive gives GPS coordinates 33°45'07.8\"N 84°16'05.0\"W for driving directions. 404-600-6386, questions@LiveThrive.org",D09))
+# Source-confirmed updates to existing listings (2026-12-09):
+# CHaRM Atlanta: Live Thrive location page "2026 CLOSURE DATES: DEC 24-28, DEC 31".
+# New Orleans Recycling Drop-Off Center: nola.gov page now carries the heading "Recycling Drop-Off Closed For 2027"
+# and links a Local Recycling Options PDF (Best Buy electronics, Liberty Tire tires; 311 large-item pickup for electronics and up to 4 tires).
+for m in M:
+    for f in m["facilities"]:
+        if f["name"]=="CHaRM – Center for Hard to Recycle Materials":
+            f["notes"]="Appointment only; 404-600-6386. Open to residents and businesses. Live Thrive's 2026 closure dates: Dec 24–28 and Dec 31"; f["checked"]=D09
+        if f["name"]=="Recycling Drop-Off Center" and m["city"]=="New Orleans":
+            f["hours"]="Saturdays 8am–1pm (the City page now says the Recycling Drop-Off is closed for 2027)"
+            f["notes"]=("Orleans Parish residents only; businesses excluded. Household chemical HHW is annual Collection Day only (2026 was April 11). "
+              "The City page (checked 2026-12-09) shows the heading \"Recycling Drop-Off Closed For 2027\" and links a Local Recycling Options list (https://nola.gov/nola/media/311/Files/Local-Recycling-Options.pdf): "
+              "Best Buy for electronics, Liberty Tire for tires, Home Depot and Lowe's for batteries and light bulbs; eligible City-collected homes can request a 311 Large Item Pick Up for electronics and up to 4 waste tires per weekly collection")
+            f["checked"]=D09
+# Re-verified against the official pages on 2026-12-09: DC Dec 12 (DPW Eventbrite collection, only upcoming event), Henrico Dec 12 (CVWMA event page),
+# Bring One for the Chipper Jan 9 2027 (CVWMA event page + rva.gov press release posted Dec 3 2026), Cleveland first-Friday HHW (City page, no specific next date),
+# Securis (published schedule still 2026 only; held text unchanged), Baltimore Sisson (City page still lists Aug–Dec 2026 only; held text unchanged),
+# SWALCO (HCW page still says twice a month except December; calendar shows no HCW event text; listing unchanged).
+REVERIFIED09=REVERIFIED07|{"SWALCO Gurnee Household Chemical Waste Drop-Off"}
+for m in M:
+    for f in m["facilities"]:
+        if f["name"] in REVERIFIED09: f["checked"]=D09
+
 # Stable facility URLs and reviewed answers live in a separate source-backed seed file.
 # A changed listing invalidates old answers instead of silently carrying them forward.
 import hashlib, re

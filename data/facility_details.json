@@ -3005,7 +3005,7 @@
   "slug": "dpw-special-waste-collection-event-rfk-stadium-lot-8",
   "operator": "not stated by source",
   "source": "https://dpw.dc.gov/specialwaste",
-  "source_checked": "2026-12-08",
+  "source_checked": "2026-12-09",
   "listing_fingerprint": "3cce5280546fd7f5402893d06e443c3764c18a67cf9478d558cfd5acacd92962",
   "questions": {
    "residents_only": {
@@ -3237,12 +3237,12 @@
   "slug": "charm-center-for-hard-to-recycle-materials",
   "operator": "Live Thrive",
   "source": "https://livethrive.org/charm/location/",
-  "source_checked": "2026-11-02",
-  "listing_fingerprint": "c404856ca4cdbc389d3c4d5be041f0d8c3ca53b34809bf8cdfe363d30a53eb08",
+  "source_checked": "2026-12-09",
+  "listing_fingerprint": "6af047f5c055b9823ca405110b97192f5bc7914d20e15acc91e3c3dc44effd29",
   "questions": {
    "residents_only": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "no",
+    "evidence": "Live Thrive CHaRM page (https://livethrive.org/charm/, read 2026-12-09): “Live Thrive's CHaRM locations are Atlanta's only permanent facilities where residents and businesses can drop off household hazardous waste and other materials not accepted at the curb.”"
    },
    "id_required": {
     "answer": "not stated by source",
@@ -3285,10 +3285,11 @@
     "evidence": ""
    },
    "businesses_accepted": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "Live Thrive CHaRM page (https://livethrive.org/charm/, read 2026-12-09): “Live Thrive's CHaRM locations are Atlanta's only permanent facilities where residents and businesses can drop off household hazardous waste and other materials not accepted at the curb.”"
    }
-  }
+  },
+  "questions_reviewed": "2026-12-09"
  },
  "MN|Minneapolis|Hennepin County Drop-off – Brooklyn Park": {
   "slug": "hennepin-county-drop-off-brooklyn-park",
@@ -3756,7 +3757,7 @@
   "slug": "sisson-street-residential-recycling-center-hhw-days",
   "operator": "not stated by source",
   "source": "https://www.baltimorecity.gov/publicworks/recycling-services/household-hazardous-waste-recycling",
-  "source_checked": "2026-12-08",
+  "source_checked": "2026-12-09",
   "listing_fingerprint": "91aec9ef9615d54b465aca5dcf7e848f8486ea396f7ec7fe6768db7d972d39ea",
   "questions": {
    "residents_only": {
@@ -5793,7 +5794,7 @@
   "slug": "carr-center-division-of-waste",
   "operator": "not stated by source",
   "source": "https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste",
-  "source_checked": "2026-12-08",
+  "source_checked": "2026-12-09",
   "listing_fingerprint": "a82b43ef53a8a0f9dab0b736360e7012ca151d09ae3e6d271888bb5dd88f031f",
   "questions": {
    "residents_only": {
@@ -5851,7 +5852,7 @@
   "slug": "ridge-road-transfer-station",
   "operator": "not stated by source",
   "source": "https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste",
-  "source_checked": "2026-12-08",
+  "source_checked": "2026-12-09",
   "listing_fingerprint": "b151d3e796f34cfb5bcff26658fd3882889dc431e3a6f2ddb735d00569ef3389",
   "questions": {
    "residents_only": {
@@ -6195,8 +6196,8 @@
   "slug": "recycling-drop-off-center",
   "operator": "not stated by source",
   "source": "https://nola.gov/recycling-drop-off/",
-  "source_checked": "2026-11-09",
-  "listing_fingerprint": "9d779a53074a6c2c2bcaf55f789e66c51ea3326e7e632885947c91b3fcc11658",
+  "source_checked": "2026-12-09",
+  "listing_fingerprint": "a9804231cb28c7f1e4a1b7884d77c0ef0b0dcbbcd15fc0919964d5a47f2d09ed",
   "questions": {
    "residents_only": {
     "answer": "yes",
@@ -9442,7 +9443,7 @@
   "slug": "securis-first-saturday-electronics-recycling-henrico",
   "operator": "Securis (Central Virginia Waste Management Authority electronics recycling contractor)",
   "source": "https://cvwma.com/cvwma-locations/henrico-2/",
-  "source_checked": "2026-12-08",
+  "source_checked": "2026-12-09",
   "listing_fingerprint": "41e328e80782d69b2825b0e6090ec7d97c0835cdd0dd15597c63fbe7acbee7ac",
   "questions": {
    "residents_only": {
@@ -14604,7 +14605,7 @@
   "slug": "henrico-county-e-cycling-shredding-event-western-government-center",
   "operator": "Henrico County Solid Waste Division (organizers listed: Henrico County Police Department and Henrico County Public Utilities)",
   "source": "https://cvwma.com/event/henrico-county-e-cycling-and-paper-shredding-event/",
-  "source_checked": "2026-12-08",
+  "source_checked": "2026-12-09",
   "listing_fingerprint": "7bf0078baa2b21918a89c7c74d67fbe4ffe35eaee24f29af9c72e6169201a4df",
   "questions": {
    "residents_only": {
@@ -15706,7 +15707,7 @@
   "slug": "richmond-bring-one-for-the-chipper-e-cycling-event",
   "operator": "City of Richmond Department of Public Works and Clean City Commission",
   "source": "https://www.rva.gov/press-releases-and-announcements-public-works/news/bring-one-chipper-richmonds-annual-christmas",
-  "source_checked": "2026-12-08",
+  "source_checked": "2026-12-09",
   "listing_fingerprint": "7c34d31d4e67523857bd7810dc7b31a0260334a079b4ebb975ee10dfd4b62052",
   "questions": {
    "residents_only": {
@@ -16054,7 +16055,7 @@
   "slug": "swalco-gurnee-household-chemical-waste-drop-off",
   "operator": "Solid Waste Agency of Lake County (SWALCO)",
   "source": "https://www.swalco.org/165/Household-Chemical-Waste-HCW",
-  "source_checked": "2026-12-07",
+  "source_checked": "2026-12-09",
   "listing_fingerprint": "689954b1fb3ffbd36c8aa08fcf76632ffbef33a4bad44e5dc739c77d90402cf4",
   "questions": {
    "residents_only": {
@@ -16513,5 +16514,295 @@
    }
   },
   "questions_reviewed": "2026-12-08"
+ },
+ "IN|Indianapolis|Hamilton County HHW Drop-Off Center (Noblesville)": {
+  "slug": "hamilton-county-hhw-drop-off-center-noblesville",
+  "operator": "Hamilton County (Indiana) Solid Waste District",
+  "source": "https://www.hamiltoncounty.in.gov/262/Household-Hazardous-Waste",
+  "source_checked": "2026-12-09",
+  "listing_fingerprint": "a5b74466ec16533996c71908ce1e13165cd74755269331c00ac44467bbc26d15",
+  "questions": {
+   "residents_only": {
+    "answer": "yes",
+    "evidence": "Hamilton County (Indiana) Household Hazardous Waste page (https://www.hamiltoncounty.in.gov/262/Household-Hazardous-Waste, fetched 2026-12-09): “Only Hamilton County residents can use our services.”"
+   },
+   "id_required": {
+    "answer": "yes",
+    "evidence": "Hamilton County (Indiana) Household Hazardous Waste page (https://www.hamiltoncounty.in.gov/262/Household-Hazardous-Waste, fetched 2026-12-09): “Proof of residency is required such as a valid drivers license, tax id form or current utility bill with a form of ID.”"
+   },
+   "appointment_required": {
+    "answer": "no",
+    "evidence": "Hamilton County (Indiana) Household Hazardous Waste page (https://www.hamiltoncounty.in.gov/262/Household-Hazardous-Waste, fetched 2026-12-09): “Advanced registration is encouraged, but not required”"
+   },
+   "fee_charged": {
+    "answer": "yes",
+    "evidence": "Conditional — televisions. Hamilton County Materials Accepted at the HHW Drop-Off Center page (https://www.hamiltoncounty.in.gov/270/Materials-Accepted-at-the-HHW-Drop-Off-C, fetched 2026-12-09): Electronics: “… televisions ($20 per TV fee beginning Feb., 2, 2021)…”"
+   },
+   "tires": {
+    "answer": "yes",
+    "evidence": "Hamilton County Materials Accepted at the HHW Drop-Off Center page (https://www.hamiltoncounty.in.gov/270/Materials-Accepted-at-the-HHW-Drop-Off-C, fetched 2026-12-09): “Car/Truck Tires (***Limit 5 per week***) and MUST be clean and free of water.”"
+   },
+   "paint": {
+    "answer": "yes",
+    "evidence": "Hamilton County Materials Accepted at the HHW Drop-Off Center page (https://www.hamiltoncounty.in.gov/270/Materials-Accepted-at-the-HHW-Drop-Off-C, fetched 2026-12-09): “Paint Related Products - Latex paint , oil based paints, stains, varnishes, mineral spirits, and/or paint thinners.”"
+   },
+   "e_waste": {
+    "answer": "yes",
+    "evidence": "Hamilton County Materials Accepted at the HHW Drop-Off Center page (https://www.hamiltoncounty.in.gov/270/Materials-Accepted-at-the-HHW-Drop-Off-C, fetched 2026-12-09): “Electronics - Residential computers, monitors, printers, televisions …”"
+   },
+   "batteries": {
+    "answer": "yes",
+    "evidence": "Hamilton County Materials Accepted at the HHW Drop-Off Center page (https://www.hamiltoncounty.in.gov/270/Materials-Accepted-at-the-HHW-Drop-Off-C, fetched 2026-12-09): “Rechargeable Batteries - Lithium (Li), Nickel Cadmium (NiCd), Nickel Metal Hydride (NMH), and Lead Acid ( NO Alkaline batteries ).”"
+   },
+   "motor_oil": {
+    "answer": "yes",
+    "evidence": "Hamilton County Materials Accepted at the HHW Drop-Off Center page (https://www.hamiltoncounty.in.gov/270/Materials-Accepted-at-the-HHW-Drop-Off-C, fetched 2026-12-09): “Automotive Wastes - Used Oil, Used Antifreeze, Fuels (Gasoline or Diesel), Cleaners, Car Batteries”"
+   },
+   "household_chemicals": {
+    "answer": "yes",
+    "evidence": "Hamilton County Materials Accepted at the HHW Drop-Off Center page (https://www.hamiltoncounty.in.gov/270/Materials-Accepted-at-the-HHW-Drop-Off-C, fetched 2026-12-09): “Household Cleaners - Bathroom cleaners, kitchen cleaners, or drain cleaners” “Lawn/Garden Chemicals - Pesticides, Herbicides, Insecticides.”"
+   },
+   "quantity_limits": {
+    "answer": "yes",
+    "evidence": "Hamilton County (Indiana) Household Hazardous Waste page (https://www.hamiltoncounty.in.gov/262/Household-Hazardous-Waste, fetched 2026-12-09): “Limit 200 pounds of chemical waste (including paint) per residence per month.” Hamilton County Materials Accepted at the HHW Drop-Off Center page (https://www.hamiltoncounty.in.gov/270/Materials-Accepted-at-the-HHW-Drop-Off-C, fetched 2026-12-09): “Car/Truck Tires (***Limit 5 per week***)”"
+   },
+   "businesses_accepted": {
+    "answer": "no",
+    "evidence": "Hamilton County (Indiana) Household Hazardous Waste page (https://www.hamiltoncounty.in.gov/262/Household-Hazardous-Waste, fetched 2026-12-09): “No businesses, contractors, or outside of Hamilton County residents are allowed to use our facility.”"
+   }
+  },
+  "questions_reviewed": "2026-12-09"
+ },
+ "GA|Atlanta|CHaRM DeKalb – Center for Hard to Recycle Materials": {
+  "slug": "charm-dekalb",
+  "operator": "Live Thrive (nonprofit)",
+  "source": "https://livethrive.org/charm/location/",
+  "source_checked": "2026-12-09",
+  "listing_fingerprint": "511d918030ec25f3cee7fa4b8407c50708a0b7470c69b9f302d4bc9cccbdab05",
+  "questions": {
+   "residents_only": {
+    "answer": "no",
+    "evidence": "Live Thrive CHaRM page (https://livethrive.org/charm/, read 2026-12-09): “Live Thrive's CHaRM locations are Atlanta's only permanent facilities where residents and businesses can drop off household hazardous waste and other materials not accepted at the curb.”"
+   },
+   "id_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "appointment_required": {
+    "answer": "yes",
+    "evidence": "Live Thrive CHaRM Location page (https://livethrive.org/charm/location/, read 2026-12-09): “Live Thrive's CHaRM DeKalb is open by appointment only!”"
+   },
+   "fee_charged": {
+    "answer": "yes",
+    "evidence": "Live Thrive CHaRM page (https://livethrive.org/charm/, read 2026-12-09): “All operations expenses for the CHaRM facilities are paid from grants, sponsorships, donations and recycling fees.” Live Thrive CHaRM Location page (https://livethrive.org/charm/location/, read 2026-12-09): Shredding: “$.50 per pound for residents, $1 per pound for businesses”"
+   },
+   "tires": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "paint": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "e_waste": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "batteries": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "motor_oil": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "household_chemicals": {
+    "answer": "yes",
+    "evidence": "Live Thrive CHaRM page (https://livethrive.org/charm/, read 2026-12-09): “Live Thrive's CHaRM locations are Atlanta's only permanent facilities where residents and businesses can drop off household hazardous waste and other materials not accepted at the curb.”"
+   },
+   "quantity_limits": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "businesses_accepted": {
+    "answer": "yes",
+    "evidence": "Live Thrive CHaRM page (https://livethrive.org/charm/, read 2026-12-09): “Live Thrive's CHaRM locations are Atlanta's only permanent facilities where residents and businesses can drop off household hazardous waste and other materials not accepted at the curb.”"
+   }
+  },
+  "questions_reviewed": "2026-12-09"
+ },
+ "NE|Omaha|River City Recycling & Transfer Station (Omaha bulky drop-off)": {
+  "slug": "river-city-recycling-transfer-station-omaha",
+  "operator": "River City Transfer (City of Omaha bulky-waste contract)",
+  "source": "https://www.wasteline.org/special-waste-information/bulky-item-disposal/",
+  "source_checked": "2026-12-09",
+  "listing_fingerprint": "08d16934bf921012ac9ed89ff73196d6212e4fddd2b46aacc60dad6727c43f43",
+  "questions": {
+   "residents_only": {
+    "answer": "no",
+    "evidence": "City of Omaha Wasteline Bulky Item Disposal page (https://www.wasteline.org/special-waste-information/bulky-item-disposal/, fetched 2026-12-09): “Residents living outside of Omaha will pay the full cost of disposal.”"
+   },
+   "id_required": {
+    "answer": "yes",
+    "evidence": "Conditional — for the City cost-share price. City of Omaha Wasteline Bulky Item Disposal page (https://www.wasteline.org/special-waste-information/bulky-item-disposal/, fetched 2026-12-09): “Bring two items from the proof of Omaha Residency list below.”"
+   },
+   "appointment_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "fee_charged": {
+    "answer": "yes",
+    "evidence": "City of Omaha Wasteline Bulky Item Disposal page (https://www.wasteline.org/special-waste-information/bulky-item-disposal/, fetched 2026-12-09): “A one time $15.00 administrative fee is collected at the first visit each calendar year, and purchases 4 dump vouchers.”"
+   },
+   "tires": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "paint": {
+    "answer": "no",
+    "evidence": "City of Omaha Wasteline Bulky Item Disposal page (https://www.wasteline.org/special-waste-information/bulky-item-disposal/, fetched 2026-12-09): They Will NOT Accept: “… Hazardous Waste including: Auto fluids (gas, oil, grease, anti freeze) Auto batteries Household chemicals Lawn chemicals Paint Turpentine”"
+   },
+   "e_waste": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "batteries": {
+    "answer": "no",
+    "evidence": "City of Omaha Wasteline Bulky Item Disposal page (https://www.wasteline.org/special-waste-information/bulky-item-disposal/, fetched 2026-12-09): They Will NOT Accept: “… Hazardous Waste including: Auto fluids (gas, oil, grease, anti freeze) Auto batteries Household chemicals Lawn chemicals Paint Turpentine”"
+   },
+   "motor_oil": {
+    "answer": "no",
+    "evidence": "City of Omaha Wasteline Bulky Item Disposal page (https://www.wasteline.org/special-waste-information/bulky-item-disposal/, fetched 2026-12-09): They Will NOT Accept: “… Hazardous Waste including: Auto fluids (gas, oil, grease, anti freeze) Auto batteries Household chemicals Lawn chemicals Paint Turpentine”"
+   },
+   "household_chemicals": {
+    "answer": "no",
+    "evidence": "City of Omaha Wasteline Bulky Item Disposal page (https://www.wasteline.org/special-waste-information/bulky-item-disposal/, fetched 2026-12-09): They Will NOT Accept: “… Hazardous Waste including: Auto fluids (gas, oil, grease, anti freeze) Auto batteries Household chemicals Lawn chemicals Paint Turpentine”"
+   },
+   "quantity_limits": {
+    "answer": "yes",
+    "evidence": "City of Omaha Wasteline Bulky Item Disposal page (https://www.wasteline.org/special-waste-information/bulky-item-disposal/, fetched 2026-12-09): “There is a maximum of four subsidized loads per calendar year.” “Excessively heavy loads (in excess of 1,500 pounds) may be assessed the current scale rate.”"
+   },
+   "businesses_accepted": {
+    "answer": "not stated by source",
+    "evidence": ""
+   }
+  },
+  "questions_reviewed": "2026-12-09"
+ },
+ "MO|St. Louis|St. Charles County Recycle Works Central (e-waste & seasonal HHW)": {
+  "slug": "st-charles-county-recycle-works-central",
+  "operator": "St. Charles County Public Health, Environmental Division",
+  "source": "https://www.sccmo.org/892/Recycle-Works---Central",
+  "source_checked": "2026-12-09",
+  "listing_fingerprint": "a2f249f26b5ab54dceacf9df1a851ee44dff69da4af0a7d0591945b2acabe698",
+  "questions": {
+   "residents_only": {
+    "answer": "yes",
+    "evidence": "Conditional — HHW (and antifreeze) from County residents only. St. Charles County Recycle Works – Central page (https://www.sccmo.org/892/Recycle-Works---Central, fetched 2026-12-09): Hazardous Household Waste: “The following items will be accepted for safe disposal from May 1 - September, if brought in by St. Charles County residents only: aerosols, poison, gas/fuel, …” “Antifreeze - Items are accepted from St. Charles County residents only.”"
+   },
+   "id_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "appointment_required": {
+    "answer": "no",
+    "evidence": "For HHW: St. Charles County Household Hazardous Waste Collection page (https://www.sccmo.org/918, fetched 2026-12-09): “Collection hours run from 9 a.m. to 3 p.m., Tuesdays through Fridays, with no appointment necessary.”"
+   },
+   "fee_charged": {
+    "answer": "yes",
+    "evidence": "Conditional — per-unit electronics and appliance fees and HHW. St. Charles County Recycle Works – Central page (https://www.sccmo.org/892/Recycle-Works---Central, fetched 2026-12-09): “Cost is $25 for total items weighing up to 50 pounds.” “CRT Monitors - $20” “Collection fee is $15 and $5 for microwaves.”"
+   },
+   "tires": {
+    "answer": "no",
+    "evidence": "St. Charles County Recycle Works – Central page (https://www.sccmo.org/892/Recycle-Works---Central, fetched 2026-12-09): Unacceptable Items: “… Smoke detectors Tires VHS tapes …”"
+   },
+   "paint": {
+    "answer": "yes",
+    "evidence": "Oil-based paint and stain only, May–September (no latex or water-based paint). St. Charles County Recycle Works – Central page (https://www.sccmo.org/892/Recycle-Works---Central, fetched 2026-12-09): “oil-based paint/stain ( PLEASE NOTE - we do not accept latex- or water-based paints”"
+   },
+   "e_waste": {
+    "answer": "yes",
+    "evidence": "St. Charles County Recycle Works – Central page (https://www.sccmo.org/892/Recycle-Works---Central, fetched 2026-12-09): “Computers St. Charles County requires a per unit collection fee for the following items: CPU Only - $5 … Laptops - No Charge …”"
+   },
+   "batteries": {
+    "answer": "yes",
+    "evidence": "St. Charles County Recycle Works – Central page (https://www.sccmo.org/892/Recycle-Works---Central, fetched 2026-12-09): “Batteries - Rechargeable batteries and intact used automotive batteries are accepted. Alkaline batteries are not accepted.”"
+   },
+   "motor_oil": {
+    "answer": "yes",
+    "evidence": "St. Charles County Recycle Works – Central page (https://www.sccmo.org/892/Recycle-Works---Central, fetched 2026-12-09): “Motor Oil and Oil Filters - Motor oil must be packaged in a clean, non-hazardous, non-returnable, plastic container no larger than 2 gallon capacity.”"
+   },
+   "household_chemicals": {
+    "answer": "yes",
+    "evidence": "May–September only. St. Charles County Recycle Works – Central page (https://www.sccmo.org/892/Recycle-Works---Central, fetched 2026-12-09): “… if brought in by St. Charles County residents only: aerosols, poison, gas/fuel, herbicides, …, pesticides, pool chemicals, sealants, solvents, thermometers, and thermostats.”"
+   },
+   "quantity_limits": {
+    "answer": "yes",
+    "evidence": "St. Charles County Recycle Works – Central page (https://www.sccmo.org/892/Recycle-Works---Central, fetched 2026-12-09): Antifreeze: “The limit is 10 gallons per month.” Fluorescent bulbs: “We accept up to 5 fluorescent bulbs per month from St. Charles County residents only at no charge.”"
+   },
+   "businesses_accepted": {
+    "answer": "not stated by source",
+    "evidence": ""
+   }
+  },
+  "questions_reviewed": "2026-12-09"
+ },
+ "MO|St. Louis|St. Charles County Recycle Works West (e-waste & seasonal HHW)": {
+  "slug": "st-charles-county-recycle-works-west",
+  "operator": "St. Charles County Public Health, Environmental Division",
+  "source": "https://www.sccmo.org/877/Recycle-Works-West",
+  "source_checked": "2026-12-09",
+  "listing_fingerprint": "4204b058af913025d3a010a078074616e0a9a522e28d90884fa76807e8952a77",
+  "questions": {
+   "residents_only": {
+    "answer": "yes",
+    "evidence": "Conditional — HHW (and antifreeze) from County residents only. St. Charles County Recycle Works – West page (https://www.sccmo.org/877/Recycle-Works-West, fetched 2026-12-09): Hazardous Household Waste: “The following items will be accepted for safe disposal from May 1 - September, if brought in by St. Charles County residents only: aerosols, poison, gas/fuel, …” “Antifreeze - Items are accepted from St. Charles County residents only.”"
+   },
+   "id_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "appointment_required": {
+    "answer": "no",
+    "evidence": "For HHW: St. Charles County Household Hazardous Waste Collection page (https://www.sccmo.org/918, fetched 2026-12-09): “Collection hours run from 9 a.m. to 3 p.m., Tuesdays through Fridays, with no appointment necessary.”"
+   },
+   "fee_charged": {
+    "answer": "yes",
+    "evidence": "Conditional — per-unit electronics and appliance fees and HHW. St. Charles County Recycle Works – West page (https://www.sccmo.org/877/Recycle-Works-West, fetched 2026-12-09): “Cost is $25 for total items weighing up to 50 pounds.” “CRT Monitors - $20” “Collection fee is $15 and $5 for microwaves.”"
+   },
+   "tires": {
+    "answer": "no",
+    "evidence": "St. Charles County Recycle Works – West page (https://www.sccmo.org/877/Recycle-Works-West, fetched 2026-12-09): Unacceptable Items: “… Smoke detectors Tires VHS tapes …”"
+   },
+   "paint": {
+    "answer": "yes",
+    "evidence": "Oil-based paint and stain only, May–September (no latex or water-based paint). St. Charles County Recycle Works – West page (https://www.sccmo.org/877/Recycle-Works-West, fetched 2026-12-09): “oil-based paint/stain ( PLEASE NOTE - we do not accept latex- or water-based paints”"
+   },
+   "e_waste": {
+    "answer": "yes",
+    "evidence": "St. Charles County Recycle Works – West page (https://www.sccmo.org/877/Recycle-Works-West, fetched 2026-12-09): “Computers St. Charles County requires a per unit collection fee for the following items: CPU Only - $5 … Laptops - No Charge …”"
+   },
+   "batteries": {
+    "answer": "yes",
+    "evidence": "St. Charles County Recycle Works – West page (https://www.sccmo.org/877/Recycle-Works-West, fetched 2026-12-09): “Batteries - Rechargeable batteries and intact, used automotive batteries are accepted. Alkaline batteries are not accepted.”"
+   },
+   "motor_oil": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "household_chemicals": {
+    "answer": "yes",
+    "evidence": "May–September only. St. Charles County Recycle Works – West page (https://www.sccmo.org/877/Recycle-Works-West, fetched 2026-12-09): “… if brought in by St. Charles County residents only: aerosols, poison, gas/fuel, herbicides, …, pesticides, pool chemicals, sealants, solvents, thermometers, and thermostats.”"
+   },
+   "quantity_limits": {
+    "answer": "yes",
+    "evidence": "St. Charles County Recycle Works – West page (https://www.sccmo.org/877/Recycle-Works-West, fetched 2026-12-09): Antifreeze: “The limit is 10 gallons per month.” Fluorescent bulbs: “We accept up to 5 fluorescent bulbs per month from St. Charles County residents only at no charge.”"
+   },
+   "businesses_accepted": {
+    "answer": "not stated by source",
+    "evidence": ""
+   }
+  },
+  "questions_reviewed": "2026-12-09"
  }
 }

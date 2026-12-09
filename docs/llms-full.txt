@@ -1,6 +1,6 @@
 # TossMap — full facility listings
 
-Every listing below is verified against an official government or facility-operator source and includes that source URL and a last-checked date. TossMap lists 285 drop-off sites across 54 US metro areas in 31 states. TossMap does not operate these facilities. Rules and hours can change; confirm with the official source before driving.
+Every listing below is verified against an official government or facility-operator source and includes that source URL and a last-checked date. TossMap lists 290 drop-off sites across 54 US metro areas in 31 states. TossMap does not operate these facilities. Rules and hours can change; confirm with the official source before driving.
 
 A shorter index is in https://tossmap.com/llms.txt.
 
@@ -381,7 +381,7 @@ Materials accepted: HHW (paints, chemicals, batteries, CFLs, motor oil, auto flu
 Hours: Event: Sat Dec 12, 2026, 8am–2pm (registration required; no entry after 2pm)
 Fees: Free
 Official source: https://dpw.dc.gov/specialwaste
-Last checked: 2026-12-08
+Last checked: 2026-12-09
 TossMap page: https://tossmap.com/dc/washington/dpw-special-waste-collection-event-rfk-stadium-lot-8/
 
 Name: Fairfax County I-66 Transfer Station (HHW & e-waste)
@@ -655,7 +655,7 @@ Materials accepted: Household chemicals, paint, electronics, appliances, tires, 
 Hours: Tue & Thu 9am–2pm; Sat 8am–2pm, by appointment
 Fees: Fees vary by item
 Official source: https://livethrive.org/charm/location/
-Last checked: 2026-11-02
+Last checked: 2026-12-09
 TossMap page: https://tossmap.com/ga/atlanta/charm-center-for-hard-to-recycle-materials/
 
 Name: Seminole Road Landfill (tires)
@@ -677,6 +677,16 @@ Fees: Cobb County residents: $14 minimum for the first 400 lb of household waste
 Official source: https://www.cobbcounty.gov/swb/waste-disposal
 Last checked: 2026-12-04
 TossMap page: https://tossmap.com/ga/atlanta/cobb-county-transfer-station/
+
+Name: CHaRM DeKalb – Center for Hard to Recycle Materials
+City/state: Atlanta, GA
+Address: 1225 Columbia Dr, Decatur, GA 30032
+Materials accepted: Household hazardous waste and other hard-to-recycle materials not accepted at the curb, plus sorted single-stream recycling. Live Thrive lists the items accepted at its two CHaRM locations on its website. Paper shredding only at scheduled shredding events (held at CHaRM DeKalb only)
+Hours: Wed 9am–2pm; Sat 8am–2pm, by appointment only (2026 closure dates: Dec 24–28 and Dec 31)
+Fees: Recycling fees apply (operations are paid from grants, sponsorships, donations and recycling fees). Shredding events: $0.50 per pound for residents, $1 per pound for businesses, limit 3 banker's boxes per person
+Official source: https://livethrive.org/charm/location/
+Last checked: 2026-12-09
+TossMap page: https://tossmap.com/ga/atlanta/charm-dekalb/
 
 ## Hawaii
 
@@ -893,7 +903,7 @@ Materials accepted: Automotive fluids (gas, antifreeze, used oil, brake fluid), 
 Hours: Year-round drop-off twice a month except December, by appointment only (recent sessions Saturdays 7am–2pm; no December 2026 sessions, and SWALCO's calendar lists no 2027 dates yet)
 Fees: Free for all Illinois residents
 Official source: https://www.swalco.org/165/Household-Chemical-Waste-HCW
-Last checked: 2026-12-07
+Last checked: 2026-12-09
 TossMap page: https://tossmap.com/il/chicago/swalco-gurnee-household-chemical-waste-drop-off/
 
 ## Indiana
@@ -919,6 +929,16 @@ Fees: Free for Marion County residents
 Official source: https://www.indy.gov/activity/hazardous-waste-dropoff-sites
 Last checked: 2026-11-02
 TossMap page: https://tossmap.com/in/indianapolis/toxdrop-perry-township-government-center/
+
+Name: Hamilton County HHW Drop-Off Center (Noblesville)
+City/state: Indianapolis, IN
+Address: 1717 Pleasant Street, Noblesville, IN 46060
+Materials accepted: Household hazardous waste: household cleaners, automotive wastes (used oil, antifreeze, fuels, car batteries), lawn and garden chemicals, fuels (5-gallon containers or smaller, 20 gallons per month), latex and oil-based paint, stains, varnishes, thinners, aerosols, adhesives, pool and photo chemicals, mercury thermostats and thermometers, grill-size and small propane cylinders, helium cylinders, cooking oil, fire extinguishers, fluorescent and LED lamps, smoke detectors, ink and toner, sharps in approved containers. Electronics: computers, monitors, printers, televisions, microwaves, DVD players, cords, vacuums, tablets, cell phones, holiday lights, small kitchen appliances. Freon appliances (refrigerators/freezers emptied, dehumidifiers, window AC). Car/truck tires (limit 5 per week, clean and free of water; no racing, agricultural or bicycle tires). Rechargeable batteries (lithium, NiCd, NiMH, lead acid; no alkaline)
+Hours: Tue–Fri 8am–5pm; Sat 8am–1pm; closed Sun, Mon and County Government holidays (including election day and the Saturday before a traditional Monday holiday)
+Fees: Televisions $20 each; the County pages list no other drop-off fees
+Official source: https://www.hamiltoncounty.in.gov/262/Household-Hazardous-Waste
+Last checked: 2026-12-09
+TossMap page: https://tossmap.com/in/indianapolis/hamilton-county-hhw-drop-off-center-noblesville/
 
 ## Kentucky
 
@@ -952,10 +972,10 @@ Name: Recycling Drop-Off Center
 City/state: New Orleans, LA
 Address: 2829 Elysian Fields Ave, New Orleans, LA
 Materials accepted: E-waste (computers, laptops, phones, keyboards, monitors, printers, TVs limit 4, game consoles, cables, cameras); batteries (AA–D, 6V, 9V, lithium); light bulbs; tires (limit 5); glass (50 lbs); plastics #1–2; paper; cardboard; cans
-Hours: Saturdays 8am–1pm
+Hours: Saturdays 8am–1pm (the City page now says the Recycling Drop-Off is closed for 2027)
 Fees: Free
 Official source: https://nola.gov/recycling-drop-off/
-Last checked: 2026-11-09
+Last checked: 2026-12-09
 TossMap page: https://tossmap.com/la/new-orleans/recycling-drop-off-center/
 
 Name: Jefferson Parish Metairie Drop-Off Site
@@ -1039,7 +1059,7 @@ Materials accepted: Automotive fluids, batteries, household cleaners, fungicides
 Hours: Collection days: Dec 4–5, 2026, 9am–5pm (held; this was the last 2026 session, and the City page lists no 2027 dates yet)
 Fees: Free
 Official source: https://www.baltimorecity.gov/publicworks/recycling-services/household-hazardous-waste-recycling
-Last checked: 2026-12-08
+Last checked: 2026-12-09
 TossMap page: https://tossmap.com/md/baltimore/sisson-street-residential-recycling-center-hhw-days/
 
 Name: Eastern Residential Recycling Center
@@ -1250,6 +1270,26 @@ Official source: https://www.hhwstl.com/locations
 Last checked: 2026-11-02
 TossMap page: https://tossmap.com/mo/st-louis/st-louis-county-hhw-north/
 
+Name: St. Charles County Recycle Works Central (e-waste & seasonal HHW)
+City/state: St. Louis, MO
+Address: 60 Triad South Drive, St. Charles, MO 63304
+Materials accepted: Year-round recycling: aluminum, appliances (refrigerators, air conditioners and freezers intact; Freon removed on site), rechargeable and intact automotive batteries (no alkaline), cardboard and mixed paper, printer and toner cartridges, clothing and textiles, cooking oil, motor oil and oil filters (2-gallon containers, 25 quarts per visit), transmission and hydraulic fluid (individuals only), scrap metal (County residents), antifreeze (County residents, 3-gallon containers, 10 gallons per month), computers and electronics (CPUs, monitors, keyboards, laptops, printers, copiers, phones, TVs, DVD players, VCRs, stereos, game systems, cords, holiday lights), fluorescent bulbs. Seasonal household hazardous waste (May 1–Sep 30, County residents only): aerosols, poison, gas/fuel, herbicides, oil-based paint and stain, pesticides, pool chemicals, sealants, solvents, thermometers and thermostats. Not accepted: alkaline batteries, business/government waste, carpet, explosives and ammunition, latex or water-based paint, mattresses, medical waste, plastic bags and film, Styrofoam, smoke detectors, tires, VHS tapes, wet or dirty electronics
+Hours: Mon–Sat 8:30am–4:30pm; closed County holidays. HHW May–September only, Tue–Fri 9am–3pm
+Fees: Per-unit electronics fees, e.g. CPU $5, CRT monitor $20, flat-screen monitor $5, flat-screen TV $15, CRT TV $30–$40, console/rear-projection TV $50, printer/copier $10; keyboards, laptops, phones, DVD players and game systems no charge. Appliances $15 (microwaves $5). Up to 5 fluorescent bulbs per month free for County residents. HHW $25 for up to 50 pounds, then $1 per pound
+Official source: https://www.sccmo.org/892/Recycle-Works---Central
+Last checked: 2026-12-09
+TossMap page: https://tossmap.com/mo/st-louis/st-charles-county-recycle-works-central/
+
+Name: St. Charles County Recycle Works West (e-waste & seasonal HHW)
+City/state: St. Louis, MO
+Address: 2110 E. Pitman Ave., Wentzville, MO 63385
+Materials accepted: Year-round recycling: aluminum, appliances (refrigerators, air conditioners and freezers intact; Freon removed on site), rechargeable and intact automotive batteries (no alkaline), cardboard and mixed paper, printer and toner cartridges, clothing and textiles, cooking oil, antifreeze (County residents, 3-gallon containers, 10 gallons per month), computers and electronics (CPUs, monitors, keyboards, laptops, printers, copiers, phones, TVs, DVD players, VCRs, stereos, game systems, cords, holiday lights), fluorescent bulbs. Seasonal household hazardous waste (May 1–Sep 30, County residents only): aerosols, poison, gas/fuel, herbicides, oil-based paint and stain, pesticides, pool chemicals, sealants, solvents, thermometers and thermostats. Not accepted: alkaline batteries, business/government waste, carpet, explosives and ammunition, latex or water-based paint, mattresses, medical waste, plastic bags and film, Styrofoam, smoke detectors, tires, VHS tapes, wet or dirty electronics
+Hours: Mon–Sat 8:30am–4:30pm; closed County holidays. HHW May–September only, Tue–Fri 9am–3pm
+Fees: Per-unit electronics fees, e.g. CPU $5, CRT monitor $20, flat-screen monitor $5, flat-screen TV $15, CRT TV $30–$40, console/rear-projection TV $50, printer/copier $10; keyboards, laptops, phones, DVD players and game systems no charge. Appliances $15 (microwaves $5). Up to 5 fluorescent bulbs per month free for County residents. HHW $25 for up to 50 pounds, then $1 per pound
+Official source: https://www.sccmo.org/877/Recycle-Works-West
+Last checked: 2026-12-09
+TossMap page: https://tossmap.com/mo/st-louis/st-charles-county-recycle-works-west/
+
 ## Nebraska
 
 ### Omaha, NE
@@ -1263,6 +1303,16 @@ Fees: Free, except latex paint and water-based coatings: $1.00 per container, qu
 Official source: https://www.underthesink.org/drop-off-info/location-hours/
 Last checked: 2026-11-24
 TossMap page: https://tossmap.com/ne/omaha/under-the-sink/
+
+Name: River City Recycling & Transfer Station (Omaha bulky drop-off)
+City/state: Omaha, NE
+Address: 6404 South 60th Street, Omaha, NE (just north of Harrison Street)
+Materials accepted: Bulky items: auto parts, bicycles and tricycles, boxes, concrete (very limited amounts), countertop appliances, drywall, empty cans/pails/buckets, furniture, lumber, mattresses, swing sets. Tree trunks, branches, brush and yard waste accepted but not subsidized. Not accepted: appliances, animal bedding, dead animals, hazardous waste (auto fluids, auto batteries, household and lawn chemicals, paint, turpentine; use Under The Sink), railroad ties
+Hours: Easter to Thanksgiving: Mon–Fri 6am–4pm, Sat 6am–1pm. Thanksgiving to Easter: Mon–Fri 6am–4pm, Sat 7am–11:30am
+Fees: City of Omaha cost-share: one-time $15 administrative fee per calendar year buys 4 dump vouchers (car load usually 1 voucher, pickup/van/trailer usually 2); loads over 1,500 lb may be charged the scale rate. Residents outside Omaha pay the full cost of disposal. Cashless. Hard hat $12, vest $6 if needed
+Official source: https://www.wasteline.org/special-waste-information/bulky-item-disposal/
+Last checked: 2026-12-09
+TossMap page: https://tossmap.com/ne/omaha/river-city-recycling-transfer-station-omaha/
 
 ## Nevada
 
@@ -1515,7 +1565,7 @@ Materials accepted: E-waste: computers and cell phones (Mon–Fri; no TVs). HHW 
 Hours: Recycling, shredding & computer/cell-phone disposal: Mon–Fri 9am–3pm. HHW: first Friday of each month only, 9am–3pm (the Dec 4, 2026 session has passed; the City page does not give the next date)
 Fees: Free
 Official source: https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste
-Last checked: 2026-12-08
+Last checked: 2026-12-09
 TossMap page: https://tossmap.com/oh/cleveland/carr-center-division-of-waste/
 
 Name: Ridge Road Transfer Station
@@ -1525,7 +1575,7 @@ Materials accepted: Passenger tires without rims (residents; up to 4 free dumps/
 Hours: Recycling: Mon–Sat 9am–3pm. Regular waste disposal: Sat 9am–3pm. HHW: first Friday of each month only, 9am–3pm (the Dec 4, 2026 session has passed; the City page does not give the next date). Bulky/tire drop-off for residents (limits apply)
 Fees: Free for qualifying resident drop-offs; fee may apply beyond tire/dump limits
 Official source: https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste
-Last checked: 2026-12-08
+Last checked: 2026-12-09
 TossMap page: https://tossmap.com/oh/cleveland/ridge-road-transfer-station/
 
 Name: Cuyahoga County Solid Waste District HQ (electronics drop-off bins)
@@ -2751,7 +2801,7 @@ Materials accepted: Electronics: computers, laptops, monitors and TVs (including
 Hours: First Saturday of each month, 10am–2pm (the Dec 5, 2026 event has been held; Securis's published schedule covers 2026 only and lists no 2027 dates yet)
 Fees: Fees apply to some items (e.g. computers/laptops with hard drives $5, LCD TV $25, CRT TV $28–$35, LCD monitor $10); many items free. Credit or debit cards only (no cash or checks)
 Official source: https://cvwma.com/cvwma-locations/henrico-2/
-Last checked: 2026-12-08
+Last checked: 2026-12-09
 TossMap page: https://tossmap.com/va/richmond/securis-first-saturday-electronics-recycling-henrico/
 
 Name: Hanover Route 301 Transfer Station
@@ -2901,7 +2951,7 @@ Materials accepted: Electronics: computer systems and accessories, printers, cop
 Hours: Event: Sat Dec 12, 2026, 10am–1pm
 Fees: TVs: $28–$40 each depending on type and size (credit/debit card accepted)
 Official source: https://cvwma.com/event/henrico-county-e-cycling-and-paper-shredding-event/
-Last checked: 2026-12-08
+Last checked: 2026-12-09
 TossMap page: https://tossmap.com/va/richmond/henrico-county-e-cycling-shredding-event-western-government-center/
 
 Name: Richmond Bring One for the Chipper (tree, shredding & e-cycling event)
@@ -2911,7 +2961,7 @@ Materials accepted: Electronics: computer systems (hard drive or CPU) and access
 Hours: Event: Sat Jan 9, 2027, 10am–2pm (drive-through)
 Fees: Tree recycling and paper shredding free. Electronics: many items free; fees for some (CVWMA event listing): TVs $23–$37 by type and size; monitors $10 LCD, $21 CRT; hard drives $6; cell phones and tablets $6 (removable battery) or $10 (internal battery); printers $5.25 under 25 lb, $16 over 25 lb; floor-model copiers $40. Credit or debit accepted
 Official source: https://www.rva.gov/press-releases-and-announcements-public-works/news/bring-one-chipper-richmonds-annual-christmas
-Last checked: 2026-12-08
+Last checked: 2026-12-09
 TossMap page: https://tossmap.com/va/richmond/richmond-bring-one-for-the-chipper-e-cycling-event/
 
 ### Virginia Beach, VA
