@@ -1542,6 +1542,11 @@ add("Cincinnati",
     "The County page lists no drop-off fees",
     "Boone County (Kentucky) Fiscal Court recycling center in the Cincinnati metro. Ask about items not listed: 859-334-4808",D10b))
 # Source-confirmed updates (2026-12-10): Virginia Beach HHW page re-read; it states HHW disposal is free and for Virginia Beach residents' primary residences (answers filled in facility_details).
+# Indianapolis ToxDrop Perry Township: indy.gov (read 2026-12-10) says "The Perry Township Tox-Drop location will be closed December 26th."
+for m in M:
+    for f in m["facilities"]:
+        if f["name"]=="ToxDrop – Perry Township Government Center":
+            f["hours"]="2nd & 4th Sat 9am–2pm (closed Sat Dec 26, 2026 per indy.gov; sites closed 3rd and 5th Saturdays and major holidays)"; f["checked"]=D10b
 REVERIFIED10=REVERIFIED09|{"Landfill & Resource Recovery Center HHW"}
 for m in M:
     for f in m["facilities"]:

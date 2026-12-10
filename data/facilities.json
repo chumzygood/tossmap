@@ -4871,12 +4871,12 @@
    {
     "name": "ToxDrop – Perry Township Government Center",
     "address": "4925 S Shelby St, Indianapolis, IN",
-    "hours": "2nd & 4th Sat 9am–2pm",
+    "hours": "2nd & 4th Sat 9am–2pm (closed Sat Dec 26, 2026 per indy.gov; sites closed 3rd and 5th Saturdays and major holidays)",
     "accepts": "Household hazardous waste (paint, chemicals, pesticides, automotive fluids, batteries, bulbs); electronics",
     "fees": "Free for Marion County residents",
     "notes": "",
     "source": "https://www.indy.gov/activity/hazardous-waste-dropoff-sites",
-    "checked": "2026-11-02",
+    "checked": "2026-12-10",
     "slug": "toxdrop-perry-township-government-center",
     "questions": {
      "residents_only": {

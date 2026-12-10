@@ -924,10 +924,10 @@ Name: ToxDrop – Perry Township Government Center
 City/state: Indianapolis, IN
 Address: 4925 S Shelby St, Indianapolis, IN
 Materials accepted: Household hazardous waste (paint, chemicals, pesticides, automotive fluids, batteries, bulbs); electronics
-Hours: 2nd & 4th Sat 9am–2pm
+Hours: 2nd & 4th Sat 9am–2pm (closed Sat Dec 26, 2026 per indy.gov; sites closed 3rd and 5th Saturdays and major holidays)
 Fees: Free for Marion County residents
 Official source: https://www.indy.gov/activity/hazardous-waste-dropoff-sites
-Last checked: 2026-11-02
+Last checked: 2026-12-10
 TossMap page: https://tossmap.com/in/indianapolis/toxdrop-perry-township-government-center/
 
 Name: Hamilton County HHW Drop-Off Center (Noblesville)
