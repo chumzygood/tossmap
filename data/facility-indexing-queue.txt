@@ -96,6 +96,7 @@ https://tossmap.com/oh/cleveland/shaker-heights-public-works/
 https://tossmap.com/oh/cleveland/ret3-job-corp-electronics-drop-off/
 https://tossmap.com/ky/louisville/haz-bin/
 https://tossmap.com/ky/louisville/waste-reduction-center/
+https://tossmap.com/ky/louisville/floyd-county-recycling-center-new-albany/
 https://tossmap.com/ny/new-york/dsny-special-waste-drop-off-bronx/
 https://tossmap.com/ny/new-york/dsny-special-waste-drop-off-brooklyn/
 https://tossmap.com/ny/new-york/dsny-special-waste-drop-off-manhattan/
@@ -195,6 +196,11 @@ https://tossmap.com/fl/orlando/orange-county-landfill/
 https://tossmap.com/fl/orlando/mcleod-road-transfer-station/
 https://tossmap.com/fl/orlando/seminole-county-central-transfer-station/
 https://tossmap.com/fl/orlando/seminole-county-landfill/
+https://tossmap.com/va/virginia-beach/landfill-resource-recovery-center-hhw/
+https://tossmap.com/va/virginia-beach/virginia-beach-resource-recovery-center/
+https://tossmap.com/va/virginia-beach/spsa-chesapeake-transfer-station/
+https://tossmap.com/va/virginia-beach/spsa-norfolk-transfer-station/
+https://tossmap.com/va/virginia-beach/spsa-regional-landfill-suffolk/
 https://tossmap.com/nm/albuquerque/hhw-collection-center-safety-kleen/
 https://tossmap.com/nm/albuquerque/eagle-rock-convenience-center/
 https://tossmap.com/nm/albuquerque/don-reservoir-convenience-center/
@@ -269,6 +275,8 @@ https://tossmap.com/ca/san-jose/smart-station-recycling-center-sunnyvale/
 https://tossmap.com/ca/san-jose/palo-alto-household-hazardous-waste-station/
 https://tossmap.com/tx/austin/recycle-reuse-drop-off-center/
 https://tossmap.com/tx/austin/round-rock-recycling-center-hhw-drop-off/
+https://tossmap.com/oh/cincinnati/cincinnati-recycling-reuse-hub/
+https://tossmap.com/oh/cincinnati/boone-county-recycling-center-burlington/
 https://tossmap.com/mi/detroit/erg-environmental-services-wayne-county-hhw/
 https://tossmap.com/mi/detroit/socrra-recycling-drop-off-center-troy/
 https://tossmap.com/nv/las-vegas/republic-services-hhw-north-las-vegas/
@@ -285,6 +293,3 @@ https://tossmap.com/az/tucson/los-reales-sustainability-campus-hhw/
 https://tossmap.com/az/tucson/los-reales-landfill/
 https://tossmap.com/ok/tulsa/household-pollutant-collection-facility/
 https://tossmap.com/ok/tulsa/the-met-central-tulsa-recycling-center/
-https://tossmap.com/va/virginia-beach/landfill-resource-recovery-center-hhw/
-https://tossmap.com/va/virginia-beach/virginia-beach-resource-recovery-center/
-https://tossmap.com/oh/cincinnati/cincinnati-recycling-reuse-hub/

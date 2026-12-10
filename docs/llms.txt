@@ -1,8 +1,8 @@
 # TossMap
 
-> Every TossMap listing is verified against an official government or facility-operator source. Each of the 290 sites includes that source link and a last-checked date. The data is unique because it is a source-backed, dated record — not an unverified aggregate. TossMap does not operate the listed facilities.
+> Every TossMap listing is verified against an official government or facility-operator source. Each of the 295 sites includes that source link and a last-checked date. The data is unique because it is a source-backed, dated record — not an unverified aggregate. TossMap does not operate the listed facilities.
 
-TossMap lists 290 drop-off sites across 54 US metro areas in 31 states. Listings include accepted materials, addresses, hours, fees and eligibility notes when the official source provides them. Rules and hours can change. Confirm with the linked operator before driving; a listing does not guarantee acceptance, availability or free service. Do not treat household waste listings as permission to bring commercial waste.
+TossMap lists 295 drop-off sites across 54 US metro areas in 31 states. Listings include accepted materials, addresses, hours, fees and eligibility notes when the official source provides them. Rules and hours can change. Confirm with the linked operator before driving; a listing does not guarantee acceptance, availability or free service. Do not treat household waste listings as permission to bring commercial waste.
 
 A complete plain-text dump of every listing is in [llms-full.txt](https://tossmap.com/llms-full.txt).
 API for agents: https://api.tossmap.com/llms.txt — paid per call in USDC via x402; free coverage checks and 3 free searches/day. After that, searches cost $0.01, facility records $0.005, and the full dataset snapshot $2. A one-city snapshot costs $0.25 at GET https://api.tossmap.com/v1/snapshot/{metro} and returns every listing for one metro. Metro slugs are listed at https://api.tossmap.com/v1/coverage.
@@ -10,12 +10,12 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 
 ## Find a drop-off
 - [Cities and materials](https://tossmap.com/): directory index
-- [Paint](https://tossmap.com/paint/): 173 official listings in 51 metro areas
-- [Electronics (e-waste)](https://tossmap.com/e-waste/): 187 official listings in 47 metro areas
-- [Tires](https://tossmap.com/tires/): 163 official listings in 41 metro areas
-- [Batteries](https://tossmap.com/batteries/): 187 official listings in 54 metro areas
-- [Motor oil](https://tossmap.com/motor-oil/): 146 official listings in 43 metro areas
-- [Household chemicals](https://tossmap.com/household-chemicals/): 158 official listings in 49 metro areas
+- [Paint](https://tossmap.com/paint/): 177 official listings in 51 metro areas
+- [Electronics (e-waste)](https://tossmap.com/e-waste/): 191 official listings in 47 metro areas
+- [Tires](https://tossmap.com/tires/): 165 official listings in 41 metro areas
+- [Batteries](https://tossmap.com/batteries/): 192 official listings in 54 metro areas
+- [Motor oil](https://tossmap.com/motor-oil/): 150 official listings in 45 metro areas
+- [Household chemicals](https://tossmap.com/household-chemicals/): 162 official listings in 49 metro areas
 
 ## Cities
 - [Albuquerque, NM](https://tossmap.com/nm/albuquerque/)
@@ -101,6 +101,7 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 - [Naperville Household Hazardous Waste Facility — Chicago, IL](https://tossmap.com/il/chicago/naperville-household-hazardous-waste-facility/)
 - [SWALCO Gurnee Household Chemical Waste Drop-Off — Chicago, IL](https://tossmap.com/il/chicago/swalco-gurnee-household-chemical-waste-drop-off/)
 - [Cincinnati Recycling & Reuse Hub — Cincinnati, OH](https://tossmap.com/oh/cincinnati/cincinnati-recycling-reuse-hub/)
+- [Boone County Recycling Center (Burlington KY) — Cincinnati, OH](https://tossmap.com/oh/cincinnati/boone-county-recycling-center-burlington/)
 - [Carr Center (Division of Waste) — Cleveland, OH](https://tossmap.com/oh/cleveland/carr-center-division-of-waste/)
 - [Ridge Road Transfer Station — Cleveland, OH](https://tossmap.com/oh/cleveland/ridge-road-transfer-station/)
 - [Cuyahoga County Solid Waste District HQ (electronics drop-off bins) — Cleveland, OH](https://tossmap.com/oh/cleveland/cuyahoga-county-solid-waste-district-hq-electronics-drop-off-bins/)
@@ -224,6 +225,7 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 - [UCLA S.A.F.E. Collection Center — Los Angeles, CA](https://tossmap.com/ca/los-angeles/ucla-s-a-f-e-collection-center/)
 - [Haz Bin — Louisville, KY](https://tossmap.com/ky/louisville/haz-bin/)
 - [Waste Reduction Center — Louisville, KY](https://tossmap.com/ky/louisville/waste-reduction-center/)
+- [Floyd County Recycling Center (Grant Line Road, New Albany IN) — Louisville, KY](https://tossmap.com/ky/louisville/floyd-county-recycling-center-new-albany/)
 - [Shelby County HHW Facility — Memphis, TN](https://tossmap.com/tn/memphis/shelby-county-hhw-facility/)
 - [Collins Yard Convenience Center — Memphis, TN](https://tossmap.com/tn/memphis/collins-yard-convenience-center/)
 - [Home Chemical Collection Center – West Dade — Miami, FL](https://tossmap.com/fl/miami/home-chemical-collection-center-west-dade/)
@@ -360,6 +362,9 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 - [The M.e.t. Central Tulsa Recycling Center — Tulsa, OK](https://tossmap.com/ok/tulsa/the-met-central-tulsa-recycling-center/)
 - [Landfill & Resource Recovery Center HHW — Virginia Beach, VA](https://tossmap.com/va/virginia-beach/landfill-resource-recovery-center-hhw/)
 - [Resource Recovery Center (tires & e-cycling) — Virginia Beach, VA](https://tossmap.com/va/virginia-beach/virginia-beach-resource-recovery-center/)
+- [SPSA Chesapeake Transfer Station (HHW & e-waste days) — Virginia Beach, VA](https://tossmap.com/va/virginia-beach/spsa-chesapeake-transfer-station/)
+- [SPSA Norfolk Transfer Station (HHW & e-waste days) — Virginia Beach, VA](https://tossmap.com/va/virginia-beach/spsa-norfolk-transfer-station/)
+- [SPSA Regional Landfill (HHW, e-waste & tires, Suffolk) — Virginia Beach, VA](https://tossmap.com/va/virginia-beach/spsa-regional-landfill-suffolk/)
 - [Fort Totten Transfer Station (tires) — Washington, DC](https://tossmap.com/dc/washington/fort-totten-transfer-station-tires/)
 - [DPW Special Waste Collection Event – RFK Stadium Lot 8 — Washington, DC](https://tossmap.com/dc/washington/dpw-special-waste-collection-event-rfk-stadium-lot-8/)
 - [Fairfax County I-66 Transfer Station (HHW & e-waste) — Washington, DC](https://tossmap.com/dc/washington/fairfax-county-i-66-transfer-station-hhw-e-waste/)

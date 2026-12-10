@@ -1499,6 +1499,54 @@ for m in M:
     for f in m["facilities"]:
         if f["name"] in REVERIFIED09: f["checked"]=D09
 
+# --- Dec 10 2026 daily pass additions (each verified against cited official source on 2026-12-10) ---
+D10b="2026-12-10"
+SPSAHHW="https://www.spsava.gov/161/Household-Hazardous-Waste-E-Waste"
+spacc=("Household hazardous waste: automotive products (motor oil, fuel additives, carburetor and fuel injector cleaners, A/C refrigerants, starting fluids, automotive batteries, transmission and brake fluid, antifreeze, gasoline/diesel), "
+  "batteries (rechargeable small sealed lead acid, NiCd, NiMH, lithium-ion; alkaline/zinc carbon), cleaning and home products (cooking oil, drain, toilet, tub/tile and oven cleaners, polishes, bleach, pool chemicals, degreasers, fire extinguishers), "
+  "flammable products, indoor pesticides, lawn and garden products, mercury, painting and workshop supplies (all paint, stains and finishes, thinners and turpentine, strippers, adhesives, photographic chemicals, solvents). "
+  "E-waste: computers, laptops, tablets, monitors and televisions, cell phones and telephones, small household appliances, A/C units, fans and heaters, stereo/video equipment, ink and toner, wires and cables; most electronics and anything with a cord")
+spnote=("Southeastern Public Service Authority (SPSA) program for residents of the SPSA service area: a valid driver's license or proof of residence from the SPSA service area is required. "
+  "No commercial HHW or regulated medical waste. Limits: 5 gallons of liquid or 75 pounds of solid HHW per day; 5 e-waste items per day. SPSA's HHW page says residents receive unlimited HHW or e-waste trips each year")
+add("Virginia Beach",
+  F("SPSA Chesapeake Transfer Station (HHW & e-waste days)","901 Hollowell Lane, Chesapeake, VA 23320",
+    "HHW & e-waste: first Wednesday and third Saturday of each month, 9am–12pm. Residential trash: Mon 8am–5pm; Wed 8am–5pm (Chesapeake residents only); Sat 8am–12pm, and 12pm–4pm for Chesapeake residents only; Sun 12pm–4pm (Chesapeake residents only)",
+    "https://www.spsava.gov/185/Chesapeake",spacc,
+    "SPSA's pages list no HHW or e-waste fee. Household trash: free for SPSA-area residents up to 12 visits per calendar year; extra drop-offs $78 per ton, $20 minimum (City of Chesapeake)",
+    spnote+". Used motor oil drop-off on site. 757-961-3943. HHW list: "+SPSAHHW,D10b),
+  F("SPSA Norfolk Transfer Station (HHW & e-waste days)","3136 Woodland Avenue, Norfolk, VA 23504",
+    "HHW & e-waste: every Tuesday and Saturday, 12pm–4pm. Norfolk residential trash: Sat 8am–4pm; Sun 12pm–4pm",
+    "https://www.spsava.gov/190/Norfolk",spacc,
+    "SPSA's pages list no HHW or e-waste fee",
+    spnote+". Used motor oil drop-off on site. 757-961-3981. HHW list: "+SPSAHHW,D10b),
+  F("SPSA Regional Landfill (HHW, e-waste & tires, Suffolk)","1 Bob Foeller Drive, Suffolk, VA 23434",
+    "HHW & e-waste: Mon–Fri 8am–4pm; Sat 8am–12pm. Automobile tires: same hours",
+    SPSAHHW,
+    spacc+". Automobile tires (no more than 4 per day; SPSA Tire Processing Facility at the Regional Landfill). Scrap metal and appliances",
+    "SPSA's pages list no HHW, e-waste or tire fee",
+    spnote+". Commercial e-waste is accepted at the Regional Landfill. Tire limit from SPSA's Residential Waste Disposal Guidelines (https://www.spsava.gov/162). 757-961-3683",D10b))
+add("Louisville",
+  F("Floyd County Recycling Center (Grant Line Road, New Albany IN)","3005 Grant Line Road, New Albany, IN",
+    "Tue–Thu 9am–5pm; Fri–Sat 9am–2pm (the price list header reads Tue–Fri 9am–5pm, Sat 9am–2pm). HHW: 2nd Saturday of each month, April–October only, 9am–1pm. Closed Dec 24–28, 2026 and Jan 1–4, 2027",
+    "https://recyclefc.com/waste-prices/",
+    "Recycling drop-off; electronic waste (anything with a screen, printers, computer towers, covered electronic devices, cell phones, cameras, DVD/cable boxes, peripherals, microwaves, TVs and CRT monitors); dry-cell batteries (accepted as e-waste year-round) and wet-cell car and small-engine batteries; "
+    "fluorescent tubes year-round; tires (accepted during normal hours since May 26, 2026). Household hazardous waste (latex and oil-based paint, aerosols and household cleaners, spray paint, lamp oil, herbicides and pesticides, mercury) on HHW days only",
+    "Paint $4 per gallon (1 gallon minimum); aerosols/household cleaners/spray paint/lamp oil $1 per item; herbicides/pesticides $5 per gallon (1 gallon minimum); fluorescent tubes $0.25 per linear foot; "
+    "screens and laptops $20, TVs and CRT monitors $20, business printers $20, residential printers $10, computer towers $10, other covered devices $5, microwaves $5; dry-cell batteries $2 per pound; wet-cell batteries $5 each. Cash, check or card. Tire fee not listed",
+    "Floyd County (Indiana) Solid Waste Management District drop-off center in the Louisville metro. The Galena Digital Library site (6954 Highway 150, Floyds Knobs) does not take e-waste or HHW. (812) 948-4733",D10b))
+add("Cincinnati",
+  F("Boone County Recycling Center (Burlington KY)","3275 Maplewood Drive, Burlington, KY 41005",
+    "Residential drop-offs Fridays only, 8am–3:30pm (phones answered Mon–Fri 8am–3:30pm)",
+    "https://www.boonecountyky.org/services/solid_waste/recycling_center.php",
+    "Hard-to-dispose drop-off: auto batteries (lead acid), oil filters, scrap metal, appliances (with or without freon; remove all fluids except freon). Used oil and gasoline go to Boone County Fleet Services, 5645 Idlewild Road, Burlington",
+    "The County page lists no drop-off fees",
+    "Boone County (Kentucky) Fiscal Court recycling center in the Cincinnati metro. Ask about items not listed: 859-334-4808",D10b))
+# Source-confirmed updates (2026-12-10): Virginia Beach HHW page re-read; it states HHW disposal is free and for Virginia Beach residents' primary residences (answers filled in facility_details).
+REVERIFIED10=REVERIFIED09|{"Landfill & Resource Recovery Center HHW"}
+for m in M:
+    for f in m["facilities"]:
+        if f["name"] in REVERIFIED10: f["checked"]=D10b
+
 # Stable facility URLs and reviewed answers live in a separate source-backed seed file.
 # A changed listing invalidates old answers instead of silently carrying them forward.
 import hashlib, re

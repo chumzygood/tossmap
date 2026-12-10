@@ -3005,7 +3005,7 @@
   "slug": "dpw-special-waste-collection-event-rfk-stadium-lot-8",
   "operator": "not stated by source",
   "source": "https://dpw.dc.gov/specialwaste",
-  "source_checked": "2026-12-09",
+  "source_checked": "2026-12-10",
   "listing_fingerprint": "3cce5280546fd7f5402893d06e443c3764c18a67cf9478d558cfd5acacd92962",
   "questions": {
    "residents_only": {
@@ -3757,7 +3757,7 @@
   "slug": "sisson-street-residential-recycling-center-hhw-days",
   "operator": "not stated by source",
   "source": "https://www.baltimorecity.gov/publicworks/recycling-services/household-hazardous-waste-recycling",
-  "source_checked": "2026-12-09",
+  "source_checked": "2026-12-10",
   "listing_fingerprint": "91aec9ef9615d54b465aca5dcf7e848f8486ea396f7ec7fe6768db7d972d39ea",
   "questions": {
    "residents_only": {
@@ -5271,12 +5271,12 @@
   "slug": "landfill-resource-recovery-center-hhw",
   "operator": "not stated by source",
   "source": "https://pw.virginiabeach.gov/trash-recycling/landfill-and-rrc/household-hazardous-waste",
-  "source_checked": "2026-11-02",
+  "source_checked": "2026-12-10",
   "listing_fingerprint": "81de435057e3eeed00555e1766101a0fca6dde75dea3bdf9154b1d8c534f0e68",
   "questions": {
    "residents_only": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "City of Virginia Beach Household Hazardous Waste page (https://pw.virginiabeach.gov/trash-recycling/landfill-and-rrc/household-hazardous-waste, fetched 2026-12-10): “The Household Hazardous Waste (HHW) facility is part of the Resource Recovery Center at the Landfill and provides safe and free disposal of HHW generated from the primary residences of Virginia Beach residents.”"
    },
    "id_required": {
     "answer": "yes",
@@ -5287,8 +5287,8 @@
     "evidence": ""
    },
    "fee_charged": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "no",
+    "evidence": "City of Virginia Beach Household Hazardous Waste page (https://pw.virginiabeach.gov/trash-recycling/landfill-and-rrc/household-hazardous-waste, fetched 2026-12-10): “The Household Hazardous Waste (HHW) facility is part of the Resource Recovery Center at the Landfill and provides safe and free disposal of HHW generated from the primary residences of Virginia Beach residents.”"
    },
    "tires": {
     "answer": "not stated by source",
@@ -5322,7 +5322,8 @@
     "answer": "not stated by source",
     "evidence": ""
    }
-  }
+  },
+  "questions_reviewed": "2026-12-10"
  },
  "PA|Pittsburgh|Noble Environmental HHW & Electronics Drop-off": {
   "slug": "noble-environmental-hhw-electronics-drop-off",
@@ -5794,7 +5795,7 @@
   "slug": "carr-center-division-of-waste",
   "operator": "not stated by source",
   "source": "https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste",
-  "source_checked": "2026-12-09",
+  "source_checked": "2026-12-10",
   "listing_fingerprint": "a82b43ef53a8a0f9dab0b736360e7012ca151d09ae3e6d271888bb5dd88f031f",
   "questions": {
    "residents_only": {
@@ -5852,7 +5853,7 @@
   "slug": "ridge-road-transfer-station",
   "operator": "not stated by source",
   "source": "https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste",
-  "source_checked": "2026-12-09",
+  "source_checked": "2026-12-10",
   "listing_fingerprint": "b151d3e796f34cfb5bcff26658fd3882889dc431e3a6f2ddb735d00569ef3389",
   "questions": {
    "residents_only": {
@@ -9443,7 +9444,7 @@
   "slug": "securis-first-saturday-electronics-recycling-henrico",
   "operator": "Securis (Central Virginia Waste Management Authority electronics recycling contractor)",
   "source": "https://cvwma.com/cvwma-locations/henrico-2/",
-  "source_checked": "2026-12-09",
+  "source_checked": "2026-12-10",
   "listing_fingerprint": "41e328e80782d69b2825b0e6090ec7d97c0835cdd0dd15597c63fbe7acbee7ac",
   "questions": {
    "residents_only": {
@@ -14605,7 +14606,7 @@
   "slug": "henrico-county-e-cycling-shredding-event-western-government-center",
   "operator": "Henrico County Solid Waste Division (organizers listed: Henrico County Police Department and Henrico County Public Utilities)",
   "source": "https://cvwma.com/event/henrico-county-e-cycling-and-paper-shredding-event/",
-  "source_checked": "2026-12-09",
+  "source_checked": "2026-12-10",
   "listing_fingerprint": "7bf0078baa2b21918a89c7c74d67fbe4ffe35eaee24f29af9c72e6169201a4df",
   "questions": {
    "residents_only": {
@@ -15707,7 +15708,7 @@
   "slug": "richmond-bring-one-for-the-chipper-e-cycling-event",
   "operator": "City of Richmond Department of Public Works and Clean City Commission",
   "source": "https://www.rva.gov/press-releases-and-announcements-public-works/news/bring-one-chipper-richmonds-annual-christmas",
-  "source_checked": "2026-12-09",
+  "source_checked": "2026-12-10",
   "listing_fingerprint": "7c34d31d4e67523857bd7810dc7b31a0260334a079b4ebb975ee10dfd4b62052",
   "questions": {
    "residents_only": {
@@ -16055,7 +16056,7 @@
   "slug": "swalco-gurnee-household-chemical-waste-drop-off",
   "operator": "Solid Waste Agency of Lake County (SWALCO)",
   "source": "https://www.swalco.org/165/Household-Chemical-Waste-HCW",
-  "source_checked": "2026-12-09",
+  "source_checked": "2026-12-10",
   "listing_fingerprint": "689954b1fb3ffbd36c8aa08fcf76632ffbef33a4bad44e5dc739c77d90402cf4",
   "questions": {
    "residents_only": {
@@ -16804,5 +16805,295 @@
    }
   },
   "questions_reviewed": "2026-12-09"
+ },
+ "KY|Louisville|Floyd County Recycling Center (Grant Line Road, New Albany IN)": {
+  "slug": "floyd-county-recycling-center-new-albany",
+  "operator": "Floyd County (Indiana) Solid Waste Management District",
+  "source": "https://recyclefc.com/waste-prices/",
+  "source_checked": "2026-12-10",
+  "listing_fingerprint": "3b4590d2c0dbc61e3c5b320104b862875de73a0184412b34001e4fa002c28f2a",
+  "questions": {
+   "residents_only": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "id_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "appointment_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "fee_charged": {
+    "answer": "yes",
+    "evidence": "Floyd County Recycles Waste Recycling Prices page (https://recyclefc.com/waste-prices/, fetched 2026-12-10): “$4.00 per gallon with 1 gallon minimum Latex Paint Oil-Based Paints” “Computer Tower – $10.00 per item”"
+   },
+   "tires": {
+    "answer": "yes",
+    "evidence": "Floyd County Recycles Waste Recycling Prices page (https://recyclefc.com/waste-prices/, fetched 2026-12-10): “NOTICE: Effective May 26, 2026, we will begin accepting tires for recycling at the Grant Line Road drop off center during normal operating hours.”"
+   },
+   "paint": {
+    "answer": "yes",
+    "evidence": "HHW days only (2nd Saturday, April–October). Floyd County Recycles Waste Recycling Prices page (https://recyclefc.com/waste-prices/, fetched 2026-12-10): “Latex Paint Oil-Based Paints” “Household Hazardous Waste 2nd Saturday of each month April – October 9:00 AM to 1:00 PM”"
+   },
+   "e_waste": {
+    "answer": "yes",
+    "evidence": "Floyd County Recycles Waste Recycling Prices page (https://recyclefc.com/waste-prices/, fetched 2026-12-10): “Electronic Waste (E-Waste) Any item that has a screen (including laptops) – $20.00 per item”"
+   },
+   "batteries": {
+    "answer": "yes",
+    "evidence": "Floyd County Recycles Waste Recycling Prices page (https://recyclefc.com/waste-prices/, fetched 2026-12-10): “Dry Cell Batteries (Alkaline, Accepted as E-waste year-round) – $2.00 per pound (please separate). Wet Cell Batteries – $5.00 per battery Car and small engine”"
+   },
+   "motor_oil": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "household_chemicals": {
+    "answer": "yes",
+    "evidence": "HHW days only. Floyd County Recycles Waste Recycling Prices page (https://recyclefc.com/waste-prices/, fetched 2026-12-10): “Aerosol Cans – Household Cleaners Spray Paints – Etc. Lamp Oil” “Herbicide/Pesticide Liquids and Solids”"
+   },
+   "quantity_limits": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "businesses_accepted": {
+    "answer": "not stated by source",
+    "evidence": ""
+   }
+  },
+  "questions_reviewed": "2026-12-10"
+ },
+ "VA|Virginia Beach|SPSA Chesapeake Transfer Station (HHW & e-waste days)": {
+  "slug": "spsa-chesapeake-transfer-station",
+  "operator": "Southeastern Public Service Authority (SPSA)",
+  "source": "https://www.spsava.gov/185/Chesapeake",
+  "source_checked": "2026-12-10",
+  "listing_fingerprint": "8ad29beb23db4e1d1050d254ee0b35858f258dd543e353c24d48c104e17d0c5f",
+  "questions": {
+   "residents_only": {
+    "answer": "yes",
+    "evidence": "SPSA Household Hazardous Waste & E-Waste page (https://www.spsava.gov/161/Household-Hazardous-Waste-E-Waste, read 2026-12-10): “A valid driver’s license or proof of residence from a SPSA service area is required.”"
+   },
+   "id_required": {
+    "answer": "yes",
+    "evidence": "SPSA Household Hazardous Waste & E-Waste page (https://www.spsava.gov/161/Household-Hazardous-Waste-E-Waste, read 2026-12-10): “A valid driver’s license or proof of residence from a SPSA service area is required.”"
+   },
+   "appointment_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "fee_charged": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "tires": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "paint": {
+    "answer": "yes",
+    "evidence": "SPSA Household Hazardous Waste & E-Waste page (https://www.spsava.gov/161/Household-Hazardous-Waste-E-Waste, read 2026-12-10): Painting & Workshop Supplies: “All Paint Stains & Finishes Paint Thinners & Turpentine”"
+   },
+   "e_waste": {
+    "answer": "yes",
+    "evidence": "SPSA Household Hazardous Waste & E-Waste page (https://www.spsava.gov/161/Household-Hazardous-Waste-E-Waste, read 2026-12-10): E-waste: “Computers, Laptops & Tablets … Most all electronics & anything with a cord”"
+   },
+   "batteries": {
+    "answer": "yes",
+    "evidence": "SPSA Household Hazardous Waste & E-Waste page (https://www.spsava.gov/161/Household-Hazardous-Waste-E-Waste, read 2026-12-10): Batteries: “Rechargeable Lithium Ion (Li-ion) Batteries Alkaline / Zinc Carbon Batteries”"
+   },
+   "motor_oil": {
+    "answer": "yes",
+    "evidence": "SPSA Household Hazardous Waste & E-Waste page (https://www.spsava.gov/161/Household-Hazardous-Waste-E-Waste, read 2026-12-10): Automotive Products: “Motor Oil …” SPSA Chesapeake page (https://www.spsava.gov/185/Chesapeake, read 2026-12-10): On-Site Operations: “Household hazardous waste collection Used motor oil drop-off”"
+   },
+   "household_chemicals": {
+    "answer": "yes",
+    "evidence": "SPSA Household Hazardous Waste & E-Waste page (https://www.spsava.gov/161/Household-Hazardous-Waste-E-Waste, read 2026-12-10): Cleaning & Home Products: “Drain Cleaners … Bleach Pool Chemicals Oven Cleaners”"
+   },
+   "quantity_limits": {
+    "answer": "yes",
+    "evidence": "SPSA Household Hazardous Waste & E-Waste page (https://www.spsava.gov/161/Household-Hazardous-Waste-E-Waste, read 2026-12-10): HHW Disposal Limit: “5 gallons of liquid or 75 pounds of solid waste per day.” E-waste Disposal Limit: “5 items per day (except for commercial E-waste).”"
+   },
+   "businesses_accepted": {
+    "answer": "no",
+    "evidence": "For HHW. SPSA Household Hazardous Waste & E-Waste page (https://www.spsava.gov/161/Household-Hazardous-Waste-E-Waste, read 2026-12-10): “SPSA does not accept any “commercial” HHW or regulated medical waste.”"
+   }
+  },
+  "questions_reviewed": "2026-12-10"
+ },
+ "VA|Virginia Beach|SPSA Norfolk Transfer Station (HHW & e-waste days)": {
+  "slug": "spsa-norfolk-transfer-station",
+  "operator": "Southeastern Public Service Authority (SPSA)",
+  "source": "https://www.spsava.gov/190/Norfolk",
+  "source_checked": "2026-12-10",
+  "listing_fingerprint": "f438fce94e38f2d461c59909e2d75f76c4e5f3cfa06127ad1c403b4021bad452",
+  "questions": {
+   "residents_only": {
+    "answer": "yes",
+    "evidence": "SPSA Household Hazardous Waste & E-Waste page (https://www.spsava.gov/161/Household-Hazardous-Waste-E-Waste, read 2026-12-10): “A valid driver’s license or proof of residence from a SPSA service area is required.”"
+   },
+   "id_required": {
+    "answer": "yes",
+    "evidence": "SPSA Household Hazardous Waste & E-Waste page (https://www.spsava.gov/161/Household-Hazardous-Waste-E-Waste, read 2026-12-10): “A valid driver’s license or proof of residence from a SPSA service area is required.”"
+   },
+   "appointment_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "fee_charged": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "tires": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "paint": {
+    "answer": "yes",
+    "evidence": "SPSA Household Hazardous Waste & E-Waste page (https://www.spsava.gov/161/Household-Hazardous-Waste-E-Waste, read 2026-12-10): Painting & Workshop Supplies: “All Paint Stains & Finishes Paint Thinners & Turpentine”"
+   },
+   "e_waste": {
+    "answer": "yes",
+    "evidence": "SPSA Household Hazardous Waste & E-Waste page (https://www.spsava.gov/161/Household-Hazardous-Waste-E-Waste, read 2026-12-10): E-waste: “Computers, Laptops & Tablets … Most all electronics & anything with a cord”"
+   },
+   "batteries": {
+    "answer": "yes",
+    "evidence": "SPSA Household Hazardous Waste & E-Waste page (https://www.spsava.gov/161/Household-Hazardous-Waste-E-Waste, read 2026-12-10): Batteries: “Rechargeable Lithium Ion (Li-ion) Batteries Alkaline / Zinc Carbon Batteries”"
+   },
+   "motor_oil": {
+    "answer": "yes",
+    "evidence": "SPSA Household Hazardous Waste & E-Waste page (https://www.spsava.gov/161/Household-Hazardous-Waste-E-Waste, read 2026-12-10): Automotive Products: “Motor Oil …” SPSA Norfolk page (https://www.spsava.gov/190/Norfolk, read 2026-12-10): On-Site Operations: “Household hazardous waste collection Used motor oil drop-off”"
+   },
+   "household_chemicals": {
+    "answer": "yes",
+    "evidence": "SPSA Household Hazardous Waste & E-Waste page (https://www.spsava.gov/161/Household-Hazardous-Waste-E-Waste, read 2026-12-10): Cleaning & Home Products: “Drain Cleaners … Bleach Pool Chemicals Oven Cleaners”"
+   },
+   "quantity_limits": {
+    "answer": "yes",
+    "evidence": "SPSA Household Hazardous Waste & E-Waste page (https://www.spsava.gov/161/Household-Hazardous-Waste-E-Waste, read 2026-12-10): HHW Disposal Limit: “5 gallons of liquid or 75 pounds of solid waste per day.” E-waste Disposal Limit: “5 items per day (except for commercial E-waste).”"
+   },
+   "businesses_accepted": {
+    "answer": "no",
+    "evidence": "For HHW. SPSA Household Hazardous Waste & E-Waste page (https://www.spsava.gov/161/Household-Hazardous-Waste-E-Waste, read 2026-12-10): “SPSA does not accept any “commercial” HHW or regulated medical waste.”"
+   }
+  },
+  "questions_reviewed": "2026-12-10"
+ },
+ "VA|Virginia Beach|SPSA Regional Landfill (HHW, e-waste & tires, Suffolk)": {
+  "slug": "spsa-regional-landfill-suffolk",
+  "operator": "Southeastern Public Service Authority (SPSA)",
+  "source": "https://www.spsava.gov/161/Household-Hazardous-Waste-E-Waste",
+  "source_checked": "2026-12-10",
+  "listing_fingerprint": "e68b304b31731fc2b0432df65f889ff3e9e413474038355dfbf79f9cb3553660",
+  "questions": {
+   "residents_only": {
+    "answer": "yes",
+    "evidence": "SPSA Household Hazardous Waste & E-Waste page (https://www.spsava.gov/161/Household-Hazardous-Waste-E-Waste, read 2026-12-10): “A valid driver’s license or proof of residence from a SPSA service area is required.”"
+   },
+   "id_required": {
+    "answer": "yes",
+    "evidence": "SPSA Household Hazardous Waste & E-Waste page (https://www.spsava.gov/161/Household-Hazardous-Waste-E-Waste, read 2026-12-10): “A valid driver’s license or proof of residence from a SPSA service area is required.”"
+   },
+   "appointment_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "fee_charged": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "tires": {
+    "answer": "yes",
+    "evidence": "SPSA Residential Waste Disposal Guidelines page (https://www.spsava.gov/162, read 2026-12-10): “Automobile tires (no more than 4 per day) should be delivered to the SPSA Regional Landfill Monday through Friday from 8 am to 4 pm, and Saturdays from 8 am to Noon.”"
+   },
+   "paint": {
+    "answer": "yes",
+    "evidence": "SPSA Household Hazardous Waste & E-Waste page (https://www.spsava.gov/161/Household-Hazardous-Waste-E-Waste, read 2026-12-10): Painting & Workshop Supplies: “All Paint Stains & Finishes Paint Thinners & Turpentine”"
+   },
+   "e_waste": {
+    "answer": "yes",
+    "evidence": "SPSA Household Hazardous Waste & E-Waste page (https://www.spsava.gov/161/Household-Hazardous-Waste-E-Waste, read 2026-12-10): E-waste: “Computers, Laptops & Tablets … Most all electronics & anything with a cord”"
+   },
+   "batteries": {
+    "answer": "yes",
+    "evidence": "SPSA Household Hazardous Waste & E-Waste page (https://www.spsava.gov/161/Household-Hazardous-Waste-E-Waste, read 2026-12-10): Batteries: “Rechargeable Lithium Ion (Li-ion) Batteries Alkaline / Zinc Carbon Batteries”"
+   },
+   "motor_oil": {
+    "answer": "yes",
+    "evidence": "SPSA Household Hazardous Waste & E-Waste page (https://www.spsava.gov/161/Household-Hazardous-Waste-E-Waste, read 2026-12-10): Automotive Products: “Motor Oil Fuel Additives …”"
+   },
+   "household_chemicals": {
+    "answer": "yes",
+    "evidence": "SPSA Household Hazardous Waste & E-Waste page (https://www.spsava.gov/161/Household-Hazardous-Waste-E-Waste, read 2026-12-10): Cleaning & Home Products: “Drain Cleaners … Bleach Pool Chemicals Oven Cleaners”"
+   },
+   "quantity_limits": {
+    "answer": "yes",
+    "evidence": "SPSA Household Hazardous Waste & E-Waste page (https://www.spsava.gov/161/Household-Hazardous-Waste-E-Waste, read 2026-12-10): HHW Disposal Limit: “5 gallons of liquid or 75 pounds of solid waste per day.” E-waste Disposal Limit: “5 items per day (except for commercial E-waste).” SPSA Residential Waste Disposal Guidelines page (https://www.spsava.gov/162, read 2026-12-10): “Automobile tires (no more than 4 per day)”"
+   },
+   "businesses_accepted": {
+    "answer": "yes",
+    "evidence": "Conditional — commercial e-waste only; no commercial HHW. SPSA Household Hazardous Waste & E-Waste page (https://www.spsava.gov/161/Household-Hazardous-Waste-E-Waste, read 2026-12-10): “SPSA does not accept any “commercial” HHW or regulated medical waste. Commercial E-waste is accepted at the Regional Landfill.”"
+   }
+  },
+  "questions_reviewed": "2026-12-10"
+ },
+ "OH|Cincinnati|Boone County Recycling Center (Burlington KY)": {
+  "slug": "boone-county-recycling-center-burlington",
+  "operator": "Boone County (Kentucky) Fiscal Court, Solid Waste",
+  "source": "https://www.boonecountyky.org/services/solid_waste/recycling_center.php",
+  "source_checked": "2026-12-10",
+  "listing_fingerprint": "596051593f2f39e2001869afeb29954dd8eba1b4b6865667b8d490e76c8add9a",
+  "questions": {
+   "residents_only": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "id_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "appointment_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "fee_charged": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "tires": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "paint": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "e_waste": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "batteries": {
+    "answer": "yes",
+    "evidence": "Auto (lead-acid) batteries. Boone County (Kentucky) Recycling Center page (https://www.boonecountyky.org/services/solid_waste/recycling_center.php, fetched 2026-12-10): “We’re able to accept the following materials at the Center: Auto batteries (lead acid) Oil filters Scrap metal Appliances (with or without freon) Gasoline* Used oil*”"
+   },
+   "motor_oil": {
+    "answer": "yes",
+    "evidence": "Boone County (Kentucky) Recycling Center page (https://www.boonecountyky.org/services/solid_waste/recycling_center.php, fetched 2026-12-10): “We’re able to accept the following materials at the Center: Auto batteries (lead acid) Oil filters Scrap metal Appliances (with or without freon) Gasoline* Used oil* *All oil and gasoline can be dropped off directly at Boone County Fleet Services, located at 5645 Idlewild Road in Burlington.”"
+   },
+   "household_chemicals": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "quantity_limits": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "businesses_accepted": {
+    "answer": "not stated by source",
+    "evidence": ""
+   }
+  },
+  "questions_reviewed": "2026-12-10"
  }
 }
