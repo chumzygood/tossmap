@@ -1,8 +1,8 @@
 # TossMap
 
-> Every TossMap listing is verified against an official government or facility-operator source. Each of the 295 sites includes that source link and a last-checked date. The data is unique because it is a source-backed, dated record — not an unverified aggregate. TossMap does not operate the listed facilities.
+> Every TossMap listing is verified against an official government or facility-operator source. Each of the 300 sites includes that source link and a last-checked date. The data is unique because it is a source-backed, dated record — not an unverified aggregate. TossMap does not operate the listed facilities.
 
-TossMap lists 295 drop-off sites across 54 US metro areas in 31 states. Listings include accepted materials, addresses, hours, fees and eligibility notes when the official source provides them. Rules and hours can change. Confirm with the linked operator before driving; a listing does not guarantee acceptance, availability or free service. Do not treat household waste listings as permission to bring commercial waste.
+TossMap lists 300 drop-off sites across 54 US metro areas in 31 states. Listings include accepted materials, addresses, hours, fees and eligibility notes when the official source provides them. Rules and hours can change. Confirm with the linked operator before driving; a listing does not guarantee acceptance, availability or free service. Do not treat household waste listings as permission to bring commercial waste.
 
 A complete plain-text dump of every listing is in [llms-full.txt](https://tossmap.com/llms-full.txt).
 API for agents: https://api.tossmap.com/llms.txt — paid per call in USDC via x402; free coverage checks and 3 free searches/day. After that, searches cost $0.01, facility records $0.005, and the full dataset snapshot $2. A one-city snapshot costs $0.25 at GET https://api.tossmap.com/v1/snapshot/{metro} and returns every listing for one metro. Metro slugs are listed at https://api.tossmap.com/v1/coverage.
@@ -11,10 +11,10 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 ## Find a drop-off
 - [Cities and materials](https://tossmap.com/): directory index
 - [Paint](https://tossmap.com/paint/): 177 official listings in 51 metro areas
-- [Electronics (e-waste)](https://tossmap.com/e-waste/): 191 official listings in 47 metro areas
+- [Electronics (e-waste)](https://tossmap.com/e-waste/): 195 official listings in 47 metro areas
 - [Tires](https://tossmap.com/tires/): 165 official listings in 41 metro areas
-- [Batteries](https://tossmap.com/batteries/): 192 official listings in 54 metro areas
-- [Motor oil](https://tossmap.com/motor-oil/): 150 official listings in 45 metro areas
+- [Batteries](https://tossmap.com/batteries/): 196 official listings in 54 metro areas
+- [Motor oil](https://tossmap.com/motor-oil/): 154 official listings in 45 metro areas
 - [Household chemicals](https://tossmap.com/household-chemicals/): 162 official listings in 49 metro areas
 
 ## Cities
@@ -228,6 +228,7 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 - [Floyd County Recycling Center (Grant Line Road, New Albany IN) — Louisville, KY](https://tossmap.com/ky/louisville/floyd-county-recycling-center-new-albany/)
 - [Shelby County HHW Facility — Memphis, TN](https://tossmap.com/tn/memphis/shelby-county-hhw-facility/)
 - [Collins Yard Convenience Center — Memphis, TN](https://tossmap.com/tn/memphis/collins-yard-convenience-center/)
+- [Farrisview Convenience Center — Memphis, TN](https://tossmap.com/tn/memphis/farrisview-convenience-center/)
 - [Home Chemical Collection Center – West Dade — Miami, FL](https://tossmap.com/fl/miami/home-chemical-collection-center-west-dade/)
 - [Home Chemical Collection Center – South Dade — Miami, FL](https://tossmap.com/fl/miami/home-chemical-collection-center-south-dade/)
 - [Golden Glades Trash and Recycling Center — Miami, FL](https://tossmap.com/fl/miami/golden-glades-trash-and-recycling-center/)
@@ -360,6 +361,10 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 - [Los Reales Landfill (residential self-haul) — Tucson, AZ](https://tossmap.com/az/tucson/los-reales-landfill/)
 - [Household Pollutant Collection Facility — Tulsa, OK](https://tossmap.com/ok/tulsa/household-pollutant-collection-facility/)
 - [The M.e.t. Central Tulsa Recycling Center — Tulsa, OK](https://tossmap.com/ok/tulsa/the-met-central-tulsa-recycling-center/)
+- [The M.e.t. Broken Arrow Recycling Center — Tulsa, OK](https://tossmap.com/ok/tulsa/the-met-broken-arrow-recycling-center/)
+- [The M.e.t. Sand Springs Recycling Center — Tulsa, OK](https://tossmap.com/ok/tulsa/the-met-sand-springs-recycling-center/)
+- [The M.e.t. Downtown Tulsa Recycling Center — Tulsa, OK](https://tossmap.com/ok/tulsa/the-met-downtown-tulsa-recycling-center/)
+- [The M.e.t. Claremore Recycling Center — Tulsa, OK](https://tossmap.com/ok/tulsa/the-met-claremore-recycling-center/)
 - [Landfill & Resource Recovery Center HHW — Virginia Beach, VA](https://tossmap.com/va/virginia-beach/landfill-resource-recovery-center-hhw/)
 - [Resource Recovery Center (tires & e-cycling) — Virginia Beach, VA](https://tossmap.com/va/virginia-beach/virginia-beach-resource-recovery-center/)
 - [SPSA Chesapeake Transfer Station (HHW & e-waste days) — Virginia Beach, VA](https://tossmap.com/va/virginia-beach/spsa-chesapeake-transfer-station/)

@@ -176,6 +176,12 @@ https://tossmap.com/fl/tampa/hillsborough-heights-hhw-collection-site/
 https://tossmap.com/fl/tampa/northwest-county-solid-waste-facility/
 https://tossmap.com/fl/tampa/aldermans-ford-solid-waste-facility/
 https://tossmap.com/fl/tampa/wimauma-solid-waste-facility/
+https://tossmap.com/ok/tulsa/household-pollutant-collection-facility/
+https://tossmap.com/ok/tulsa/the-met-central-tulsa-recycling-center/
+https://tossmap.com/ok/tulsa/the-met-broken-arrow-recycling-center/
+https://tossmap.com/ok/tulsa/the-met-sand-springs-recycling-center/
+https://tossmap.com/ok/tulsa/the-met-downtown-tulsa-recycling-center/
+https://tossmap.com/ok/tulsa/the-met-claremore-recycling-center/
 https://tossmap.com/tx/el-paso/citizen-collection-station-northeast/
 https://tossmap.com/tx/el-paso/citizen-collection-station-central/
 https://tossmap.com/tx/el-paso/citizen-collection-station-westside/
@@ -255,6 +261,9 @@ https://tossmap.com/co/denver/cherry-creek-recycling-and-compost-drop-off/
 https://tossmap.com/in/indianapolis/toxdrop-traders-point-collection-facility/
 https://tossmap.com/in/indianapolis/toxdrop-perry-township-government-center/
 https://tossmap.com/in/indianapolis/hamilton-county-hhw-drop-off-center-noblesville/
+https://tossmap.com/tn/memphis/shelby-county-hhw-facility/
+https://tossmap.com/tn/memphis/collins-yard-convenience-center/
+https://tossmap.com/tn/memphis/farrisview-convenience-center/
 https://tossmap.com/mn/minneapolis/hennepin-county-drop-off-brooklyn-park/
 https://tossmap.com/mn/minneapolis/hennepin-county-drop-off-bloomington/
 https://tossmap.com/mn/minneapolis/ramsey-county-environmental-center/
@@ -281,8 +290,6 @@ https://tossmap.com/mi/detroit/erg-environmental-services-wayne-county-hhw/
 https://tossmap.com/mi/detroit/socrra-recycling-drop-off-center-troy/
 https://tossmap.com/nv/las-vegas/republic-services-hhw-north-las-vegas/
 https://tossmap.com/nv/las-vegas/republic-services-hhw-henderson/
-https://tossmap.com/tn/memphis/shelby-county-hhw-facility/
-https://tossmap.com/tn/memphis/collins-yard-convenience-center/
 https://tossmap.com/ok/oklahoma-city/household-hazardous-waste-collection-center/
 https://tossmap.com/ok/oklahoma-city/city-of-norman-household-hazardous-waste-facility/
 https://tossmap.com/ne/omaha/under-the-sink/
@@ -291,5 +298,3 @@ https://tossmap.com/ca/san-francisco/recology-sf-household-hazardous-waste-facil
 https://tossmap.com/ca/san-francisco/recology-sf-transfer-station-public-disposal-recycling-area/
 https://tossmap.com/az/tucson/los-reales-sustainability-campus-hhw/
 https://tossmap.com/az/tucson/los-reales-landfill/
-https://tossmap.com/ok/tulsa/household-pollutant-collection-facility/
-https://tossmap.com/ok/tulsa/the-met-central-tulsa-recycling-center/

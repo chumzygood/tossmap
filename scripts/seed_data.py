@@ -1552,6 +1552,55 @@ for m in M:
     for f in m["facilities"]:
         if f["name"] in REVERIFIED10: f["checked"]=D10b
 
+# --- Dec 11 2026 daily pass additions (each verified against cited official source on 2026-12-11) ---
+D11="2026-12-11"
+METEW="https://www.metrecycle.com/electronic-waste"
+metew=("electronic waste (free: cameras, computer batteries, towers, copiers/scanners, fax machines, keyboards/mice, laptops, microwaves, phones, printers, power cords, small appliances, UPS systems, VCR/DVD players; monitors and TVs for a fee). "
+  "Not accepted: air conditioners, large appliances, items over 50 lb, light bulbs, vape devices, refrigerators. M.e.t. centers do not accept hazardous waste or paint")
+metfee="Monitors and televisions require a small fee paid online before drop-off; other listed electronics are free"
+metnote=" E-waste rules: "+METEW+". M.e.t. centers do not accept hazardous waste or paint (https://www.metrecycle.com/hazardous-waste). M.e.t. office (918) 584-0584"
+add("Tulsa",
+  F("The M.e.t. Broken Arrow Recycling Center","302 N. Elm Pl., Broken Arrow, OK 74012",
+    "Mon–Sat 8am–4pm; Sun 11am–4pm (hours from Sept 21, 2026)",
+    "https://www.metrecycle.com/broken-arrow",
+    "#1 and #2 plastic bottles, plastic bags, glass bottles, newspaper, office paper, magazines, phone books, flattened cardboard, paperboard (only this center), aluminum and steel cans, scrap metal (only this center), motor oil (5 gallon limit), cooking oil (5 gallon limit), antifreeze (5 gallon limit), eyeglasses, batteries (household and auto), "+metew,
+    metfee,
+    "The Metropolitan Environmental Trust (The M.e.t.) recycling center north of the railroad tracks on the west side of the road, just south of the car wash; operating agency Show, Inc."+metnote,D11),
+  F("The M.e.t. Sand Springs Recycling Center","312 E. Morrow Rd., Sand Springs, OK 74063",
+    "Daily 9am–3pm (hours from Sept 21, 2026)",
+    "https://www.metrecycle.com/sand-springs",
+    "#1 and #2 plastic bottles, plastic bags, glass bottles, newspaper, office paper, magazines, phone books, flattened cardboard, aluminum and steel cans, motor oil (5 gallon limit), cooking oil (5 gallon limit), eyeglasses, batteries (household and auto), "+metew,
+    metfee,
+    "The Metropolitan Environmental Trust (The M.e.t.) recycling center on the south side of Morrow Rd., just before the train tracks; operating agency Show, Inc."+metnote,D11),
+  F("The M.e.t. Downtown Tulsa Recycling Center","1101 S. Cincinnati Ave., Tulsa, OK 74119",
+    "Daily 9am–12pm (the M.e.t. page says drop-offs of acceptable material can be made at any time)",
+    "https://www.metrecycle.com/downtown-tulsa",
+    "#1 and #2 plastic bottles, plastic bags, glass bottles, newspaper, office paper, magazines, phone books, flattened cardboard, aluminum cans, motor oil (5 gallon limit), cooking oil (5 gallon limit), eyeglasses, batteries (household and auto), "+metew,
+    metfee,
+    "The Metropolitan Environmental Trust (The M.e.t.) recycling center on the east side of Cincinnati Ave., south of 11th Street; operating agency A New Leaf."+metnote,D11),
+  F("The M.e.t. Claremore Recycling Center","810 W. Ramm Rd., Claremore, OK 74017",
+    "Mon–Sat 10am–3pm; Sun 12pm–5pm",
+    "https://www.metrecycle.com/claremore",
+    "#1 and #2 plastic bottles, plastic bags, glass bottles, newspaper, office paper, magazines, phone books, flattened cardboard, aluminum and steel cans, motor oil (5 gallon limit), cooking oil (5 gallon limit), eyeglasses, batteries (household and auto), "+metew,
+    metfee,
+    "The Metropolitan Environmental Trust (The M.e.t.) recycling center in the Tulsa metro; operating agency Home of Hope."+metnote,D11))
+add("Memphis",
+  F("Farrisview Convenience Center","3207 Farrisview Blvd, Memphis, TN 38118",
+    "Fri–Sun 9am–3pm, weather permitting",
+    "https://memphistn.gov/convenience-center-locations-solid-waste/",
+    "Clutter and debris from your house, yard and neighborhood (the City page does not list specific materials; call before bringing tires, electronics or chemicals)",
+    "",
+    "One of the City of Memphis's two Solid Waste Convenience Centers (the other is Collins Yard, 304 Collins St). City of Memphis Solid Waste, 901-636-6500 (Mon–Fri 8am–4:30pm)",D11))
+# Source-confirmed update (2026-12-11): The M.e.t. Hazardous Waste page states "M.e.t. Centers DO NOT accept Hazardous Waste or Paint." (answers filled for Central Tulsa).
+# Re-verified against the official pages on 2026-12-11: DC Dec 12 (DPW page + Eventbrite collection, only upcoming event), Henrico Dec 12 (CVWMA event page),
+# Bring One for the Chipper Jan 9 2027 (CVWMA event page + rva.gov press release posted Dec 3 2026), Cleveland first-Friday HHW (City page, no specific next date),
+# Securis (published schedule still 2026 only; held text unchanged), Baltimore Sisson (City page still lists Aug–Dec 2026 only; held text unchanged),
+# SWALCO (HCW page still says twice a month except December; listing unchanged). Also The M.e.t. Central Tulsa (answers filled from the M.e.t. Hazardous Waste page).
+REVERIFIED11=REVERIFIED09|{"The M.e.t. Central Tulsa Recycling Center"}
+for m in M:
+    for f in m["facilities"]:
+        if f["name"] in REVERIFIED11: f["checked"]=D11
+
 # Stable facility URLs and reviewed answers live in a separate source-backed seed file.
 # A changed listing invalidates old answers instead of silently carrying them forward.
 import hashlib, re

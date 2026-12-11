@@ -860,7 +860,7 @@
     "fees": "Free for all Illinois residents",
     "notes": "Solid Waste Agency of Lake County (SWALCO) Household Chemical Waste program, residential waste only; no business, commercial or institutional waste. Containers larger than a standard 5-gallon bucket are not collected; no more than 20 gallons of any one waste type. Book an appointment through SWALCO; mobile collection events run April–October around Lake County. Item list: https://www.swalco.org/167/HCW-Accepted-Unacceptable-Items . 847-377-4950",
     "source": "https://www.swalco.org/165/Household-Chemical-Waste-HCW",
-    "checked": "2026-12-10",
+    "checked": "2026-12-11",
     "slug": "swalco-gurnee-household-chemical-waste-drop-off",
     "questions": {
      "residents_only": {
@@ -5676,7 +5676,7 @@
     "fees": "Free",
     "notes": "DC residents only; register in advance on Eventbrite; bring proof of residency and registration. The Nov 14 event has been held; no later 2026–27 date is listed yet.",
     "source": "https://dpw.dc.gov/specialwaste",
-    "checked": "2026-12-10",
+    "checked": "2026-12-11",
     "slug": "dpw-special-waste-collection-event-rfk-stadium-lot-8",
     "questions": {
      "residents_only": {
@@ -7788,7 +7788,7 @@
     "fees": "Free",
     "notes": "Baltimore City residents only; materials in original labeled packaging; no commercial vehicles. 410-396-7250",
     "source": "https://www.baltimorecity.gov/publicworks/recycling-services/household-hazardous-waste-recycling",
-    "checked": "2026-12-10",
+    "checked": "2026-12-11",
     "slug": "sisson-street-residential-recycling-center-hhw-days",
     "questions": {
      "residents_only": {
@@ -9491,6 +9491,70 @@
     "operator": "City of Memphis Solid Waste Management Division",
     "source_notice": "",
     "questions_reviewed": "2026-12-02"
+   },
+   {
+    "name": "Farrisview Convenience Center",
+    "address": "3207 Farrisview Blvd, Memphis, TN 38118",
+    "hours": "Fri–Sun 9am–3pm, weather permitting",
+    "accepts": "Clutter and debris from your house, yard and neighborhood (the City page does not list specific materials; call before bringing tires, electronics or chemicals)",
+    "fees": "",
+    "notes": "One of the City of Memphis's two Solid Waste Convenience Centers (the other is Collins Yard, 304 Collins St). City of Memphis Solid Waste, 901-636-6500 (Mon–Fri 8am–4:30pm)",
+    "source": "https://memphistn.gov/convenience-center-locations-solid-waste/",
+    "checked": "2026-12-11",
+    "slug": "farrisview-convenience-center",
+    "questions": {
+     "residents_only": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "id_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "appointment_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "fee_charged": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "tires": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "paint": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "e_waste": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "batteries": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "motor_oil": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "household_chemicals": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "quantity_limits": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "businesses_accepted": {
+      "answer": "not stated by source",
+      "evidence": ""
+     }
+    },
+    "operator": "City of Memphis Solid Waste Management Division",
+    "source_notice": "",
+    "questions_reviewed": "2026-12-11"
    }
   ],
   "note": ""
@@ -11300,7 +11364,7 @@
     "fees": "Monitors and televisions require a small fee paid online before drop-off; other listed electronics are free",
     "notes": "The Metropolitan Environmental Trust (The M.e.t.) recycling center, at its new location; operating agency Show, Inc. E-waste rules: https://www.metrecycle.com/electronic-waste. M.e.t. office (918) 584-0584",
     "source": "https://www.metrecycle.com/central-tulsa",
-    "checked": "2026-12-02",
+    "checked": "2026-12-11",
     "slug": "the-met-central-tulsa-recycling-center",
     "questions": {
      "residents_only": {
@@ -11324,8 +11388,8 @@
       "evidence": ""
      },
      "paint": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "no",
+      "evidence": "The M.e.t. Hazardous Waste page (https://www.metrecycle.com/hazardous-waste, fetched 2026-12-11): “M.e.t. Centers DO NOT accept Hazardous Waste or Paint.”"
      },
      "e_waste": {
       "answer": "yes",
@@ -11340,8 +11404,8 @@
       "evidence": "The M.e.t. Central Tulsa page (https://www.metrecycle.com/central-tulsa, fetched 2026-12-02): Accepts: “Motor Oil (5 gallon limit)”"
      },
      "household_chemicals": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "no",
+      "evidence": "The M.e.t. Hazardous Waste page (https://www.metrecycle.com/hazardous-waste, fetched 2026-12-11): “M.e.t. Centers DO NOT accept Hazardous Waste or Paint.”"
      },
      "quantity_limits": {
       "answer": "yes",
@@ -11354,7 +11418,263 @@
     },
     "operator": "The Metropolitan Environmental Trust (The M.e.t.); operating agency Show, Inc.",
     "source_notice": "",
-    "questions_reviewed": "2026-12-02"
+    "questions_reviewed": "2026-12-11"
+   },
+   {
+    "name": "The M.e.t. Broken Arrow Recycling Center",
+    "address": "302 N. Elm Pl., Broken Arrow, OK 74012",
+    "hours": "Mon–Sat 8am–4pm; Sun 11am–4pm (hours from Sept 21, 2026)",
+    "accepts": "#1 and #2 plastic bottles, plastic bags, glass bottles, newspaper, office paper, magazines, phone books, flattened cardboard, paperboard (only this center), aluminum and steel cans, scrap metal (only this center), motor oil (5 gallon limit), cooking oil (5 gallon limit), antifreeze (5 gallon limit), eyeglasses, batteries (household and auto), electronic waste (free: cameras, computer batteries, towers, copiers/scanners, fax machines, keyboards/mice, laptops, microwaves, phones, printers, power cords, small appliances, UPS systems, VCR/DVD players; monitors and TVs for a fee). Not accepted: air conditioners, large appliances, items over 50 lb, light bulbs, vape devices, refrigerators. M.e.t. centers do not accept hazardous waste or paint",
+    "fees": "Monitors and televisions require a small fee paid online before drop-off; other listed electronics are free",
+    "notes": "The Metropolitan Environmental Trust (The M.e.t.) recycling center north of the railroad tracks on the west side of the road, just south of the car wash; operating agency Show, Inc. E-waste rules: https://www.metrecycle.com/electronic-waste. M.e.t. centers do not accept hazardous waste or paint (https://www.metrecycle.com/hazardous-waste). M.e.t. office (918) 584-0584",
+    "source": "https://www.metrecycle.com/broken-arrow",
+    "checked": "2026-12-11",
+    "slug": "the-met-broken-arrow-recycling-center",
+    "questions": {
+     "residents_only": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "id_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "appointment_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "fee_charged": {
+      "answer": "yes",
+      "evidence": "Monitors and TVs — The M.e.t. Electronic Waste page (https://www.metrecycle.com/electronic-waste, fetched 2026-12-11): “Acceptable for a Small Fee: These items are costly to safely dispose of so we require that anyone wishing to drop these items off at one of our centers help cover the cost of disposal by paying online here . • Monitors • Televisions”"
+     },
+     "tires": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "paint": {
+      "answer": "no",
+      "evidence": "The M.e.t. Hazardous Waste page (https://www.metrecycle.com/hazardous-waste, fetched 2026-12-11): “M.e.t. Centers DO NOT accept Hazardous Waste or Paint.”"
+     },
+     "e_waste": {
+      "answer": "yes",
+      "evidence": "The M.e.t. Broken Arrow page (https://www.metrecycle.com/broken-arrow, fetched 2026-12-11): Accepts: “Electronic Waste”. The M.e.t. Electronic Waste page (https://www.metrecycle.com/electronic-waste, fetched 2026-12-11): “We accept Electronic Waste at our Broken Arrow , Central Tulsa , Claremore , Downtown Tulsa , Glenpool , and Sand Springs recycling centers.”"
+     },
+     "batteries": {
+      "answer": "yes",
+      "evidence": "The M.e.t. Broken Arrow page (https://www.metrecycle.com/broken-arrow, fetched 2026-12-11): Accepts: “Batteries (household & auto)”"
+     },
+     "motor_oil": {
+      "answer": "yes",
+      "evidence": "The M.e.t. Broken Arrow page (https://www.metrecycle.com/broken-arrow, fetched 2026-12-11): Accepts: “Motor Oil (5 gallon limit)”"
+     },
+     "household_chemicals": {
+      "answer": "no",
+      "evidence": "The M.e.t. Hazardous Waste page (https://www.metrecycle.com/hazardous-waste, fetched 2026-12-11): “M.e.t. Centers DO NOT accept Hazardous Waste or Paint.”"
+     },
+     "quantity_limits": {
+      "answer": "yes",
+      "evidence": "The M.e.t. Broken Arrow page (https://www.metrecycle.com/broken-arrow, fetched 2026-12-11): “Motor Oil (5 gallon limit) Cooking Oil (5 gallon limit)”. The M.e.t. Electronic Waste page (https://www.metrecycle.com/electronic-waste, fetched 2026-12-11): Cannot accept “Items over 50 lbs.”"
+     },
+     "businesses_accepted": {
+      "answer": "not stated by source",
+      "evidence": ""
+     }
+    },
+    "operator": "The Metropolitan Environmental Trust (The M.e.t.); operating agency Show, Inc.",
+    "source_notice": "",
+    "questions_reviewed": "2026-12-11"
+   },
+   {
+    "name": "The M.e.t. Sand Springs Recycling Center",
+    "address": "312 E. Morrow Rd., Sand Springs, OK 74063",
+    "hours": "Daily 9am–3pm (hours from Sept 21, 2026)",
+    "accepts": "#1 and #2 plastic bottles, plastic bags, glass bottles, newspaper, office paper, magazines, phone books, flattened cardboard, aluminum and steel cans, motor oil (5 gallon limit), cooking oil (5 gallon limit), eyeglasses, batteries (household and auto), electronic waste (free: cameras, computer batteries, towers, copiers/scanners, fax machines, keyboards/mice, laptops, microwaves, phones, printers, power cords, small appliances, UPS systems, VCR/DVD players; monitors and TVs for a fee). Not accepted: air conditioners, large appliances, items over 50 lb, light bulbs, vape devices, refrigerators. M.e.t. centers do not accept hazardous waste or paint",
+    "fees": "Monitors and televisions require a small fee paid online before drop-off; other listed electronics are free",
+    "notes": "The Metropolitan Environmental Trust (The M.e.t.) recycling center on the south side of Morrow Rd., just before the train tracks; operating agency Show, Inc. E-waste rules: https://www.metrecycle.com/electronic-waste. M.e.t. centers do not accept hazardous waste or paint (https://www.metrecycle.com/hazardous-waste). M.e.t. office (918) 584-0584",
+    "source": "https://www.metrecycle.com/sand-springs",
+    "checked": "2026-12-11",
+    "slug": "the-met-sand-springs-recycling-center",
+    "questions": {
+     "residents_only": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "id_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "appointment_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "fee_charged": {
+      "answer": "yes",
+      "evidence": "Monitors and TVs — The M.e.t. Electronic Waste page (https://www.metrecycle.com/electronic-waste, fetched 2026-12-11): “Acceptable for a Small Fee: These items are costly to safely dispose of so we require that anyone wishing to drop these items off at one of our centers help cover the cost of disposal by paying online here . • Monitors • Televisions”"
+     },
+     "tires": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "paint": {
+      "answer": "no",
+      "evidence": "The M.e.t. Hazardous Waste page (https://www.metrecycle.com/hazardous-waste, fetched 2026-12-11): “M.e.t. Centers DO NOT accept Hazardous Waste or Paint.”"
+     },
+     "e_waste": {
+      "answer": "yes",
+      "evidence": "The M.e.t. Sand Springs page (https://www.metrecycle.com/sand-springs, fetched 2026-12-11): Accepts: “Electronic Waste”. The M.e.t. Electronic Waste page (https://www.metrecycle.com/electronic-waste, fetched 2026-12-11): “We accept Electronic Waste at our Broken Arrow , Central Tulsa , Claremore , Downtown Tulsa , Glenpool , and Sand Springs recycling centers.”"
+     },
+     "batteries": {
+      "answer": "yes",
+      "evidence": "The M.e.t. Sand Springs page (https://www.metrecycle.com/sand-springs, fetched 2026-12-11): Accepts: “Batteries (household & auto)”"
+     },
+     "motor_oil": {
+      "answer": "yes",
+      "evidence": "The M.e.t. Sand Springs page (https://www.metrecycle.com/sand-springs, fetched 2026-12-11): Accepts: “Motor Oil (5 gallon limit)”"
+     },
+     "household_chemicals": {
+      "answer": "no",
+      "evidence": "The M.e.t. Hazardous Waste page (https://www.metrecycle.com/hazardous-waste, fetched 2026-12-11): “M.e.t. Centers DO NOT accept Hazardous Waste or Paint.”"
+     },
+     "quantity_limits": {
+      "answer": "yes",
+      "evidence": "The M.e.t. Sand Springs page (https://www.metrecycle.com/sand-springs, fetched 2026-12-11): “Motor Oil (5 gallon limit) Cooking Oil (5 gallon limit)”. The M.e.t. Electronic Waste page (https://www.metrecycle.com/electronic-waste, fetched 2026-12-11): Cannot accept “Items over 50 lbs.”"
+     },
+     "businesses_accepted": {
+      "answer": "not stated by source",
+      "evidence": ""
+     }
+    },
+    "operator": "The Metropolitan Environmental Trust (The M.e.t.); operating agency Show, Inc.",
+    "source_notice": "",
+    "questions_reviewed": "2026-12-11"
+   },
+   {
+    "name": "The M.e.t. Downtown Tulsa Recycling Center",
+    "address": "1101 S. Cincinnati Ave., Tulsa, OK 74119",
+    "hours": "Daily 9am–12pm (the M.e.t. page says drop-offs of acceptable material can be made at any time)",
+    "accepts": "#1 and #2 plastic bottles, plastic bags, glass bottles, newspaper, office paper, magazines, phone books, flattened cardboard, aluminum cans, motor oil (5 gallon limit), cooking oil (5 gallon limit), eyeglasses, batteries (household and auto), electronic waste (free: cameras, computer batteries, towers, copiers/scanners, fax machines, keyboards/mice, laptops, microwaves, phones, printers, power cords, small appliances, UPS systems, VCR/DVD players; monitors and TVs for a fee). Not accepted: air conditioners, large appliances, items over 50 lb, light bulbs, vape devices, refrigerators. M.e.t. centers do not accept hazardous waste or paint",
+    "fees": "Monitors and televisions require a small fee paid online before drop-off; other listed electronics are free",
+    "notes": "The Metropolitan Environmental Trust (The M.e.t.) recycling center on the east side of Cincinnati Ave., south of 11th Street; operating agency A New Leaf. E-waste rules: https://www.metrecycle.com/electronic-waste. M.e.t. centers do not accept hazardous waste or paint (https://www.metrecycle.com/hazardous-waste). M.e.t. office (918) 584-0584",
+    "source": "https://www.metrecycle.com/downtown-tulsa",
+    "checked": "2026-12-11",
+    "slug": "the-met-downtown-tulsa-recycling-center",
+    "questions": {
+     "residents_only": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "id_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "appointment_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "fee_charged": {
+      "answer": "yes",
+      "evidence": "Monitors and TVs — The M.e.t. Electronic Waste page (https://www.metrecycle.com/electronic-waste, fetched 2026-12-11): “Acceptable for a Small Fee: These items are costly to safely dispose of so we require that anyone wishing to drop these items off at one of our centers help cover the cost of disposal by paying online here . • Monitors • Televisions”"
+     },
+     "tires": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "paint": {
+      "answer": "no",
+      "evidence": "The M.e.t. Hazardous Waste page (https://www.metrecycle.com/hazardous-waste, fetched 2026-12-11): “M.e.t. Centers DO NOT accept Hazardous Waste or Paint.”"
+     },
+     "e_waste": {
+      "answer": "yes",
+      "evidence": "The M.e.t. Downtown Tulsa page (https://www.metrecycle.com/downtown-tulsa, fetched 2026-12-11): Accepts: “Electronic Waste”. The M.e.t. Electronic Waste page (https://www.metrecycle.com/electronic-waste, fetched 2026-12-11): “We accept Electronic Waste at our Broken Arrow , Central Tulsa , Claremore , Downtown Tulsa , Glenpool , and Sand Springs recycling centers.”"
+     },
+     "batteries": {
+      "answer": "yes",
+      "evidence": "The M.e.t. Downtown Tulsa page (https://www.metrecycle.com/downtown-tulsa, fetched 2026-12-11): Accepts: “Batteries (household & auto)”"
+     },
+     "motor_oil": {
+      "answer": "yes",
+      "evidence": "The M.e.t. Downtown Tulsa page (https://www.metrecycle.com/downtown-tulsa, fetched 2026-12-11): Accepts: “Motor Oil (5 gallon limit)”"
+     },
+     "household_chemicals": {
+      "answer": "no",
+      "evidence": "The M.e.t. Hazardous Waste page (https://www.metrecycle.com/hazardous-waste, fetched 2026-12-11): “M.e.t. Centers DO NOT accept Hazardous Waste or Paint.”"
+     },
+     "quantity_limits": {
+      "answer": "yes",
+      "evidence": "The M.e.t. Downtown Tulsa page (https://www.metrecycle.com/downtown-tulsa, fetched 2026-12-11): “Motor Oil (5 gallon limit) Cooking Oil (5 gallon limit)”. The M.e.t. Electronic Waste page (https://www.metrecycle.com/electronic-waste, fetched 2026-12-11): Cannot accept “Items over 50 lbs.”"
+     },
+     "businesses_accepted": {
+      "answer": "not stated by source",
+      "evidence": ""
+     }
+    },
+    "operator": "The Metropolitan Environmental Trust (The M.e.t.); operating agency A New Leaf",
+    "source_notice": "",
+    "questions_reviewed": "2026-12-11"
+   },
+   {
+    "name": "The M.e.t. Claremore Recycling Center",
+    "address": "810 W. Ramm Rd., Claremore, OK 74017",
+    "hours": "Mon–Sat 10am–3pm; Sun 12pm–5pm",
+    "accepts": "#1 and #2 plastic bottles, plastic bags, glass bottles, newspaper, office paper, magazines, phone books, flattened cardboard, aluminum and steel cans, motor oil (5 gallon limit), cooking oil (5 gallon limit), eyeglasses, batteries (household and auto), electronic waste (free: cameras, computer batteries, towers, copiers/scanners, fax machines, keyboards/mice, laptops, microwaves, phones, printers, power cords, small appliances, UPS systems, VCR/DVD players; monitors and TVs for a fee). Not accepted: air conditioners, large appliances, items over 50 lb, light bulbs, vape devices, refrigerators. M.e.t. centers do not accept hazardous waste or paint",
+    "fees": "Monitors and televisions require a small fee paid online before drop-off; other listed electronics are free",
+    "notes": "The Metropolitan Environmental Trust (The M.e.t.) recycling center in the Tulsa metro; operating agency Home of Hope. E-waste rules: https://www.metrecycle.com/electronic-waste. M.e.t. centers do not accept hazardous waste or paint (https://www.metrecycle.com/hazardous-waste). M.e.t. office (918) 584-0584",
+    "source": "https://www.metrecycle.com/claremore",
+    "checked": "2026-12-11",
+    "slug": "the-met-claremore-recycling-center",
+    "questions": {
+     "residents_only": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "id_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "appointment_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "fee_charged": {
+      "answer": "yes",
+      "evidence": "Monitors and TVs — The M.e.t. Electronic Waste page (https://www.metrecycle.com/electronic-waste, fetched 2026-12-11): “Acceptable for a Small Fee: These items are costly to safely dispose of so we require that anyone wishing to drop these items off at one of our centers help cover the cost of disposal by paying online here . • Monitors • Televisions”"
+     },
+     "tires": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "paint": {
+      "answer": "no",
+      "evidence": "The M.e.t. Hazardous Waste page (https://www.metrecycle.com/hazardous-waste, fetched 2026-12-11): “M.e.t. Centers DO NOT accept Hazardous Waste or Paint.”"
+     },
+     "e_waste": {
+      "answer": "yes",
+      "evidence": "The M.e.t. Claremore page (https://www.metrecycle.com/claremore, fetched 2026-12-11): Accepts: “Electronic Waste”. The M.e.t. Electronic Waste page (https://www.metrecycle.com/electronic-waste, fetched 2026-12-11): “We accept Electronic Waste at our Broken Arrow , Central Tulsa , Claremore , Downtown Tulsa , Glenpool , and Sand Springs recycling centers.”"
+     },
+     "batteries": {
+      "answer": "yes",
+      "evidence": "The M.e.t. Claremore page (https://www.metrecycle.com/claremore, fetched 2026-12-11): Accepts: “Batteries (household & auto)”"
+     },
+     "motor_oil": {
+      "answer": "yes",
+      "evidence": "The M.e.t. Claremore page (https://www.metrecycle.com/claremore, fetched 2026-12-11): Accepts: “Motor Oil (5 gallon limit)”"
+     },
+     "household_chemicals": {
+      "answer": "no",
+      "evidence": "The M.e.t. Hazardous Waste page (https://www.metrecycle.com/hazardous-waste, fetched 2026-12-11): “M.e.t. Centers DO NOT accept Hazardous Waste or Paint.”"
+     },
+     "quantity_limits": {
+      "answer": "yes",
+      "evidence": "The M.e.t. Claremore page (https://www.metrecycle.com/claremore, fetched 2026-12-11): “Motor Oil (5 gallon limit) Cooking Oil (5 gallon limit)”. The M.e.t. Electronic Waste page (https://www.metrecycle.com/electronic-waste, fetched 2026-12-11): Cannot accept “Items over 50 lbs.”"
+     },
+     "businesses_accepted": {
+      "answer": "not stated by source",
+      "evidence": ""
+     }
+    },
+    "operator": "The Metropolitan Environmental Trust (The M.e.t.); operating agency Home of Hope",
+    "source_notice": "",
+    "questions_reviewed": "2026-12-11"
    }
   ],
   "note": ""
@@ -12892,7 +13212,7 @@
     "fees": "Free",
     "notes": "City of Cleveland residents only",
     "source": "https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste",
-    "checked": "2026-12-10",
+    "checked": "2026-12-11",
     "slug": "carr-center-division-of-waste",
     "questions": {
      "residents_only": {
@@ -12956,7 +13276,7 @@
     "fees": "Free for qualifying resident drop-offs; fee may apply beyond tire/dump limits",
     "notes": "City of Cleveland residents only; proof of residency required for drop-off",
     "source": "https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste",
-    "checked": "2026-12-10",
+    "checked": "2026-12-11",
     "slug": "ridge-road-transfer-station",
     "questions": {
      "residents_only": {
@@ -16548,7 +16868,7 @@
     "fees": "Fees apply to some items (e.g. computers/laptops with hard drives $5, LCD TV $25, CRT TV $28–$35, LCD monitor $10); many items free. Credit or debit cards only (no cash or checks)",
     "notes": "Central Virginia Waste Management Authority (CVWMA) contractor Securis runs this monthly event; CVWMA says it is open to all residents of Central Virginia. Item list and fee table: https://securis.com/events/richmond-recycling-events/",
     "source": "https://cvwma.com/cvwma-locations/henrico-2/",
-    "checked": "2026-12-10",
+    "checked": "2026-12-11",
     "slug": "securis-first-saturday-electronics-recycling-henrico",
     "questions": {
      "residents_only": {
@@ -17508,7 +17828,7 @@
     "fees": "TVs: $28–$40 each depending on type and size (credit/debit card accepted)",
     "notes": "Henrico County electronics recycling and paper shredding event for county residents, hosted by the Henrico County Solid Waste Division (event organizers listed: Henrico County Police Department and Henrico County Public Utilities) and listed on the CVWMA events calendar.",
     "source": "https://cvwma.com/event/henrico-county-e-cycling-and-paper-shredding-event/",
-    "checked": "2026-12-10",
+    "checked": "2026-12-11",
     "slug": "henrico-county-e-cycling-shredding-event-western-government-center",
     "questions": {
      "residents_only": {
@@ -17572,7 +17892,7 @@
     "fees": "Tree recycling and paper shredding free. Electronics: many items free; fees for some (CVWMA event listing): TVs $23–$37 by type and size; monitors $10 LCD, $21 CRT; hard drives $6; cell phones and tablets $6 (removable battery) or $10 (internal battery); printers $5.25 under 25 lb, $16 over 25 lb; floor-model copiers $40. Credit or debit accepted",
     "notes": "City of Richmond Department of Public Works and the Clean City Commission, 18th annual event, for Richmond residents only; no commercial or business items. Fee list also on CVWMA's event page: https://cvwma.com/event/richmonds-bring-one-for-the-chipper/ . AskPublicWorks@rva.gov",
     "source": "https://www.rva.gov/press-releases-and-announcements-public-works/news/bring-one-chipper-richmonds-annual-christmas",
-    "checked": "2026-12-10",
+    "checked": "2026-12-11",
     "slug": "richmond-bring-one-for-the-chipper-e-cycling-event",
     "questions": {
      "residents_only": {

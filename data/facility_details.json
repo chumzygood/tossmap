@@ -3005,7 +3005,7 @@
   "slug": "dpw-special-waste-collection-event-rfk-stadium-lot-8",
   "operator": "not stated by source",
   "source": "https://dpw.dc.gov/specialwaste",
-  "source_checked": "2026-12-10",
+  "source_checked": "2026-12-11",
   "listing_fingerprint": "3cce5280546fd7f5402893d06e443c3764c18a67cf9478d558cfd5acacd92962",
   "questions": {
    "residents_only": {
@@ -3757,7 +3757,7 @@
   "slug": "sisson-street-residential-recycling-center-hhw-days",
   "operator": "not stated by source",
   "source": "https://www.baltimorecity.gov/publicworks/recycling-services/household-hazardous-waste-recycling",
-  "source_checked": "2026-12-10",
+  "source_checked": "2026-12-11",
   "listing_fingerprint": "91aec9ef9615d54b465aca5dcf7e848f8486ea396f7ec7fe6768db7d972d39ea",
   "questions": {
    "residents_only": {
@@ -5795,7 +5795,7 @@
   "slug": "carr-center-division-of-waste",
   "operator": "not stated by source",
   "source": "https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste",
-  "source_checked": "2026-12-10",
+  "source_checked": "2026-12-11",
   "listing_fingerprint": "a82b43ef53a8a0f9dab0b736360e7012ca151d09ae3e6d271888bb5dd88f031f",
   "questions": {
    "residents_only": {
@@ -5853,7 +5853,7 @@
   "slug": "ridge-road-transfer-station",
   "operator": "not stated by source",
   "source": "https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste",
-  "source_checked": "2026-12-10",
+  "source_checked": "2026-12-11",
   "listing_fingerprint": "b151d3e796f34cfb5bcff26658fd3882889dc431e3a6f2ddb735d00569ef3389",
   "questions": {
    "residents_only": {
@@ -9444,7 +9444,7 @@
   "slug": "securis-first-saturday-electronics-recycling-henrico",
   "operator": "Securis (Central Virginia Waste Management Authority electronics recycling contractor)",
   "source": "https://cvwma.com/cvwma-locations/henrico-2/",
-  "source_checked": "2026-12-10",
+  "source_checked": "2026-12-11",
   "listing_fingerprint": "41e328e80782d69b2825b0e6090ec7d97c0835cdd0dd15597c63fbe7acbee7ac",
   "questions": {
    "residents_only": {
@@ -14490,7 +14490,7 @@
   "slug": "the-met-central-tulsa-recycling-center",
   "operator": "The Metropolitan Environmental Trust (The M.e.t.); operating agency Show, Inc.",
   "source": "https://www.metrecycle.com/central-tulsa",
-  "source_checked": "2026-12-02",
+  "source_checked": "2026-12-11",
   "listing_fingerprint": "dcc414e0bc0d44714e01e43be156bec66185d70cf1c3a571806e6c9ba96a96d7",
   "questions": {
    "residents_only": {
@@ -14514,8 +14514,8 @@
     "evidence": ""
    },
    "paint": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "no",
+    "evidence": "The M.e.t. Hazardous Waste page (https://www.metrecycle.com/hazardous-waste, fetched 2026-12-11): “M.e.t. Centers DO NOT accept Hazardous Waste or Paint.”"
    },
    "e_waste": {
     "answer": "yes",
@@ -14530,8 +14530,8 @@
     "evidence": "The M.e.t. Central Tulsa page (https://www.metrecycle.com/central-tulsa, fetched 2026-12-02): Accepts: “Motor Oil (5 gallon limit)”"
    },
    "household_chemicals": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "no",
+    "evidence": "The M.e.t. Hazardous Waste page (https://www.metrecycle.com/hazardous-waste, fetched 2026-12-11): “M.e.t. Centers DO NOT accept Hazardous Waste or Paint.”"
    },
    "quantity_limits": {
     "answer": "yes",
@@ -14542,7 +14542,7 @@
     "evidence": ""
    }
   },
-  "questions_reviewed": "2026-12-02"
+  "questions_reviewed": "2026-12-11"
  },
  "VA|Virginia Beach|Resource Recovery Center (tires & e-cycling)": {
   "slug": "virginia-beach-resource-recovery-center",
@@ -14606,7 +14606,7 @@
   "slug": "henrico-county-e-cycling-shredding-event-western-government-center",
   "operator": "Henrico County Solid Waste Division (organizers listed: Henrico County Police Department and Henrico County Public Utilities)",
   "source": "https://cvwma.com/event/henrico-county-e-cycling-and-paper-shredding-event/",
-  "source_checked": "2026-12-10",
+  "source_checked": "2026-12-11",
   "listing_fingerprint": "7bf0078baa2b21918a89c7c74d67fbe4ffe35eaee24f29af9c72e6169201a4df",
   "questions": {
    "residents_only": {
@@ -15708,7 +15708,7 @@
   "slug": "richmond-bring-one-for-the-chipper-e-cycling-event",
   "operator": "City of Richmond Department of Public Works and Clean City Commission",
   "source": "https://www.rva.gov/press-releases-and-announcements-public-works/news/bring-one-chipper-richmonds-annual-christmas",
-  "source_checked": "2026-12-10",
+  "source_checked": "2026-12-11",
   "listing_fingerprint": "7c34d31d4e67523857bd7810dc7b31a0260334a079b4ebb975ee10dfd4b62052",
   "questions": {
    "residents_only": {
@@ -16056,7 +16056,7 @@
   "slug": "swalco-gurnee-household-chemical-waste-drop-off",
   "operator": "Solid Waste Agency of Lake County (SWALCO)",
   "source": "https://www.swalco.org/165/Household-Chemical-Waste-HCW",
-  "source_checked": "2026-12-10",
+  "source_checked": "2026-12-11",
   "listing_fingerprint": "689954b1fb3ffbd36c8aa08fcf76632ffbef33a4bad44e5dc739c77d90402cf4",
   "questions": {
    "residents_only": {
@@ -17095,5 +17095,295 @@
    }
   },
   "questions_reviewed": "2026-12-10"
+ },
+ "TN|Memphis|Farrisview Convenience Center": {
+  "slug": "farrisview-convenience-center",
+  "operator": "City of Memphis Solid Waste Management Division",
+  "source": "https://memphistn.gov/convenience-center-locations-solid-waste/",
+  "source_checked": "2026-12-11",
+  "listing_fingerprint": "4f774b9ba549fc65848fe42bda59f9a259537b3cdd24e5b31db744d7afec2e0c",
+  "questions": {
+   "residents_only": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "id_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "appointment_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "fee_charged": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "tires": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "paint": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "e_waste": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "batteries": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "motor_oil": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "household_chemicals": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "quantity_limits": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "businesses_accepted": {
+    "answer": "not stated by source",
+    "evidence": ""
+   }
+  },
+  "questions_reviewed": "2026-12-11"
+ },
+ "OK|Tulsa|The M.e.t. Broken Arrow Recycling Center": {
+  "slug": "the-met-broken-arrow-recycling-center",
+  "operator": "The Metropolitan Environmental Trust (The M.e.t.); operating agency Show, Inc.",
+  "source": "https://www.metrecycle.com/broken-arrow",
+  "source_checked": "2026-12-11",
+  "listing_fingerprint": "2c69a8bcc4bf93dd359d16f7f903b493ee0d136f1f4f6e32aaa6ebee868021f6",
+  "questions": {
+   "residents_only": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "id_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "appointment_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "fee_charged": {
+    "answer": "yes",
+    "evidence": "Monitors and TVs — The M.e.t. Electronic Waste page (https://www.metrecycle.com/electronic-waste, fetched 2026-12-11): “Acceptable for a Small Fee: These items are costly to safely dispose of so we require that anyone wishing to drop these items off at one of our centers help cover the cost of disposal by paying online here . • Monitors • Televisions”"
+   },
+   "tires": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "paint": {
+    "answer": "no",
+    "evidence": "The M.e.t. Hazardous Waste page (https://www.metrecycle.com/hazardous-waste, fetched 2026-12-11): “M.e.t. Centers DO NOT accept Hazardous Waste or Paint.”"
+   },
+   "e_waste": {
+    "answer": "yes",
+    "evidence": "The M.e.t. Broken Arrow page (https://www.metrecycle.com/broken-arrow, fetched 2026-12-11): Accepts: “Electronic Waste”. The M.e.t. Electronic Waste page (https://www.metrecycle.com/electronic-waste, fetched 2026-12-11): “We accept Electronic Waste at our Broken Arrow , Central Tulsa , Claremore , Downtown Tulsa , Glenpool , and Sand Springs recycling centers.”"
+   },
+   "batteries": {
+    "answer": "yes",
+    "evidence": "The M.e.t. Broken Arrow page (https://www.metrecycle.com/broken-arrow, fetched 2026-12-11): Accepts: “Batteries (household & auto)”"
+   },
+   "motor_oil": {
+    "answer": "yes",
+    "evidence": "The M.e.t. Broken Arrow page (https://www.metrecycle.com/broken-arrow, fetched 2026-12-11): Accepts: “Motor Oil (5 gallon limit)”"
+   },
+   "household_chemicals": {
+    "answer": "no",
+    "evidence": "The M.e.t. Hazardous Waste page (https://www.metrecycle.com/hazardous-waste, fetched 2026-12-11): “M.e.t. Centers DO NOT accept Hazardous Waste or Paint.”"
+   },
+   "quantity_limits": {
+    "answer": "yes",
+    "evidence": "The M.e.t. Broken Arrow page (https://www.metrecycle.com/broken-arrow, fetched 2026-12-11): “Motor Oil (5 gallon limit) Cooking Oil (5 gallon limit)”. The M.e.t. Electronic Waste page (https://www.metrecycle.com/electronic-waste, fetched 2026-12-11): Cannot accept “Items over 50 lbs.”"
+   },
+   "businesses_accepted": {
+    "answer": "not stated by source",
+    "evidence": ""
+   }
+  },
+  "questions_reviewed": "2026-12-11"
+ },
+ "OK|Tulsa|The M.e.t. Sand Springs Recycling Center": {
+  "slug": "the-met-sand-springs-recycling-center",
+  "operator": "The Metropolitan Environmental Trust (The M.e.t.); operating agency Show, Inc.",
+  "source": "https://www.metrecycle.com/sand-springs",
+  "source_checked": "2026-12-11",
+  "listing_fingerprint": "3aaeb5d56b3e57a4e2181343eb8715f200cfa757ccfeffc4006c7f53df8f6bc4",
+  "questions": {
+   "residents_only": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "id_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "appointment_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "fee_charged": {
+    "answer": "yes",
+    "evidence": "Monitors and TVs — The M.e.t. Electronic Waste page (https://www.metrecycle.com/electronic-waste, fetched 2026-12-11): “Acceptable for a Small Fee: These items are costly to safely dispose of so we require that anyone wishing to drop these items off at one of our centers help cover the cost of disposal by paying online here . • Monitors • Televisions”"
+   },
+   "tires": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "paint": {
+    "answer": "no",
+    "evidence": "The M.e.t. Hazardous Waste page (https://www.metrecycle.com/hazardous-waste, fetched 2026-12-11): “M.e.t. Centers DO NOT accept Hazardous Waste or Paint.”"
+   },
+   "e_waste": {
+    "answer": "yes",
+    "evidence": "The M.e.t. Sand Springs page (https://www.metrecycle.com/sand-springs, fetched 2026-12-11): Accepts: “Electronic Waste”. The M.e.t. Electronic Waste page (https://www.metrecycle.com/electronic-waste, fetched 2026-12-11): “We accept Electronic Waste at our Broken Arrow , Central Tulsa , Claremore , Downtown Tulsa , Glenpool , and Sand Springs recycling centers.”"
+   },
+   "batteries": {
+    "answer": "yes",
+    "evidence": "The M.e.t. Sand Springs page (https://www.metrecycle.com/sand-springs, fetched 2026-12-11): Accepts: “Batteries (household & auto)”"
+   },
+   "motor_oil": {
+    "answer": "yes",
+    "evidence": "The M.e.t. Sand Springs page (https://www.metrecycle.com/sand-springs, fetched 2026-12-11): Accepts: “Motor Oil (5 gallon limit)”"
+   },
+   "household_chemicals": {
+    "answer": "no",
+    "evidence": "The M.e.t. Hazardous Waste page (https://www.metrecycle.com/hazardous-waste, fetched 2026-12-11): “M.e.t. Centers DO NOT accept Hazardous Waste or Paint.”"
+   },
+   "quantity_limits": {
+    "answer": "yes",
+    "evidence": "The M.e.t. Sand Springs page (https://www.metrecycle.com/sand-springs, fetched 2026-12-11): “Motor Oil (5 gallon limit) Cooking Oil (5 gallon limit)”. The M.e.t. Electronic Waste page (https://www.metrecycle.com/electronic-waste, fetched 2026-12-11): Cannot accept “Items over 50 lbs.”"
+   },
+   "businesses_accepted": {
+    "answer": "not stated by source",
+    "evidence": ""
+   }
+  },
+  "questions_reviewed": "2026-12-11"
+ },
+ "OK|Tulsa|The M.e.t. Downtown Tulsa Recycling Center": {
+  "slug": "the-met-downtown-tulsa-recycling-center",
+  "operator": "The Metropolitan Environmental Trust (The M.e.t.); operating agency A New Leaf",
+  "source": "https://www.metrecycle.com/downtown-tulsa",
+  "source_checked": "2026-12-11",
+  "listing_fingerprint": "2f86078ad0ce044c5ea00af3cee47400f8a77203e81e22fb3540b58e11101964",
+  "questions": {
+   "residents_only": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "id_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "appointment_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "fee_charged": {
+    "answer": "yes",
+    "evidence": "Monitors and TVs — The M.e.t. Electronic Waste page (https://www.metrecycle.com/electronic-waste, fetched 2026-12-11): “Acceptable for a Small Fee: These items are costly to safely dispose of so we require that anyone wishing to drop these items off at one of our centers help cover the cost of disposal by paying online here . • Monitors • Televisions”"
+   },
+   "tires": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "paint": {
+    "answer": "no",
+    "evidence": "The M.e.t. Hazardous Waste page (https://www.metrecycle.com/hazardous-waste, fetched 2026-12-11): “M.e.t. Centers DO NOT accept Hazardous Waste or Paint.”"
+   },
+   "e_waste": {
+    "answer": "yes",
+    "evidence": "The M.e.t. Downtown Tulsa page (https://www.metrecycle.com/downtown-tulsa, fetched 2026-12-11): Accepts: “Electronic Waste”. The M.e.t. Electronic Waste page (https://www.metrecycle.com/electronic-waste, fetched 2026-12-11): “We accept Electronic Waste at our Broken Arrow , Central Tulsa , Claremore , Downtown Tulsa , Glenpool , and Sand Springs recycling centers.”"
+   },
+   "batteries": {
+    "answer": "yes",
+    "evidence": "The M.e.t. Downtown Tulsa page (https://www.metrecycle.com/downtown-tulsa, fetched 2026-12-11): Accepts: “Batteries (household & auto)”"
+   },
+   "motor_oil": {
+    "answer": "yes",
+    "evidence": "The M.e.t. Downtown Tulsa page (https://www.metrecycle.com/downtown-tulsa, fetched 2026-12-11): Accepts: “Motor Oil (5 gallon limit)”"
+   },
+   "household_chemicals": {
+    "answer": "no",
+    "evidence": "The M.e.t. Hazardous Waste page (https://www.metrecycle.com/hazardous-waste, fetched 2026-12-11): “M.e.t. Centers DO NOT accept Hazardous Waste or Paint.”"
+   },
+   "quantity_limits": {
+    "answer": "yes",
+    "evidence": "The M.e.t. Downtown Tulsa page (https://www.metrecycle.com/downtown-tulsa, fetched 2026-12-11): “Motor Oil (5 gallon limit) Cooking Oil (5 gallon limit)”. The M.e.t. Electronic Waste page (https://www.metrecycle.com/electronic-waste, fetched 2026-12-11): Cannot accept “Items over 50 lbs.”"
+   },
+   "businesses_accepted": {
+    "answer": "not stated by source",
+    "evidence": ""
+   }
+  },
+  "questions_reviewed": "2026-12-11"
+ },
+ "OK|Tulsa|The M.e.t. Claremore Recycling Center": {
+  "slug": "the-met-claremore-recycling-center",
+  "operator": "The Metropolitan Environmental Trust (The M.e.t.); operating agency Home of Hope",
+  "source": "https://www.metrecycle.com/claremore",
+  "source_checked": "2026-12-11",
+  "listing_fingerprint": "f1910517d192cbc2d084864f2505527e8ac261721742a34a4e56b00d8ae856c9",
+  "questions": {
+   "residents_only": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "id_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "appointment_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "fee_charged": {
+    "answer": "yes",
+    "evidence": "Monitors and TVs — The M.e.t. Electronic Waste page (https://www.metrecycle.com/electronic-waste, fetched 2026-12-11): “Acceptable for a Small Fee: These items are costly to safely dispose of so we require that anyone wishing to drop these items off at one of our centers help cover the cost of disposal by paying online here . • Monitors • Televisions”"
+   },
+   "tires": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "paint": {
+    "answer": "no",
+    "evidence": "The M.e.t. Hazardous Waste page (https://www.metrecycle.com/hazardous-waste, fetched 2026-12-11): “M.e.t. Centers DO NOT accept Hazardous Waste or Paint.”"
+   },
+   "e_waste": {
+    "answer": "yes",
+    "evidence": "The M.e.t. Claremore page (https://www.metrecycle.com/claremore, fetched 2026-12-11): Accepts: “Electronic Waste”. The M.e.t. Electronic Waste page (https://www.metrecycle.com/electronic-waste, fetched 2026-12-11): “We accept Electronic Waste at our Broken Arrow , Central Tulsa , Claremore , Downtown Tulsa , Glenpool , and Sand Springs recycling centers.”"
+   },
+   "batteries": {
+    "answer": "yes",
+    "evidence": "The M.e.t. Claremore page (https://www.metrecycle.com/claremore, fetched 2026-12-11): Accepts: “Batteries (household & auto)”"
+   },
+   "motor_oil": {
+    "answer": "yes",
+    "evidence": "The M.e.t. Claremore page (https://www.metrecycle.com/claremore, fetched 2026-12-11): Accepts: “Motor Oil (5 gallon limit)”"
+   },
+   "household_chemicals": {
+    "answer": "no",
+    "evidence": "The M.e.t. Hazardous Waste page (https://www.metrecycle.com/hazardous-waste, fetched 2026-12-11): “M.e.t. Centers DO NOT accept Hazardous Waste or Paint.”"
+   },
+   "quantity_limits": {
+    "answer": "yes",
+    "evidence": "The M.e.t. Claremore page (https://www.metrecycle.com/claremore, fetched 2026-12-11): “Motor Oil (5 gallon limit) Cooking Oil (5 gallon limit)”. The M.e.t. Electronic Waste page (https://www.metrecycle.com/electronic-waste, fetched 2026-12-11): Cannot accept “Items over 50 lbs.”"
+   },
+   "businesses_accepted": {
+    "answer": "not stated by source",
+    "evidence": ""
+   }
+  },
+  "questions_reviewed": "2026-12-11"
  }
 }
