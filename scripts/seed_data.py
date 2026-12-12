@@ -1601,6 +1601,44 @@ for m in M:
     for f in m["facilities"]:
         if f["name"] in REVERIFIED11: f["checked"]=D11
 
+# --- Dec 12 2026 daily pass additions (each verified against cited official source on 2026-12-12) ---
+D12b="2026-12-12"
+WTIRE="https://www.wake.gov/departments-government/solid-waste-management/facilities/scrap-tire-recycling"
+wtacc="Whole, clean scrap tires removed from the rim, generated in Wake County. Not accepted: cut tires, tires with rims, construction equipment tracks, oversized farm or construction equipment tires, tires from tire dumps or cleanups, tires bought or sold outside North Carolina"
+wtfee="Free for Wake County residents"
+wtnote=("Wake County Solid Waste Management scrap tire facility for residents and businesses. Residents dropping off more than 5 tires must complete Part 1 of the NC Scrap Tire Certification Form; "
+  "tire retailers, collectors, processors and haulers must bring a completed NC Scrap Tire Certification Form (and in some cases an E-500G form). Wake County Solid Waste 919-856-7400")
+add("Raleigh",
+  F("North Wake Scrap Tire Facility","9033 Deponie Drive, Raleigh, NC 27614","Mon–Sat 8am–4pm",WTIRE,wtacc,wtfee,
+    wtnote+". The County page also lists this site as 9031 Deponie Drive in its residents section",D12b),
+  F("South Wake Scrap Tire Facility","6160 Old Smithfield Road, Apex, NC 27539","Mon–Sat 8am–4pm",WTIRE,wtacc,wtfee,wtnote,D12b))
+add("Salt Lake City",
+  F("Salt Lake Valley Landfill (residential tire drop-off)","6030 W. California Ave. (1300 S.), Salt Lake City, UT 84104",
+    "Mon–Sat 7am–5pm; closed Sundays, New Year's Day, Thanksgiving Day and Christmas Day",
+    "https://www.saltlakecounty.gov/landfill/pricing/",
+    "Tires from residential customers, placed in the designated tire recycling pile in the Citizens Unloading area. Not accepted: tires from waste tire transporters or commercial operations, tires larger than semi-truck tires, off-road equipment tires. The landfill also takes self-hauled municipal solid waste and has residential recycling bins",
+    "$4 per tire, 12 tires max per load; other loads $17 flat rate (cars, SUVs, pickups, hand-unloaded trailers) or by the ton",
+    "Salt Lake County landfill; tires are residential only (no businesses). All loads must be securely covered or an extra fee equal to the disposal price applies. Household hazardous waste, computers, TVs and paint go to the separate HHW facility at the same site. 385-468-6370. Hours: https://www.saltlakecounty.gov/landfill/",D12b))
+SBPW="https://sbpg.net/171/Public-Works"
+sbacc="Residential dump site (the Parish Public Works page does not list accepted materials; call before bringing tires, electronics or chemicals)"
+sbnote="One of St. Bernard Parish's two public dump sites, listed on the Parish Department of Public Works page. Public Works 504-278-4300"
+add("New Orleans",
+  F("St. Bernard Parish Paris Road Dump Site","5120 Paris Rd., Chalmette, LA","Daily 7am–3:45pm",SBPW,sbacc,"",sbnote+" (the other is at the E.J. Gore Pump Station, 7701 E. Judge Perez Dr.)",D12b),
+  F("St. Bernard Parish E.J. Gore Pump Station Dump Site","7701 E. Judge Perez Dr., St. Bernard Parish, LA","Daily 7am–3:45pm",SBPW,sbacc,"",sbnote+" (the other is at 5120 Paris Rd. in Chalmette)",D12b))
+# Source-confirmed update (2026-12-12): El Paso Collection Stations page lists the Northeast station at 9171 Stahala Dr, El Paso, TX 79924 (was 4501 Hondo Pass Dr),
+# and states residents only (no commercial businesses or contractors) and a 5-gallon monthly paint/motor-oil limit (answers filled for all five stations).
+for m in M:
+    for f in m["facilities"]:
+        if f["name"]=="Citizen Collection Station – Northeast": f["address"]="9171 Stahala Dr, El Paso, TX 79924"
+# Re-verified against the official pages on 2026-12-12: DC Dec 12 (DPW page + Eventbrite collection shows it as "Today", only upcoming event; it is a past event from Dec 13),
+# Henrico Dec 12 (CVWMA event page, today), Bring One for the Chipper Jan 9 2027 (CVWMA event page + rva.gov press release), Cleveland first-Friday HHW (City page, no specific next date),
+# Securis (published schedule still 2026 only; held text unchanged), Baltimore Sisson (City page still lists Aug–Dec 2026 only; held text unchanged),
+# SWALCO (HCW page still says twice a month except December; listing unchanged). Also the five El Paso Citizen Collection Stations (answers filled from the City page).
+REVERIFIED12D=REVERIFIED09|{f"Citizen Collection Station – {n}" for n in ["Northeast","Central","Westside","Mission Valley","Eastside"]}
+for m in M:
+    for f in m["facilities"]:
+        if f["name"] in REVERIFIED12D: f["checked"]=D12b
+
 # Stable facility URLs and reviewed answers live in a separate source-backed seed file.
 # A changed listing invalidates old answers instead of silently carrying them forward.
 import hashlib, re

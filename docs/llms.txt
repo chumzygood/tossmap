@@ -1,8 +1,8 @@
 # TossMap
 
-> Every TossMap listing is verified against an official government or facility-operator source. Each of the 300 sites includes that source link and a last-checked date. The data is unique because it is a source-backed, dated record — not an unverified aggregate. TossMap does not operate the listed facilities.
+> Every TossMap listing is verified against an official government or facility-operator source. Each of the 305 sites includes that source link and a last-checked date. The data is unique because it is a source-backed, dated record — not an unverified aggregate. TossMap does not operate the listed facilities.
 
-TossMap lists 300 drop-off sites across 54 US metro areas in 31 states. Listings include accepted materials, addresses, hours, fees and eligibility notes when the official source provides them. Rules and hours can change. Confirm with the linked operator before driving; a listing does not guarantee acceptance, availability or free service. Do not treat household waste listings as permission to bring commercial waste.
+TossMap lists 305 drop-off sites across 54 US metro areas in 31 states. Listings include accepted materials, addresses, hours, fees and eligibility notes when the official source provides them. Rules and hours can change. Confirm with the linked operator before driving; a listing does not guarantee acceptance, availability or free service. Do not treat household waste listings as permission to bring commercial waste.
 
 A complete plain-text dump of every listing is in [llms-full.txt](https://tossmap.com/llms-full.txt).
 API for agents: https://api.tossmap.com/llms.txt — paid per call in USDC via x402; free coverage checks and 3 free searches/day. After that, searches cost $0.01, facility records $0.005, and the full dataset snapshot $2. A one-city snapshot costs $0.25 at GET https://api.tossmap.com/v1/snapshot/{metro} and returns every listing for one metro. Metro slugs are listed at https://api.tossmap.com/v1/coverage.
@@ -12,7 +12,7 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 - [Cities and materials](https://tossmap.com/): directory index
 - [Paint](https://tossmap.com/paint/): 177 official listings in 51 metro areas
 - [Electronics (e-waste)](https://tossmap.com/e-waste/): 195 official listings in 47 metro areas
-- [Tires](https://tossmap.com/tires/): 165 official listings in 41 metro areas
+- [Tires](https://tossmap.com/tires/): 168 official listings in 43 metro areas
 - [Batteries](https://tossmap.com/batteries/): 196 official listings in 54 metro areas
 - [Motor oil](https://tossmap.com/motor-oil/): 154 official listings in 45 metro areas
 - [Household chemicals](https://tossmap.com/household-chemicals/): 162 official listings in 49 metro areas
@@ -254,6 +254,8 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 - [Jefferson Parish Landfill (Citizens' Dump Area) — New Orleans, LA](https://tossmap.com/la/new-orleans/jefferson-parish-landfill-citizens-dump-area/)
 - [Liberty Tire Recycling – New Orleans (formerly Colt Scrap Tire Center) — New Orleans, LA](https://tossmap.com/la/new-orleans/liberty-tire-recycling-new-orleans/)
 - [Kenner Drop-Off Site for Bulk Waste — New Orleans, LA](https://tossmap.com/la/new-orleans/kenner-drop-off-site-for-bulk-waste/)
+- [St. Bernard Parish Paris Road Dump Site — New Orleans, LA](https://tossmap.com/la/new-orleans/st-bernard-parish-paris-road-dump-site/)
+- [St. Bernard Parish E.J. Gore Pump Station Dump Site — New Orleans, LA](https://tossmap.com/la/new-orleans/st-bernard-parish-ej-gore-pump-station-dump-site/)
 - [DSNY Special Waste Drop-Off – Bronx — New York, NY](https://tossmap.com/ny/new-york/dsny-special-waste-drop-off-bronx/)
 - [DSNY Special Waste Drop-Off – Brooklyn — New York, NY](https://tossmap.com/ny/new-york/dsny-special-waste-drop-off-brooklyn/)
 - [DSNY Special Waste Drop-Off – Manhattan — New York, NY](https://tossmap.com/ny/new-york/dsny-special-waste-drop-off-manhattan/)
@@ -291,6 +293,8 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 - [North Wake Multi-Material Recycling Facility — Raleigh, NC](https://tossmap.com/nc/raleigh/north-wake-multi-material-recycling-facility/)
 - [South Wake Multi-Material Recycling Facility — Raleigh, NC](https://tossmap.com/nc/raleigh/south-wake-multi-material-recycling-facility/)
 - [East Wake Multi-Material Recycling Facility — Raleigh, NC](https://tossmap.com/nc/raleigh/east-wake-multi-material-recycling-facility/)
+- [North Wake Scrap Tire Facility — Raleigh, NC](https://tossmap.com/nc/raleigh/north-wake-scrap-tire-facility/)
+- [South Wake Scrap Tire Facility — Raleigh, NC](https://tossmap.com/nc/raleigh/south-wake-scrap-tire-facility/)
 - [East Richmond Road Convenience Center — Richmond, VA](https://tossmap.com/va/richmond/east-richmond-road-convenience-center/)
 - [Richmond Southside Transfer Station — Richmond, VA](https://tossmap.com/va/richmond/richmond-southside-transfer-station/)
 - [Henrico Springfield Road Public Use Area (West End) — Richmond, VA](https://tossmap.com/va/richmond/henrico-springfield-road-public-use-area-west-end/)
@@ -330,6 +334,7 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 - [Salt Lake County HHW Collection Center — Salt Lake City, UT](https://tossmap.com/ut/salt-lake-city/salt-lake-county-hhw-collection-center/)
 - [Trans-Jordan Landfill HHW — Salt Lake City, UT](https://tossmap.com/ut/salt-lake-city/trans-jordan-landfill-hhw/)
 - [Salt Lake Valley Landfill HHW — Salt Lake City, UT](https://tossmap.com/ut/salt-lake-city/salt-lake-valley-landfill-hhw/)
+- [Salt Lake Valley Landfill (residential tire drop-off) — Salt Lake City, UT](https://tossmap.com/ut/salt-lake-city/salt-lake-valley-landfill-tire-drop-off/)
 - [Household Hazardous Waste Drop-Off Center — San Antonio, TX](https://tossmap.com/tx/san-antonio/household-hazardous-waste-drop-off-center/)
 - [Bulky Waste Collection Center – Bitters — San Antonio, TX](https://tossmap.com/tx/san-antonio/bulky-waste-collection-center-bitters/)
 - [Bulky Waste Collection Center – Frio City Road — San Antonio, TX](https://tossmap.com/tx/san-antonio/bulky-waste-collection-center-frio-city-road/)

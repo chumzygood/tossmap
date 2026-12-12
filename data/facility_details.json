@@ -3005,7 +3005,7 @@
   "slug": "dpw-special-waste-collection-event-rfk-stadium-lot-8",
   "operator": "not stated by source",
   "source": "https://dpw.dc.gov/specialwaste",
-  "source_checked": "2026-12-11",
+  "source_checked": "2026-12-12",
   "listing_fingerprint": "3cce5280546fd7f5402893d06e443c3764c18a67cf9478d558cfd5acacd92962",
   "questions": {
    "residents_only": {
@@ -3757,7 +3757,7 @@
   "slug": "sisson-street-residential-recycling-center-hhw-days",
   "operator": "not stated by source",
   "source": "https://www.baltimorecity.gov/publicworks/recycling-services/household-hazardous-waste-recycling",
-  "source_checked": "2026-12-11",
+  "source_checked": "2026-12-12",
   "listing_fingerprint": "91aec9ef9615d54b465aca5dcf7e848f8486ea396f7ec7fe6768db7d972d39ea",
   "questions": {
    "residents_only": {
@@ -5448,12 +5448,12 @@
   "slug": "citizen-collection-station-northeast",
   "operator": "not stated by source",
   "source": "https://www.elpasotexas.gov/environmental-services/collection-stations/",
-  "source_checked": "2026-11-02",
+  "source_checked": "2026-12-12",
   "listing_fingerprint": "fa27d75908b5a9a0440485d73d1862c1455d43bdae0e55ae5496f21065590751",
   "questions": {
    "residents_only": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "City of El Paso Collection Stations page (https://www.elpasotexas.gov/environmental-services/collection-stations/, fetched 2026-12-12): “El Paso residents (no commercial businesses or contractors) can dispose of trash, household hazardous waste, recyclables, and bulky items at any of the City’s five Citizen Collection Stations.”"
    },
    "id_required": {
     "answer": "yes",
@@ -5492,26 +5492,26 @@
     "evidence": "Household hazardous waste (paint, chemicals, pesticides, automotive fluids, batteries, bulbs)"
    },
    "quantity_limits": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "City of El Paso Collection Stations page (https://www.elpasotexas.gov/environmental-services/collection-stations/, fetched 2026-12-12): “A maximum of 5 gallons of paint and motor oil is permitted per month. Residents are limited to four visits per month.”"
    },
    "businesses_accepted": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "no",
+    "evidence": "City of El Paso Collection Stations page (https://www.elpasotexas.gov/environmental-services/collection-stations/, fetched 2026-12-12): “El Paso residents (no commercial businesses or contractors) can dispose of trash, household hazardous waste, recyclables, and bulky items at any of the City’s five Citizen Collection Stations.”"
    }
   },
-  "questions_reviewed": "2026-11-10"
+  "questions_reviewed": "2026-12-12"
  },
  "TX|El Paso|Citizen Collection Station – Central": {
   "slug": "citizen-collection-station-central",
   "operator": "not stated by source",
   "source": "https://www.elpasotexas.gov/environmental-services/collection-stations/",
-  "source_checked": "2026-11-02",
+  "source_checked": "2026-12-12",
   "listing_fingerprint": "fa27d75908b5a9a0440485d73d1862c1455d43bdae0e55ae5496f21065590751",
   "questions": {
    "residents_only": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "City of El Paso Collection Stations page (https://www.elpasotexas.gov/environmental-services/collection-stations/, fetched 2026-12-12): “El Paso residents (no commercial businesses or contractors) can dispose of trash, household hazardous waste, recyclables, and bulky items at any of the City’s five Citizen Collection Stations.”"
    },
    "id_required": {
     "answer": "yes",
@@ -5550,26 +5550,26 @@
     "evidence": "Household hazardous waste (paint, chemicals, pesticides, automotive fluids, batteries, bulbs)"
    },
    "quantity_limits": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "City of El Paso Collection Stations page (https://www.elpasotexas.gov/environmental-services/collection-stations/, fetched 2026-12-12): “A maximum of 5 gallons of paint and motor oil is permitted per month. Residents are limited to four visits per month.”"
    },
    "businesses_accepted": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "no",
+    "evidence": "City of El Paso Collection Stations page (https://www.elpasotexas.gov/environmental-services/collection-stations/, fetched 2026-12-12): “El Paso residents (no commercial businesses or contractors) can dispose of trash, household hazardous waste, recyclables, and bulky items at any of the City’s five Citizen Collection Stations.”"
    }
   },
-  "questions_reviewed": "2026-11-10"
+  "questions_reviewed": "2026-12-12"
  },
  "TX|El Paso|Citizen Collection Station – Westside": {
   "slug": "citizen-collection-station-westside",
   "operator": "not stated by source",
   "source": "https://www.elpasotexas.gov/environmental-services/collection-stations/",
-  "source_checked": "2026-11-02",
+  "source_checked": "2026-12-12",
   "listing_fingerprint": "fa27d75908b5a9a0440485d73d1862c1455d43bdae0e55ae5496f21065590751",
   "questions": {
    "residents_only": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "City of El Paso Collection Stations page (https://www.elpasotexas.gov/environmental-services/collection-stations/, fetched 2026-12-12): “El Paso residents (no commercial businesses or contractors) can dispose of trash, household hazardous waste, recyclables, and bulky items at any of the City’s five Citizen Collection Stations.”"
    },
    "id_required": {
     "answer": "yes",
@@ -5608,26 +5608,26 @@
     "evidence": "Household hazardous waste (paint, chemicals, pesticides, automotive fluids, batteries, bulbs)"
    },
    "quantity_limits": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "City of El Paso Collection Stations page (https://www.elpasotexas.gov/environmental-services/collection-stations/, fetched 2026-12-12): “A maximum of 5 gallons of paint and motor oil is permitted per month. Residents are limited to four visits per month.”"
    },
    "businesses_accepted": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "no",
+    "evidence": "City of El Paso Collection Stations page (https://www.elpasotexas.gov/environmental-services/collection-stations/, fetched 2026-12-12): “El Paso residents (no commercial businesses or contractors) can dispose of trash, household hazardous waste, recyclables, and bulky items at any of the City’s five Citizen Collection Stations.”"
    }
   },
-  "questions_reviewed": "2026-11-10"
+  "questions_reviewed": "2026-12-12"
  },
  "TX|El Paso|Citizen Collection Station – Mission Valley": {
   "slug": "citizen-collection-station-mission-valley",
   "operator": "not stated by source",
   "source": "https://www.elpasotexas.gov/environmental-services/collection-stations/",
-  "source_checked": "2026-11-02",
+  "source_checked": "2026-12-12",
   "listing_fingerprint": "fa27d75908b5a9a0440485d73d1862c1455d43bdae0e55ae5496f21065590751",
   "questions": {
    "residents_only": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "City of El Paso Collection Stations page (https://www.elpasotexas.gov/environmental-services/collection-stations/, fetched 2026-12-12): “El Paso residents (no commercial businesses or contractors) can dispose of trash, household hazardous waste, recyclables, and bulky items at any of the City’s five Citizen Collection Stations.”"
    },
    "id_required": {
     "answer": "yes",
@@ -5666,26 +5666,26 @@
     "evidence": "Household hazardous waste (paint, chemicals, pesticides, automotive fluids, batteries, bulbs)"
    },
    "quantity_limits": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "City of El Paso Collection Stations page (https://www.elpasotexas.gov/environmental-services/collection-stations/, fetched 2026-12-12): “A maximum of 5 gallons of paint and motor oil is permitted per month. Residents are limited to four visits per month.”"
    },
    "businesses_accepted": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "no",
+    "evidence": "City of El Paso Collection Stations page (https://www.elpasotexas.gov/environmental-services/collection-stations/, fetched 2026-12-12): “El Paso residents (no commercial businesses or contractors) can dispose of trash, household hazardous waste, recyclables, and bulky items at any of the City’s five Citizen Collection Stations.”"
    }
   },
-  "questions_reviewed": "2026-11-10"
+  "questions_reviewed": "2026-12-12"
  },
  "TX|El Paso|Citizen Collection Station – Eastside": {
   "slug": "citizen-collection-station-eastside",
   "operator": "not stated by source",
   "source": "https://www.elpasotexas.gov/environmental-services/collection-stations/",
-  "source_checked": "2026-11-02",
+  "source_checked": "2026-12-12",
   "listing_fingerprint": "fa27d75908b5a9a0440485d73d1862c1455d43bdae0e55ae5496f21065590751",
   "questions": {
    "residents_only": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "City of El Paso Collection Stations page (https://www.elpasotexas.gov/environmental-services/collection-stations/, fetched 2026-12-12): “El Paso residents (no commercial businesses or contractors) can dispose of trash, household hazardous waste, recyclables, and bulky items at any of the City’s five Citizen Collection Stations.”"
    },
    "id_required": {
     "answer": "yes",
@@ -5724,15 +5724,15 @@
     "evidence": "Household hazardous waste (paint, chemicals, pesticides, automotive fluids, batteries, bulbs)"
    },
    "quantity_limits": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "City of El Paso Collection Stations page (https://www.elpasotexas.gov/environmental-services/collection-stations/, fetched 2026-12-12): “A maximum of 5 gallons of paint and motor oil is permitted per month. Residents are limited to four visits per month.”"
    },
    "businesses_accepted": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "no",
+    "evidence": "City of El Paso Collection Stations page (https://www.elpasotexas.gov/environmental-services/collection-stations/, fetched 2026-12-12): “El Paso residents (no commercial businesses or contractors) can dispose of trash, household hazardous waste, recyclables, and bulky items at any of the City’s five Citizen Collection Stations.”"
    }
   },
-  "questions_reviewed": "2026-11-10"
+  "questions_reviewed": "2026-12-12"
  },
  "OH|Cincinnati|Cincinnati Recycling & Reuse Hub": {
   "slug": "cincinnati-recycling-reuse-hub",
@@ -5795,7 +5795,7 @@
   "slug": "carr-center-division-of-waste",
   "operator": "not stated by source",
   "source": "https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste",
-  "source_checked": "2026-12-11",
+  "source_checked": "2026-12-12",
   "listing_fingerprint": "a82b43ef53a8a0f9dab0b736360e7012ca151d09ae3e6d271888bb5dd88f031f",
   "questions": {
    "residents_only": {
@@ -5853,7 +5853,7 @@
   "slug": "ridge-road-transfer-station",
   "operator": "not stated by source",
   "source": "https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste",
-  "source_checked": "2026-12-11",
+  "source_checked": "2026-12-12",
   "listing_fingerprint": "b151d3e796f34cfb5bcff26658fd3882889dc431e3a6f2ddb735d00569ef3389",
   "questions": {
    "residents_only": {
@@ -9444,7 +9444,7 @@
   "slug": "securis-first-saturday-electronics-recycling-henrico",
   "operator": "Securis (Central Virginia Waste Management Authority electronics recycling contractor)",
   "source": "https://cvwma.com/cvwma-locations/henrico-2/",
-  "source_checked": "2026-12-11",
+  "source_checked": "2026-12-12",
   "listing_fingerprint": "41e328e80782d69b2825b0e6090ec7d97c0835cdd0dd15597c63fbe7acbee7ac",
   "questions": {
    "residents_only": {
@@ -14606,7 +14606,7 @@
   "slug": "henrico-county-e-cycling-shredding-event-western-government-center",
   "operator": "Henrico County Solid Waste Division (organizers listed: Henrico County Police Department and Henrico County Public Utilities)",
   "source": "https://cvwma.com/event/henrico-county-e-cycling-and-paper-shredding-event/",
-  "source_checked": "2026-12-11",
+  "source_checked": "2026-12-12",
   "listing_fingerprint": "7bf0078baa2b21918a89c7c74d67fbe4ffe35eaee24f29af9c72e6169201a4df",
   "questions": {
    "residents_only": {
@@ -15708,7 +15708,7 @@
   "slug": "richmond-bring-one-for-the-chipper-e-cycling-event",
   "operator": "City of Richmond Department of Public Works and Clean City Commission",
   "source": "https://www.rva.gov/press-releases-and-announcements-public-works/news/bring-one-chipper-richmonds-annual-christmas",
-  "source_checked": "2026-12-11",
+  "source_checked": "2026-12-12",
   "listing_fingerprint": "7c34d31d4e67523857bd7810dc7b31a0260334a079b4ebb975ee10dfd4b62052",
   "questions": {
    "residents_only": {
@@ -16056,7 +16056,7 @@
   "slug": "swalco-gurnee-household-chemical-waste-drop-off",
   "operator": "Solid Waste Agency of Lake County (SWALCO)",
   "source": "https://www.swalco.org/165/Household-Chemical-Waste-HCW",
-  "source_checked": "2026-12-11",
+  "source_checked": "2026-12-12",
   "listing_fingerprint": "689954b1fb3ffbd36c8aa08fcf76632ffbef33a4bad44e5dc739c77d90402cf4",
   "questions": {
    "residents_only": {
@@ -17385,5 +17385,295 @@
    }
   },
   "questions_reviewed": "2026-12-11"
+ },
+ "NC|Raleigh|North Wake Scrap Tire Facility": {
+  "slug": "north-wake-scrap-tire-facility",
+  "operator": "Wake County Solid Waste Management Division",
+  "source": "https://www.wake.gov/departments-government/solid-waste-management/facilities/scrap-tire-recycling",
+  "source_checked": "2026-12-12",
+  "listing_fingerprint": "ca0903af73dae019657036b385e40ee263b84823cf47026be636263224fdb2d8",
+  "questions": {
+   "residents_only": {
+    "answer": "no",
+    "evidence": "Wake County Scrap Tire Recycling Facilities page (https://www.wake.gov/departments-government/solid-waste-management/facilities/scrap-tire-recycling, fetched 2026-12-12): “Wake County provides facilities for residents and businesses to recycle whole, clean tires that have been removed from the rim.”"
+   },
+   "id_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "appointment_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "fee_charged": {
+    "answer": "no",
+    "evidence": "Wake County Scrap Tire Recycling Facilities page (https://www.wake.gov/departments-government/solid-waste-management/facilities/scrap-tire-recycling, fetched 2026-12-12): “Wake County residents may dispose of scrap tires free of charge at Wake County Facilities.” (business disposal costs are not stated)"
+   },
+   "tires": {
+    "answer": "yes",
+    "evidence": "Wake County Scrap Tire Recycling Facilities page (https://www.wake.gov/departments-government/solid-waste-management/facilities/scrap-tire-recycling, fetched 2026-12-12): “Wake County provides facilities for residents and businesses to recycle whole, clean tires that have been removed from the rim.”"
+   },
+   "paint": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "e_waste": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "batteries": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "motor_oil": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "household_chemicals": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "quantity_limits": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "businesses_accepted": {
+    "answer": "yes",
+    "evidence": "Wake County Scrap Tire Recycling Facilities page (https://www.wake.gov/departments-government/solid-waste-management/facilities/scrap-tire-recycling, fetched 2026-12-12): “Wake County provides facilities for residents and businesses to recycle whole, clean tires that have been removed from the rim.”"
+   }
+  },
+  "questions_reviewed": "2026-12-12"
+ },
+ "NC|Raleigh|South Wake Scrap Tire Facility": {
+  "slug": "south-wake-scrap-tire-facility",
+  "operator": "Wake County Solid Waste Management Division",
+  "source": "https://www.wake.gov/departments-government/solid-waste-management/facilities/scrap-tire-recycling",
+  "source_checked": "2026-12-12",
+  "listing_fingerprint": "1bb50abe77080c0a602d0dd4ff6ea739eb92aac19ed27a2e87cf1c796156d666",
+  "questions": {
+   "residents_only": {
+    "answer": "no",
+    "evidence": "Wake County Scrap Tire Recycling Facilities page (https://www.wake.gov/departments-government/solid-waste-management/facilities/scrap-tire-recycling, fetched 2026-12-12): “Wake County provides facilities for residents and businesses to recycle whole, clean tires that have been removed from the rim.”"
+   },
+   "id_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "appointment_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "fee_charged": {
+    "answer": "no",
+    "evidence": "Wake County Scrap Tire Recycling Facilities page (https://www.wake.gov/departments-government/solid-waste-management/facilities/scrap-tire-recycling, fetched 2026-12-12): “Wake County residents may dispose of scrap tires free of charge at Wake County Facilities.” (business disposal costs are not stated)"
+   },
+   "tires": {
+    "answer": "yes",
+    "evidence": "Wake County Scrap Tire Recycling Facilities page (https://www.wake.gov/departments-government/solid-waste-management/facilities/scrap-tire-recycling, fetched 2026-12-12): “Wake County provides facilities for residents and businesses to recycle whole, clean tires that have been removed from the rim.”"
+   },
+   "paint": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "e_waste": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "batteries": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "motor_oil": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "household_chemicals": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "quantity_limits": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "businesses_accepted": {
+    "answer": "yes",
+    "evidence": "Wake County Scrap Tire Recycling Facilities page (https://www.wake.gov/departments-government/solid-waste-management/facilities/scrap-tire-recycling, fetched 2026-12-12): “Wake County provides facilities for residents and businesses to recycle whole, clean tires that have been removed from the rim.”"
+   }
+  },
+  "questions_reviewed": "2026-12-12"
+ },
+ "UT|Salt Lake City|Salt Lake Valley Landfill (residential tire drop-off)": {
+  "slug": "salt-lake-valley-landfill-tire-drop-off",
+  "operator": "Salt Lake County (Salt Lake Valley Landfill)",
+  "source": "https://www.saltlakecounty.gov/landfill/pricing/",
+  "source_checked": "2026-12-12",
+  "listing_fingerprint": "22ff51f4d938495c8cc7b7c66035f2e35829e396590d0fe36b2b4e1ba1b6c49e",
+  "questions": {
+   "residents_only": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "id_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "appointment_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "fee_charged": {
+    "answer": "yes",
+    "evidence": "Salt Lake County Landfill Pricing page (https://www.saltlakecounty.gov/landfill/pricing/, fetched 2026-12-12): “$4 for Each Tire - 12 Tires Max Per load.”"
+   },
+   "tires": {
+    "answer": "yes",
+    "evidence": "Salt Lake County Landfill overview page (https://www.saltlakecounty.gov/landfill/, fetched 2026-12-12): “Tires (No Businesses - Residential Only)”. Salt Lake County Landfill Pricing page (https://www.saltlakecounty.gov/landfill/pricing/, fetched 2026-12-12): “$4 for Each Tire - 12 Tires Max Per load.”"
+   },
+   "paint": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "e_waste": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "batteries": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "motor_oil": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "household_chemicals": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "quantity_limits": {
+    "answer": "yes",
+    "evidence": "Salt Lake County Landfill Pricing page (https://www.saltlakecounty.gov/landfill/pricing/, fetched 2026-12-12): “$4 for Each Tire - 12 Tires Max Per load.”"
+   },
+   "businesses_accepted": {
+    "answer": "no",
+    "evidence": "Salt Lake County Landfill overview page (https://www.saltlakecounty.gov/landfill/, fetched 2026-12-12): “Tires (No Businesses - Residential Only)”. Salt Lake County Landfill Pricing page (https://www.saltlakecounty.gov/landfill/pricing/, fetched 2026-12-12): “Tires are not accepted from Waste Tire Transporters or Commercial Operations.”"
+   }
+  },
+  "questions_reviewed": "2026-12-12"
+ },
+ "LA|New Orleans|St. Bernard Parish Paris Road Dump Site": {
+  "slug": "st-bernard-parish-paris-road-dump-site",
+  "operator": "St. Bernard Parish Department of Public Works",
+  "source": "https://sbpg.net/171/Public-Works",
+  "source_checked": "2026-12-12",
+  "listing_fingerprint": "a1ff4b9d94b1bc1c19a79ea4b26a0535a96e5984def3d957da89ab30a7a845b7",
+  "questions": {
+   "residents_only": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "id_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "appointment_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "fee_charged": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "tires": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "paint": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "e_waste": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "batteries": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "motor_oil": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "household_chemicals": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "quantity_limits": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "businesses_accepted": {
+    "answer": "not stated by source",
+    "evidence": ""
+   }
+  },
+  "questions_reviewed": "2026-12-12"
+ },
+ "LA|New Orleans|St. Bernard Parish E.J. Gore Pump Station Dump Site": {
+  "slug": "st-bernard-parish-ej-gore-pump-station-dump-site",
+  "operator": "St. Bernard Parish Department of Public Works",
+  "source": "https://sbpg.net/171/Public-Works",
+  "source_checked": "2026-12-12",
+  "listing_fingerprint": "fbb0581e5a440ed8512e8f438282c47487cb52e9dd2631f5d5aa587e8b90e294",
+  "questions": {
+   "residents_only": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "id_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "appointment_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "fee_charged": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "tires": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "paint": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "e_waste": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "batteries": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "motor_oil": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "household_chemicals": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "quantity_limits": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "businesses_accepted": {
+    "answer": "not stated by source",
+    "evidence": ""
+   }
+  },
+  "questions_reviewed": "2026-12-12"
  }
 }
