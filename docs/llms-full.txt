@@ -1,6 +1,6 @@
 # TossMap — full facility listings
 
-Every listing below is verified against an official government or facility-operator source and includes that source URL and a last-checked date. TossMap lists 305 drop-off sites across 54 US metro areas in 31 states. TossMap does not operate these facilities. Rules and hours can change; confirm with the official source before driving.
+Every listing below is verified against an official government or facility-operator source and includes that source URL and a last-checked date. TossMap lists 312 drop-off sites across 54 US metro areas in 31 states. TossMap does not operate these facilities. Rules and hours can change; confirm with the official source before driving.
 
 A shorter index is in https://tossmap.com/llms.txt.
 
@@ -281,7 +281,7 @@ Materials accepted: Household hazardous waste (paint, chemicals, pesticides, aut
 Hours: Thu–Sat 8am–4pm; closed New Year’s Day, Fourth of July, Thanksgiving, the Friday after Thanksgiving, December 25 and December 26
 Fees: not listed
 Official source: https://www.recology.com/recology-san-francisco/hazardous-waste/
-Last checked: 2026-11-26
+Last checked: 2026-12-13
 TossMap page: https://tossmap.com/ca/san-francisco/recology-sf-household-hazardous-waste-facility/
 
 Name: Recology SF Transfer Station public area (tires & e-waste)
@@ -293,6 +293,46 @@ Fees: $60 minimum disposal fee per load; general refuse $274.57/ton. Tires: pass
 Official source: https://www.recology.com/recology-san-francisco/sf-transfer-station/
 Last checked: 2026-12-03
 TossMap page: https://tossmap.com/ca/san-francisco/recology-sf-transfer-station-public-disposal-recycling-area/
+
+Name: Oakland Household Hazardous Waste Facility (Alameda County)
+City/state: San Francisco, CA
+Address: 2100 East 7th Street, Oakland, CA
+Materials accepted: Household hazardous waste: batteries (household, rechargeable, lithium up to 5 lbs, automotive lead-acid), latex and oil-based paint, stains, varnishes and thinners, electronics (computers, monitors, TVs, phones, microwaves), motor oil, antifreeze, brake fluid and gasoline, pesticides, herbicides, fertilizers and pool chemicals, household cleaners, fluorescent lighting, propane tanks 5 gallons or smaller, sharps in puncture-proof containers, aerosol cans. Not accepted: medications, large appliances, construction materials, explosives, radioactive materials, large compressed gas cylinders, business waste, large e-bike/vehicle lithium batteries
+Hours: Wed–Fri 9am–2:30pm; Sat 9am–4pm; closed Sun–Tue; holiday closures listed: July 4, Nov 23–28, Dec 21–26
+Fees: Free for Alameda County residents (no appointment needed)
+Official source: https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste/drop-off-facilities
+Last checked: 2026-12-13
+TossMap page: https://tossmap.com/ca/san-francisco/oakland-household-hazardous-waste-facility-alameda-county/
+
+Name: Hayward Household Hazardous Waste Facility (Alameda County)
+City/state: San Francisco, CA
+Address: 2091 West Winton Ave., Hayward, CA
+Materials accepted: Household hazardous waste: batteries (household, rechargeable, lithium up to 5 lbs, automotive lead-acid), latex and oil-based paint, stains, varnishes and thinners, electronics (computers, monitors, TVs, phones, microwaves), motor oil, antifreeze, brake fluid and gasoline, pesticides, herbicides, fertilizers and pool chemicals, household cleaners, fluorescent lighting, propane tanks 5 gallons or smaller, sharps in puncture-proof containers, aerosol cans. Not accepted: medications, large appliances, construction materials, explosives, radioactive materials, large compressed gas cylinders, business waste, large e-bike/vehicle lithium batteries
+Hours: Thu–Fri 9am–2:30pm; Sat 9am–4pm; closed Sun–Wed; holiday closures listed: July 4, Nov 23–28, Dec 21–26
+Fees: Free for Alameda County residents (no appointment needed)
+Official source: https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste/drop-off-facilities
+Last checked: 2026-12-13
+TossMap page: https://tossmap.com/ca/san-francisco/hayward-household-hazardous-waste-facility-alameda-county/
+
+Name: Livermore Household Hazardous Waste Facility (Alameda County)
+City/state: San Francisco, CA
+Address: 5584 La Ribera St., Livermore, CA
+Materials accepted: Household hazardous waste: batteries (household, rechargeable, lithium up to 5 lbs, automotive lead-acid), latex and oil-based paint, stains, varnishes and thinners, electronics (computers, monitors, TVs, phones, microwaves), motor oil, antifreeze, brake fluid and gasoline, pesticides, herbicides, fertilizers and pool chemicals, household cleaners, fluorescent lighting, propane tanks 5 gallons or smaller, sharps in puncture-proof containers, aerosol cans. Not accepted: medications, large appliances, construction materials, explosives, radioactive materials, large compressed gas cylinders, business waste, large e-bike/vehicle lithium batteries
+Hours: Thu–Fri 9am–2:30pm; Sat 9am–4pm; closed Sun–Wed; holiday closures listed: July 4, Nov 23–28, Dec 21–26
+Fees: Free for Alameda County residents (no appointment needed)
+Official source: https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste/drop-off-facilities
+Last checked: 2026-12-13
+TossMap page: https://tossmap.com/ca/san-francisco/livermore-household-hazardous-waste-facility-alameda-county/
+
+Name: Fremont Household Hazardous Waste Facility (Alameda County)
+City/state: San Francisco, CA
+Address: 41149 Boyce Road, Fremont, CA
+Materials accepted: Household hazardous waste: batteries (household, rechargeable, lithium up to 5 lbs, automotive lead-acid), latex and oil-based paint, stains, varnishes and thinners, electronics (computers, monitors, TVs, phones, microwaves), motor oil, antifreeze, brake fluid and gasoline, pesticides, herbicides, fertilizers and pool chemicals, household cleaners, fluorescent lighting, propane tanks 5 gallons or smaller, sharps in puncture-proof containers, aerosol cans. Not accepted: medications, large appliances, construction materials, explosives, radioactive materials, large compressed gas cylinders, business waste, large e-bike/vehicle lithium batteries
+Hours: Wed–Fri 8:30am–2:30pm; Sat 8:30am–4:30pm; closed Sun–Tue; holiday closures listed: July 4, Nov 26, Dec 25
+Fees: Free for Alameda County residents (no appointment needed)
+Official source: https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste/drop-off-facilities
+Last checked: 2026-12-13
+TossMap page: https://tossmap.com/ca/san-francisco/fremont-household-hazardous-waste-facility-alameda-county/
 
 ### San Jose, CA
 
@@ -381,7 +421,7 @@ Materials accepted: HHW (paints, chemicals, batteries, CFLs, motor oil, auto flu
 Hours: Event: Sat Dec 12, 2026, 8am–2pm (registration required; no entry after 2pm)
 Fees: Free
 Official source: https://dpw.dc.gov/specialwaste
-Last checked: 2026-12-12
+Last checked: 2026-12-13
 TossMap page: https://tossmap.com/dc/washington/dpw-special-waste-collection-event-rfk-stadium-lot-8/
 
 Name: Fairfax County I-66 Transfer Station (HHW & e-waste)
@@ -539,7 +579,7 @@ Materials accepted: Household hazardous waste (paint, chemicals, pesticides, aut
 Hours: Mon–Sat 8am–5pm
 Fees: Free for Orange County residents
 Official source: https://www.orangecountyfl.net/watergarbagerecycling/householdhazardouswaste.aspx
-Last checked: 2026-11-19
+Last checked: 2026-12-13
 TossMap page: https://tossmap.com/fl/orlando/porter-transfer-station-hhw/
 
 Name: Orange County Landfill (HHW, electronics & tires)
@@ -903,7 +943,7 @@ Materials accepted: Automotive fluids (gas, antifreeze, used oil, brake fluid), 
 Hours: Year-round drop-off twice a month except December, by appointment only (recent sessions Saturdays 7am–2pm; no December 2026 sessions, and SWALCO's calendar lists no 2027 dates yet)
 Fees: Free for all Illinois residents
 Official source: https://www.swalco.org/165/Household-Chemical-Waste-HCW
-Last checked: 2026-12-12
+Last checked: 2026-12-13
 TossMap page: https://tossmap.com/il/chicago/swalco-gurnee-household-chemical-waste-drop-off/
 
 ## Indiana
@@ -1089,7 +1129,7 @@ Materials accepted: Automotive fluids, batteries, household cleaners, fungicides
 Hours: Collection days: Dec 4–5, 2026, 9am–5pm (held; this was the last 2026 session, and the City page lists no 2027 dates yet)
 Fees: Free
 Official source: https://www.baltimorecity.gov/publicworks/recycling-services/household-hazardous-waste-recycling
-Last checked: 2026-12-12
+Last checked: 2026-12-13
 TossMap page: https://tossmap.com/md/baltimore/sisson-street-residential-recycling-center-hhw-days/
 
 Name: Eastern Residential Recycling Center
@@ -1199,6 +1239,26 @@ Fees: not listed
 Official source: https://www.socrra.org/household-hazardous-waste-2
 Last checked: 2026-12-03
 TossMap page: https://tossmap.com/mi/detroit/socrra-recycling-drop-off-center-troy/
+
+Name: Detroit DPW Southfield Yard (bulk, yard waste & tires)
+City/state: Detroit, MI
+Address: 12255 Southfield Rd., Detroit, MI
+Materials accepted: Bulk household items and yard waste (up to 1,000 lbs or 1 cubic yard per person per day) and up to 4 tires per household per day. Not accepted: household garbage, remodeling/construction or demolition debris, building materials, chemicals/containers, car or truck parts, fuel tanks, tree logs over 8 in. diameter or 8 ft long, tires with rims, more than 4 tires
+Hours: Mon–Sat; Nov 1–Mar 31: 8am–4pm; Apr 1–Oct 31: 8am–6pm
+Fees: Free for Detroit residents
+Official source: https://detroitmi.gov/departments/department-public-works/refuse-collection/bulk-yard-waste/free-citizen-bulk-drop-centers
+Last checked: 2026-12-13
+TossMap page: https://tossmap.com/mi/detroit/detroit-dpw-southfield-yard/
+
+Name: Detroit DPW J. Fons Yard (bulk, yard waste & tires)
+City/state: Detroit, MI
+Address: 6451 E. McNichols, Detroit, MI
+Materials accepted: Bulk household items and yard waste (up to 1,000 lbs or 1 cubic yard per person per day) and up to 4 tires per household per day. Not accepted: household garbage, remodeling/construction or demolition debris, building materials, chemicals/containers, car or truck parts, fuel tanks, tree logs over 8 in. diameter or 8 ft long, tires with rims, more than 4 tires
+Hours: Mon–Fri 8am–4pm; Sat 8am–noon (year round)
+Fees: Free for Detroit residents
+Official source: https://detroitmi.gov/departments/department-public-works/refuse-collection/bulk-yard-waste/free-citizen-bulk-drop-centers
+Last checked: 2026-12-13
+TossMap page: https://tossmap.com/mi/detroit/detroit-dpw-j-fons-yard/
 
 ## Minnesota
 
@@ -1367,6 +1427,16 @@ Fees: not listed
 Official source: https://www.republicservices.com/municipality/southern-nevada/service-information
 Last checked: 2026-12-01
 TossMap page: https://tossmap.com/nv/las-vegas/republic-services-hhw-henderson/
+
+Name: Republic Services Cheyenne Transfer Station (electronics drop-off)
+City/state: Las Vegas, NV
+Address: 315 W. Cheyenne Ave., North Las Vegas, NV 89030
+Materials accepted: Household electronics, TVs, ovens, microwave ovens, jet stream ovens and general kitchen appliances (accepted at no charge, 7 days a week 7am–3pm); refrigerators accepted for a charge
+Hours: Daily 7am–3pm
+Fees: No charge for household electronics, TVs and kitchen appliances; refrigerators charged
+Official source: https://www.republicservices.com/municipality/southern-nevada
+Last checked: 2026-12-13
+TossMap page: https://tossmap.com/nv/las-vegas/republic-services-cheyenne-transfer-station-electronics/
 
 ## New Mexico
 
@@ -1625,7 +1695,7 @@ Materials accepted: E-waste: computers and cell phones (Mon–Fri; no TVs). HHW 
 Hours: Recycling, shredding & computer/cell-phone disposal: Mon–Fri 9am–3pm. HHW: first Friday of each month only, 9am–3pm (the Dec 4, 2026 session has passed; the City page does not give the next date)
 Fees: Free
 Official source: https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste
-Last checked: 2026-12-12
+Last checked: 2026-12-13
 TossMap page: https://tossmap.com/oh/cleveland/carr-center-division-of-waste/
 
 Name: Ridge Road Transfer Station
@@ -1635,7 +1705,7 @@ Materials accepted: Passenger tires without rims (residents; up to 4 free dumps/
 Hours: Recycling: Mon–Sat 9am–3pm. Regular waste disposal: Sat 9am–3pm. HHW: first Friday of each month only, 9am–3pm (the Dec 4, 2026 session has passed; the City page does not give the next date). Bulky/tire drop-off for residents (limits apply)
 Fees: Free for qualifying resident drop-offs; fee may apply beyond tire/dump limits
 Official source: https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste
-Last checked: 2026-12-12
+Last checked: 2026-12-13
 TossMap page: https://tossmap.com/oh/cleveland/ridge-road-transfer-station/
 
 Name: Cuyahoga County Solid Waste District HQ (electronics drop-off bins)
@@ -2921,7 +2991,7 @@ Materials accepted: Electronics: computers, laptops, monitors and TVs (including
 Hours: First Saturday of each month, 10am–2pm (the Dec 5, 2026 event has been held; Securis's published schedule covers 2026 only and lists no 2027 dates yet)
 Fees: Fees apply to some items (e.g. computers/laptops with hard drives $5, LCD TV $25, CRT TV $28–$35, LCD monitor $10); many items free. Credit or debit cards only (no cash or checks)
 Official source: https://cvwma.com/cvwma-locations/henrico-2/
-Last checked: 2026-12-12
+Last checked: 2026-12-13
 TossMap page: https://tossmap.com/va/richmond/securis-first-saturday-electronics-recycling-henrico/
 
 Name: Hanover Route 301 Transfer Station
@@ -3071,7 +3141,7 @@ Materials accepted: Electronics: computer systems and accessories, printers, cop
 Hours: Event: Sat Dec 12, 2026, 10am–1pm
 Fees: TVs: $28–$40 each depending on type and size (credit/debit card accepted)
 Official source: https://cvwma.com/event/henrico-county-e-cycling-and-paper-shredding-event/
-Last checked: 2026-12-12
+Last checked: 2026-12-13
 TossMap page: https://tossmap.com/va/richmond/henrico-county-e-cycling-shredding-event-western-government-center/
 
 Name: Richmond Bring One for the Chipper (tree, shredding & e-cycling event)
@@ -3081,7 +3151,7 @@ Materials accepted: Electronics: computer systems (hard drive or CPU) and access
 Hours: Event: Sat Jan 9, 2027, 10am–2pm (drive-through)
 Fees: Tree recycling and paper shredding free. Electronics: many items free; fees for some (CVWMA event listing): TVs $23–$37 by type and size; monitors $10 LCD, $21 CRT; hard drives $6; cell phones and tablets $6 (removable battery) or $10 (internal battery); printers $5.25 under 25 lb, $16 over 25 lb; floor-model copiers $40. Credit or debit accepted
 Official source: https://www.rva.gov/press-releases-and-announcements-public-works/news/bring-one-chipper-richmonds-annual-christmas
-Last checked: 2026-12-12
+Last checked: 2026-12-13
 TossMap page: https://tossmap.com/va/richmond/richmond-bring-one-for-the-chipper-e-cycling-event/
 
 ### Virginia Beach, VA

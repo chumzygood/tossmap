@@ -860,7 +860,7 @@
     "fees": "Free for all Illinois residents",
     "notes": "Solid Waste Agency of Lake County (SWALCO) Household Chemical Waste program, residential waste only; no business, commercial or institutional waste. Containers larger than a standard 5-gallon bucket are not collected; no more than 20 gallons of any one waste type. Book an appointment through SWALCO; mobile collection events run April–October around Lake County. Item list: https://www.swalco.org/167/HCW-Accepted-Unacceptable-Items . 847-377-4950",
     "source": "https://www.swalco.org/165/Household-Chemical-Waste-HCW",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "slug": "swalco-gurnee-household-chemical-waste-drop-off",
     "questions": {
      "residents_only": {
@@ -5012,7 +5012,7 @@
     "fees": "",
     "notes": "SF residents only; proof of residency",
     "source": "https://www.recology.com/recology-san-francisco/hazardous-waste/",
-    "checked": "2026-11-26",
+    "checked": "2026-12-13",
     "slug": "recology-sf-household-hazardous-waste-facility",
     "questions": {
      "residents_only": {
@@ -5056,8 +5056,8 @@
       "evidence": "Household hazardous waste (paint, chemicals, pesticides, automotive fluids, batteries, bulbs)"
      },
      "quantity_limits": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "yes",
+      "evidence": "Recology SF Transfer Station page (https://www.recology.com/recology-san-francisco/sf-transfer-station/, fetched 2026-12-13), Household Hazardous Waste section: “Limit 15 gallons of paint, oil, and other household chemicals. For residents of San Francisco only.”"
      },
      "businesses_accepted": {
       "answer": "not stated by source",
@@ -5066,7 +5066,7 @@
     },
     "operator": "Recology San Francisco",
     "source_notice": "",
-    "questions_reviewed": "2026-11-10"
+    "questions_reviewed": "2026-12-13"
    },
    {
     "name": "Recology SF Transfer Station public area (tires & e-waste)",
@@ -5131,6 +5131,262 @@
     "operator": "Recology San Francisco",
     "source_notice": "",
     "questions_reviewed": "2026-12-03"
+   },
+   {
+    "name": "Oakland Household Hazardous Waste Facility (Alameda County)",
+    "address": "2100 East 7th Street, Oakland, CA",
+    "hours": "Wed–Fri 9am–2:30pm; Sat 9am–4pm; closed Sun–Tue; holiday closures listed: July 4, Nov 23–28, Dec 21–26",
+    "accepts": "Household hazardous waste: batteries (household, rechargeable, lithium up to 5 lbs, automotive lead-acid), latex and oil-based paint, stains, varnishes and thinners, electronics (computers, monitors, TVs, phones, microwaves), motor oil, antifreeze, brake fluid and gasoline, pesticides, herbicides, fertilizers and pool chemicals, household cleaners, fluorescent lighting, propane tanks 5 gallons or smaller, sharps in puncture-proof containers, aerosol cans. Not accepted: medications, large appliances, construction materials, explosives, radioactive materials, large compressed gas cylinders, business waste, large e-bike/vehicle lithium batteries",
+    "fees": "Free for Alameda County residents (no appointment needed)",
+    "notes": "One of four Alameda County HHW drop-off facilities run through StopWaste. Alameda County residents only, not businesses; bring a driver's license or state ID, recent utility bill or rental/ownership agreement showing your Alameda County address. Limit 125 pounds or 15 gallons per visit, 5 gallons or 50 pounds per container; waste must be brought by the household resident. Stay in your vehicle; staff unload. Alameda County HHW Program (800) 606-6606. Item list: https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste. Marine flares, fireworks and ammunition are accepted here (Oakland, Livermore and Hayward only)",
+    "source": "https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste/drop-off-facilities",
+    "checked": "2026-12-13",
+    "slug": "oakland-household-hazardous-waste-facility-alameda-county",
+    "questions": {
+     "residents_only": {
+      "answer": "yes",
+      "evidence": "StopWaste Household Hazardous Waste Drop-off Facilities page (https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste/drop-off-facilities, fetched 2026-12-13): “This service is for Alameda County residents only — not for businesses.”"
+     },
+     "id_required": {
+      "answer": "yes",
+      "evidence": "StopWaste Household Hazardous Waste page (https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste, fetched 2026-12-13): “Bring a valid ID showing your Alameda County address (driver's license, utility bill, or lease agreement).”"
+     },
+     "appointment_required": {
+      "answer": "no",
+      "evidence": "StopWaste Household Hazardous Waste Drop-off Facilities page (https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste/drop-off-facilities, fetched 2026-12-13): “Four facilities across Alameda County accept household hazardous waste for free — no appointment required.”"
+     },
+     "fee_charged": {
+      "answer": "no",
+      "evidence": "StopWaste Household Hazardous Waste page (https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste, fetched 2026-12-13): “Alameda County residents can drop off household hazardous waste for free at any of four facilities — no appointment needed.”"
+     },
+     "tires": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "paint": {
+      "answer": "yes",
+      "evidence": "StopWaste Household Hazardous Waste page (https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste, fetched 2026-12-13): “Paint & coatings — latex, oil-based, stains, varnishes, thinners”"
+     },
+     "e_waste": {
+      "answer": "yes",
+      "evidence": "StopWaste Household Hazardous Waste page (https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste, fetched 2026-12-13): “Electronics — computers, monitors, TVs, phones, and microwaves”"
+     },
+     "batteries": {
+      "answer": "yes",
+      "evidence": "StopWaste Household Hazardous Waste page (https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste, fetched 2026-12-13): “Batteries — household, rechargeable, lithium (up to 5 lbs.), automotive (lead-acid only)”"
+     },
+     "motor_oil": {
+      "answer": "yes",
+      "evidence": "StopWaste Household Hazardous Waste page (https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste, fetched 2026-12-13): “Automotive products — motor oil, antifreeze, brake fluid, gasoline”"
+     },
+     "household_chemicals": {
+      "answer": "yes",
+      "evidence": "StopWaste Household Hazardous Waste page (https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste, fetched 2026-12-13): “Household cleaners — drain cleaners, oven cleaners, ammonia, bleach”"
+     },
+     "quantity_limits": {
+      "answer": "yes",
+      "evidence": "StopWaste Household Hazardous Waste Drop-off Facilities page (https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste/drop-off-facilities, fetched 2026-12-13): “Per visit: 125 pounds or 15 gallons total”"
+     },
+     "businesses_accepted": {
+      "answer": "no",
+      "evidence": "StopWaste Household Hazardous Waste Drop-off Facilities page (https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste/drop-off-facilities, fetched 2026-12-13): “This service is for Alameda County residents only — not for businesses.”"
+     }
+    },
+    "operator": "StopWaste (Alameda County Household Hazardous Waste Program)",
+    "source_notice": "",
+    "questions_reviewed": "2026-12-13"
+   },
+   {
+    "name": "Hayward Household Hazardous Waste Facility (Alameda County)",
+    "address": "2091 West Winton Ave., Hayward, CA",
+    "hours": "Thu–Fri 9am–2:30pm; Sat 9am–4pm; closed Sun–Wed; holiday closures listed: July 4, Nov 23–28, Dec 21–26",
+    "accepts": "Household hazardous waste: batteries (household, rechargeable, lithium up to 5 lbs, automotive lead-acid), latex and oil-based paint, stains, varnishes and thinners, electronics (computers, monitors, TVs, phones, microwaves), motor oil, antifreeze, brake fluid and gasoline, pesticides, herbicides, fertilizers and pool chemicals, household cleaners, fluorescent lighting, propane tanks 5 gallons or smaller, sharps in puncture-proof containers, aerosol cans. Not accepted: medications, large appliances, construction materials, explosives, radioactive materials, large compressed gas cylinders, business waste, large e-bike/vehicle lithium batteries",
+    "fees": "Free for Alameda County residents (no appointment needed)",
+    "notes": "One of four Alameda County HHW drop-off facilities run through StopWaste. Alameda County residents only, not businesses; bring a driver's license or state ID, recent utility bill or rental/ownership agreement showing your Alameda County address. Limit 125 pounds or 15 gallons per visit, 5 gallons or 50 pounds per container; waste must be brought by the household resident. Stay in your vehicle; staff unload. Alameda County HHW Program (800) 606-6606. Item list: https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste. Marine flares, fireworks and ammunition are accepted here (Oakland, Livermore and Hayward only)",
+    "source": "https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste/drop-off-facilities",
+    "checked": "2026-12-13",
+    "slug": "hayward-household-hazardous-waste-facility-alameda-county",
+    "questions": {
+     "residents_only": {
+      "answer": "yes",
+      "evidence": "StopWaste Household Hazardous Waste Drop-off Facilities page (https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste/drop-off-facilities, fetched 2026-12-13): “This service is for Alameda County residents only — not for businesses.”"
+     },
+     "id_required": {
+      "answer": "yes",
+      "evidence": "StopWaste Household Hazardous Waste page (https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste, fetched 2026-12-13): “Bring a valid ID showing your Alameda County address (driver's license, utility bill, or lease agreement).”"
+     },
+     "appointment_required": {
+      "answer": "no",
+      "evidence": "StopWaste Household Hazardous Waste Drop-off Facilities page (https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste/drop-off-facilities, fetched 2026-12-13): “Four facilities across Alameda County accept household hazardous waste for free — no appointment required.”"
+     },
+     "fee_charged": {
+      "answer": "no",
+      "evidence": "StopWaste Household Hazardous Waste page (https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste, fetched 2026-12-13): “Alameda County residents can drop off household hazardous waste for free at any of four facilities — no appointment needed.”"
+     },
+     "tires": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "paint": {
+      "answer": "yes",
+      "evidence": "StopWaste Household Hazardous Waste page (https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste, fetched 2026-12-13): “Paint & coatings — latex, oil-based, stains, varnishes, thinners”"
+     },
+     "e_waste": {
+      "answer": "yes",
+      "evidence": "StopWaste Household Hazardous Waste page (https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste, fetched 2026-12-13): “Electronics — computers, monitors, TVs, phones, and microwaves”"
+     },
+     "batteries": {
+      "answer": "yes",
+      "evidence": "StopWaste Household Hazardous Waste page (https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste, fetched 2026-12-13): “Batteries — household, rechargeable, lithium (up to 5 lbs.), automotive (lead-acid only)”"
+     },
+     "motor_oil": {
+      "answer": "yes",
+      "evidence": "StopWaste Household Hazardous Waste page (https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste, fetched 2026-12-13): “Automotive products — motor oil, antifreeze, brake fluid, gasoline”"
+     },
+     "household_chemicals": {
+      "answer": "yes",
+      "evidence": "StopWaste Household Hazardous Waste page (https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste, fetched 2026-12-13): “Household cleaners — drain cleaners, oven cleaners, ammonia, bleach”"
+     },
+     "quantity_limits": {
+      "answer": "yes",
+      "evidence": "StopWaste Household Hazardous Waste Drop-off Facilities page (https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste/drop-off-facilities, fetched 2026-12-13): “Per visit: 125 pounds or 15 gallons total”"
+     },
+     "businesses_accepted": {
+      "answer": "no",
+      "evidence": "StopWaste Household Hazardous Waste Drop-off Facilities page (https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste/drop-off-facilities, fetched 2026-12-13): “This service is for Alameda County residents only — not for businesses.”"
+     }
+    },
+    "operator": "StopWaste (Alameda County Household Hazardous Waste Program)",
+    "source_notice": "",
+    "questions_reviewed": "2026-12-13"
+   },
+   {
+    "name": "Livermore Household Hazardous Waste Facility (Alameda County)",
+    "address": "5584 La Ribera St., Livermore, CA",
+    "hours": "Thu–Fri 9am–2:30pm; Sat 9am–4pm; closed Sun–Wed; holiday closures listed: July 4, Nov 23–28, Dec 21–26",
+    "accepts": "Household hazardous waste: batteries (household, rechargeable, lithium up to 5 lbs, automotive lead-acid), latex and oil-based paint, stains, varnishes and thinners, electronics (computers, monitors, TVs, phones, microwaves), motor oil, antifreeze, brake fluid and gasoline, pesticides, herbicides, fertilizers and pool chemicals, household cleaners, fluorescent lighting, propane tanks 5 gallons or smaller, sharps in puncture-proof containers, aerosol cans. Not accepted: medications, large appliances, construction materials, explosives, radioactive materials, large compressed gas cylinders, business waste, large e-bike/vehicle lithium batteries",
+    "fees": "Free for Alameda County residents (no appointment needed)",
+    "notes": "One of four Alameda County HHW drop-off facilities run through StopWaste. Alameda County residents only, not businesses; bring a driver's license or state ID, recent utility bill or rental/ownership agreement showing your Alameda County address. Limit 125 pounds or 15 gallons per visit, 5 gallons or 50 pounds per container; waste must be brought by the household resident. Stay in your vehicle; staff unload. Alameda County HHW Program (800) 606-6606. Item list: https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste. Marine flares, fireworks and ammunition are accepted here (Oakland, Livermore and Hayward only)",
+    "source": "https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste/drop-off-facilities",
+    "checked": "2026-12-13",
+    "slug": "livermore-household-hazardous-waste-facility-alameda-county",
+    "questions": {
+     "residents_only": {
+      "answer": "yes",
+      "evidence": "StopWaste Household Hazardous Waste Drop-off Facilities page (https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste/drop-off-facilities, fetched 2026-12-13): “This service is for Alameda County residents only — not for businesses.”"
+     },
+     "id_required": {
+      "answer": "yes",
+      "evidence": "StopWaste Household Hazardous Waste page (https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste, fetched 2026-12-13): “Bring a valid ID showing your Alameda County address (driver's license, utility bill, or lease agreement).”"
+     },
+     "appointment_required": {
+      "answer": "no",
+      "evidence": "StopWaste Household Hazardous Waste Drop-off Facilities page (https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste/drop-off-facilities, fetched 2026-12-13): “Four facilities across Alameda County accept household hazardous waste for free — no appointment required.”"
+     },
+     "fee_charged": {
+      "answer": "no",
+      "evidence": "StopWaste Household Hazardous Waste page (https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste, fetched 2026-12-13): “Alameda County residents can drop off household hazardous waste for free at any of four facilities — no appointment needed.”"
+     },
+     "tires": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "paint": {
+      "answer": "yes",
+      "evidence": "StopWaste Household Hazardous Waste page (https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste, fetched 2026-12-13): “Paint & coatings — latex, oil-based, stains, varnishes, thinners”"
+     },
+     "e_waste": {
+      "answer": "yes",
+      "evidence": "StopWaste Household Hazardous Waste page (https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste, fetched 2026-12-13): “Electronics — computers, monitors, TVs, phones, and microwaves”"
+     },
+     "batteries": {
+      "answer": "yes",
+      "evidence": "StopWaste Household Hazardous Waste page (https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste, fetched 2026-12-13): “Batteries — household, rechargeable, lithium (up to 5 lbs.), automotive (lead-acid only)”"
+     },
+     "motor_oil": {
+      "answer": "yes",
+      "evidence": "StopWaste Household Hazardous Waste page (https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste, fetched 2026-12-13): “Automotive products — motor oil, antifreeze, brake fluid, gasoline”"
+     },
+     "household_chemicals": {
+      "answer": "yes",
+      "evidence": "StopWaste Household Hazardous Waste page (https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste, fetched 2026-12-13): “Household cleaners — drain cleaners, oven cleaners, ammonia, bleach”"
+     },
+     "quantity_limits": {
+      "answer": "yes",
+      "evidence": "StopWaste Household Hazardous Waste Drop-off Facilities page (https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste/drop-off-facilities, fetched 2026-12-13): “Per visit: 125 pounds or 15 gallons total”"
+     },
+     "businesses_accepted": {
+      "answer": "no",
+      "evidence": "StopWaste Household Hazardous Waste Drop-off Facilities page (https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste/drop-off-facilities, fetched 2026-12-13): “This service is for Alameda County residents only — not for businesses.”"
+     }
+    },
+    "operator": "StopWaste (Alameda County Household Hazardous Waste Program)",
+    "source_notice": "",
+    "questions_reviewed": "2026-12-13"
+   },
+   {
+    "name": "Fremont Household Hazardous Waste Facility (Alameda County)",
+    "address": "41149 Boyce Road, Fremont, CA",
+    "hours": "Wed–Fri 8:30am–2:30pm; Sat 8:30am–4:30pm; closed Sun–Tue; holiday closures listed: July 4, Nov 26, Dec 25",
+    "accepts": "Household hazardous waste: batteries (household, rechargeable, lithium up to 5 lbs, automotive lead-acid), latex and oil-based paint, stains, varnishes and thinners, electronics (computers, monitors, TVs, phones, microwaves), motor oil, antifreeze, brake fluid and gasoline, pesticides, herbicides, fertilizers and pool chemicals, household cleaners, fluorescent lighting, propane tanks 5 gallons or smaller, sharps in puncture-proof containers, aerosol cans. Not accepted: medications, large appliances, construction materials, explosives, radioactive materials, large compressed gas cylinders, business waste, large e-bike/vehicle lithium batteries",
+    "fees": "Free for Alameda County residents (no appointment needed)",
+    "notes": "One of four Alameda County HHW drop-off facilities run through StopWaste. Alameda County residents only, not businesses; bring a driver's license or state ID, recent utility bill or rental/ownership agreement showing your Alameda County address. Limit 125 pounds or 15 gallons per visit, 5 gallons or 50 pounds per container; waste must be brought by the household resident. Stay in your vehicle; staff unload. Alameda County HHW Program (800) 606-6606. Item list: https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste. Part of the Fremont Recycling and Transfer Station",
+    "source": "https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste/drop-off-facilities",
+    "checked": "2026-12-13",
+    "slug": "fremont-household-hazardous-waste-facility-alameda-county",
+    "questions": {
+     "residents_only": {
+      "answer": "yes",
+      "evidence": "StopWaste Household Hazardous Waste Drop-off Facilities page (https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste/drop-off-facilities, fetched 2026-12-13): “This service is for Alameda County residents only — not for businesses.”"
+     },
+     "id_required": {
+      "answer": "yes",
+      "evidence": "StopWaste Household Hazardous Waste page (https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste, fetched 2026-12-13): “Bring a valid ID showing your Alameda County address (driver's license, utility bill, or lease agreement).”"
+     },
+     "appointment_required": {
+      "answer": "no",
+      "evidence": "StopWaste Household Hazardous Waste Drop-off Facilities page (https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste/drop-off-facilities, fetched 2026-12-13): “Four facilities across Alameda County accept household hazardous waste for free — no appointment required.”"
+     },
+     "fee_charged": {
+      "answer": "no",
+      "evidence": "StopWaste Household Hazardous Waste page (https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste, fetched 2026-12-13): “Alameda County residents can drop off household hazardous waste for free at any of four facilities — no appointment needed.”"
+     },
+     "tires": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "paint": {
+      "answer": "yes",
+      "evidence": "StopWaste Household Hazardous Waste page (https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste, fetched 2026-12-13): “Paint & coatings — latex, oil-based, stains, varnishes, thinners”"
+     },
+     "e_waste": {
+      "answer": "yes",
+      "evidence": "StopWaste Household Hazardous Waste page (https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste, fetched 2026-12-13): “Electronics — computers, monitors, TVs, phones, and microwaves”"
+     },
+     "batteries": {
+      "answer": "yes",
+      "evidence": "StopWaste Household Hazardous Waste page (https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste, fetched 2026-12-13): “Batteries — household, rechargeable, lithium (up to 5 lbs.), automotive (lead-acid only)”"
+     },
+     "motor_oil": {
+      "answer": "yes",
+      "evidence": "StopWaste Household Hazardous Waste page (https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste, fetched 2026-12-13): “Automotive products — motor oil, antifreeze, brake fluid, gasoline”"
+     },
+     "household_chemicals": {
+      "answer": "yes",
+      "evidence": "StopWaste Household Hazardous Waste page (https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste, fetched 2026-12-13): “Household cleaners — drain cleaners, oven cleaners, ammonia, bleach”"
+     },
+     "quantity_limits": {
+      "answer": "yes",
+      "evidence": "StopWaste Household Hazardous Waste Drop-off Facilities page (https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste/drop-off-facilities, fetched 2026-12-13): “Per visit: 125 pounds or 15 gallons total”"
+     },
+     "businesses_accepted": {
+      "answer": "no",
+      "evidence": "StopWaste Household Hazardous Waste Drop-off Facilities page (https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste/drop-off-facilities, fetched 2026-12-13): “This service is for Alameda County residents only — not for businesses.”"
+     }
+    },
+    "operator": "StopWaste (Alameda County Household Hazardous Waste Program)",
+    "source_notice": "",
+    "questions_reviewed": "2026-12-13"
    }
   ],
   "note": ""
@@ -5676,7 +5932,7 @@
     "fees": "Free",
     "notes": "DC residents only; register in advance on Eventbrite; bring proof of residency and registration. The Nov 14 event has been held; no later 2026–27 date is listed yet.",
     "source": "https://dpw.dc.gov/specialwaste",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "slug": "dpw-special-waste-collection-event-rfk-stadium-lot-8",
     "questions": {
      "residents_only": {
@@ -6131,6 +6387,70 @@
     "operator": "Republic Services",
     "source_notice": "",
     "questions_reviewed": "2026-12-01"
+   },
+   {
+    "name": "Republic Services Cheyenne Transfer Station (electronics drop-off)",
+    "address": "315 W. Cheyenne Ave., North Las Vegas, NV 89030",
+    "hours": "Daily 7am–3pm",
+    "accepts": "Household electronics, TVs, ovens, microwave ovens, jet stream ovens and general kitchen appliances (accepted at no charge, 7 days a week 7am–3pm); refrigerators accepted for a charge",
+    "fees": "No charge for household electronics, TVs and kitchen appliances; refrigerators charged",
+    "notes": "Republic Services of Southern Nevada transfer station. Phone 702.599.5624; Republic customer service 702.735.5151. Facility hours: https://www.republicservices.com/municipality/southern-nevada/service-information",
+    "source": "https://www.republicservices.com/municipality/southern-nevada",
+    "checked": "2026-12-13",
+    "slug": "republic-services-cheyenne-transfer-station-electronics",
+    "questions": {
+     "residents_only": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "id_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "appointment_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "fee_charged": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "tires": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "paint": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "e_waste": {
+      "answer": "yes",
+      "evidence": "Republic Services of Southern Nevada page (https://www.republicservices.com/municipality/southern-nevada, fetched 2026-12-13): “Both our Cheyenne Transfer Station and Henderson Transfer station will accept the following items 7 days per week from 7 a.m. - 3 p.m. at no charge: Household electronics Ovens Microwave ovens TVs”"
+     },
+     "batteries": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "motor_oil": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "household_chemicals": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "quantity_limits": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "businesses_accepted": {
+      "answer": "not stated by source",
+      "evidence": ""
+     }
+    },
+    "operator": "Republic Services of Southern Nevada",
+    "source_notice": "",
+    "questions_reviewed": "2026-12-13"
    }
   ],
   "note": ""
@@ -7460,12 +7780,12 @@
     "fees": "Free for Orange County residents",
     "notes": "Paint/chemicals max 25 gal per vehicle",
     "source": "https://www.orangecountyfl.net/watergarbagerecycling/householdhazardouswaste.aspx",
-    "checked": "2026-11-19",
+    "checked": "2026-12-13",
     "slug": "porter-transfer-station-hhw",
     "questions": {
      "residents_only": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "yes",
+      "evidence": "Orange County Household Hazardous Waste page (https://www.orangecountyfl.net/watergarbagerecycling/householdhazardouswaste.aspx, fetched 2026-12-13): “As a free service, Orange County residents may bring their household hazardous and electronic waste to a community collection event or drop-off location. No commercial waste is accepted.”"
      },
      "id_required": {
       "answer": "not stated by source",
@@ -7480,8 +7800,8 @@
       "evidence": "Free for Orange County residents"
      },
      "tires": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "no",
+      "evidence": "Orange County Household Hazardous Waste page (https://www.orangecountyfl.net/watergarbagerecycling/householdhazardouswaste.aspx, fetched 2026-12-13): “Don't bring gas or other pressurized cylinders (except for propane tanks, see below for details), biologically active materials, radioactive materials, explosives, ammunition, tires, rear-projection televisions, fireworks, emergency flares, or prescription drugs.”"
      },
      "paint": {
       "answer": "yes",
@@ -7514,7 +7834,7 @@
     },
     "operator": "not stated by source",
     "source_notice": "",
-    "questions_reviewed": "2026-11-19"
+    "questions_reviewed": "2026-12-13"
    },
    {
     "name": "Orange County Landfill (HHW, electronics & tires)",
@@ -7788,7 +8108,7 @@
     "fees": "Free",
     "notes": "Baltimore City residents only; materials in original labeled packaging; no commercial vehicles. 410-396-7250",
     "source": "https://www.baltimorecity.gov/publicworks/recycling-services/household-hazardous-waste-recycling",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "slug": "sisson-street-residential-recycling-center-hhw-days",
     "questions": {
      "residents_only": {
@@ -11475,6 +11795,134 @@
     "operator": "Southeastern Oakland County Resource Recovery Authority (SOCRRA)",
     "source_notice": "",
     "questions_reviewed": "2026-12-03"
+   },
+   {
+    "name": "Detroit DPW Southfield Yard (bulk, yard waste & tires)",
+    "address": "12255 Southfield Rd., Detroit, MI",
+    "hours": "Mon–Sat; Nov 1–Mar 31: 8am–4pm; Apr 1–Oct 31: 8am–6pm",
+    "accepts": "Bulk household items and yard waste (up to 1,000 lbs or 1 cubic yard per person per day) and up to 4 tires per household per day. Not accepted: household garbage, remodeling/construction or demolition debris, building materials, chemicals/containers, car or truck parts, fuel tanks, tree logs over 8 in. diameter or 8 ft long, tires with rims, more than 4 tires",
+    "fees": "Free for Detroit residents",
+    "notes": "City of Detroit DPW Citizen Drop-Off Center for Detroit residents with proper ID (driver's license, state ID or Detroit ID). No commercial vehicles or construction debris. DPW Solid Waste Division (313) 876-0004. Tire limit and ID list: https://detroitmi.gov/departments/general-services-department/free-dumping-detroiters",
+    "source": "https://detroitmi.gov/departments/department-public-works/refuse-collection/bulk-yard-waste/free-citizen-bulk-drop-centers",
+    "checked": "2026-12-13",
+    "slug": "detroit-dpw-southfield-yard",
+    "questions": {
+     "residents_only": {
+      "answer": "yes",
+      "evidence": "City of Detroit DPW Free Citizen Bulk Drop Off Centers page (https://detroitmi.gov/departments/department-public-works/refuse-collection/bulk-yard-waste/free-citizen-bulk-drop-centers, fetched 2026-12-13): “Detroit residents with proper ID may use DPW drop-off centers for up to 1,000 pounds or 1 cubic yard (with a limit of 1,000 pounds of bulk per person per day).”"
+     },
+     "id_required": {
+      "answer": "yes",
+      "evidence": "City of Detroit DPW Free Citizen Bulk Drop Off Centers page (https://detroitmi.gov/departments/department-public-works/refuse-collection/bulk-yard-waste/free-citizen-bulk-drop-centers, fetched 2026-12-13): “Detroit residents with proper ID may use DPW drop-off centers for up to 1,000 pounds or 1 cubic yard (with a limit of 1,000 pounds of bulk per person per day).”"
+     },
+     "appointment_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "fee_charged": {
+      "answer": "no",
+      "evidence": "City of Detroit Free Dumping for Detroiters page (https://detroitmi.gov/departments/general-services-department/free-dumping-detroiters, fetched 2026-12-13): “Cost: Free for Detroit residents!”"
+     },
+     "tires": {
+      "answer": "yes",
+      "evidence": "City of Detroit Free Dumping for Detroiters page (https://detroitmi.gov/departments/general-services-department/free-dumping-detroiters, fetched 2026-12-13): “Accepts: Up to 1,000 lbs of yard waste/bulk waste and 4 tires per household per day”. City of Detroit DPW Free Citizen Bulk Drop Off Centers page (https://detroitmi.gov/departments/department-public-works/refuse-collection/bulk-yard-waste/free-citizen-bulk-drop-centers, fetched 2026-12-13): “- Tires with Rims - More than 4 Tires” (listed as not accepted)"
+     },
+     "paint": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "e_waste": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "batteries": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "motor_oil": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "household_chemicals": {
+      "answer": "no",
+      "evidence": "City of Detroit DPW Free Citizen Bulk Drop Off Centers page (https://detroitmi.gov/departments/department-public-works/refuse-collection/bulk-yard-waste/free-citizen-bulk-drop-centers, fetched 2026-12-13): “We do not accept the following items:” … “Chemicals/Containers”. City of Detroit Free Dumping for Detroiters page (https://detroitmi.gov/departments/general-services-department/free-dumping-detroiters, fetched 2026-12-13): “Does NOT accept: Household garbage, remodeling or construction debris, car or truck parts, hazardous waste”"
+     },
+     "quantity_limits": {
+      "answer": "yes",
+      "evidence": "City of Detroit DPW Free Citizen Bulk Drop Off Centers page (https://detroitmi.gov/departments/department-public-works/refuse-collection/bulk-yard-waste/free-citizen-bulk-drop-centers, fetched 2026-12-13): “Detroit residents with proper ID may use DPW drop-off centers for up to 1,000 pounds or 1 cubic yard (with a limit of 1,000 pounds of bulk per person per day).”"
+     },
+     "businesses_accepted": {
+      "answer": "not stated by source",
+      "evidence": ""
+     }
+    },
+    "operator": "City of Detroit Department of Public Works – Solid Waste Division",
+    "source_notice": "",
+    "questions_reviewed": "2026-12-13"
+   },
+   {
+    "name": "Detroit DPW J. Fons Yard (bulk, yard waste & tires)",
+    "address": "6451 E. McNichols, Detroit, MI",
+    "hours": "Mon–Fri 8am–4pm; Sat 8am–noon (year round)",
+    "accepts": "Bulk household items and yard waste (up to 1,000 lbs or 1 cubic yard per person per day) and up to 4 tires per household per day. Not accepted: household garbage, remodeling/construction or demolition debris, building materials, chemicals/containers, car or truck parts, fuel tanks, tree logs over 8 in. diameter or 8 ft long, tires with rims, more than 4 tires",
+    "fees": "Free for Detroit residents",
+    "notes": "City of Detroit DPW Citizen Drop-Off Center for Detroit residents with proper ID (driver's license, state ID or Detroit ID). No commercial vehicles or construction debris. DPW Solid Waste Division (313) 876-0004. Tire limit and ID list: https://detroitmi.gov/departments/general-services-department/free-dumping-detroiters. The paid J-Fons Transfer Station at the same address takes construction debris and commercial vehicles but not tires",
+    "source": "https://detroitmi.gov/departments/department-public-works/refuse-collection/bulk-yard-waste/free-citizen-bulk-drop-centers",
+    "checked": "2026-12-13",
+    "slug": "detroit-dpw-j-fons-yard",
+    "questions": {
+     "residents_only": {
+      "answer": "yes",
+      "evidence": "City of Detroit DPW Free Citizen Bulk Drop Off Centers page (https://detroitmi.gov/departments/department-public-works/refuse-collection/bulk-yard-waste/free-citizen-bulk-drop-centers, fetched 2026-12-13): “Detroit residents with proper ID may use DPW drop-off centers for up to 1,000 pounds or 1 cubic yard (with a limit of 1,000 pounds of bulk per person per day).”"
+     },
+     "id_required": {
+      "answer": "yes",
+      "evidence": "City of Detroit DPW Free Citizen Bulk Drop Off Centers page (https://detroitmi.gov/departments/department-public-works/refuse-collection/bulk-yard-waste/free-citizen-bulk-drop-centers, fetched 2026-12-13): “Detroit residents with proper ID may use DPW drop-off centers for up to 1,000 pounds or 1 cubic yard (with a limit of 1,000 pounds of bulk per person per day).”"
+     },
+     "appointment_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "fee_charged": {
+      "answer": "no",
+      "evidence": "City of Detroit Free Dumping for Detroiters page (https://detroitmi.gov/departments/general-services-department/free-dumping-detroiters, fetched 2026-12-13): “Cost: Free for Detroit residents!”"
+     },
+     "tires": {
+      "answer": "yes",
+      "evidence": "City of Detroit Free Dumping for Detroiters page (https://detroitmi.gov/departments/general-services-department/free-dumping-detroiters, fetched 2026-12-13): “Accepts: Up to 1,000 lbs of yard waste/bulk waste and 4 tires per household per day”. City of Detroit DPW Free Citizen Bulk Drop Off Centers page (https://detroitmi.gov/departments/department-public-works/refuse-collection/bulk-yard-waste/free-citizen-bulk-drop-centers, fetched 2026-12-13): “- Tires with Rims - More than 4 Tires” (listed as not accepted)"
+     },
+     "paint": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "e_waste": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "batteries": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "motor_oil": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "household_chemicals": {
+      "answer": "no",
+      "evidence": "City of Detroit DPW Free Citizen Bulk Drop Off Centers page (https://detroitmi.gov/departments/department-public-works/refuse-collection/bulk-yard-waste/free-citizen-bulk-drop-centers, fetched 2026-12-13): “We do not accept the following items:” … “Chemicals/Containers”. City of Detroit Free Dumping for Detroiters page (https://detroitmi.gov/departments/general-services-department/free-dumping-detroiters, fetched 2026-12-13): “Does NOT accept: Household garbage, remodeling or construction debris, car or truck parts, hazardous waste”"
+     },
+     "quantity_limits": {
+      "answer": "yes",
+      "evidence": "City of Detroit DPW Free Citizen Bulk Drop Off Centers page (https://detroitmi.gov/departments/department-public-works/refuse-collection/bulk-yard-waste/free-citizen-bulk-drop-centers, fetched 2026-12-13): “Detroit residents with proper ID may use DPW drop-off centers for up to 1,000 pounds or 1 cubic yard (with a limit of 1,000 pounds of bulk per person per day).”"
+     },
+     "businesses_accepted": {
+      "answer": "not stated by source",
+      "evidence": ""
+     }
+    },
+    "operator": "City of Detroit Department of Public Works – Solid Waste Division",
+    "source_notice": "",
+    "questions_reviewed": "2026-12-13"
    }
   ],
   "note": ""
@@ -13404,7 +13852,7 @@
     "fees": "Free",
     "notes": "City of Cleveland residents only",
     "source": "https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "slug": "carr-center-division-of-waste",
     "questions": {
      "residents_only": {
@@ -13468,7 +13916,7 @@
     "fees": "Free for qualifying resident drop-offs; fee may apply beyond tire/dump limits",
     "notes": "City of Cleveland residents only; proof of residency required for drop-off",
     "source": "https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "slug": "ridge-road-transfer-station",
     "questions": {
      "residents_only": {
@@ -17060,7 +17508,7 @@
     "fees": "Fees apply to some items (e.g. computers/laptops with hard drives $5, LCD TV $25, CRT TV $28–$35, LCD monitor $10); many items free. Credit or debit cards only (no cash or checks)",
     "notes": "Central Virginia Waste Management Authority (CVWMA) contractor Securis runs this monthly event; CVWMA says it is open to all residents of Central Virginia. Item list and fee table: https://securis.com/events/richmond-recycling-events/",
     "source": "https://cvwma.com/cvwma-locations/henrico-2/",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "slug": "securis-first-saturday-electronics-recycling-henrico",
     "questions": {
      "residents_only": {
@@ -18020,7 +18468,7 @@
     "fees": "TVs: $28–$40 each depending on type and size (credit/debit card accepted)",
     "notes": "Henrico County electronics recycling and paper shredding event for county residents, hosted by the Henrico County Solid Waste Division (event organizers listed: Henrico County Police Department and Henrico County Public Utilities) and listed on the CVWMA events calendar.",
     "source": "https://cvwma.com/event/henrico-county-e-cycling-and-paper-shredding-event/",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "slug": "henrico-county-e-cycling-shredding-event-western-government-center",
     "questions": {
      "residents_only": {
@@ -18084,7 +18532,7 @@
     "fees": "Tree recycling and paper shredding free. Electronics: many items free; fees for some (CVWMA event listing): TVs $23–$37 by type and size; monitors $10 LCD, $21 CRT; hard drives $6; cell phones and tablets $6 (removable battery) or $10 (internal battery); printers $5.25 under 25 lb, $16 over 25 lb; floor-model copiers $40. Credit or debit accepted",
     "notes": "City of Richmond Department of Public Works and the Clean City Commission, 18th annual event, for Richmond residents only; no commercial or business items. Fee list also on CVWMA's event page: https://cvwma.com/event/richmonds-bring-one-for-the-chipper/ . AskPublicWorks@rva.gov",
     "source": "https://www.rva.gov/press-releases-and-announcements-public-works/news/bring-one-chipper-richmonds-annual-christmas",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "slug": "richmond-bring-one-for-the-chipper-e-cycling-event",
     "questions": {
      "residents_only": {

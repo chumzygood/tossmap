@@ -1639,6 +1639,57 @@ for m in M:
     for f in m["facilities"]:
         if f["name"] in REVERIFIED12D: f["checked"]=D12b
 
+# --- Dec 13 2026 daily pass additions (each verified against cited official source on 2026-12-13) ---
+D13="2026-12-13"
+SWF="https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste/drop-off-facilities"
+swacc=("Household hazardous waste: batteries (household, rechargeable, lithium up to 5 lbs, automotive lead-acid), latex and oil-based paint, stains, varnishes and thinners, "
+  "electronics (computers, monitors, TVs, phones, microwaves), motor oil, antifreeze, brake fluid and gasoline, pesticides, herbicides, fertilizers and pool chemicals, household cleaners, "
+  "fluorescent lighting, propane tanks 5 gallons or smaller, sharps in puncture-proof containers, aerosol cans. Not accepted: medications, large appliances, construction materials, explosives, "
+  "radioactive materials, large compressed gas cylinders, business waste, large e-bike/vehicle lithium batteries")
+swfee="Free for Alameda County residents (no appointment needed)"
+swnote=("One of four Alameda County HHW drop-off facilities run through StopWaste. Alameda County residents only, not businesses; bring a driver's license or state ID, recent utility bill or rental/ownership agreement "
+  "showing your Alameda County address. Limit 125 pounds or 15 gallons per visit, 5 gallons or 50 pounds per container; waste must be brought by the household resident. Stay in your vehicle; staff unload. "
+  "Alameda County HHW Program (800) 606-6606. Item list: https://www.stopwaste.org/recycling-disposal/hazardous-waste/household-hazardous-waste")
+add("San Francisco",
+  F("Oakland Household Hazardous Waste Facility (Alameda County)","2100 East 7th Street, Oakland, CA",
+    "Wed–Fri 9am–2:30pm; Sat 9am–4pm; closed Sun–Tue; holiday closures listed: July 4, Nov 23–28, Dec 21–26",SWF,swacc,swfee,
+    swnote+". Marine flares, fireworks and ammunition are accepted here (Oakland, Livermore and Hayward only)",D13),
+  F("Hayward Household Hazardous Waste Facility (Alameda County)","2091 West Winton Ave., Hayward, CA",
+    "Thu–Fri 9am–2:30pm; Sat 9am–4pm; closed Sun–Wed; holiday closures listed: July 4, Nov 23–28, Dec 21–26",SWF,swacc,swfee,
+    swnote+". Marine flares, fireworks and ammunition are accepted here (Oakland, Livermore and Hayward only)",D13),
+  F("Livermore Household Hazardous Waste Facility (Alameda County)","5584 La Ribera St., Livermore, CA",
+    "Thu–Fri 9am–2:30pm; Sat 9am–4pm; closed Sun–Wed; holiday closures listed: July 4, Nov 23–28, Dec 21–26",SWF,swacc,swfee,
+    swnote+". Marine flares, fireworks and ammunition are accepted here (Oakland, Livermore and Hayward only)",D13),
+  F("Fremont Household Hazardous Waste Facility (Alameda County)","41149 Boyce Road, Fremont, CA",
+    "Wed–Fri 8:30am–2:30pm; Sat 8:30am–4:30pm; closed Sun–Tue; holiday closures listed: July 4, Nov 26, Dec 25",SWF,swacc,swfee,
+    swnote+". Part of the Fremont Recycling and Transfer Station",D13))
+DDPW="https://detroitmi.gov/departments/department-public-works/refuse-collection/bulk-yard-waste/free-citizen-bulk-drop-centers"
+dacc=("Bulk household items and yard waste (up to 1,000 lbs or 1 cubic yard per person per day) and up to 4 tires per household per day. Not accepted: household garbage, "
+  "remodeling/construction or demolition debris, building materials, chemicals/containers, car or truck parts, fuel tanks, tree logs over 8 in. diameter or 8 ft long, tires with rims, more than 4 tires")
+dfee="Free for Detroit residents"
+dnote=("City of Detroit DPW Citizen Drop-Off Center for Detroit residents with proper ID (driver's license, state ID or Detroit ID). No commercial vehicles or construction debris. "
+  "DPW Solid Waste Division (313) 876-0004. Tire limit and ID list: https://detroitmi.gov/departments/general-services-department/free-dumping-detroiters")
+add("Detroit",
+  F("Detroit DPW Southfield Yard (bulk, yard waste & tires)","12255 Southfield Rd., Detroit, MI",
+    "Mon–Sat; Nov 1–Mar 31: 8am–4pm; Apr 1–Oct 31: 8am–6pm",DDPW,dacc,dfee,dnote,D13),
+  F("Detroit DPW J. Fons Yard (bulk, yard waste & tires)","6451 E. McNichols, Detroit, MI",
+    "Mon–Fri 8am–4pm; Sat 8am–noon (year round)",DDPW,dacc,dfee,
+    dnote+". The paid J-Fons Transfer Station at the same address takes construction debris and commercial vehicles but not tires",D13))
+add("Las Vegas",
+  F("Republic Services Cheyenne Transfer Station (electronics drop-off)","315 W. Cheyenne Ave., North Las Vegas, NV 89030","Daily 7am–3pm",
+    "https://www.republicservices.com/municipality/southern-nevada",
+    "Household electronics, TVs, ovens, microwave ovens, jet stream ovens and general kitchen appliances (accepted at no charge, 7 days a week 7am–3pm); refrigerators accepted for a charge",
+    "No charge for household electronics, TVs and kitchen appliances; refrigerators charged",
+    "Republic Services of Southern Nevada transfer station. Phone 702.599.5624; Republic customer service 702.735.5151. Facility hours: https://www.republicservices.com/municipality/southern-nevada/service-information",D13))
+# Re-verified against the official pages on 2026-12-13 (text unchanged from Dec 12): DC DPW special waste page (Dec 12 event now past; no 2027 date posted),
+# Henrico Dec 12 (CVWMA page; now past), Bring One for the Chipper Jan 9 2027 (rva.gov press release), Cleveland first-Friday HHW (City page, no specific next date),
+# Securis (2026 only), Baltimore Sisson (Aug–Dec 2026 only), SWALCO (twice a month except December). Also Porter Transfer Station HHW (Orange County HHW page)
+# and Recology SF HHW (Recology hazardous waste + SF Transfer Station pages) for source-backed answer fills.
+REVERIFIED13D=REVERIFIED09|{"Porter Transfer Station HHW","Recology SF Household Hazardous Waste Facility"}
+for m in M:
+    for f in m["facilities"]:
+        if f["name"] in REVERIFIED13D: f["checked"]=D13
+
 # Stable facility URLs and reviewed answers live in a separate source-backed seed file.
 # A changed listing invalidates old answers instead of silently carrying them forward.
 import hashlib, re
