@@ -1690,6 +1690,51 @@ for m in M:
     for f in m["facilities"]:
         if f["name"] in REVERIFIED13D: f["checked"]=D13
 
+# --- Dec 14 2026 daily pass additions (each verified against cited official source on 2026-12-14) ---
+D14="2026-12-14"
+PIMAWM="https://www.pima.gov/asset/691b323c-2055-4e7d-8a10-f5ba649f2575"
+pimafee=("Tires free for residents (limit 5 per year, no off-road tires; more than 5: call 520-975-4111); antifreeze, batteries, oil and paint (ABOP) free, 5 gallons max per month; "
+  "household waste charged per vehicle/ton (see Pima County fee table)")
+pimanote=("Pima County-owned transfer station operated by WM of Arizona under contract with Pima County. Details from the Pima County Waste Services fact sheet (linked from "
+  "https://www.pima.gov/landfill-information); hours also posted by WM. Free recycling drop-off. Closed New Year's Day, Presidents Day, Memorial Day, July 4th, Labor Day, Veterans Day, "
+  "Thanksgiving and the day after, Christmas Day")
+add("Tucson",
+  F("Catalina Transfer Station (Pima County: tires & ABOP)","14425 N. Oracle Rd., Tucson, AZ 85739","Mon–Sat 7:30am–3pm; closed Sun",PIMAWM,
+    "Residential and commercial bagged household waste, green waste, concrete, dirt, rocks, bricks, furniture, carpet, construction debris; tires (residents, 5 per year free, no off-road tires); "
+    "antifreeze, batteries, oil and paint (ABOP); scrap metal and household appliances (residential fees apply); free recycling. Not accepted: hazardous waste, liquid waste, dead animals",
+    pimafee,pimanote+". Phone 520-339-9172. Located on Oracle Rd (Hwy. 77) about 3 miles north of Tangerine Rd.",D14),
+  F("Sahuarita Transfer Station (Pima County: tires & ABOP)","16605 S. La Cañada Dr., Sahuarita, AZ 85629","Mon–Sat 7:30am–3pm; closed Sun",PIMAWM,
+    "Bagged household waste, green waste, construction debris, furniture, carpet, manure and livestock waste, dirt, rocks, concrete and bricks; tires with or without rims (residents, 5 per year free, "
+    "no off-road tires); antifreeze, batteries, oil and paint (ABOP); scrap metal and household appliances including refrigerators (residential fees apply; Freon items in designated area, one per household per year); "
+    "free recycling. Not accepted: hazardous or liquid waste, dead animals, fencing",
+    pimafee,pimanote+". Phone 520-305-8708. One mile south of Sahuarita Road, west of I-19. Pima County's locations page gives the street as South La Cañada Drive; the fact sheet and WM list it as S. La Canada Rd.",D14),
+  F("Ryan Field Transfer Station (Pima County: tires & ABOP)","6455 S. Continental Rd., Tucson, AZ 85735","Thu–Sat 7:30am–3pm; closed Sun–Wed",PIMAWM,
+    "Bagged household waste; tires with or without rims (residents, 5 per year free, no off-road tires); antifreeze, batteries, oil and paint (ABOP); scrap metal and household appliances such as washers, "
+    "dryers and water heaters (residential fees apply); free recycling. Not accepted: commercial waste, dead animals, cactus, palm fronds, furniture, carpet, construction debris, dirt, rocks, concrete, bricks, fencing, refrigerators or items containing Freon",
+    "Tires free for residents (limit 5 per year, no off-road tires); ABOP free, 5 gallons max per month; household waste $13.50 per vehicle (Pima County fee table)",
+    pimanote+". Phone 520-883-0481. On Continental Rd, about 1/4 mile west of Ryan Airfield off Ajo Way (U.S. 86). Residential only; no commercial waste.",D14),
+  F("Pima County Ina Road Waste Tire Collection Facility","5301 W. Ina Rd., Tucson, AZ 85743","Mon–Fri 8am–4pm; closed listed holidays",
+    "https://www.pima.gov/588/Waste-Tire-Program",
+    "Waste tires: standard on-road tires, non-standard off-road tires, tires with rims",
+    "Standard on-road tires $30 per ton (minimum $15); off-road tires $150 per ton (minimum $30); tires with rims $75 per load extra; special handling $75 per load extra",
+    "Pima County Waste Tire Collection program, operated by Crumb Rubber Manufacturers (CRM) of America (waste tire generator registration form and disposal manifest on CRM's site). "
+    "Closed New Year's Day, MLK Day, Presidents Day, Memorial Day, Independence Day, Labor Day, Veterans Day, Thanksgiving and the Friday after, Christmas. "
+    "Address from the Arizona DEQ county-designated waste tire collection site list (https://static.azdeq.gov/wpd/solidwaste/countydesignated_wtcs.pdf). Pima County DEQ 520-724-7400",D14))
+add("Phoenix",
+  F("Maricopa County Tire Collection Site (Mesa)","11400 E. Pecos Rd., Mesa, AZ 85212","Mon–Sat 6am–3:30pm; closed Sun and holidays",
+    "https://www.maricopa.gov/1571/Drop-off-Location-Fees",
+    "Waste tires generated in Maricopa County: passenger and light truck tires (automobiles, motorcycles, light trucks, trailers), semi-truck tires; off-the-road (OTR) tires only as non-program tires",
+    "Program tires (passenger, light truck, semi) no charge when program requirements are met (business files Arizona DOR Form TR-1); non-program tires (OTR, undocumented, out-of-county, contaminated) not eligible for free disposal",
+    "Maricopa County Waste Tire Program site. Phone 480-987-2498; info@maricopacountytireprogram.com. Special handling or contractor-determined disposal arrangements may apply to non-program tires",D14))
+# Re-verified against the official pages on 2026-12-14 (text unchanged from Dec 13): DC DPW special waste page (no 2027 date posted),
+# Henrico Dec 12 (CVWMA page; past), Bring One for the Chipper Jan 9 2027 (rva.gov press release), Cleveland first-Friday HHW (City page, no specific next date),
+# Securis (2026 only), Baltimore Sisson (Aug–Dec 2026 only), SWALCO (twice a month except December). Also Los Reales Sustainability Campus HHW
+# (City of Tucson HHW + "What can I bring" pages) for source-backed answer fills.
+REVERIFIED14D=REVERIFIED09|{"Los Reales Sustainability Campus HHW"}
+for m in M:
+    for f in m["facilities"]:
+        if f["name"] in REVERIFIED14D: f["checked"]=D14
+
 # Stable facility URLs and reviewed answers live in a separate source-backed seed file.
 # A changed listing invalidates old answers instead of silently carrying them forward.
 import hashlib, re

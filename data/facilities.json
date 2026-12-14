@@ -860,7 +860,7 @@
     "fees": "Free for all Illinois residents",
     "notes": "Solid Waste Agency of Lake County (SWALCO) Household Chemical Waste program, residential waste only; no business, commercial or institutional waste. Containers larger than a standard 5-gallon bucket are not collected; no more than 20 gallons of any one waste type. Book an appointment through SWALCO; mobile collection events run April–October around Lake County. Item list: https://www.swalco.org/167/HCW-Accepted-Unacceptable-Items . 847-377-4950",
     "source": "https://www.swalco.org/165/Household-Chemical-Waste-HCW",
-    "checked": "2026-12-13",
+    "checked": "2026-12-14",
     "slug": "swalco-gurnee-household-chemical-waste-drop-off",
     "questions": {
      "residents_only": {
@@ -1763,6 +1763,70 @@
     "operator": "City of Mesa",
     "source_notice": "",
     "questions_reviewed": "2026-12-07"
+   },
+   {
+    "name": "Maricopa County Tire Collection Site (Mesa)",
+    "address": "11400 E. Pecos Rd., Mesa, AZ 85212",
+    "hours": "Mon–Sat 6am–3:30pm; closed Sun and holidays",
+    "accepts": "Waste tires generated in Maricopa County: passenger and light truck tires (automobiles, motorcycles, light trucks, trailers), semi-truck tires; off-the-road (OTR) tires only as non-program tires",
+    "fees": "Program tires (passenger, light truck, semi) no charge when program requirements are met (business files Arizona DOR Form TR-1); non-program tires (OTR, undocumented, out-of-county, contaminated) not eligible for free disposal",
+    "notes": "Maricopa County Waste Tire Program site. Phone 480-987-2498; info@maricopacountytireprogram.com. Special handling or contractor-determined disposal arrangements may apply to non-program tires",
+    "source": "https://www.maricopa.gov/1571/Drop-off-Location-Fees",
+    "checked": "2026-12-14",
+    "slug": "maricopa-county-tire-collection-site-mesa",
+    "questions": {
+     "residents_only": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "id_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "appointment_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "fee_charged": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "tires": {
+      "answer": "yes",
+      "evidence": "Maricopa County Drop-off Location page (https://www.maricopa.gov/1571/Drop-off-Location-Fees, fetched 2026-12-14): “Passenger and light truck tires include those used on automobiles, motorcycles, light trucks, and trailers.”"
+     },
+     "paint": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "e_waste": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "batteries": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "motor_oil": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "household_chemicals": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "quantity_limits": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "businesses_accepted": {
+      "answer": "not stated by source",
+      "evidence": ""
+     }
+    },
+    "operator": "Maricopa County Environmental Services – Waste Tire Program",
+    "source_notice": "",
+    "questions_reviewed": "2026-12-14"
    }
   ],
   "note": "Phoenix has no public HHW drop-off; residential customers get one at-home HHW collection per year. The 27th Ave Transfer Station does not accept HHW. Source: https://www.phoenix.gov/administration/departments/publicworks/residential-trash-recycling/household-hazardous-waste-collection.html"
@@ -5932,7 +5996,7 @@
     "fees": "Free",
     "notes": "DC residents only; register in advance on Eventbrite; bring proof of residency and registration. The Nov 14 event has been held; no later 2026–27 date is listed yet.",
     "source": "https://dpw.dc.gov/specialwaste",
-    "checked": "2026-12-13",
+    "checked": "2026-12-14",
     "slug": "dpw-special-waste-collection-event-rfk-stadium-lot-8",
     "questions": {
      "residents_only": {
@@ -8108,7 +8172,7 @@
     "fees": "Free",
     "notes": "Baltimore City residents only; materials in original labeled packaging; no commercial vehicles. 410-396-7250",
     "source": "https://www.baltimorecity.gov/publicworks/recycling-services/household-hazardous-waste-recycling",
-    "checked": "2026-12-13",
+    "checked": "2026-12-14",
     "slug": "sisson-street-residential-recycling-center-hhw-days",
     "questions": {
      "residents_only": {
@@ -10156,7 +10220,7 @@
     "fees": "Free for Tucson residents; $15 for listed nearby residents",
     "notes": "Proof of residency",
     "source": "https://www.tucsonaz.gov/Departments/Environmental-Services/Household-Hazardous-Waste",
-    "checked": "2026-11-02",
+    "checked": "2026-12-14",
     "slug": "los-reales-sustainability-campus-hhw",
     "questions": {
      "residents_only": {
@@ -10184,33 +10248,33 @@
       "evidence": "Household hazardous waste (paint, chemicals, pesticides, automotive fluids, batteries, bulbs)"
      },
      "e_waste": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "yes",
+      "evidence": "City of Tucson “What can I bring to HHW?” page (https://www.tucsonaz.gov/Departments/Environmental-Services/Household-Hazardous-Waste/What-can-I-bring-to-HHW, fetched 2026-12-14): “Electronic Waste (Cameras, Cell phones, Game controllers, Laptops, Speakers, TVs)”"
      },
      "batteries": {
       "answer": "yes",
       "evidence": "Household hazardous waste (paint, chemicals, pesticides, automotive fluids, batteries, bulbs)"
      },
      "motor_oil": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "yes",
+      "evidence": "City of Tucson “What can I bring to HHW?” page (https://www.tucsonaz.gov/Departments/Environmental-Services/Household-Hazardous-Waste/What-can-I-bring-to-HHW, fetched 2026-12-14): “10 Gallon Limit - Automotive Fluids (must bring a disposable container)” … “Engine Oil Filters”"
      },
      "household_chemicals": {
       "answer": "yes",
       "evidence": "Household hazardous waste (paint, chemicals, pesticides, automotive fluids, batteries, bulbs)"
      },
      "quantity_limits": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "yes",
+      "evidence": "City of Tucson “What can I bring to HHW?” page (https://www.tucsonaz.gov/Departments/Environmental-Services/Household-Hazardous-Waste/What-can-I-bring-to-HHW, fetched 2026-12-14): “10 Gallon Limit - Automotive Fluids (must bring a disposable container) - Cooking Oil (strain out food and bring in plastic container) 25 Gallon Limit - Paint Products”"
      },
      "businesses_accepted": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "no",
+      "evidence": "City of Tucson “What can I bring to HHW?” page (https://www.tucsonaz.gov/Departments/Environmental-Services/Household-Hazardous-Waste/What-can-I-bring-to-HHW, fetched 2026-12-14): “Not Accepted HHW Items” … “Business or Commercial Wastes”"
      }
     },
     "operator": "not stated by source",
     "source_notice": "",
-    "questions_reviewed": "2026-11-02"
+    "questions_reviewed": "2026-12-14"
    },
    {
     "name": "Los Reales Landfill (residential self-haul)",
@@ -10275,6 +10339,262 @@
     "operator": "City of Tucson",
     "source_notice": "",
     "questions_reviewed": "2026-12-01"
+   },
+   {
+    "name": "Catalina Transfer Station (Pima County: tires & ABOP)",
+    "address": "14425 N. Oracle Rd., Tucson, AZ 85739",
+    "hours": "Mon–Sat 7:30am–3pm; closed Sun",
+    "accepts": "Residential and commercial bagged household waste, green waste, concrete, dirt, rocks, bricks, furniture, carpet, construction debris; tires (residents, 5 per year free, no off-road tires); antifreeze, batteries, oil and paint (ABOP); scrap metal and household appliances (residential fees apply); free recycling. Not accepted: hazardous waste, liquid waste, dead animals",
+    "fees": "Tires free for residents (limit 5 per year, no off-road tires; more than 5: call 520-975-4111); antifreeze, batteries, oil and paint (ABOP) free, 5 gallons max per month; household waste charged per vehicle/ton (see Pima County fee table)",
+    "notes": "Pima County-owned transfer station operated by WM of Arizona under contract with Pima County. Details from the Pima County Waste Services fact sheet (linked from https://www.pima.gov/landfill-information); hours also posted by WM. Free recycling drop-off. Closed New Year's Day, Presidents Day, Memorial Day, July 4th, Labor Day, Veterans Day, Thanksgiving and the day after, Christmas Day. Phone 520-339-9172. Located on Oracle Rd (Hwy. 77) about 3 miles north of Tangerine Rd.",
+    "source": "https://www.pima.gov/asset/691b323c-2055-4e7d-8a10-f5ba649f2575",
+    "checked": "2026-12-14",
+    "slug": "catalina-transfer-station-pima-county",
+    "questions": {
+     "residents_only": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "id_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "appointment_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "fee_charged": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "tires": {
+      "answer": "yes",
+      "evidence": "Pima County Waste Services fact sheet (WM of Arizona under contract with Pima County; https://www.pima.gov/asset/691b323c-2055-4e7d-8a10-f5ba649f2575, fetched 2026-12-14): “Tires (Free for Residents ONLY): Limit of 5 tires per year at no fee. No off-road tires.”"
+     },
+     "paint": {
+      "answer": "yes",
+      "evidence": "Pima County Waste Services fact sheet (WM of Arizona under contract with Pima County; https://www.pima.gov/asset/691b323c-2055-4e7d-8a10-f5ba649f2575, fetched 2026-12-14): “ABOP Collection - Free: Disposal of antifreeze, batteries, oil and paint (5 gallons max. per month) is free.”"
+     },
+     "e_waste": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "batteries": {
+      "answer": "yes",
+      "evidence": "Pima County Waste Services fact sheet (WM of Arizona under contract with Pima County; https://www.pima.gov/asset/691b323c-2055-4e7d-8a10-f5ba649f2575, fetched 2026-12-14): “ABOP Collection - Free: Disposal of antifreeze, batteries, oil and paint (5 gallons max. per month) is free.”"
+     },
+     "motor_oil": {
+      "answer": "yes",
+      "evidence": "Pima County Waste Services fact sheet (WM of Arizona under contract with Pima County; https://www.pima.gov/asset/691b323c-2055-4e7d-8a10-f5ba649f2575, fetched 2026-12-14): “ABOP Collection - Free: Disposal of antifreeze, batteries, oil and paint (5 gallons max. per month) is free.”"
+     },
+     "household_chemicals": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "quantity_limits": {
+      "answer": "yes",
+      "evidence": "Pima County Waste Services fact sheet (WM of Arizona under contract with Pima County; https://www.pima.gov/asset/691b323c-2055-4e7d-8a10-f5ba649f2575, fetched 2026-12-14): “Tires (Free for Residents ONLY): Limit of 5 tires per year at no fee. No off-road tires. … ABOP Collection - Free: Disposal of antifreeze, batteries, oil and paint (5 gallons max. per month) is free.”"
+     },
+     "businesses_accepted": {
+      "answer": "not stated by source",
+      "evidence": ""
+     }
+    },
+    "operator": "WM of Arizona (under contract with Pima County)",
+    "source_notice": "",
+    "questions_reviewed": "2026-12-14"
+   },
+   {
+    "name": "Sahuarita Transfer Station (Pima County: tires & ABOP)",
+    "address": "16605 S. La Cañada Dr., Sahuarita, AZ 85629",
+    "hours": "Mon–Sat 7:30am–3pm; closed Sun",
+    "accepts": "Bagged household waste, green waste, construction debris, furniture, carpet, manure and livestock waste, dirt, rocks, concrete and bricks; tires with or without rims (residents, 5 per year free, no off-road tires); antifreeze, batteries, oil and paint (ABOP); scrap metal and household appliances including refrigerators (residential fees apply; Freon items in designated area, one per household per year); free recycling. Not accepted: hazardous or liquid waste, dead animals, fencing",
+    "fees": "Tires free for residents (limit 5 per year, no off-road tires; more than 5: call 520-975-4111); antifreeze, batteries, oil and paint (ABOP) free, 5 gallons max per month; household waste charged per vehicle/ton (see Pima County fee table)",
+    "notes": "Pima County-owned transfer station operated by WM of Arizona under contract with Pima County. Details from the Pima County Waste Services fact sheet (linked from https://www.pima.gov/landfill-information); hours also posted by WM. Free recycling drop-off. Closed New Year's Day, Presidents Day, Memorial Day, July 4th, Labor Day, Veterans Day, Thanksgiving and the day after, Christmas Day. Phone 520-305-8708. One mile south of Sahuarita Road, west of I-19. Pima County's locations page gives the street as South La Cañada Drive; the fact sheet and WM list it as S. La Canada Rd.",
+    "source": "https://www.pima.gov/asset/691b323c-2055-4e7d-8a10-f5ba649f2575",
+    "checked": "2026-12-14",
+    "slug": "sahuarita-transfer-station-pima-county",
+    "questions": {
+     "residents_only": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "id_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "appointment_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "fee_charged": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "tires": {
+      "answer": "yes",
+      "evidence": "Pima County Waste Services fact sheet (WM of Arizona under contract with Pima County; https://www.pima.gov/asset/691b323c-2055-4e7d-8a10-f5ba649f2575, fetched 2026-12-14): “Tires (Free for Residents ONLY): Limit of 5 tires per year with or without rims at no fee. No off-road tires.”"
+     },
+     "paint": {
+      "answer": "yes",
+      "evidence": "Pima County Waste Services fact sheet (WM of Arizona under contract with Pima County; https://www.pima.gov/asset/691b323c-2055-4e7d-8a10-f5ba649f2575, fetched 2026-12-14): “ABOP Collection - Free: Disposal of antifreeze, batteries, oil and paint (5 gallons max. per month) is free.”"
+     },
+     "e_waste": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "batteries": {
+      "answer": "yes",
+      "evidence": "Pima County Waste Services fact sheet (WM of Arizona under contract with Pima County; https://www.pima.gov/asset/691b323c-2055-4e7d-8a10-f5ba649f2575, fetched 2026-12-14): “ABOP Collection - Free: Disposal of antifreeze, batteries, oil and paint (5 gallons max. per month) is free.”"
+     },
+     "motor_oil": {
+      "answer": "yes",
+      "evidence": "Pima County Waste Services fact sheet (WM of Arizona under contract with Pima County; https://www.pima.gov/asset/691b323c-2055-4e7d-8a10-f5ba649f2575, fetched 2026-12-14): “ABOP Collection - Free: Disposal of antifreeze, batteries, oil and paint (5 gallons max. per month) is free.”"
+     },
+     "household_chemicals": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "quantity_limits": {
+      "answer": "yes",
+      "evidence": "Pima County Waste Services fact sheet (WM of Arizona under contract with Pima County; https://www.pima.gov/asset/691b323c-2055-4e7d-8a10-f5ba649f2575, fetched 2026-12-14): “Tires (Free for Residents ONLY): Limit of 5 tires per year with or without rims at no fee. No off-road tires. … ABOP Collection - Free: Disposal of antifreeze, batteries, oil and paint (5 gallons max. per month) is free.”"
+     },
+     "businesses_accepted": {
+      "answer": "not stated by source",
+      "evidence": ""
+     }
+    },
+    "operator": "WM of Arizona (under contract with Pima County)",
+    "source_notice": "",
+    "questions_reviewed": "2026-12-14"
+   },
+   {
+    "name": "Ryan Field Transfer Station (Pima County: tires & ABOP)",
+    "address": "6455 S. Continental Rd., Tucson, AZ 85735",
+    "hours": "Thu–Sat 7:30am–3pm; closed Sun–Wed",
+    "accepts": "Bagged household waste; tires with or without rims (residents, 5 per year free, no off-road tires); antifreeze, batteries, oil and paint (ABOP); scrap metal and household appliances such as washers, dryers and water heaters (residential fees apply); free recycling. Not accepted: commercial waste, dead animals, cactus, palm fronds, furniture, carpet, construction debris, dirt, rocks, concrete, bricks, fencing, refrigerators or items containing Freon",
+    "fees": "Tires free for residents (limit 5 per year, no off-road tires); ABOP free, 5 gallons max per month; household waste $13.50 per vehicle (Pima County fee table)",
+    "notes": "Pima County-owned transfer station operated by WM of Arizona under contract with Pima County. Details from the Pima County Waste Services fact sheet (linked from https://www.pima.gov/landfill-information); hours also posted by WM. Free recycling drop-off. Closed New Year's Day, Presidents Day, Memorial Day, July 4th, Labor Day, Veterans Day, Thanksgiving and the day after, Christmas Day. Phone 520-883-0481. On Continental Rd, about 1/4 mile west of Ryan Airfield off Ajo Way (U.S. 86). Residential only; no commercial waste.",
+    "source": "https://www.pima.gov/asset/691b323c-2055-4e7d-8a10-f5ba649f2575",
+    "checked": "2026-12-14",
+    "slug": "ryan-field-transfer-station-pima-county",
+    "questions": {
+     "residents_only": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "id_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "appointment_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "fee_charged": {
+      "answer": "yes",
+      "evidence": "Pima County Waste Services fact sheet (WM of Arizona under contract with Pima County; https://www.pima.gov/asset/691b323c-2055-4e7d-8a10-f5ba649f2575, fetched 2026-12-14): “Ryan Field Transfer Station $13.50/vehicle” (residential haulers fee table, effective January 1, 2025)"
+     },
+     "tires": {
+      "answer": "yes",
+      "evidence": "Pima County Waste Services fact sheet (WM of Arizona under contract with Pima County; https://www.pima.gov/asset/691b323c-2055-4e7d-8a10-f5ba649f2575, fetched 2026-12-14): “Tires (Free for Residents ONLY): Limit of 5 tires per year with or without rims at no fee. No off-road tires.”"
+     },
+     "paint": {
+      "answer": "yes",
+      "evidence": "Pima County Waste Services fact sheet (WM of Arizona under contract with Pima County; https://www.pima.gov/asset/691b323c-2055-4e7d-8a10-f5ba649f2575, fetched 2026-12-14): “ABOP Collection - Free: Disposal of antifreeze, batteries, oil and paint (5 gallons max. per month) is free.”"
+     },
+     "e_waste": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "batteries": {
+      "answer": "yes",
+      "evidence": "Pima County Waste Services fact sheet (WM of Arizona under contract with Pima County; https://www.pima.gov/asset/691b323c-2055-4e7d-8a10-f5ba649f2575, fetched 2026-12-14): “ABOP Collection - Free: Disposal of antifreeze, batteries, oil and paint (5 gallons max. per month) is free.”"
+     },
+     "motor_oil": {
+      "answer": "yes",
+      "evidence": "Pima County Waste Services fact sheet (WM of Arizona under contract with Pima County; https://www.pima.gov/asset/691b323c-2055-4e7d-8a10-f5ba649f2575, fetched 2026-12-14): “ABOP Collection - Free: Disposal of antifreeze, batteries, oil and paint (5 gallons max. per month) is free.”"
+     },
+     "household_chemicals": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "quantity_limits": {
+      "answer": "yes",
+      "evidence": "Pima County Waste Services fact sheet (WM of Arizona under contract with Pima County; https://www.pima.gov/asset/691b323c-2055-4e7d-8a10-f5ba649f2575, fetched 2026-12-14): “Tires (Free for Residents ONLY): Limit of 5 tires per year with or without rims at no fee. No off-road tires. … ABOP Collection - Free: Disposal of antifreeze, batteries, oil and paint (5 gallons max. per month) is free.”"
+     },
+     "businesses_accepted": {
+      "answer": "no",
+      "evidence": "Pima County Waste Services fact sheet (WM of Arizona under contract with Pima County; https://www.pima.gov/asset/691b323c-2055-4e7d-8a10-f5ba649f2575, fetched 2026-12-14): “Unacceptable Items: No commercial waste accepted.”"
+     }
+    },
+    "operator": "WM of Arizona (under contract with Pima County)",
+    "source_notice": "",
+    "questions_reviewed": "2026-12-14"
+   },
+   {
+    "name": "Pima County Ina Road Waste Tire Collection Facility",
+    "address": "5301 W. Ina Rd., Tucson, AZ 85743",
+    "hours": "Mon–Fri 8am–4pm; closed listed holidays",
+    "accepts": "Waste tires: standard on-road tires, non-standard off-road tires, tires with rims",
+    "fees": "Standard on-road tires $30 per ton (minimum $15); off-road tires $150 per ton (minimum $30); tires with rims $75 per load extra; special handling $75 per load extra",
+    "notes": "Pima County Waste Tire Collection program, operated by Crumb Rubber Manufacturers (CRM) of America (waste tire generator registration form and disposal manifest on CRM's site). Closed New Year's Day, MLK Day, Presidents Day, Memorial Day, Independence Day, Labor Day, Veterans Day, Thanksgiving and the Friday after, Christmas. Address from the Arizona DEQ county-designated waste tire collection site list (https://static.azdeq.gov/wpd/solidwaste/countydesignated_wtcs.pdf). Pima County DEQ 520-724-7400",
+    "source": "https://www.pima.gov/588/Waste-Tire-Program",
+    "checked": "2026-12-14",
+    "slug": "pima-county-ina-road-waste-tire-collection-facility",
+    "questions": {
+     "residents_only": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "id_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "appointment_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "fee_charged": {
+      "answer": "yes",
+      "evidence": "Pima County Waste Tire Program page (https://www.pima.gov/588/Waste-Tire-Program, fetched 2026-12-14): “Standard, on-road tires $30 per ton (minimum $15)”"
+     },
+     "tires": {
+      "answer": "yes",
+      "evidence": "Pima County Waste Tire Program page (https://www.pima.gov/588/Waste-Tire-Program, fetched 2026-12-14): “Hours of operation at the Ina Road Waste Tire Collection Facility are Monday through Friday, 8 a.m. to 4 p.m.”"
+     },
+     "paint": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "e_waste": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "batteries": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "motor_oil": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "household_chemicals": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "quantity_limits": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "businesses_accepted": {
+      "answer": "not stated by source",
+      "evidence": ""
+     }
+    },
+    "operator": "Pima County Department of Environmental Quality (operated by CRM of America)",
+    "source_notice": "",
+    "questions_reviewed": "2026-12-14"
    }
   ],
   "note": ""
@@ -13852,7 +14172,7 @@
     "fees": "Free",
     "notes": "City of Cleveland residents only",
     "source": "https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste",
-    "checked": "2026-12-13",
+    "checked": "2026-12-14",
     "slug": "carr-center-division-of-waste",
     "questions": {
      "residents_only": {
@@ -13916,7 +14236,7 @@
     "fees": "Free for qualifying resident drop-offs; fee may apply beyond tire/dump limits",
     "notes": "City of Cleveland residents only; proof of residency required for drop-off",
     "source": "https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste",
-    "checked": "2026-12-13",
+    "checked": "2026-12-14",
     "slug": "ridge-road-transfer-station",
     "questions": {
      "residents_only": {
@@ -17508,7 +17828,7 @@
     "fees": "Fees apply to some items (e.g. computers/laptops with hard drives $5, LCD TV $25, CRT TV $28–$35, LCD monitor $10); many items free. Credit or debit cards only (no cash or checks)",
     "notes": "Central Virginia Waste Management Authority (CVWMA) contractor Securis runs this monthly event; CVWMA says it is open to all residents of Central Virginia. Item list and fee table: https://securis.com/events/richmond-recycling-events/",
     "source": "https://cvwma.com/cvwma-locations/henrico-2/",
-    "checked": "2026-12-13",
+    "checked": "2026-12-14",
     "slug": "securis-first-saturday-electronics-recycling-henrico",
     "questions": {
      "residents_only": {
@@ -18468,7 +18788,7 @@
     "fees": "TVs: $28–$40 each depending on type and size (credit/debit card accepted)",
     "notes": "Henrico County electronics recycling and paper shredding event for county residents, hosted by the Henrico County Solid Waste Division (event organizers listed: Henrico County Police Department and Henrico County Public Utilities) and listed on the CVWMA events calendar.",
     "source": "https://cvwma.com/event/henrico-county-e-cycling-and-paper-shredding-event/",
-    "checked": "2026-12-13",
+    "checked": "2026-12-14",
     "slug": "henrico-county-e-cycling-shredding-event-western-government-center",
     "questions": {
      "residents_only": {
@@ -18532,7 +18852,7 @@
     "fees": "Tree recycling and paper shredding free. Electronics: many items free; fees for some (CVWMA event listing): TVs $23–$37 by type and size; monitors $10 LCD, $21 CRT; hard drives $6; cell phones and tablets $6 (removable battery) or $10 (internal battery); printers $5.25 under 25 lb, $16 over 25 lb; floor-model copiers $40. Credit or debit accepted",
     "notes": "City of Richmond Department of Public Works and the Clean City Commission, 18th annual event, for Richmond residents only; no commercial or business items. Fee list also on CVWMA's event page: https://cvwma.com/event/richmonds-bring-one-for-the-chipper/ . AskPublicWorks@rva.gov",
     "source": "https://www.rva.gov/press-releases-and-announcements-public-works/news/bring-one-chipper-richmonds-annual-christmas",
-    "checked": "2026-12-13",
+    "checked": "2026-12-14",
     "slug": "richmond-bring-one-for-the-chipper-e-cycling-event",
     "questions": {
      "residents_only": {

@@ -121,6 +121,7 @@ https://tossmap.com/tx/houston/ellington-clear-lake-neighborhood-recycling-cente
 https://tossmap.com/az/phoenix/north-gateway-transfer-station/
 https://tossmap.com/az/phoenix/27th-avenue-transfer-station/
 https://tossmap.com/az/phoenix/mesa-household-hazardous-materials-facility/
+https://tossmap.com/az/phoenix/maricopa-county-tire-collection-site-mesa/
 https://tossmap.com/il/chicago/household-chemicals-computer-recycling-facility/
 https://tossmap.com/il/chicago/naperville-household-hazardous-waste-facility/
 https://tossmap.com/il/chicago/swalco-gurnee-household-chemical-waste-drop-off/
@@ -186,6 +187,12 @@ https://tossmap.com/fl/tampa/hillsborough-heights-hhw-collection-site/
 https://tossmap.com/fl/tampa/northwest-county-solid-waste-facility/
 https://tossmap.com/fl/tampa/aldermans-ford-solid-waste-facility/
 https://tossmap.com/fl/tampa/wimauma-solid-waste-facility/
+https://tossmap.com/az/tucson/los-reales-sustainability-campus-hhw/
+https://tossmap.com/az/tucson/los-reales-landfill/
+https://tossmap.com/az/tucson/catalina-transfer-station-pima-county/
+https://tossmap.com/az/tucson/sahuarita-transfer-station-pima-county/
+https://tossmap.com/az/tucson/ryan-field-transfer-station-pima-county/
+https://tossmap.com/az/tucson/pima-county-ina-road-waste-tire-collection-facility/
 https://tossmap.com/ok/tulsa/household-pollutant-collection-facility/
 https://tossmap.com/ok/tulsa/the-met-central-tulsa-recycling-center/
 https://tossmap.com/ok/tulsa/the-met-broken-arrow-recycling-center/
@@ -308,5 +315,3 @@ https://tossmap.com/ok/oklahoma-city/household-hazardous-waste-collection-center
 https://tossmap.com/ok/oklahoma-city/city-of-norman-household-hazardous-waste-facility/
 https://tossmap.com/ne/omaha/under-the-sink/
 https://tossmap.com/ne/omaha/river-city-recycling-transfer-station-omaha/
-https://tossmap.com/az/tucson/los-reales-sustainability-campus-hhw/
-https://tossmap.com/az/tucson/los-reales-landfill/

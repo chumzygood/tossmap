@@ -1,8 +1,8 @@
 # TossMap
 
-> Every TossMap listing is verified against an official government or facility-operator source. Each of the 312 sites includes that source link and a last-checked date. The data is unique because it is a source-backed, dated record — not an unverified aggregate. TossMap does not operate the listed facilities.
+> Every TossMap listing is verified against an official government or facility-operator source. Each of the 317 sites includes that source link and a last-checked date. The data is unique because it is a source-backed, dated record — not an unverified aggregate. TossMap does not operate the listed facilities.
 
-TossMap lists 312 drop-off sites across 54 US metro areas in 31 states. Listings include accepted materials, addresses, hours, fees and eligibility notes when the official source provides them. Rules and hours can change. Confirm with the linked operator before driving; a listing does not guarantee acceptance, availability or free service. Do not treat household waste listings as permission to bring commercial waste.
+TossMap lists 317 drop-off sites across 54 US metro areas in 31 states. Listings include accepted materials, addresses, hours, fees and eligibility notes when the official source provides them. Rules and hours can change. Confirm with the linked operator before driving; a listing does not guarantee acceptance, availability or free service. Do not treat household waste listings as permission to bring commercial waste.
 
 A complete plain-text dump of every listing is in [llms-full.txt](https://tossmap.com/llms-full.txt).
 API for agents: https://api.tossmap.com/llms.txt — paid per call in USDC via x402; free coverage checks and 3 free searches/day. After that, searches cost $0.01, facility records $0.005, and the full dataset snapshot $2. A one-city snapshot costs $0.25 at GET https://api.tossmap.com/v1/snapshot/{metro} and returns every listing for one metro. Metro slugs are listed at https://api.tossmap.com/v1/coverage.
@@ -10,11 +10,11 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 
 ## Find a drop-off
 - [Cities and materials](https://tossmap.com/): directory index
-- [Paint](https://tossmap.com/paint/): 181 official listings in 51 metro areas
-- [Electronics (e-waste)](https://tossmap.com/e-waste/): 200 official listings in 48 metro areas
-- [Tires](https://tossmap.com/tires/): 170 official listings in 44 metro areas
-- [Batteries](https://tossmap.com/batteries/): 200 official listings in 54 metro areas
-- [Motor oil](https://tossmap.com/motor-oil/): 158 official listings in 45 metro areas
+- [Paint](https://tossmap.com/paint/): 184 official listings in 51 metro areas
+- [Electronics (e-waste)](https://tossmap.com/e-waste/): 201 official listings in 49 metro areas
+- [Tires](https://tossmap.com/tires/): 175 official listings in 44 metro areas
+- [Batteries](https://tossmap.com/batteries/): 203 official listings in 54 metro areas
+- [Motor oil](https://tossmap.com/motor-oil/): 162 official listings in 46 metro areas
 - [Household chemicals](https://tossmap.com/household-chemicals/): 166 official listings in 49 metro areas
 
 ## Cities
@@ -282,6 +282,7 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 - [North Gateway Transfer Station — Phoenix, AZ](https://tossmap.com/az/phoenix/north-gateway-transfer-station/)
 - [27th Avenue Transfer Station — Phoenix, AZ](https://tossmap.com/az/phoenix/27th-avenue-transfer-station/)
 - [Mesa Household Hazardous Materials Facility (tires & e-waste) — Phoenix, AZ](https://tossmap.com/az/phoenix/mesa-household-hazardous-materials-facility/)
+- [Maricopa County Tire Collection Site (Mesa) — Phoenix, AZ](https://tossmap.com/az/phoenix/maricopa-county-tire-collection-site-mesa/)
 - [Noble Environmental HHW & Electronics Drop-off — Pittsburgh, PA](https://tossmap.com/pa/pittsburgh/noble-environmental-hhw-electronics-drop-off/)
 - [East End DPW 2nd Division Drop-Off (tires) — Pittsburgh, PA](https://tossmap.com/pa/pittsburgh/east-end-dpw-2nd-division-drop-off-tires/)
 - [Hazelwood DPW 3rd Division Drop-Off (tires) — Pittsburgh, PA](https://tossmap.com/pa/pittsburgh/hazelwood-dpw-3rd-division-drop-off-tires/)
@@ -371,6 +372,10 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 - [Wimauma Solid Waste Facility (Community Collection Center) — Tampa, FL](https://tossmap.com/fl/tampa/wimauma-solid-waste-facility/)
 - [Los Reales Sustainability Campus HHW — Tucson, AZ](https://tossmap.com/az/tucson/los-reales-sustainability-campus-hhw/)
 - [Los Reales Landfill (residential self-haul) — Tucson, AZ](https://tossmap.com/az/tucson/los-reales-landfill/)
+- [Catalina Transfer Station (Pima County: tires & ABOP) — Tucson, AZ](https://tossmap.com/az/tucson/catalina-transfer-station-pima-county/)
+- [Sahuarita Transfer Station (Pima County: tires & ABOP) — Tucson, AZ](https://tossmap.com/az/tucson/sahuarita-transfer-station-pima-county/)
+- [Ryan Field Transfer Station (Pima County: tires & ABOP) — Tucson, AZ](https://tossmap.com/az/tucson/ryan-field-transfer-station-pima-county/)
+- [Pima County Ina Road Waste Tire Collection Facility — Tucson, AZ](https://tossmap.com/az/tucson/pima-county-ina-road-waste-tire-collection-facility/)
 - [Household Pollutant Collection Facility — Tulsa, OK](https://tossmap.com/ok/tulsa/household-pollutant-collection-facility/)
 - [The M.e.t. Central Tulsa Recycling Center — Tulsa, OK](https://tossmap.com/ok/tulsa/the-met-central-tulsa-recycling-center/)
 - [The M.e.t. Broken Arrow Recycling Center — Tulsa, OK](https://tossmap.com/ok/tulsa/the-met-broken-arrow-recycling-center/)

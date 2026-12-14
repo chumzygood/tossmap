@@ -3005,7 +3005,7 @@
   "slug": "dpw-special-waste-collection-event-rfk-stadium-lot-8",
   "operator": "not stated by source",
   "source": "https://dpw.dc.gov/specialwaste",
-  "source_checked": "2026-12-13",
+  "source_checked": "2026-12-14",
   "listing_fingerprint": "3cce5280546fd7f5402893d06e443c3764c18a67cf9478d558cfd5acacd92962",
   "questions": {
    "residents_only": {
@@ -3757,7 +3757,7 @@
   "slug": "sisson-street-residential-recycling-center-hhw-days",
   "operator": "not stated by source",
   "source": "https://www.baltimorecity.gov/publicworks/recycling-services/household-hazardous-waste-recycling",
-  "source_checked": "2026-12-13",
+  "source_checked": "2026-12-14",
   "listing_fingerprint": "91aec9ef9615d54b465aca5dcf7e848f8486ea396f7ec7fe6768db7d972d39ea",
   "questions": {
    "residents_only": {
@@ -4336,7 +4336,7 @@
   "slug": "los-reales-sustainability-campus-hhw",
   "operator": "not stated by source",
   "source": "https://www.tucsonaz.gov/Departments/Environmental-Services/Household-Hazardous-Waste",
-  "source_checked": "2026-11-02",
+  "source_checked": "2026-12-14",
   "listing_fingerprint": "d3607a132642431b76c809c49c5b7d2b4aa9f52bd01aee8df4f1c9ec9a568749",
   "questions": {
    "residents_only": {
@@ -4364,30 +4364,31 @@
     "evidence": "Household hazardous waste (paint, chemicals, pesticides, automotive fluids, batteries, bulbs)"
    },
    "e_waste": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "City of Tucson “What can I bring to HHW?” page (https://www.tucsonaz.gov/Departments/Environmental-Services/Household-Hazardous-Waste/What-can-I-bring-to-HHW, fetched 2026-12-14): “Electronic Waste (Cameras, Cell phones, Game controllers, Laptops, Speakers, TVs)”"
    },
    "batteries": {
     "answer": "yes",
     "evidence": "Household hazardous waste (paint, chemicals, pesticides, automotive fluids, batteries, bulbs)"
    },
    "motor_oil": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "City of Tucson “What can I bring to HHW?” page (https://www.tucsonaz.gov/Departments/Environmental-Services/Household-Hazardous-Waste/What-can-I-bring-to-HHW, fetched 2026-12-14): “10 Gallon Limit - Automotive Fluids (must bring a disposable container)” … “Engine Oil Filters”"
    },
    "household_chemicals": {
     "answer": "yes",
     "evidence": "Household hazardous waste (paint, chemicals, pesticides, automotive fluids, batteries, bulbs)"
    },
    "quantity_limits": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "City of Tucson “What can I bring to HHW?” page (https://www.tucsonaz.gov/Departments/Environmental-Services/Household-Hazardous-Waste/What-can-I-bring-to-HHW, fetched 2026-12-14): “10 Gallon Limit - Automotive Fluids (must bring a disposable container) - Cooking Oil (strain out food and bring in plastic container) 25 Gallon Limit - Paint Products”"
    },
    "businesses_accepted": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "no",
+    "evidence": "City of Tucson “What can I bring to HHW?” page (https://www.tucsonaz.gov/Departments/Environmental-Services/Household-Hazardous-Waste/What-can-I-bring-to-HHW, fetched 2026-12-14): “Not Accepted HHW Items” … “Business or Commercial Wastes”"
    }
-  }
+  },
+  "questions_reviewed": "2026-12-14"
  },
  "NC|Raleigh|North Wake HHW Facility": {
   "slug": "north-wake-hhw-facility",
@@ -5795,7 +5796,7 @@
   "slug": "carr-center-division-of-waste",
   "operator": "not stated by source",
   "source": "https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste",
-  "source_checked": "2026-12-13",
+  "source_checked": "2026-12-14",
   "listing_fingerprint": "a82b43ef53a8a0f9dab0b736360e7012ca151d09ae3e6d271888bb5dd88f031f",
   "questions": {
    "residents_only": {
@@ -5853,7 +5854,7 @@
   "slug": "ridge-road-transfer-station",
   "operator": "not stated by source",
   "source": "https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste",
-  "source_checked": "2026-12-13",
+  "source_checked": "2026-12-14",
   "listing_fingerprint": "b151d3e796f34cfb5bcff26658fd3882889dc431e3a6f2ddb735d00569ef3389",
   "questions": {
    "residents_only": {
@@ -9444,7 +9445,7 @@
   "slug": "securis-first-saturday-electronics-recycling-henrico",
   "operator": "Securis (Central Virginia Waste Management Authority electronics recycling contractor)",
   "source": "https://cvwma.com/cvwma-locations/henrico-2/",
-  "source_checked": "2026-12-13",
+  "source_checked": "2026-12-14",
   "listing_fingerprint": "41e328e80782d69b2825b0e6090ec7d97c0835cdd0dd15597c63fbe7acbee7ac",
   "questions": {
    "residents_only": {
@@ -14606,7 +14607,7 @@
   "slug": "henrico-county-e-cycling-shredding-event-western-government-center",
   "operator": "Henrico County Solid Waste Division (organizers listed: Henrico County Police Department and Henrico County Public Utilities)",
   "source": "https://cvwma.com/event/henrico-county-e-cycling-and-paper-shredding-event/",
-  "source_checked": "2026-12-13",
+  "source_checked": "2026-12-14",
   "listing_fingerprint": "7bf0078baa2b21918a89c7c74d67fbe4ffe35eaee24f29af9c72e6169201a4df",
   "questions": {
    "residents_only": {
@@ -15708,7 +15709,7 @@
   "slug": "richmond-bring-one-for-the-chipper-e-cycling-event",
   "operator": "City of Richmond Department of Public Works and Clean City Commission",
   "source": "https://www.rva.gov/press-releases-and-announcements-public-works/news/bring-one-chipper-richmonds-annual-christmas",
-  "source_checked": "2026-12-13",
+  "source_checked": "2026-12-14",
   "listing_fingerprint": "7c34d31d4e67523857bd7810dc7b31a0260334a079b4ebb975ee10dfd4b62052",
   "questions": {
    "residents_only": {
@@ -16056,7 +16057,7 @@
   "slug": "swalco-gurnee-household-chemical-waste-drop-off",
   "operator": "Solid Waste Agency of Lake County (SWALCO)",
   "source": "https://www.swalco.org/165/Household-Chemical-Waste-HCW",
-  "source_checked": "2026-12-13",
+  "source_checked": "2026-12-14",
   "listing_fingerprint": "689954b1fb3ffbd36c8aa08fcf76632ffbef33a4bad44e5dc739c77d90402cf4",
   "questions": {
    "residents_only": {
@@ -18081,5 +18082,295 @@
    }
   },
   "questions_reviewed": "2026-12-13"
+ },
+ "AZ|Phoenix|Maricopa County Tire Collection Site (Mesa)": {
+  "slug": "maricopa-county-tire-collection-site-mesa",
+  "operator": "Maricopa County Environmental Services – Waste Tire Program",
+  "source": "https://www.maricopa.gov/1571/Drop-off-Location-Fees",
+  "source_checked": "2026-12-14",
+  "listing_fingerprint": "892219332b299d9210c3c864c6df6c9a4de4d429bd997de34470f658ab15a135",
+  "questions": {
+   "residents_only": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "id_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "appointment_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "fee_charged": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "tires": {
+    "answer": "yes",
+    "evidence": "Maricopa County Drop-off Location page (https://www.maricopa.gov/1571/Drop-off-Location-Fees, fetched 2026-12-14): “Passenger and light truck tires include those used on automobiles, motorcycles, light trucks, and trailers.”"
+   },
+   "paint": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "e_waste": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "batteries": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "motor_oil": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "household_chemicals": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "quantity_limits": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "businesses_accepted": {
+    "answer": "not stated by source",
+    "evidence": ""
+   }
+  },
+  "questions_reviewed": "2026-12-14"
+ },
+ "AZ|Tucson|Catalina Transfer Station (Pima County: tires & ABOP)": {
+  "slug": "catalina-transfer-station-pima-county",
+  "operator": "WM of Arizona (under contract with Pima County)",
+  "source": "https://www.pima.gov/asset/691b323c-2055-4e7d-8a10-f5ba649f2575",
+  "source_checked": "2026-12-14",
+  "listing_fingerprint": "e63f9f6be6cdc75f6b2b229571fd4842a0a1dc3ff829bbdb374cc9bcdfb5fee0",
+  "questions": {
+   "residents_only": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "id_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "appointment_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "fee_charged": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "tires": {
+    "answer": "yes",
+    "evidence": "Pima County Waste Services fact sheet (WM of Arizona under contract with Pima County; https://www.pima.gov/asset/691b323c-2055-4e7d-8a10-f5ba649f2575, fetched 2026-12-14): “Tires (Free for Residents ONLY): Limit of 5 tires per year at no fee. No off-road tires.”"
+   },
+   "paint": {
+    "answer": "yes",
+    "evidence": "Pima County Waste Services fact sheet (WM of Arizona under contract with Pima County; https://www.pima.gov/asset/691b323c-2055-4e7d-8a10-f5ba649f2575, fetched 2026-12-14): “ABOP Collection - Free: Disposal of antifreeze, batteries, oil and paint (5 gallons max. per month) is free.”"
+   },
+   "e_waste": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "batteries": {
+    "answer": "yes",
+    "evidence": "Pima County Waste Services fact sheet (WM of Arizona under contract with Pima County; https://www.pima.gov/asset/691b323c-2055-4e7d-8a10-f5ba649f2575, fetched 2026-12-14): “ABOP Collection - Free: Disposal of antifreeze, batteries, oil and paint (5 gallons max. per month) is free.”"
+   },
+   "motor_oil": {
+    "answer": "yes",
+    "evidence": "Pima County Waste Services fact sheet (WM of Arizona under contract with Pima County; https://www.pima.gov/asset/691b323c-2055-4e7d-8a10-f5ba649f2575, fetched 2026-12-14): “ABOP Collection - Free: Disposal of antifreeze, batteries, oil and paint (5 gallons max. per month) is free.”"
+   },
+   "household_chemicals": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "quantity_limits": {
+    "answer": "yes",
+    "evidence": "Pima County Waste Services fact sheet (WM of Arizona under contract with Pima County; https://www.pima.gov/asset/691b323c-2055-4e7d-8a10-f5ba649f2575, fetched 2026-12-14): “Tires (Free for Residents ONLY): Limit of 5 tires per year at no fee. No off-road tires. … ABOP Collection - Free: Disposal of antifreeze, batteries, oil and paint (5 gallons max. per month) is free.”"
+   },
+   "businesses_accepted": {
+    "answer": "not stated by source",
+    "evidence": ""
+   }
+  },
+  "questions_reviewed": "2026-12-14"
+ },
+ "AZ|Tucson|Sahuarita Transfer Station (Pima County: tires & ABOP)": {
+  "slug": "sahuarita-transfer-station-pima-county",
+  "operator": "WM of Arizona (under contract with Pima County)",
+  "source": "https://www.pima.gov/asset/691b323c-2055-4e7d-8a10-f5ba649f2575",
+  "source_checked": "2026-12-14",
+  "listing_fingerprint": "471174254af863b2ab00dd0334ac38e095f361b3e382e939dd44a219ddf1079e",
+  "questions": {
+   "residents_only": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "id_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "appointment_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "fee_charged": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "tires": {
+    "answer": "yes",
+    "evidence": "Pima County Waste Services fact sheet (WM of Arizona under contract with Pima County; https://www.pima.gov/asset/691b323c-2055-4e7d-8a10-f5ba649f2575, fetched 2026-12-14): “Tires (Free for Residents ONLY): Limit of 5 tires per year with or without rims at no fee. No off-road tires.”"
+   },
+   "paint": {
+    "answer": "yes",
+    "evidence": "Pima County Waste Services fact sheet (WM of Arizona under contract with Pima County; https://www.pima.gov/asset/691b323c-2055-4e7d-8a10-f5ba649f2575, fetched 2026-12-14): “ABOP Collection - Free: Disposal of antifreeze, batteries, oil and paint (5 gallons max. per month) is free.”"
+   },
+   "e_waste": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "batteries": {
+    "answer": "yes",
+    "evidence": "Pima County Waste Services fact sheet (WM of Arizona under contract with Pima County; https://www.pima.gov/asset/691b323c-2055-4e7d-8a10-f5ba649f2575, fetched 2026-12-14): “ABOP Collection - Free: Disposal of antifreeze, batteries, oil and paint (5 gallons max. per month) is free.”"
+   },
+   "motor_oil": {
+    "answer": "yes",
+    "evidence": "Pima County Waste Services fact sheet (WM of Arizona under contract with Pima County; https://www.pima.gov/asset/691b323c-2055-4e7d-8a10-f5ba649f2575, fetched 2026-12-14): “ABOP Collection - Free: Disposal of antifreeze, batteries, oil and paint (5 gallons max. per month) is free.”"
+   },
+   "household_chemicals": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "quantity_limits": {
+    "answer": "yes",
+    "evidence": "Pima County Waste Services fact sheet (WM of Arizona under contract with Pima County; https://www.pima.gov/asset/691b323c-2055-4e7d-8a10-f5ba649f2575, fetched 2026-12-14): “Tires (Free for Residents ONLY): Limit of 5 tires per year with or without rims at no fee. No off-road tires. … ABOP Collection - Free: Disposal of antifreeze, batteries, oil and paint (5 gallons max. per month) is free.”"
+   },
+   "businesses_accepted": {
+    "answer": "not stated by source",
+    "evidence": ""
+   }
+  },
+  "questions_reviewed": "2026-12-14"
+ },
+ "AZ|Tucson|Ryan Field Transfer Station (Pima County: tires & ABOP)": {
+  "slug": "ryan-field-transfer-station-pima-county",
+  "operator": "WM of Arizona (under contract with Pima County)",
+  "source": "https://www.pima.gov/asset/691b323c-2055-4e7d-8a10-f5ba649f2575",
+  "source_checked": "2026-12-14",
+  "listing_fingerprint": "7fddbbab05b3e4e3aa3ae7f842aac42a6b9736fb93d6e7d15028195076b93142",
+  "questions": {
+   "residents_only": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "id_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "appointment_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "fee_charged": {
+    "answer": "yes",
+    "evidence": "Pima County Waste Services fact sheet (WM of Arizona under contract with Pima County; https://www.pima.gov/asset/691b323c-2055-4e7d-8a10-f5ba649f2575, fetched 2026-12-14): “Ryan Field Transfer Station $13.50/vehicle” (residential haulers fee table, effective January 1, 2025)"
+   },
+   "tires": {
+    "answer": "yes",
+    "evidence": "Pima County Waste Services fact sheet (WM of Arizona under contract with Pima County; https://www.pima.gov/asset/691b323c-2055-4e7d-8a10-f5ba649f2575, fetched 2026-12-14): “Tires (Free for Residents ONLY): Limit of 5 tires per year with or without rims at no fee. No off-road tires.”"
+   },
+   "paint": {
+    "answer": "yes",
+    "evidence": "Pima County Waste Services fact sheet (WM of Arizona under contract with Pima County; https://www.pima.gov/asset/691b323c-2055-4e7d-8a10-f5ba649f2575, fetched 2026-12-14): “ABOP Collection - Free: Disposal of antifreeze, batteries, oil and paint (5 gallons max. per month) is free.”"
+   },
+   "e_waste": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "batteries": {
+    "answer": "yes",
+    "evidence": "Pima County Waste Services fact sheet (WM of Arizona under contract with Pima County; https://www.pima.gov/asset/691b323c-2055-4e7d-8a10-f5ba649f2575, fetched 2026-12-14): “ABOP Collection - Free: Disposal of antifreeze, batteries, oil and paint (5 gallons max. per month) is free.”"
+   },
+   "motor_oil": {
+    "answer": "yes",
+    "evidence": "Pima County Waste Services fact sheet (WM of Arizona under contract with Pima County; https://www.pima.gov/asset/691b323c-2055-4e7d-8a10-f5ba649f2575, fetched 2026-12-14): “ABOP Collection - Free: Disposal of antifreeze, batteries, oil and paint (5 gallons max. per month) is free.”"
+   },
+   "household_chemicals": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "quantity_limits": {
+    "answer": "yes",
+    "evidence": "Pima County Waste Services fact sheet (WM of Arizona under contract with Pima County; https://www.pima.gov/asset/691b323c-2055-4e7d-8a10-f5ba649f2575, fetched 2026-12-14): “Tires (Free for Residents ONLY): Limit of 5 tires per year with or without rims at no fee. No off-road tires. … ABOP Collection - Free: Disposal of antifreeze, batteries, oil and paint (5 gallons max. per month) is free.”"
+   },
+   "businesses_accepted": {
+    "answer": "no",
+    "evidence": "Pima County Waste Services fact sheet (WM of Arizona under contract with Pima County; https://www.pima.gov/asset/691b323c-2055-4e7d-8a10-f5ba649f2575, fetched 2026-12-14): “Unacceptable Items: No commercial waste accepted.”"
+   }
+  },
+  "questions_reviewed": "2026-12-14"
+ },
+ "AZ|Tucson|Pima County Ina Road Waste Tire Collection Facility": {
+  "slug": "pima-county-ina-road-waste-tire-collection-facility",
+  "operator": "Pima County Department of Environmental Quality (operated by CRM of America)",
+  "source": "https://www.pima.gov/588/Waste-Tire-Program",
+  "source_checked": "2026-12-14",
+  "listing_fingerprint": "5c04e054afe01c80cb405db0d7549dbe605eb0dcf75292c535d5d5accc5bba3e",
+  "questions": {
+   "residents_only": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "id_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "appointment_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "fee_charged": {
+    "answer": "yes",
+    "evidence": "Pima County Waste Tire Program page (https://www.pima.gov/588/Waste-Tire-Program, fetched 2026-12-14): “Standard, on-road tires $30 per ton (minimum $15)”"
+   },
+   "tires": {
+    "answer": "yes",
+    "evidence": "Pima County Waste Tire Program page (https://www.pima.gov/588/Waste-Tire-Program, fetched 2026-12-14): “Hours of operation at the Ina Road Waste Tire Collection Facility are Monday through Friday, 8 a.m. to 4 p.m.”"
+   },
+   "paint": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "e_waste": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "batteries": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "motor_oil": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "household_chemicals": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "quantity_limits": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "businesses_accepted": {
+    "answer": "not stated by source",
+    "evidence": ""
+   }
+  },
+  "questions_reviewed": "2026-12-14"
  }
 }

@@ -1,6 +1,6 @@
 # TossMap — full facility listings
 
-Every listing below is verified against an official government or facility-operator source and includes that source URL and a last-checked date. TossMap lists 312 drop-off sites across 54 US metro areas in 31 states. TossMap does not operate these facilities. Rules and hours can change; confirm with the official source before driving.
+Every listing below is verified against an official government or facility-operator source and includes that source URL and a last-checked date. TossMap lists 317 drop-off sites across 54 US metro areas in 31 states. TossMap does not operate these facilities. Rules and hours can change; confirm with the official source before driving.
 
 A shorter index is in https://tossmap.com/llms.txt.
 
@@ -38,6 +38,16 @@ Official source: https://www.mesaaz.gov/Utilities/Trash-Recycling/Resident-Progr
 Last checked: 2026-12-07
 TossMap page: https://tossmap.com/az/phoenix/mesa-household-hazardous-materials-facility/
 
+Name: Maricopa County Tire Collection Site (Mesa)
+City/state: Phoenix, AZ
+Address: 11400 E. Pecos Rd., Mesa, AZ 85212
+Materials accepted: Waste tires generated in Maricopa County: passenger and light truck tires (automobiles, motorcycles, light trucks, trailers), semi-truck tires; off-the-road (OTR) tires only as non-program tires
+Hours: Mon–Sat 6am–3:30pm; closed Sun and holidays
+Fees: Program tires (passenger, light truck, semi) no charge when program requirements are met (business files Arizona DOR Form TR-1); non-program tires (OTR, undocumented, out-of-county, contaminated) not eligible for free disposal
+Official source: https://www.maricopa.gov/1571/Drop-off-Location-Fees
+Last checked: 2026-12-14
+TossMap page: https://tossmap.com/az/phoenix/maricopa-county-tire-collection-site-mesa/
+
 ### Tucson, AZ
 
 Name: Los Reales Sustainability Campus HHW
@@ -47,7 +57,7 @@ Materials accepted: Household hazardous waste (paint, chemicals, pesticides, aut
 Hours: Thu–Sat 7am–2pm (closed 2nd Sat except summer)
 Fees: Free for Tucson residents; $15 for listed nearby residents
 Official source: https://www.tucsonaz.gov/Departments/Environmental-Services/Household-Hazardous-Waste
-Last checked: 2026-11-02
+Last checked: 2026-12-14
 TossMap page: https://tossmap.com/az/tucson/los-reales-sustainability-campus-hhw/
 
 Name: Los Reales Landfill (residential self-haul)
@@ -59,6 +69,46 @@ Fees: Covered load under 2,000 lb $18; covered load over 2,000 lb $38 per ton; u
 Official source: https://www.tucsonaz.gov/Departments/Environmental-Services/Los-Reales-Sustainability-Campus/Residential-Self-Hauler-Rates
 Last checked: 2026-12-01
 TossMap page: https://tossmap.com/az/tucson/los-reales-landfill/
+
+Name: Catalina Transfer Station (Pima County: tires & ABOP)
+City/state: Tucson, AZ
+Address: 14425 N. Oracle Rd., Tucson, AZ 85739
+Materials accepted: Residential and commercial bagged household waste, green waste, concrete, dirt, rocks, bricks, furniture, carpet, construction debris; tires (residents, 5 per year free, no off-road tires); antifreeze, batteries, oil and paint (ABOP); scrap metal and household appliances (residential fees apply); free recycling. Not accepted: hazardous waste, liquid waste, dead animals
+Hours: Mon–Sat 7:30am–3pm; closed Sun
+Fees: Tires free for residents (limit 5 per year, no off-road tires; more than 5: call 520-975-4111); antifreeze, batteries, oil and paint (ABOP) free, 5 gallons max per month; household waste charged per vehicle/ton (see Pima County fee table)
+Official source: https://www.pima.gov/asset/691b323c-2055-4e7d-8a10-f5ba649f2575
+Last checked: 2026-12-14
+TossMap page: https://tossmap.com/az/tucson/catalina-transfer-station-pima-county/
+
+Name: Sahuarita Transfer Station (Pima County: tires & ABOP)
+City/state: Tucson, AZ
+Address: 16605 S. La Cañada Dr., Sahuarita, AZ 85629
+Materials accepted: Bagged household waste, green waste, construction debris, furniture, carpet, manure and livestock waste, dirt, rocks, concrete and bricks; tires with or without rims (residents, 5 per year free, no off-road tires); antifreeze, batteries, oil and paint (ABOP); scrap metal and household appliances including refrigerators (residential fees apply; Freon items in designated area, one per household per year); free recycling. Not accepted: hazardous or liquid waste, dead animals, fencing
+Hours: Mon–Sat 7:30am–3pm; closed Sun
+Fees: Tires free for residents (limit 5 per year, no off-road tires; more than 5: call 520-975-4111); antifreeze, batteries, oil and paint (ABOP) free, 5 gallons max per month; household waste charged per vehicle/ton (see Pima County fee table)
+Official source: https://www.pima.gov/asset/691b323c-2055-4e7d-8a10-f5ba649f2575
+Last checked: 2026-12-14
+TossMap page: https://tossmap.com/az/tucson/sahuarita-transfer-station-pima-county/
+
+Name: Ryan Field Transfer Station (Pima County: tires & ABOP)
+City/state: Tucson, AZ
+Address: 6455 S. Continental Rd., Tucson, AZ 85735
+Materials accepted: Bagged household waste; tires with or without rims (residents, 5 per year free, no off-road tires); antifreeze, batteries, oil and paint (ABOP); scrap metal and household appliances such as washers, dryers and water heaters (residential fees apply); free recycling. Not accepted: commercial waste, dead animals, cactus, palm fronds, furniture, carpet, construction debris, dirt, rocks, concrete, bricks, fencing, refrigerators or items containing Freon
+Hours: Thu–Sat 7:30am–3pm; closed Sun–Wed
+Fees: Tires free for residents (limit 5 per year, no off-road tires); ABOP free, 5 gallons max per month; household waste $13.50 per vehicle (Pima County fee table)
+Official source: https://www.pima.gov/asset/691b323c-2055-4e7d-8a10-f5ba649f2575
+Last checked: 2026-12-14
+TossMap page: https://tossmap.com/az/tucson/ryan-field-transfer-station-pima-county/
+
+Name: Pima County Ina Road Waste Tire Collection Facility
+City/state: Tucson, AZ
+Address: 5301 W. Ina Rd., Tucson, AZ 85743
+Materials accepted: Waste tires: standard on-road tires, non-standard off-road tires, tires with rims
+Hours: Mon–Fri 8am–4pm; closed listed holidays
+Fees: Standard on-road tires $30 per ton (minimum $15); off-road tires $150 per ton (minimum $30); tires with rims $75 per load extra; special handling $75 per load extra
+Official source: https://www.pima.gov/588/Waste-Tire-Program
+Last checked: 2026-12-14
+TossMap page: https://tossmap.com/az/tucson/pima-county-ina-road-waste-tire-collection-facility/
 
 ## California
 
@@ -421,7 +471,7 @@ Materials accepted: HHW (paints, chemicals, batteries, CFLs, motor oil, auto flu
 Hours: Event: Sat Dec 12, 2026, 8am–2pm (registration required; no entry after 2pm)
 Fees: Free
 Official source: https://dpw.dc.gov/specialwaste
-Last checked: 2026-12-13
+Last checked: 2026-12-14
 TossMap page: https://tossmap.com/dc/washington/dpw-special-waste-collection-event-rfk-stadium-lot-8/
 
 Name: Fairfax County I-66 Transfer Station (HHW & e-waste)
@@ -943,7 +993,7 @@ Materials accepted: Automotive fluids (gas, antifreeze, used oil, brake fluid), 
 Hours: Year-round drop-off twice a month except December, by appointment only (recent sessions Saturdays 7am–2pm; no December 2026 sessions, and SWALCO's calendar lists no 2027 dates yet)
 Fees: Free for all Illinois residents
 Official source: https://www.swalco.org/165/Household-Chemical-Waste-HCW
-Last checked: 2026-12-13
+Last checked: 2026-12-14
 TossMap page: https://tossmap.com/il/chicago/swalco-gurnee-household-chemical-waste-drop-off/
 
 ## Indiana
@@ -1129,7 +1179,7 @@ Materials accepted: Automotive fluids, batteries, household cleaners, fungicides
 Hours: Collection days: Dec 4–5, 2026, 9am–5pm (held; this was the last 2026 session, and the City page lists no 2027 dates yet)
 Fees: Free
 Official source: https://www.baltimorecity.gov/publicworks/recycling-services/household-hazardous-waste-recycling
-Last checked: 2026-12-13
+Last checked: 2026-12-14
 TossMap page: https://tossmap.com/md/baltimore/sisson-street-residential-recycling-center-hhw-days/
 
 Name: Eastern Residential Recycling Center
@@ -1695,7 +1745,7 @@ Materials accepted: E-waste: computers and cell phones (Mon–Fri; no TVs). HHW 
 Hours: Recycling, shredding & computer/cell-phone disposal: Mon–Fri 9am–3pm. HHW: first Friday of each month only, 9am–3pm (the Dec 4, 2026 session has passed; the City page does not give the next date)
 Fees: Free
 Official source: https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste
-Last checked: 2026-12-13
+Last checked: 2026-12-14
 TossMap page: https://tossmap.com/oh/cleveland/carr-center-division-of-waste/
 
 Name: Ridge Road Transfer Station
@@ -1705,7 +1755,7 @@ Materials accepted: Passenger tires without rims (residents; up to 4 free dumps/
 Hours: Recycling: Mon–Sat 9am–3pm. Regular waste disposal: Sat 9am–3pm. HHW: first Friday of each month only, 9am–3pm (the Dec 4, 2026 session has passed; the City page does not give the next date). Bulky/tire drop-off for residents (limits apply)
 Fees: Free for qualifying resident drop-offs; fee may apply beyond tire/dump limits
 Official source: https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste
-Last checked: 2026-12-13
+Last checked: 2026-12-14
 TossMap page: https://tossmap.com/oh/cleveland/ridge-road-transfer-station/
 
 Name: Cuyahoga County Solid Waste District HQ (electronics drop-off bins)
@@ -2991,7 +3041,7 @@ Materials accepted: Electronics: computers, laptops, monitors and TVs (including
 Hours: First Saturday of each month, 10am–2pm (the Dec 5, 2026 event has been held; Securis's published schedule covers 2026 only and lists no 2027 dates yet)
 Fees: Fees apply to some items (e.g. computers/laptops with hard drives $5, LCD TV $25, CRT TV $28–$35, LCD monitor $10); many items free. Credit or debit cards only (no cash or checks)
 Official source: https://cvwma.com/cvwma-locations/henrico-2/
-Last checked: 2026-12-13
+Last checked: 2026-12-14
 TossMap page: https://tossmap.com/va/richmond/securis-first-saturday-electronics-recycling-henrico/
 
 Name: Hanover Route 301 Transfer Station
@@ -3141,7 +3191,7 @@ Materials accepted: Electronics: computer systems and accessories, printers, cop
 Hours: Event: Sat Dec 12, 2026, 10am–1pm
 Fees: TVs: $28–$40 each depending on type and size (credit/debit card accepted)
 Official source: https://cvwma.com/event/henrico-county-e-cycling-and-paper-shredding-event/
-Last checked: 2026-12-13
+Last checked: 2026-12-14
 TossMap page: https://tossmap.com/va/richmond/henrico-county-e-cycling-shredding-event-western-government-center/
 
 Name: Richmond Bring One for the Chipper (tree, shredding & e-cycling event)
@@ -3151,7 +3201,7 @@ Materials accepted: Electronics: computer systems (hard drive or CPU) and access
 Hours: Event: Sat Jan 9, 2027, 10am–2pm (drive-through)
 Fees: Tree recycling and paper shredding free. Electronics: many items free; fees for some (CVWMA event listing): TVs $23–$37 by type and size; monitors $10 LCD, $21 CRT; hard drives $6; cell phones and tablets $6 (removable battery) or $10 (internal battery); printers $5.25 under 25 lb, $16 over 25 lb; floor-model copiers $40. Credit or debit accepted
 Official source: https://www.rva.gov/press-releases-and-announcements-public-works/news/bring-one-chipper-richmonds-annual-christmas
-Last checked: 2026-12-13
+Last checked: 2026-12-14
 TossMap page: https://tossmap.com/va/richmond/richmond-bring-one-for-the-chipper-e-cycling-event/
 
 ### Virginia Beach, VA
