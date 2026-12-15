@@ -1673,7 +1673,7 @@
   "slug": "recycle-reuse-drop-off-center",
   "operator": "Austin Resource Recovery",
   "source": "https://www.austintexas.gov/resource-recovery/locations/recycle-and-reuse-drop-center",
-  "source_checked": "2026-11-02",
+  "source_checked": "2026-12-15",
   "listing_fingerprint": "1dab71510e6a417835b8e06fba884c1263372cde87e74ffe456f2b8b01775b97",
   "questions": {
    "residents_only": {
@@ -1717,8 +1717,8 @@
     "evidence": "Household hazardous waste (paint, chemicals, pesticides, automotive fluids, batteries, bulbs)"
    },
    "quantity_limits": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "Travis County Disposal & Recycling page, 1431 Citizens Collection Center (https://www.traviscountytx.gov/tnr/environmental-quality/conserve/disposal-recycling, fetched 2026-12-15): “The facility will dispose of up to 30 gallons of hazardous waste generated in the home free of charge.” … “Please do not bring items in containers with more than 5 gallons of capacity.”"
    },
    "businesses_accepted": {
     "answer": "no",
@@ -1728,7 +1728,7 @@
   "source_fields": {
    "fees": "Use of the facility is free for Austin and Travis County residents, except for tires. Fees apply if you do not live in Austin or Travis County."
   },
-  "questions_reviewed": "2026-12-06"
+  "questions_reviewed": "2026-12-15"
  },
  "FL|Jacksonville|Household Hazardous Waste Facility": {
   "slug": "household-hazardous-waste-facility",
@@ -3005,7 +3005,7 @@
   "slug": "dpw-special-waste-collection-event-rfk-stadium-lot-8",
   "operator": "not stated by source",
   "source": "https://dpw.dc.gov/specialwaste",
-  "source_checked": "2026-12-14",
+  "source_checked": "2026-12-15",
   "listing_fingerprint": "3cce5280546fd7f5402893d06e443c3764c18a67cf9478d558cfd5acacd92962",
   "questions": {
    "residents_only": {
@@ -3757,7 +3757,7 @@
   "slug": "sisson-street-residential-recycling-center-hhw-days",
   "operator": "not stated by source",
   "source": "https://www.baltimorecity.gov/publicworks/recycling-services/household-hazardous-waste-recycling",
-  "source_checked": "2026-12-14",
+  "source_checked": "2026-12-15",
   "listing_fingerprint": "91aec9ef9615d54b465aca5dcf7e848f8486ea396f7ec7fe6768db7d972d39ea",
   "questions": {
    "residents_only": {
@@ -5796,7 +5796,7 @@
   "slug": "carr-center-division-of-waste",
   "operator": "not stated by source",
   "source": "https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste",
-  "source_checked": "2026-12-14",
+  "source_checked": "2026-12-15",
   "listing_fingerprint": "a82b43ef53a8a0f9dab0b736360e7012ca151d09ae3e6d271888bb5dd88f031f",
   "questions": {
    "residents_only": {
@@ -5854,7 +5854,7 @@
   "slug": "ridge-road-transfer-station",
   "operator": "not stated by source",
   "source": "https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste",
-  "source_checked": "2026-12-14",
+  "source_checked": "2026-12-15",
   "listing_fingerprint": "b151d3e796f34cfb5bcff26658fd3882889dc431e3a6f2ddb735d00569ef3389",
   "questions": {
    "residents_only": {
@@ -6198,7 +6198,7 @@
   "slug": "recycling-drop-off-center",
   "operator": "not stated by source",
   "source": "https://nola.gov/recycling-drop-off/",
-  "source_checked": "2026-12-09",
+  "source_checked": "2026-12-15",
   "listing_fingerprint": "a9804231cb28c7f1e4a1b7884d77c0ef0b0dcbbcd15fc0919964d5a47f2d09ed",
   "questions": {
    "residents_only": {
@@ -9445,7 +9445,7 @@
   "slug": "securis-first-saturday-electronics-recycling-henrico",
   "operator": "Securis (Central Virginia Waste Management Authority electronics recycling contractor)",
   "source": "https://cvwma.com/cvwma-locations/henrico-2/",
-  "source_checked": "2026-12-14",
+  "source_checked": "2026-12-15",
   "listing_fingerprint": "41e328e80782d69b2825b0e6090ec7d97c0835cdd0dd15597c63fbe7acbee7ac",
   "questions": {
    "residents_only": {
@@ -14607,7 +14607,7 @@
   "slug": "henrico-county-e-cycling-shredding-event-western-government-center",
   "operator": "Henrico County Solid Waste Division (organizers listed: Henrico County Police Department and Henrico County Public Utilities)",
   "source": "https://cvwma.com/event/henrico-county-e-cycling-and-paper-shredding-event/",
-  "source_checked": "2026-12-14",
+  "source_checked": "2026-12-15",
   "listing_fingerprint": "7bf0078baa2b21918a89c7c74d67fbe4ffe35eaee24f29af9c72e6169201a4df",
   "questions": {
    "residents_only": {
@@ -15709,7 +15709,7 @@
   "slug": "richmond-bring-one-for-the-chipper-e-cycling-event",
   "operator": "City of Richmond Department of Public Works and Clean City Commission",
   "source": "https://www.rva.gov/press-releases-and-announcements-public-works/news/bring-one-chipper-richmonds-annual-christmas",
-  "source_checked": "2026-12-14",
+  "source_checked": "2026-12-15",
   "listing_fingerprint": "7c34d31d4e67523857bd7810dc7b31a0260334a079b4ebb975ee10dfd4b62052",
   "questions": {
    "residents_only": {
@@ -16057,7 +16057,7 @@
   "slug": "swalco-gurnee-household-chemical-waste-drop-off",
   "operator": "Solid Waste Agency of Lake County (SWALCO)",
   "source": "https://www.swalco.org/165/Household-Chemical-Waste-HCW",
-  "source_checked": "2026-12-14",
+  "source_checked": "2026-12-15",
   "listing_fingerprint": "689954b1fb3ffbd36c8aa08fcf76632ffbef33a4bad44e5dc739c77d90402cf4",
   "questions": {
    "residents_only": {
@@ -18372,5 +18372,237 @@
    }
   },
   "questions_reviewed": "2026-12-14"
+ },
+ "TX|Austin|Hutto Recycling Center (Williamson County)": {
+  "slug": "hutto-recycling-center-williamson-county",
+  "operator": "WM (owned by Williamson County)",
+  "source": "https://www.wm.com/us/en/facilities/williamson-county-landfill",
+  "source_checked": "2026-12-15",
+  "listing_fingerprint": "11dea7473e3461f4cbe84a0b4338c56779b68aa886afea0bac98a45986ed0143",
+  "questions": {
+   "residents_only": {
+    "answer": "yes",
+    "evidence": "WM Williamson County Landfill page, Recycling Center section (https://www.wm.com/us/en/facilities/williamson-county-landfill, fetched 2026-12-15): “The Hutto Recycling Center is available for Williamson County residential customers only (no commercial customers).”"
+   },
+   "id_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "appointment_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "fee_charged": {
+    "answer": "yes",
+    "evidence": "WM Williamson County Landfill page, Recycling Center section (https://www.wm.com/us/en/facilities/williamson-county-landfill, fetched 2026-12-15): “Accepted for a fee: Refrigerators, freezers, and air conditioners: $40 plus fees and taxes” (the page also says “There is no fee to use the facility”, and latex paint beyond 10 gallons is $7.50 per gallon)"
+   },
+   "tires": {
+    "answer": "no",
+    "evidence": "WM Williamson County Landfill page, Recycling Center section (https://www.wm.com/us/en/facilities/williamson-county-landfill, fetched 2026-12-15): “Refrigerators or freezers with food inside Tires” (listed under “Not Accepted”)"
+   },
+   "paint": {
+    "answer": "yes",
+    "evidence": "WM Williamson County Landfill page, Recycling Center section (https://www.wm.com/us/en/facilities/williamson-county-landfill, fetched 2026-12-15): “Williamson County residents may recycle up to 10 gallons of water-based/latex paint per day at no charge.” (oil-based paint is not accepted)"
+   },
+   "e_waste": {
+    "answer": "no",
+    "evidence": "WM Williamson County Landfill page, Recycling Center section (https://www.wm.com/us/en/facilities/williamson-county-landfill, fetched 2026-12-15): “As of April 1, 2025, this facility no longer accepts electronics.”"
+   },
+   "batteries": {
+    "answer": "yes",
+    "evidence": "WM Williamson County Landfill page, Recycling Center section (https://www.wm.com/us/en/facilities/williamson-county-landfill, fetched 2026-12-15): “Household batteries: Batteries must have negative and positive terminals covered with electrical tape” (automotive and lead-acid batteries are not accepted)"
+   },
+   "motor_oil": {
+    "answer": "yes",
+    "evidence": "WM Williamson County Landfill page, Recycling Center section (https://www.wm.com/us/en/facilities/williamson-county-landfill, fetched 2026-12-15): “Used oil: Limit of 3 gallons per day”"
+   },
+   "household_chemicals": {
+    "answer": "no",
+    "evidence": "WM Williamson County Landfill page, Recycling Center section (https://www.wm.com/us/en/facilities/williamson-county-landfill, fetched 2026-12-15): “Not Accepted Automotive batteries Chemicals Diapers Electronics Foam materials Gasoline or diesel Glass Household and garden chemicals”"
+   },
+   "quantity_limits": {
+    "answer": "yes",
+    "evidence": "WM Williamson County Landfill page, Recycling Center section (https://www.wm.com/us/en/facilities/williamson-county-landfill, fetched 2026-12-15): “Williamson County residents may recycle up to 10 gallons of water-based/latex paint per day at no charge. … Used oil: Limit of 3 gallons per day”"
+   },
+   "businesses_accepted": {
+    "answer": "no",
+    "evidence": "WM Williamson County Landfill page, Recycling Center section (https://www.wm.com/us/en/facilities/williamson-county-landfill, fetched 2026-12-15): “The Hutto Recycling Center is available for Williamson County residential customers only (no commercial customers).”"
+   }
+  },
+  "questions_reviewed": "2026-12-15"
+ },
+ "TX|Austin|Travis County 1431 Citizens Collection Center": {
+  "slug": "travis-county-1431-citizens-collection-center",
+  "operator": "Travis County Transportation and Natural Resources",
+  "source": "https://www.traviscountytx.gov/tnr/environmental-quality/conserve/disposal-recycling",
+  "source_checked": "2026-12-15",
+  "listing_fingerprint": "67640cab6f12b74939739574cddd47779b25f9321f3eb79a47ce6d80e6efba32",
+  "questions": {
+   "residents_only": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "id_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "appointment_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "fee_charged": {
+    "answer": "yes",
+    "evidence": "Travis County Disposal & Recycling page, 1431 Citizens Collection Center (https://www.traviscountytx.gov/tnr/environmental-quality/conserve/disposal-recycling, fetched 2026-12-15): “Cost $4.33 (tax included) per cubic yard”"
+   },
+   "tires": {
+    "answer": "no",
+    "evidence": "Travis County Disposal & Recycling page, 1431 Citizens Collection Center (https://www.traviscountytx.gov/tnr/environmental-quality/conserve/disposal-recycling, fetched 2026-12-15): “This includes animal carcasses and brush/woody debris. Tires” (listed under “Materials Not Accepted”)"
+   },
+   "paint": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "e_waste": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "batteries": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "motor_oil": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "household_chemicals": {
+    "answer": "no",
+    "evidence": "Travis County Disposal & Recycling page, 1431 Citizens Collection Center (https://www.traviscountytx.gov/tnr/environmental-quality/conserve/disposal-recycling, fetched 2026-12-15): “Materials Accepted Household Trash Only Materials Not Accepted Business/commercial waste Household hazardous waste”"
+   },
+   "quantity_limits": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "businesses_accepted": {
+    "answer": "no",
+    "evidence": "Travis County Disposal & Recycling page, 1431 Citizens Collection Center (https://www.traviscountytx.gov/tnr/environmental-quality/conserve/disposal-recycling, fetched 2026-12-15): “Materials Accepted Household Trash Only Materials Not Accepted Business/commercial waste Household hazardous waste”"
+   }
+  },
+  "questions_reviewed": "2026-12-15"
+ },
+ "MA|Boston|Newton Resource Recovery Center (tires, electronics & batteries)": {
+  "slug": "newton-resource-recovery-center",
+  "operator": "City of Newton Department of Public Works (Sustainable Materials Management Division)",
+  "source": "https://www.newtonma.gov/?navid=646",
+  "source_checked": "2026-12-15",
+  "listing_fingerprint": "6807a30d741bdddb17f452e5605a4c6150bac2eac150d589f844ae41b5af8bc2",
+  "questions": {
+   "residents_only": {
+    "answer": "yes",
+    "evidence": "City of Newton “Recycle at the Resource Recovery Center” page (https://www.newtonma.gov/?navid=646, fetched 2026-12-15): “City of Newton residents ONLY - this collection site is for material generated from Newton residences.”"
+   },
+   "id_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "appointment_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "fee_charged": {
+    "answer": "yes",
+    "evidence": "City of Newton Curbside and Drop-off Recycling brochure, updated June 2026 (https://www.newtonma.gov/home/showpublisheddocument/77003/637715379467200000, fetched 2026-12-15): “Fee of $25 per item only for TVs and monitors.”"
+   },
+   "tires": {
+    "answer": "yes",
+    "evidence": "City of Newton Curbside and Drop-off Recycling brochure, updated June 2026 (https://www.newtonma.gov/home/showpublisheddocument/77003/637715379467200000, fetched 2026-12-15): “Tires (off rim, limit 4 per household per year)”"
+   },
+   "paint": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "e_waste": {
+    "answer": "yes",
+    "evidence": "City of Newton Curbside and Drop-off Recycling brochure, updated June 2026 (https://www.newtonma.gov/home/showpublisheddocument/77003/637715379467200000, fetched 2026-12-15): “Accepted Electronics: Home office: Cell phones, chargers, tablets, computers, laptops”"
+   },
+   "batteries": {
+    "answer": "yes",
+    "evidence": "City of Newton Curbside and Drop-off Recycling brochure, updated June 2026 (https://www.newtonma.gov/home/showpublisheddocument/77003/637715379467200000, fetched 2026-12-15): “All household and residential vehicle batteries accepted.”"
+   },
+   "motor_oil": {
+    "answer": "yes",
+    "evidence": "City of Newton Curbside and Drop-off Recycling brochure, updated June 2026 (https://www.newtonma.gov/home/showpublisheddocument/77003/637715379467200000, fetched 2026-12-15): “Pour off used oil and antifreeze • Used oil filters”"
+   },
+   "household_chemicals": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "quantity_limits": {
+    "answer": "yes",
+    "evidence": "City of Newton Curbside and Drop-off Recycling brochure, updated June 2026 (https://www.newtonma.gov/home/showpublisheddocument/77003/637715379467200000, fetched 2026-12-15): “Tires (off rim, limit 4 per household per year)”"
+   },
+   "businesses_accepted": {
+    "answer": "not stated by source",
+    "evidence": ""
+   }
+  },
+  "questions_reviewed": "2026-12-15"
+ },
+ "OK|Oklahoma City|Moore Recycling Center (rechargeable batteries)": {
+  "slug": "moore-recycling-center",
+  "operator": "City of Moore",
+  "source": "https://www.cityofmoore.com/recycle",
+  "source_checked": "2026-12-15",
+  "listing_fingerprint": "e6de03bac72833b02f1b393903848918c2def7a15d3207f9c8983c03f3bb5091",
+  "questions": {
+   "residents_only": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "id_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "appointment_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "fee_charged": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "tires": {
+    "answer": "no",
+    "evidence": "City of Moore Recycling Center page (https://www.cityofmoore.com/recycle, fetched 2026-12-15): “Other items include: Regular batteries, car batteries, wet-cell batteries, incandescent light bulbs, fluorescent light bulbs, electronics, needles or syringes, oil, shredded paper, glass, yard waste, appliances, bubble wrap, coat hangers, food waste, tires, waxed cartons, wood, or hazardous waste” (under “No Longer Accepted”)"
+   },
+   "paint": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "e_waste": {
+    "answer": "no",
+    "evidence": "City of Moore Recycling Center page (https://www.cityofmoore.com/recycle, fetched 2026-12-15): “Other items include: Regular batteries, car batteries, wet-cell batteries, incandescent light bulbs, fluorescent light bulbs, electronics, needles or syringes, oil, shredded paper, glass, yard waste, appliances, bubble wrap, coat hangers, food waste, tires, waxed cartons, wood, or hazardous waste” (under “No Longer Accepted”; electronics only at City recycling events)"
+   },
+   "batteries": {
+    "answer": "yes",
+    "evidence": "City of Moore Recycling Center page (https://www.cityofmoore.com/recycle, fetched 2026-12-15): “Rechargeable Batteries (weighing less than 11 lbs./ 5 kg each) Accepted in the drive-thru center only”"
+   },
+   "motor_oil": {
+    "answer": "no",
+    "evidence": "City of Moore Recycling Center page (https://www.cityofmoore.com/recycle, fetched 2026-12-15): “Other items include: Regular batteries, car batteries, wet-cell batteries, incandescent light bulbs, fluorescent light bulbs, electronics, needles or syringes, oil, shredded paper, glass, yard waste, appliances, bubble wrap, coat hangers, food waste, tires, waxed cartons, wood, or hazardous waste” (under “No Longer Accepted”)"
+   },
+   "household_chemicals": {
+    "answer": "no",
+    "evidence": "City of Moore Recycling Center page (https://www.cityofmoore.com/recycle, fetched 2026-12-15): “Other items include: Regular batteries, car batteries, wet-cell batteries, incandescent light bulbs, fluorescent light bulbs, electronics, needles or syringes, oil, shredded paper, glass, yard waste, appliances, bubble wrap, coat hangers, food waste, tires, waxed cartons, wood, or hazardous waste” (under “No Longer Accepted”)"
+   },
+   "quantity_limits": {
+    "answer": "yes",
+    "evidence": "City of Moore Recycling Center page (https://www.cityofmoore.com/recycle, fetched 2026-12-15): “Rechargeable Batteries (weighing less than 11 lbs./ 5 kg each)”"
+   },
+   "businesses_accepted": {
+    "answer": "not stated by source",
+    "evidence": ""
+   }
+  },
+  "questions_reviewed": "2026-12-15"
  }
 }

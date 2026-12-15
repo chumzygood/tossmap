@@ -1,8 +1,8 @@
 # TossMap
 
-> Every TossMap listing is verified against an official government or facility-operator source. Each of the 317 sites includes that source link and a last-checked date. The data is unique because it is a source-backed, dated record — not an unverified aggregate. TossMap does not operate the listed facilities.
+> Every TossMap listing is verified against an official government or facility-operator source. Each of the 321 sites includes that source link and a last-checked date. The data is unique because it is a source-backed, dated record — not an unverified aggregate. TossMap does not operate the listed facilities.
 
-TossMap lists 317 drop-off sites across 54 US metro areas in 31 states. Listings include accepted materials, addresses, hours, fees and eligibility notes when the official source provides them. Rules and hours can change. Confirm with the linked operator before driving; a listing does not guarantee acceptance, availability or free service. Do not treat household waste listings as permission to bring commercial waste.
+TossMap lists 321 drop-off sites across 54 US metro areas in 31 states. Listings include accepted materials, addresses, hours, fees and eligibility notes when the official source provides them. Rules and hours can change. Confirm with the linked operator before driving; a listing does not guarantee acceptance, availability or free service. Do not treat household waste listings as permission to bring commercial waste.
 
 A complete plain-text dump of every listing is in [llms-full.txt](https://tossmap.com/llms-full.txt).
 API for agents: https://api.tossmap.com/llms.txt — paid per call in USDC via x402; free coverage checks and 3 free searches/day. After that, searches cost $0.01, facility records $0.005, and the full dataset snapshot $2. A one-city snapshot costs $0.25 at GET https://api.tossmap.com/v1/snapshot/{metro} and returns every listing for one metro. Metro slugs are listed at https://api.tossmap.com/v1/coverage.
@@ -10,11 +10,11 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 
 ## Find a drop-off
 - [Cities and materials](https://tossmap.com/): directory index
-- [Paint](https://tossmap.com/paint/): 184 official listings in 51 metro areas
-- [Electronics (e-waste)](https://tossmap.com/e-waste/): 201 official listings in 49 metro areas
-- [Tires](https://tossmap.com/tires/): 175 official listings in 44 metro areas
-- [Batteries](https://tossmap.com/batteries/): 203 official listings in 54 metro areas
-- [Motor oil](https://tossmap.com/motor-oil/): 162 official listings in 46 metro areas
+- [Paint](https://tossmap.com/paint/): 185 official listings in 51 metro areas
+- [Electronics (e-waste)](https://tossmap.com/e-waste/): 202 official listings in 49 metro areas
+- [Tires](https://tossmap.com/tires/): 176 official listings in 44 metro areas
+- [Batteries](https://tossmap.com/batteries/): 206 official listings in 54 metro areas
+- [Motor oil](https://tossmap.com/motor-oil/): 164 official listings in 46 metro areas
 - [Household chemicals](https://tossmap.com/household-chemicals/): 166 official listings in 49 metro areas
 
 ## Cities
@@ -84,6 +84,8 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 - [CHaRM DeKalb – Center for Hard to Recycle Materials — Atlanta, GA](https://tossmap.com/ga/atlanta/charm-dekalb/)
 - [Recycle & Reuse Drop-off Center — Austin, TX](https://tossmap.com/tx/austin/recycle-reuse-drop-off-center/)
 - [Round Rock Recycling Center HHW Drop-Off (Deepwood) — Austin, TX](https://tossmap.com/tx/austin/round-rock-recycling-center-hhw-drop-off/)
+- [Hutto Recycling Center (Williamson County) — Austin, TX](https://tossmap.com/tx/austin/hutto-recycling-center-williamson-county/)
+- [Travis County 1431 Citizens Collection Center — Austin, TX](https://tossmap.com/tx/austin/travis-county-1431-citizens-collection-center/)
 - [Sisson Street Residential Recycling Center (HHW days) — Baltimore, MD](https://tossmap.com/md/baltimore/sisson-street-residential-recycling-center-hhw-days/)
 - [Eastern Residential Recycling Center — Baltimore, MD](https://tossmap.com/md/baltimore/eastern-residential-recycling-center/)
 - [Northwest Transfer Station (residential drop-off) — Baltimore, MD](https://tossmap.com/md/baltimore/northwest-transfer-station-residential-drop-off/)
@@ -93,6 +95,7 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 - [Baltimore County Western Acceptance Facility (Halethorpe) — Baltimore, MD](https://tossmap.com/md/baltimore/baltimore-county-western-acceptance-facility-halethorpe/)
 - [Zero Waste Day Drop-Off – Millennium Park — Boston, MA](https://tossmap.com/ma/boston/zero-waste-day-drop-off-millennium-park/)
 - [Cambridge DPW Recycling Center (electronics & batteries) — Boston, MA](https://tossmap.com/ma/boston/cambridge-dpw-recycling-center/)
+- [Newton Resource Recovery Center (tires, electronics & batteries) — Boston, MA](https://tossmap.com/ma/boston/newton-resource-recovery-center/)
 - [Compost Central Disposal & Recycling Center — Charlotte, NC](https://tossmap.com/nc/charlotte/compost-central-disposal-recycling-center/)
 - [Foxhole Disposal & Recycling Center — Charlotte, NC](https://tossmap.com/nc/charlotte/foxhole-disposal-recycling-center/)
 - [Hickory Grove Disposal & Recycling Center — Charlotte, NC](https://tossmap.com/nc/charlotte/hickory-grove-disposal-recycling-center/)
@@ -266,6 +269,7 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 - [DSNY Special Waste Drop-Off – Staten Island — New York, NY](https://tossmap.com/ny/new-york/dsny-special-waste-drop-off-staten-island/)
 - [Household Hazardous Waste Collection Center — Oklahoma City, OK](https://tossmap.com/ok/oklahoma-city/household-hazardous-waste-collection-center/)
 - [City of Norman Household Hazardous Waste Facility — Oklahoma City, OK](https://tossmap.com/ok/oklahoma-city/city-of-norman-household-hazardous-waste-facility/)
+- [Moore Recycling Center (rechargeable batteries) — Oklahoma City, OK](https://tossmap.com/ok/oklahoma-city/moore-recycling-center/)
 - [Under The Sink — Omaha, NE](https://tossmap.com/ne/omaha/under-the-sink/)
 - [River City Recycling & Transfer Station (Omaha bulky drop-off) — Omaha, NE](https://tossmap.com/ne/omaha/river-city-recycling-transfer-station-omaha/)
 - [Porter Transfer Station HHW — Orlando, FL](https://tossmap.com/fl/orlando/porter-transfer-station-hhw/)

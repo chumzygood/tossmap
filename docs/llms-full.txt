@@ -1,6 +1,6 @@
 # TossMap — full facility listings
 
-Every listing below is verified against an official government or facility-operator source and includes that source URL and a last-checked date. TossMap lists 317 drop-off sites across 54 US metro areas in 31 states. TossMap does not operate these facilities. Rules and hours can change; confirm with the official source before driving.
+Every listing below is verified against an official government or facility-operator source and includes that source URL and a last-checked date. TossMap lists 321 drop-off sites across 54 US metro areas in 31 states. TossMap does not operate these facilities. Rules and hours can change; confirm with the official source before driving.
 
 A shorter index is in https://tossmap.com/llms.txt.
 
@@ -471,7 +471,7 @@ Materials accepted: HHW (paints, chemicals, batteries, CFLs, motor oil, auto flu
 Hours: Event: Sat Dec 12, 2026, 8am–2pm (registration required; no entry after 2pm)
 Fees: Free
 Official source: https://dpw.dc.gov/specialwaste
-Last checked: 2026-12-14
+Last checked: 2026-12-15
 TossMap page: https://tossmap.com/dc/washington/dpw-special-waste-collection-event-rfk-stadium-lot-8/
 
 Name: Fairfax County I-66 Transfer Station (HHW & e-waste)
@@ -993,7 +993,7 @@ Materials accepted: Automotive fluids (gas, antifreeze, used oil, brake fluid), 
 Hours: Year-round drop-off twice a month except December, by appointment only (recent sessions Saturdays 7am–2pm; no December 2026 sessions, and SWALCO's calendar lists no 2027 dates yet)
 Fees: Free for all Illinois residents
 Official source: https://www.swalco.org/165/Household-Chemical-Waste-HCW
-Last checked: 2026-12-14
+Last checked: 2026-12-15
 TossMap page: https://tossmap.com/il/chicago/swalco-gurnee-household-chemical-waste-drop-off/
 
 ## Indiana
@@ -1075,7 +1075,7 @@ Materials accepted: E-waste (computers, laptops, phones, keyboards, monitors, pr
 Hours: Saturdays 8am–1pm (the City page now says the Recycling Drop-Off is closed for 2027)
 Fees: Free
 Official source: https://nola.gov/recycling-drop-off/
-Last checked: 2026-12-09
+Last checked: 2026-12-15
 TossMap page: https://tossmap.com/la/new-orleans/recycling-drop-off-center/
 
 Name: Jefferson Parish Metairie Drop-Off Site
@@ -1179,7 +1179,7 @@ Materials accepted: Automotive fluids, batteries, household cleaners, fungicides
 Hours: Collection days: Dec 4–5, 2026, 9am–5pm (held; this was the last 2026 session, and the City page lists no 2027 dates yet)
 Fees: Free
 Official source: https://www.baltimorecity.gov/publicworks/recycling-services/household-hazardous-waste-recycling
-Last checked: 2026-12-14
+Last checked: 2026-12-15
 TossMap page: https://tossmap.com/md/baltimore/sisson-street-residential-recycling-center-hhw-days/
 
 Name: Eastern Residential Recycling Center
@@ -1265,6 +1265,16 @@ Fees: not listed
 Official source: https://www.cambridgema.gov/services/recyclingcenter
 Last checked: 2026-12-04
 TossMap page: https://tossmap.com/ma/boston/cambridge-dpw-recycling-center/
+
+Name: Newton Resource Recovery Center (tires, electronics & batteries)
+City/state: Boston, MA
+Address: 115 Rumford Ave., Auburndale, MA 02466
+Materials accepted: Tires (off rim, limit 4 per household per year); used oil, antifreeze and used oil filters; all household and residential vehicle batteries; electronics (computers, laptops, tablets, cell phones, printers, TVs and monitors, home entertainment equipment); appliances and scrap metal; mercury products (CFLs, fluorescent tubes, thermostats, thermometers); propane and helium tanks, fire extinguishers; mattresses and box springs; single-stream recycling, cardboard, food scraps, textiles, rigid plastics, block Styrofoam, medical sharps. Latex paint exchange May–October only (not Saturdays); no oil-based paints or stains (household hazardous waste events only)
+Hours: Winter hours (Nov 1–Mar 27): Mon–Fri 7am–2:30pm, Sat 9am–1pm; closed Sun and holidays; may close for heavy rain/snow (call 617-796-1000)
+Fees: TVs and monitors $25 per item; mattresses and box springs $35 per item (pay in advance online or at City Hall; proof of payment required at drop-off); other listed materials no fee stated
+Official source: https://www.newtonma.gov/?navid=646
+Last checked: 2026-12-15
+TossMap page: https://tossmap.com/ma/boston/newton-resource-recovery-center/
 
 ## Michigan
 
@@ -1745,7 +1755,7 @@ Materials accepted: E-waste: computers and cell phones (Mon–Fri; no TVs). HHW 
 Hours: Recycling, shredding & computer/cell-phone disposal: Mon–Fri 9am–3pm. HHW: first Friday of each month only, 9am–3pm (the Dec 4, 2026 session has passed; the City page does not give the next date)
 Fees: Free
 Official source: https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste
-Last checked: 2026-12-14
+Last checked: 2026-12-15
 TossMap page: https://tossmap.com/oh/cleveland/carr-center-division-of-waste/
 
 Name: Ridge Road Transfer Station
@@ -1755,7 +1765,7 @@ Materials accepted: Passenger tires without rims (residents; up to 4 free dumps/
 Hours: Recycling: Mon–Sat 9am–3pm. Regular waste disposal: Sat 9am–3pm. HHW: first Friday of each month only, 9am–3pm (the Dec 4, 2026 session has passed; the City page does not give the next date). Bulky/tire drop-off for residents (limits apply)
 Fees: Free for qualifying resident drop-offs; fee may apply beyond tire/dump limits
 Official source: https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste
-Last checked: 2026-12-14
+Last checked: 2026-12-15
 TossMap page: https://tossmap.com/oh/cleveland/ridge-road-transfer-station/
 
 Name: Cuyahoga County Solid Waste District HQ (electronics drop-off bins)
@@ -2254,6 +2264,16 @@ Official source: https://www.normanok.gov/HHWF
 Last checked: 2026-12-07
 TossMap page: https://tossmap.com/ok/oklahoma-city/city-of-norman-household-hazardous-waste-facility/
 
+Name: Moore Recycling Center (rechargeable batteries)
+City/state: Oklahoma City, OK
+Address: 220 N. Telephone Rd., Moore, OK 73160
+Materials accepted: Plastics #1 and #2, aluminum and tin, paper, cardboard, cell phone batteries; rechargeable batteries under 11 lb (Ni-Cd, Ni-MH, Li-ion, Ni-Zn, small sealed lead) in the drive-thru center only. Not accepted: regular (alkaline), car and wet-cell batteries, electronics (cell phones and electronics only at City recycling events), oil, tires, appliances, light bulbs, glass, yard waste, hazardous waste
+Hours: Gates open 24/7 for self-service; drive-thru bay (Moore residents) Mon, Wed, Thu, Fri 9am–3pm; closed Tue, Sat, Sun
+Fees: not listed
+Official source: https://www.cityofmoore.com/recycle
+Last checked: 2026-12-15
+TossMap page: https://tossmap.com/ok/oklahoma-city/moore-recycling-center/
+
 ### Tulsa, OK
 
 Name: Household Pollutant Collection Facility
@@ -2543,7 +2563,7 @@ Materials accepted: Household hazardous waste (paint, chemicals, pesticides, aut
 Hours: By appointment (hours not published)
 Fees: Use of the facility is free for Austin and Travis County residents, except for tires. Fees apply if you do not live in Austin or Travis County.
 Official source: https://www.austintexas.gov/resource-recovery/locations/recycle-and-reuse-drop-center
-Last checked: 2026-11-02
+Last checked: 2026-12-15
 TossMap page: https://tossmap.com/tx/austin/recycle-reuse-drop-off-center/
 
 Name: Round Rock Recycling Center HHW Drop-Off (Deepwood)
@@ -2555,6 +2575,26 @@ Fees: Free for City of Round Rock residents and HHW voucher holders; $60 per veh
 Official source: https://www.roundrocktexas.gov/city-departments/utilities-and-environmental-services/garbage-and-recycling/household-hazardous-waste-disposal/
 Last checked: 2026-12-08
 TossMap page: https://tossmap.com/tx/austin/round-rock-recycling-center-hhw-drop-off/
+
+Name: Hutto Recycling Center (Williamson County)
+City/state: Austin, TX
+Address: 600 Landfill Road, Hutto, TX 78634
+Materials accepted: Household batteries (terminals taped); fluorescent, CFL and LED bulbs; water-based/latex paint (up to 10 gallons per day free); used oil (limit 3 gallons per day); scrap metal; aluminum, cardboard, paper, plastic bottles and containers #1–#5 and #7; refrigerators, freezers and air conditioners (fee). Not accepted: electronics (since April 1, 2025), tires, automotive and lead-acid batteries, chemicals and household/garden chemicals, gasoline or diesel, oil-based paints, glass, household trash, foam
+Hours: Mon–Fri 7am–5pm; Sat 7am–noon; closed Sun; call for holiday hours
+Fees: No fee to use the facility; latex paint beyond 10 gallons $7.50 per gallon; refrigerators, freezers and air conditioners $40 plus fees and taxes
+Official source: https://www.wm.com/us/en/facilities/williamson-county-landfill
+Last checked: 2026-12-15
+TossMap page: https://tossmap.com/tx/austin/hutto-recycling-center-williamson-county/
+
+Name: Travis County 1431 Citizens Collection Center
+City/state: Austin, TX
+Address: 2625 Woodall Dr., Cedar Park, TX 78613
+Materials accepted: Household trash only. Not accepted: business/commercial waste, household hazardous waste, recycling, appliances, large furniture, mattresses, organic waste (animal carcasses, brush/woody debris), tires
+Hours: Thu–Sat 8am–3:50pm; closed Sun–Wed
+Fees: $4.33 (tax included) per cubic yard (roughly a pick-up bed); cash or check only, no credit cards
+Official source: https://www.traviscountytx.gov/tnr/environmental-quality/conserve/disposal-recycling
+Last checked: 2026-12-15
+TossMap page: https://tossmap.com/tx/austin/travis-county-1431-citizens-collection-center/
 
 ### Dallas, TX
 
@@ -3041,7 +3081,7 @@ Materials accepted: Electronics: computers, laptops, monitors and TVs (including
 Hours: First Saturday of each month, 10am–2pm (the Dec 5, 2026 event has been held; Securis's published schedule covers 2026 only and lists no 2027 dates yet)
 Fees: Fees apply to some items (e.g. computers/laptops with hard drives $5, LCD TV $25, CRT TV $28–$35, LCD monitor $10); many items free. Credit or debit cards only (no cash or checks)
 Official source: https://cvwma.com/cvwma-locations/henrico-2/
-Last checked: 2026-12-14
+Last checked: 2026-12-15
 TossMap page: https://tossmap.com/va/richmond/securis-first-saturday-electronics-recycling-henrico/
 
 Name: Hanover Route 301 Transfer Station
@@ -3191,7 +3231,7 @@ Materials accepted: Electronics: computer systems and accessories, printers, cop
 Hours: Event: Sat Dec 12, 2026, 10am–1pm
 Fees: TVs: $28–$40 each depending on type and size (credit/debit card accepted)
 Official source: https://cvwma.com/event/henrico-county-e-cycling-and-paper-shredding-event/
-Last checked: 2026-12-14
+Last checked: 2026-12-15
 TossMap page: https://tossmap.com/va/richmond/henrico-county-e-cycling-shredding-event-western-government-center/
 
 Name: Richmond Bring One for the Chipper (tree, shredding & e-cycling event)
@@ -3201,7 +3241,7 @@ Materials accepted: Electronics: computer systems (hard drive or CPU) and access
 Hours: Event: Sat Jan 9, 2027, 10am–2pm (drive-through)
 Fees: Tree recycling and paper shredding free. Electronics: many items free; fees for some (CVWMA event listing): TVs $23–$37 by type and size; monitors $10 LCD, $21 CRT; hard drives $6; cell phones and tablets $6 (removable battery) or $10 (internal battery); printers $5.25 under 25 lb, $16 over 25 lb; floor-model copiers $40. Credit or debit accepted
 Official source: https://www.rva.gov/press-releases-and-announcements-public-works/news/bring-one-chipper-richmonds-annual-christmas
-Last checked: 2026-12-14
+Last checked: 2026-12-15
 TossMap page: https://tossmap.com/va/richmond/richmond-bring-one-for-the-chipper-e-cycling-event/
 
 ### Virginia Beach, VA

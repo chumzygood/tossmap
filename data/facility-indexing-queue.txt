@@ -49,6 +49,7 @@ https://tossmap.com/ga/atlanta/cobb-county-transfer-station/
 https://tossmap.com/ga/atlanta/charm-dekalb/
 https://tossmap.com/ma/boston/zero-waste-day-drop-off-millennium-park/
 https://tossmap.com/ma/boston/cambridge-dpw-recycling-center/
+https://tossmap.com/ma/boston/newton-resource-recovery-center/
 https://tossmap.com/oh/cleveland/carr-center-division-of-waste/
 https://tossmap.com/oh/cleveland/ridge-road-transfer-station/
 https://tossmap.com/oh/cleveland/cuyahoga-county-solid-waste-district-hq-electronics-drop-off-bins/
@@ -228,6 +229,10 @@ https://tossmap.com/nm/albuquerque/hhw-collection-center-safety-kleen/
 https://tossmap.com/nm/albuquerque/eagle-rock-convenience-center/
 https://tossmap.com/nm/albuquerque/don-reservoir-convenience-center/
 https://tossmap.com/nm/albuquerque/montessa-park-convenience-center/
+https://tossmap.com/tx/austin/recycle-reuse-drop-off-center/
+https://tossmap.com/tx/austin/round-rock-recycling-center-hhw-drop-off/
+https://tossmap.com/tx/austin/hutto-recycling-center-williamson-county/
+https://tossmap.com/tx/austin/travis-county-1431-citizens-collection-center/
 https://tossmap.com/nc/charlotte/compost-central-disposal-recycling-center/
 https://tossmap.com/nc/charlotte/foxhole-disposal-recycling-center/
 https://tossmap.com/nc/charlotte/hickory-grove-disposal-recycling-center/
@@ -298,6 +303,9 @@ https://tossmap.com/mn/minneapolis/ramsey-county-environmental-center/
 https://tossmap.com/tn/nashville/east-convenience-center/
 https://tossmap.com/tn/nashville/ezell-pike-convenience-center/
 https://tossmap.com/tn/nashville/omohundro-convenience-center/
+https://tossmap.com/ok/oklahoma-city/household-hazardous-waste-collection-center/
+https://tossmap.com/ok/oklahoma-city/city-of-norman-household-hazardous-waste-facility/
+https://tossmap.com/ok/oklahoma-city/moore-recycling-center/
 https://tossmap.com/ca/riverside/agua-mansa-permanent-hhw-facility/
 https://tossmap.com/ca/riverside/lake-elsinore-hhw-facility/
 https://tossmap.com/ca/riverside/palm-springs-hhw-facility/
@@ -307,11 +315,7 @@ https://tossmap.com/ca/san-diego/escondido-household-hazardous-waste-disposal-si
 https://tossmap.com/ca/san-jose/santa-clara-county-hhw-san-jose/
 https://tossmap.com/ca/san-jose/smart-station-recycling-center-sunnyvale/
 https://tossmap.com/ca/san-jose/palo-alto-household-hazardous-waste-station/
-https://tossmap.com/tx/austin/recycle-reuse-drop-off-center/
-https://tossmap.com/tx/austin/round-rock-recycling-center-hhw-drop-off/
 https://tossmap.com/oh/cincinnati/cincinnati-recycling-reuse-hub/
 https://tossmap.com/oh/cincinnati/boone-county-recycling-center-burlington/
-https://tossmap.com/ok/oklahoma-city/household-hazardous-waste-collection-center/
-https://tossmap.com/ok/oklahoma-city/city-of-norman-household-hazardous-waste-facility/
 https://tossmap.com/ne/omaha/under-the-sink/
 https://tossmap.com/ne/omaha/river-city-recycling-transfer-station-omaha/

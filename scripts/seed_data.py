@@ -1735,6 +1735,53 @@ for m in M:
     for f in m["facilities"]:
         if f["name"] in REVERIFIED14D: f["checked"]=D14
 
+# --- Dec 15 2026 daily pass additions (each verified against cited official source on 2026-12-15) ---
+D15="2026-12-15"
+add("Boston",
+  F("Newton Resource Recovery Center (tires, electronics & batteries)","115 Rumford Ave., Auburndale, MA 02466",
+    "Winter hours (Nov 1–Mar 27): Mon–Fri 7am–2:30pm, Sat 9am–1pm; closed Sun and holidays; may close for heavy rain/snow (call 617-796-1000)",
+    "https://www.newtonma.gov/?navid=646",
+    "Tires (off rim, limit 4 per household per year); used oil, antifreeze and used oil filters; all household and residential vehicle batteries; electronics (computers, laptops, tablets, cell phones, "
+    "printers, TVs and monitors, home entertainment equipment); appliances and scrap metal; mercury products (CFLs, fluorescent tubes, thermostats, thermometers); propane and helium tanks, fire extinguishers; "
+    "mattresses and box springs; single-stream recycling, cardboard, food scraps, textiles, rigid plastics, block Styrofoam, medical sharps. Latex paint exchange May–October only (not Saturdays); "
+    "no oil-based paints or stains (household hazardous waste events only)",
+    "TVs and monitors $25 per item; mattresses and box springs $35 per item (pay in advance online or at City Hall; proof of payment required at drop-off); other listed materials no fee stated",
+    "City of Newton Department of Public Works, Sustainable Materials Management Division. Newton residents only (material generated from Newton residences); proof of Newton residency required upon request. "
+    "Newton businesses may drop off only cardboard and single-stream recycling. Accepted-materials details from the City's Curbside and Drop-off Recycling brochure (updated June 2026, "
+    "https://www.newtonma.gov/home/showpublisheddocument/77003/637715379467200000). Customer Service 617-796-1000",D15))
+add("Austin",
+  F("Hutto Recycling Center (Williamson County)","600 Landfill Road, Hutto, TX 78634",
+    "Mon–Fri 7am–5pm; Sat 7am–noon; closed Sun; call for holiday hours",
+    "https://www.wm.com/us/en/facilities/williamson-county-landfill",
+    "Household batteries (terminals taped); fluorescent, CFL and LED bulbs; water-based/latex paint (up to 10 gallons per day free); used oil (limit 3 gallons per day); scrap metal; aluminum, cardboard, "
+    "paper, plastic bottles and containers #1–#5 and #7; refrigerators, freezers and air conditioners (fee). Not accepted: electronics (since April 1, 2025), tires, automotive and lead-acid batteries, "
+    "chemicals and household/garden chemicals, gasoline or diesel, oil-based paints, glass, household trash, foam",
+    "No fee to use the facility; latex paint beyond 10 gallons $7.50 per gallon; refrigerators, freezers and air conditioners $40 plus fees and taxes",
+    "Owned by Williamson County and operated by WM at the entrance to the Williamson County Landfill on F.M. 1660 north of Hutto. Williamson County residential customers only (no commercial customers). "
+    "Free reusable paint for residents to pick up. WM's page gives the address as 600 Landfill Road (contact block) and 600 County Road 128 (facility header). Hutto Recycling Center (512) 818-6310 or (512) 846-2756",D15),
+  F("Travis County 1431 Citizens Collection Center","2625 Woodall Dr., Cedar Park, TX 78613",
+    "Thu–Sat 8am–3:50pm; closed Sun–Wed",
+    "https://www.traviscountytx.gov/tnr/environmental-quality/conserve/disposal-recycling",
+    "Household trash only. Not accepted: business/commercial waste, household hazardous waste, recycling, appliances, large furniture, mattresses, organic waste (animal carcasses, brush/woody debris), tires",
+    "$4.33 (tax included) per cubic yard (roughly a pick-up bed); cash or check only, no credit cards",
+    "Travis County Transportation and Natural Resources. Phone 512-998-3781. For other materials the County points to its Recycling & Waste Drop-Off Tool (https://recycle.traviscountytx.gov/)",D15))
+add("Oklahoma City",
+  F("Moore Recycling Center (rechargeable batteries)","220 N. Telephone Rd., Moore, OK 73160",
+    "Gates open 24/7 for self-service; drive-thru bay (Moore residents) Mon, Wed, Thu, Fri 9am–3pm; closed Tue, Sat, Sun",
+    "https://www.cityofmoore.com/recycle",
+    "Plastics #1 and #2, aluminum and tin, paper, cardboard, cell phone batteries; rechargeable batteries under 11 lb (Ni-Cd, Ni-MH, Li-ion, Ni-Zn, small sealed lead) in the drive-thru center only. "
+    "Not accepted: regular (alkaline), car and wet-cell batteries, electronics (cell phones and electronics only at City recycling events), oil, tires, appliances, light bulbs, glass, yard waste, hazardous waste",
+    "",
+    "City of Moore recycling center. Next City of Moore recycling event (paper shredding and electronics): Saturday, March 27, 2027, 8am–noon. Phone 405-793-4373",D15))
+# Re-verified against the official pages on 2026-12-15 (text unchanged from Dec 14 apart from navigation/news widgets): DC DPW special waste page (no 2027 date posted),
+# Bring One for the Chipper Jan 9 2027 (rva.gov press release), CVWMA Henrico (past), Cleveland first-Friday HHW (City page), Securis (2026 only),
+# Baltimore Sisson (Aug–Dec 2026 only), SWALCO (twice a month except December), nola.gov drop-off ("Recycling Drop-Off Closed For 2027").
+# Also Recycle & Reuse Drop-off Center (Austin) for a source-backed answer fill (Travis County disposal & recycling page).
+REVERIFIED15D=REVERIFIED09|{"Recycle & Reuse Drop-off Center","Recycling Drop-Off Center"}
+for m in M:
+    for f in m["facilities"]:
+        if f["name"] in REVERIFIED15D: f["checked"]=D15
+
 # Stable facility URLs and reviewed answers live in a separate source-backed seed file.
 # A changed listing invalidates old answers instead of silently carrying them forward.
 import hashlib, re
