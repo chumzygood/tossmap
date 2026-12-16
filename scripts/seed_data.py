@@ -1782,6 +1782,36 @@ for m in M:
     for f in m["facilities"]:
         if f["name"] in REVERIFIED15D: f["checked"]=D15
 
+# --- Dec 16 2026 daily pass additions (each verified against cited official source on 2026-12-16) ---
+D16="2026-12-16"
+add("Nashville",
+  F("Anderson Lane Convenience Center","939A Anderson Ln, Madison, TN 37115","Tue–Sat 8:30am–4:30pm (closed Metro holidays)",NSCC,
+    "3 bags of household trash (30-gallon max per bag) plus 1 bulk item free; recycling and compostable material drop-off; larger trash/bulky loads by volume. Household hazardous waste, electronics, tires and mattresses go to East or Ezell Pike (electronics and mattresses also Omohundro); no cargo vans or trailers accepted at Anderson",
+    "Recycling, compostables and 3 bags + 1 bulk item free; other loads $10 under 1 cu yd or $20 per cu yd (1–8 cu yd); card fee 2.8% (min $1.95)",
+    "Metro Nashville Department of Waste Services. Davidson County residents only; show a Tennessee driver's license with a Davidson County address. No commercial vehicles or commercial waste. Hours/locations: https://www.nashville.gov/departments/waste-services/convenience-centers/hours-and-locations. Phone 615-924-2633",D16))
+add("San Diego",
+  F("Oceanside Household Hazardous Waste Facility (WM, 2880 Industry Street)","2880 Industry Street, Oceanside, CA",
+    "By appointment only, twice a month on Saturdays (call WM at (760) 439-2824); times not stated on the City page",
+    "https://www.ci.oceanside.ca.us/government/water-utilities/environmental-services-programs/zero-waste-program/for-residents/household-hazardous-waste",
+    "Household hazardous waste by appointment: fluorescent light tubes, pool and other chemicals, household cleaners, pesticides, most over-the-counter and prescription medications (no controlled substances), paint, properly packaged sharps, used motor oil, oil filters and antifreeze",
+    "",
+    "Waste Management's HHW Facility serving the City of Oceanside. Oceanside residents only; proof of residency is required. Free monthly home collection for qualifying seniors and disabled residents (appointment; (800) 449-7587 or (760) 439-2824)",D16))
+add("Louisville",
+  F("Clark County Recycling District HHW Facility (Charlestown IN)","112 Industrial Way, Charlestown, IN 47111",
+    "Office hours Mon, Tue, Thu, Fri 7am–3:30pm; Wed 7am–7pm; call (812) 256-7942 for an appointment before dropping off household hazardous waste",
+    "https://www.clarkcounty.in.gov/residents/recycling",
+    "Household hazardous waste (HHW) for Clark County, Indiana residents",
+    "",
+    "Clark County Solid Waste Management District (Clark County Recycling District), across the Ohio River from Louisville. Call (812) 256-7942 for an appointment so staff are available",D16))
+# Re-verified against the official pages on 2026-12-16 (text unchanged from Dec 15 apart from navigation/news widgets): DC DPW special waste page (no 2027 date posted),
+# Bring One for the Chipper Jan 9 2027 (rva.gov press release), CVWMA Henrico (past; only form field/upcoming-events widget changed), Cleveland first-Friday HHW (City page), Securis (2026 only),
+# Baltimore Sisson (Aug–Dec 2026 only), SWALCO (twice a month except December), nola.gov drop-off ("Recycling Drop-Off Closed For 2027").
+# Also Under The Sink (Omaha) for a source-backed answer fill (underthesink.org home page).
+REVERIFIED16D=REVERIFIED09|{"Recycling Drop-Off Center","Under The Sink"}
+for m in M:
+    for f in m["facilities"]:
+        if f["name"] in REVERIFIED16D: f["checked"]=D16
+
 # Stable facility URLs and reviewed answers live in a separate source-backed seed file.
 # A changed listing invalidates old answers instead of silently carrying them forward.
 import hashlib, re

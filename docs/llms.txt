@@ -1,8 +1,8 @@
 # TossMap
 
-> Every TossMap listing is verified against an official government or facility-operator source. Each of the 321 sites includes that source link and a last-checked date. The data is unique because it is a source-backed, dated record — not an unverified aggregate. TossMap does not operate the listed facilities.
+> Every TossMap listing is verified against an official government or facility-operator source. Each of the 324 sites includes that source link and a last-checked date. The data is unique because it is a source-backed, dated record — not an unverified aggregate. TossMap does not operate the listed facilities.
 
-TossMap lists 321 drop-off sites across 54 US metro areas in 31 states. Listings include accepted materials, addresses, hours, fees and eligibility notes when the official source provides them. Rules and hours can change. Confirm with the linked operator before driving; a listing does not guarantee acceptance, availability or free service. Do not treat household waste listings as permission to bring commercial waste.
+TossMap lists 324 drop-off sites across 54 US metro areas in 31 states. Listings include accepted materials, addresses, hours, fees and eligibility notes when the official source provides them. Rules and hours can change. Confirm with the linked operator before driving; a listing does not guarantee acceptance, availability or free service. Do not treat household waste listings as permission to bring commercial waste.
 
 A complete plain-text dump of every listing is in [llms-full.txt](https://tossmap.com/llms-full.txt).
 API for agents: https://api.tossmap.com/llms.txt — paid per call in USDC via x402; free coverage checks and 3 free searches/day. After that, searches cost $0.01, facility records $0.005, and the full dataset snapshot $2. A one-city snapshot costs $0.25 at GET https://api.tossmap.com/v1/snapshot/{metro} and returns every listing for one metro. Metro slugs are listed at https://api.tossmap.com/v1/coverage.
@@ -10,12 +10,12 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 
 ## Find a drop-off
 - [Cities and materials](https://tossmap.com/): directory index
-- [Paint](https://tossmap.com/paint/): 185 official listings in 51 metro areas
+- [Paint](https://tossmap.com/paint/): 186 official listings in 51 metro areas
 - [Electronics (e-waste)](https://tossmap.com/e-waste/): 202 official listings in 49 metro areas
 - [Tires](https://tossmap.com/tires/): 176 official listings in 44 metro areas
 - [Batteries](https://tossmap.com/batteries/): 206 official listings in 54 metro areas
-- [Motor oil](https://tossmap.com/motor-oil/): 164 official listings in 46 metro areas
-- [Household chemicals](https://tossmap.com/household-chemicals/): 166 official listings in 49 metro areas
+- [Motor oil](https://tossmap.com/motor-oil/): 165 official listings in 47 metro areas
+- [Household chemicals](https://tossmap.com/household-chemicals/): 168 official listings in 49 metro areas
 
 ## Cities
 - [Albuquerque, NM](https://tossmap.com/nm/albuquerque/)
@@ -232,6 +232,7 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 - [Haz Bin — Louisville, KY](https://tossmap.com/ky/louisville/haz-bin/)
 - [Waste Reduction Center — Louisville, KY](https://tossmap.com/ky/louisville/waste-reduction-center/)
 - [Floyd County Recycling Center (Grant Line Road, New Albany IN) — Louisville, KY](https://tossmap.com/ky/louisville/floyd-county-recycling-center-new-albany/)
+- [Clark County Recycling District HHW Facility (Charlestown IN) — Louisville, KY](https://tossmap.com/ky/louisville/clark-county-recycling-district-hhw-facility/)
 - [Shelby County HHW Facility — Memphis, TN](https://tossmap.com/tn/memphis/shelby-county-hhw-facility/)
 - [Collins Yard Convenience Center — Memphis, TN](https://tossmap.com/tn/memphis/collins-yard-convenience-center/)
 - [Farrisview Convenience Center — Memphis, TN](https://tossmap.com/tn/memphis/farrisview-convenience-center/)
@@ -252,6 +253,7 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 - [East Convenience Center — Nashville, TN](https://tossmap.com/tn/nashville/east-convenience-center/)
 - [Ezell Pike Convenience Center — Nashville, TN](https://tossmap.com/tn/nashville/ezell-pike-convenience-center/)
 - [Omohundro Convenience Center — Nashville, TN](https://tossmap.com/tn/nashville/omohundro-convenience-center/)
+- [Anderson Lane Convenience Center — Nashville, TN](https://tossmap.com/tn/nashville/anderson-lane-convenience-center/)
 - [Recycling Drop-Off Center — New Orleans, LA](https://tossmap.com/la/new-orleans/recycling-drop-off-center/)
 - [Jefferson Parish Metairie Drop-Off Site — New Orleans, LA](https://tossmap.com/la/new-orleans/jefferson-parish-metairie-drop-off-site/)
 - [Jefferson Parish Marrero Drop-Off Site — New Orleans, LA](https://tossmap.com/la/new-orleans/jefferson-parish-marrero-drop-off-site/)
@@ -351,6 +353,7 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 - [HHW Transfer Facility (Miramar Landfill) — San Diego, CA](https://tossmap.com/ca/san-diego/hhw-transfer-facility-miramar-landfill/)
 - [Miramar Recycling Center — San Diego, CA](https://tossmap.com/ca/san-diego/miramar-recycling-center/)
 - [Escondido Household Hazardous Waste Disposal Site (HHW & e-waste) — San Diego, CA](https://tossmap.com/ca/san-diego/escondido-household-hazardous-waste-disposal-site/)
+- [Oceanside Household Hazardous Waste Facility (WM, 2880 Industry Street) — San Diego, CA](https://tossmap.com/ca/san-diego/oceanside-household-hazardous-waste-facility/)
 - [Recology SF Household Hazardous Waste Facility — San Francisco, CA](https://tossmap.com/ca/san-francisco/recology-sf-household-hazardous-waste-facility/)
 - [Recology SF Transfer Station public area (tires & e-waste) — San Francisco, CA](https://tossmap.com/ca/san-francisco/recology-sf-transfer-station-public-disposal-recycling-area/)
 - [Oakland Household Hazardous Waste Facility (Alameda County) — San Francisco, CA](https://tossmap.com/ca/san-francisco/oakland-household-hazardous-waste-facility-alameda-county/)

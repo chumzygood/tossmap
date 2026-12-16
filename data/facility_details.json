@@ -3005,7 +3005,7 @@
   "slug": "dpw-special-waste-collection-event-rfk-stadium-lot-8",
   "operator": "not stated by source",
   "source": "https://dpw.dc.gov/specialwaste",
-  "source_checked": "2026-12-15",
+  "source_checked": "2026-12-16",
   "listing_fingerprint": "3cce5280546fd7f5402893d06e443c3764c18a67cf9478d558cfd5acacd92962",
   "questions": {
    "residents_only": {
@@ -3757,7 +3757,7 @@
   "slug": "sisson-street-residential-recycling-center-hhw-days",
   "operator": "not stated by source",
   "source": "https://www.baltimorecity.gov/publicworks/recycling-services/household-hazardous-waste-recycling",
-  "source_checked": "2026-12-15",
+  "source_checked": "2026-12-16",
   "listing_fingerprint": "91aec9ef9615d54b465aca5dcf7e848f8486ea396f7ec7fe6768db7d972d39ea",
   "questions": {
    "residents_only": {
@@ -4743,7 +4743,7 @@
   "slug": "under-the-sink",
   "operator": "not stated by source",
   "source": "https://www.underthesink.org/drop-off-info/location-hours/",
-  "source_checked": "2026-11-24",
+  "source_checked": "2026-12-16",
   "listing_fingerprint": "2d04b2304315ac0ddcaa7f0f3e4dbc69523396445eeb6b5b97e50baf908bb33b",
   "questions": {
    "residents_only": {
@@ -4787,15 +4787,15 @@
     "evidence": "Under The Sink What’s Accepted page (https://www.underthesink.org/drop-off-info/whats-accepted/, fetched 2026-11-24): accepted items include “Pesticides”, “Pool Chemicals”, “Cleaning Products”, “Drain Cleaners”, “Oven Cleaner” and “Weed Killer”."
    },
    "quantity_limits": {
-    "answer": "not stated by source",
-    "evidence": ""
+    "answer": "yes",
+    "evidence": "Under The Sink home page (https://www.underthesink.org/, fetched 2026-12-16): “No containers larger than 5 gallons” (listed under Material Drop-off rules; “Drop offs and appointments are for one household only.”)"
    },
    "businesses_accepted": {
     "answer": "no",
     "evidence": "Under The Sink Common Questions page (https://www.underthesink.org/drop-off-info/common-questions/, fetched 2026-11-24): “No waste from farms, businesses, offices, schools or institutions will be accepted.” Under The Sink What’s Not Accepted page (https://www.underthesink.org/drop-off-info/whats-not-accepted/, fetched 2026-11-24): not accepted: “Any Business Related Waste”."
    }
   },
-  "questions_reviewed": "2026-11-24"
+  "questions_reviewed": "2026-12-16"
  },
  "CA|San Jose|Santa Clara County HHW – San Jose": {
   "slug": "santa-clara-county-hhw-san-jose",
@@ -5796,7 +5796,7 @@
   "slug": "carr-center-division-of-waste",
   "operator": "not stated by source",
   "source": "https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste",
-  "source_checked": "2026-12-15",
+  "source_checked": "2026-12-16",
   "listing_fingerprint": "a82b43ef53a8a0f9dab0b736360e7012ca151d09ae3e6d271888bb5dd88f031f",
   "questions": {
    "residents_only": {
@@ -5854,7 +5854,7 @@
   "slug": "ridge-road-transfer-station",
   "operator": "not stated by source",
   "source": "https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste",
-  "source_checked": "2026-12-15",
+  "source_checked": "2026-12-16",
   "listing_fingerprint": "b151d3e796f34cfb5bcff26658fd3882889dc431e3a6f2ddb735d00569ef3389",
   "questions": {
    "residents_only": {
@@ -6198,7 +6198,7 @@
   "slug": "recycling-drop-off-center",
   "operator": "not stated by source",
   "source": "https://nola.gov/recycling-drop-off/",
-  "source_checked": "2026-12-15",
+  "source_checked": "2026-12-16",
   "listing_fingerprint": "a9804231cb28c7f1e4a1b7884d77c0ef0b0dcbbcd15fc0919964d5a47f2d09ed",
   "questions": {
    "residents_only": {
@@ -9445,7 +9445,7 @@
   "slug": "securis-first-saturday-electronics-recycling-henrico",
   "operator": "Securis (Central Virginia Waste Management Authority electronics recycling contractor)",
   "source": "https://cvwma.com/cvwma-locations/henrico-2/",
-  "source_checked": "2026-12-15",
+  "source_checked": "2026-12-16",
   "listing_fingerprint": "41e328e80782d69b2825b0e6090ec7d97c0835cdd0dd15597c63fbe7acbee7ac",
   "questions": {
    "residents_only": {
@@ -14607,7 +14607,7 @@
   "slug": "henrico-county-e-cycling-shredding-event-western-government-center",
   "operator": "Henrico County Solid Waste Division (organizers listed: Henrico County Police Department and Henrico County Public Utilities)",
   "source": "https://cvwma.com/event/henrico-county-e-cycling-and-paper-shredding-event/",
-  "source_checked": "2026-12-15",
+  "source_checked": "2026-12-16",
   "listing_fingerprint": "7bf0078baa2b21918a89c7c74d67fbe4ffe35eaee24f29af9c72e6169201a4df",
   "questions": {
    "residents_only": {
@@ -15709,7 +15709,7 @@
   "slug": "richmond-bring-one-for-the-chipper-e-cycling-event",
   "operator": "City of Richmond Department of Public Works and Clean City Commission",
   "source": "https://www.rva.gov/press-releases-and-announcements-public-works/news/bring-one-chipper-richmonds-annual-christmas",
-  "source_checked": "2026-12-15",
+  "source_checked": "2026-12-16",
   "listing_fingerprint": "7c34d31d4e67523857bd7810dc7b31a0260334a079b4ebb975ee10dfd4b62052",
   "questions": {
    "residents_only": {
@@ -16057,7 +16057,7 @@
   "slug": "swalco-gurnee-household-chemical-waste-drop-off",
   "operator": "Solid Waste Agency of Lake County (SWALCO)",
   "source": "https://www.swalco.org/165/Household-Chemical-Waste-HCW",
-  "source_checked": "2026-12-15",
+  "source_checked": "2026-12-16",
   "listing_fingerprint": "689954b1fb3ffbd36c8aa08fcf76632ffbef33a4bad44e5dc739c77d90402cf4",
   "questions": {
    "residents_only": {
@@ -18604,5 +18604,179 @@
    }
   },
   "questions_reviewed": "2026-12-15"
+ },
+ "CA|San Diego|Oceanside Household Hazardous Waste Facility (WM, 2880 Industry Street)": {
+  "slug": "oceanside-household-hazardous-waste-facility",
+  "operator": "WM (Waste Management), for the City of Oceanside",
+  "source": "https://www.ci.oceanside.ca.us/government/water-utilities/environmental-services-programs/zero-waste-program/for-residents/household-hazardous-waste",
+  "source_checked": "2026-12-16",
+  "listing_fingerprint": "2935d1086ecdc9d402871dd7851f96d4566946a7ff5e24684279516d6881d742",
+  "questions": {
+   "residents_only": {
+    "answer": "yes",
+    "evidence": "City of Oceanside Household Hazardous Waste page (https://www.ci.oceanside.ca.us/government/water-utilities/environmental-services-programs/zero-waste-program/for-residents/household-hazardous-waste, fetched 2026-12-16): “Oceanside residents can drop off their household hazardous waste twice a month by appointment only on Saturdays at Waste Management’s HHW Facility located at 2880 Industry Street by calling WM at (760) 439-2824. Proof of residency is required.”"
+   },
+   "id_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "appointment_required": {
+    "answer": "yes",
+    "evidence": "City of Oceanside Household Hazardous Waste page (https://www.ci.oceanside.ca.us/government/water-utilities/environmental-services-programs/zero-waste-program/for-residents/household-hazardous-waste, fetched 2026-12-16): “Oceanside residents can drop off their household hazardous waste twice a month by appointment only on Saturdays at Waste Management’s HHW Facility located at 2880 Industry Street”"
+   },
+   "fee_charged": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "tires": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "paint": {
+    "answer": "yes",
+    "evidence": "City of Oceanside Household Hazardous Waste page (https://www.ci.oceanside.ca.us/government/water-utilities/environmental-services-programs/zero-waste-program/for-residents/household-hazardous-waste, fetched 2026-12-16): “HHW appointments are needed to dispose of the following items: fluorescent light tubes, chemicals (pool and others), household cleaners, pesticides, majority of over-the-counter and prescription medications (excluding controlled substances), paint, sharps waste (syringes or lancets) properly packaged for safe disposal, (used) motor oil, filters and antifreeze.”"
+   },
+   "e_waste": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "batteries": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "motor_oil": {
+    "answer": "yes",
+    "evidence": "City of Oceanside Household Hazardous Waste page (https://www.ci.oceanside.ca.us/government/water-utilities/environmental-services-programs/zero-waste-program/for-residents/household-hazardous-waste, fetched 2026-12-16): “HHW appointments are needed to dispose of the following items: fluorescent light tubes, chemicals (pool and others), household cleaners, pesticides, majority of over-the-counter and prescription medications (excluding controlled substances), paint, sharps waste (syringes or lancets) properly packaged for safe disposal, (used) motor oil, filters and antifreeze.”"
+   },
+   "household_chemicals": {
+    "answer": "yes",
+    "evidence": "City of Oceanside Household Hazardous Waste page (https://www.ci.oceanside.ca.us/government/water-utilities/environmental-services-programs/zero-waste-program/for-residents/household-hazardous-waste, fetched 2026-12-16): “HHW appointments are needed to dispose of the following items: fluorescent light tubes, chemicals (pool and others), household cleaners, pesticides, majority of over-the-counter and prescription medications (excluding controlled substances), paint, sharps waste (syringes or lancets) properly packaged for safe disposal, (used) motor oil, filters and antifreeze.”"
+   },
+   "quantity_limits": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "businesses_accepted": {
+    "answer": "not stated by source",
+    "evidence": ""
+   }
+  },
+  "questions_reviewed": "2026-12-16"
+ },
+ "TN|Nashville|Anderson Lane Convenience Center": {
+  "slug": "anderson-lane-convenience-center",
+  "operator": "Metro Nashville Department of Waste Services",
+  "source": "https://www.nashville.gov/departments/waste-services/convenience-centers",
+  "source_checked": "2026-12-16",
+  "listing_fingerprint": "716be25853f005e57207f8a4c3c050db3cfa4e8bade7286459369e8e0a59070d",
+  "questions": {
+   "residents_only": {
+    "answer": "yes",
+    "evidence": "Nashville Convenience Center Services page (https://www.nashville.gov/departments/waste-services/convenience-centers, fetched 2026-12-16): “Residents must present their Tennessee driver’s license showing they live in Davidson County.”"
+   },
+   "id_required": {
+    "answer": "yes",
+    "evidence": "Nashville Convenience Center Services page (https://www.nashville.gov/departments/waste-services/convenience-centers, fetched 2026-12-16): “Residents must present their Tennessee driver’s license showing they live in Davidson County.”"
+   },
+   "appointment_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "fee_charged": {
+    "answer": "yes",
+    "evidence": "Nashville Convenience Center Services page (https://www.nashville.gov/departments/waste-services/convenience-centers, fetched 2026-12-16): “Less than 1 Cubic Yard All 2 $10 Cannot exceed the level of truck bed Between 1 and 8 Cubic Yards All 1 $20 per Cubic Yard” (3 bags of trash and 1 bulk item, recycling and compostables are free)"
+   },
+   "tires": {
+    "answer": "no",
+    "evidence": "Nashville Convenience Center Services page (https://www.nashville.gov/departments/waste-services/convenience-centers, fetched 2026-12-16): “Tires without Rims East and Ezell 1 Free 4 Tires per Month Limit” (Anderson is not listed for tires)"
+   },
+   "paint": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "e_waste": {
+    "answer": "no",
+    "evidence": "Nashville Convenience Center Services page (https://www.nashville.gov/departments/waste-services/convenience-centers, fetched 2026-12-16): “Electronics East, Ezell, and Omohundro 1 Free Cannot exceed 100 pounds” (Anderson is not listed for electronics)"
+   },
+   "batteries": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "motor_oil": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "household_chemicals": {
+    "answer": "no",
+    "evidence": "Nashville Convenience Center Services page (https://www.nashville.gov/departments/waste-services/convenience-centers, fetched 2026-12-16): “Household Hazardous Waste East and Ezell 1 Free Cannot exceed 15 Gallons or 100 pounds” (Anderson is not listed)"
+   },
+   "quantity_limits": {
+    "answer": "yes",
+    "evidence": "Nashville Convenience Center Services page (https://www.nashville.gov/departments/waste-services/convenience-centers, fetched 2026-12-16): “3 Bags of Trash (bag cannot be more than 30 gallons) and 1 Bulk Item All 1 Free”"
+   },
+   "businesses_accepted": {
+    "answer": "no",
+    "evidence": "Nashville Convenience Center Services page (https://www.nashville.gov/departments/waste-services/convenience-centers, fetched 2026-12-16): “Commercial waste materials will not be accepted.”"
+   }
+  },
+  "questions_reviewed": "2026-12-16"
+ },
+ "KY|Louisville|Clark County Recycling District HHW Facility (Charlestown IN)": {
+  "slug": "clark-county-recycling-district-hhw-facility",
+  "operator": "Clark County Solid Waste Management District (Clark County Recycling District)",
+  "source": "https://www.clarkcounty.in.gov/residents/recycling",
+  "source_checked": "2026-12-16",
+  "listing_fingerprint": "872154e17a2a1d3cd70d3a7d1f7cf74f4a15fbff7bc86495d18e7e6debdb75f9",
+  "questions": {
+   "residents_only": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "id_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "appointment_required": {
+    "answer": "yes",
+    "evidence": "Clark County, Indiana “Recycling Programs and the Environment” page (https://www.clarkcounty.in.gov/residents/recycling, fetched 2026-12-16): “Clark County residents have a safe, secure and easy way to dispose of HHW at the CCSWMD facility located at 112 Industrial Way, Charlestown, IN 47111. To ensure that proper staffing is available when you arrive, please call (812) 256-7942 for an appointment.”"
+   },
+   "fee_charged": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "tires": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "paint": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "e_waste": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "batteries": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "motor_oil": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "household_chemicals": {
+    "answer": "yes",
+    "evidence": "Clark County, Indiana “Recycling Programs and the Environment” page (https://www.clarkcounty.in.gov/residents/recycling, fetched 2026-12-16): “Clark County residents have a safe, secure and easy way to dispose of HHW at the CCSWMD facility located at 112 Industrial Way, Charlestown, IN 47111. To ensure that proper staffing is available when you arrive, please call (812) 256-7942 for an appointment.”"
+   },
+   "quantity_limits": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "businesses_accepted": {
+    "answer": "not stated by source",
+    "evidence": ""
+   }
+  },
+  "questions_reviewed": "2026-12-16"
  }
 }
