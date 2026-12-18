@@ -64,6 +64,13 @@ def crumbs(items):
 # keep titles near 60 chars and metas near 155. Pages not listed here use the generated templates.
 SEO_OVERRIDE={
  # Dec 5 2026: shorten the four longest facility titles (69-70 characters) to under 60.
+ # Dec 18 2026 weekly SEO pass: shorten the longest titles (69-70 characters) to 65 or fewer.
+ "/":("TossMap: where to dump paint, hazardous waste, e-waste & tires",
+   "Find official drop-off sites for paint, chemicals, batteries, electronics and tires in 50+ US metros: addresses, hours, fees and sources, checked regularly."),
+ "/la/new-orleans/":("Where to dump e-waste, tires & batteries in New Orleans | TossMap",
+   "10 official drop-off sites in New Orleans, LA for electronics, tires, batteries, motor oil: addresses, hours, fees and source links, last checked 2026-12-18."),
+ "/co/denver/veolia-colorado-hhw-recycling-center-henderson/":("Veolia Colorado HHW Recycling Center, Henderson: Denver CO",
+   "Veolia Colorado Household Hazardous Waste Recycling Center in the Denver, CO area: hours, fees, accepted materials and official source. Checked 2026-12-18."),
  "/ca/fresno/cedar-avenue-recycling-transfer-station-carts/":("Cedar Avenue Recycling & Transfer Station (CARTS), Fresno CA",
    "Cedar Avenue Recycling & Transfer Station – tires & e-waste in Fresno, CA: hours, fees, rules and official source. Takes electronics and tires."),
  "/md/baltimore/quarantine-road-landfill-residential-recycling-center/":("Quarantine Road Landfill & Recycling Center, Baltimore MD",
@@ -598,7 +605,7 @@ def material_seo(s, n, nsites, nmetros):
         # Many sites take only oil-based paint (no latex); each listing states which.
         desc=f"Where to dispose of paint near you: {nsites} official drop-off sites in {nmetros} US metros. Some take only oil-based paint; each listing says what it accepts."
     elif s=="motor-oil":
-        title=f"Used motor oil disposal near me: {nsites} official drop-off sites | TossMap"
+        title=f"Motor oil disposal near me: {nsites} official drop-off sites | TossMap"  # Dec 18 2026: dropped "Used" to keep the title within 65 chars
         h1="Used motor oil recycling and disposal near you"
         desc=f"Used motor oil recycling near you: {nsites} official drop-off sites in {nmetros} US metros, with quantity limits, hours, fees and a source link for every listing."
     return title,h1,desc

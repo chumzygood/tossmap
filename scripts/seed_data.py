@@ -1812,6 +1812,53 @@ for m in M:
     for f in m["facilities"]:
         if f["name"] in REVERIFIED16D: f["checked"]=D16
 
+# --- Dec 18 2026 weekly pass additions (each verified against cited official source on 2026-12-18) ---
+D18="2026-12-18"
+add("Denver",
+  F("Douglas County GreenWorks (HHW & electronics, Sedalia)","5675 Delva Way, Sedalia, CO 80135 (next to Core Electric and the Sedalia Landfill)",
+    "Mon–Sat 8am–5pm, by reservation (last appointment 4:30pm); closed Sun and County holidays",
+    "https://www.douglasco.gov/greenworks/household/",
+    "Household hazardous waste: paints and coatings (latex, oil-based, stains, varnishes, aerosol, thinners), automotive fluids (motor oil, oil filters, antifreeze, brake and transmission fluid, small fuel quantities), garden chemicals, household cleaners and chemicals, household batteries (alkaline, lithium, rechargeable, button cell). Electronics recycling: computers, tablets, monitors, TVs (2 per visit, 5 per year), printers, fax machines, keyboards and mice, DVD/VCR players, cell phones, game consoles, stereo equipment and more",
+    "Free for Douglas County residents",
+    "Douglas County Government GreenWorks. Douglas County residents only; schedule a reservation before dropping off and bring proof of residency (ID or other proof) and the appointment confirmation. HHW limits: containers no larger than 5 gallons for liquids, 10 gallons cumulative per visit; batteries and granular material 20 lb per visit. Electronics details: https://www.douglasco.gov/greenworks/electronics/ . GreenWorks 303-660-7480",D18))
+add("Denver",
+  F("Veolia Colorado Household Hazardous Waste Recycling Center (Henderson)","9131 E. 96th Avenue, Henderson, CO",
+    "April–October: Wednesdays 8am–4pm and one Saturday per month 9am–2pm; November–March: one Wednesday per month 8am–4pm. Appointment required",
+    "https://hhwdisposal.com/colorado/",
+    "Most household hazardous waste (antifreeze, degreasers, cleaners, insecticides, paints and stains, alkaline/automotive/rechargeable batteries, used motor oil, oil filters, gasoline, solvents, propane cylinders, fire extinguishers and more) and electronics (computers, monitors, laptops, tablets, televisions, keyboards, printers, DVD/VCR players, stereos, game consoles). Not accepted: radioactive material, medical material, DEA controlled substances, explosives, tires, compost, trash, Christmas trees",
+    "$30 facility fee plus $1.66 per pound for chemical and electronic waste unless otherwise noted; architectural paints and coatings free; credit cards only",
+    "Veolia operator site. Available to Adams and neighboring county residents year-round by appointment (book online or call 303-526-8155). Adams County HHW voucher program (unincorporated Adams County, Bennett, Northglenn): https://adamscountyco.gov/our-county/community-economic-development/environmental-programs/recycling-waste-diversion/",D18))
+add("Denver",
+  F("Boulder County Hazardous Materials Management Facility (HMMF)","1901 63rd St, Boulder, CO 80301 (west of the Boulder County Recycling Center)",
+    "Wed–Sat 8:30am–4pm; Mon closed; Tue closed to residents (business waste by appointment only); Sun closed. Holiday closures listed on the County page",
+    "https://bouldercounty.gov/environment/hazardous-waste/management-facility/",
+    "Household hazardous waste: auto products (antifreeze, auto and motorcycle batteries, brake fluid, gasoline, diesel, used or unused oil, oil filters), all alkaline, rechargeable and button cell batteries, cleaners, e-cigarettes and vape devices, hobby products, household products (aerosols, CFLs, fluorescent tubes, mercury thermometers, pool chemicals), lawn and garden chemicals, paint (latex and oil-based, lacquers, stains, varnishes), sharps in approved containers. Not accepted: computers and electronic equipment, appliances, asbestos, fire extinguishers, large propane tanks",
+    "No charge to residents of Boulder County, Broomfield City and County, and the Town of Erie; voluntary cash donations accepted. Businesses pay a fee",
+    "Boulder County Government. Appointments are not required to drop off materials (residents); business waste by appointment on Tuesdays. Containers larger than 5 gallons are not accepted. 720-564-2251. Accepted items: https://bouldercounty.gov/environment/hazardous-waste/accepted/ ; fees: https://bouldercounty.gov/environment/hazardous-waste/frequently-asked-questions/",D18))
+add("Denver",
+  F("Denver Arapahoe Disposal Site (DADS) recycling drop-off (tires & e-waste)","3500 South Gun Club Road, Aurora, CO 80018",
+    "Mon–Fri 6am–7:30pm; Sat 7am–5pm; Sun closed (WM). Closed New Year's Day, Memorial Day, Independence Day, Labor Day and Thanksgiving; call ahead on some holidays",
+    "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Public-Health-Environment/Environmental-Quality/Environmental-Land-Use-and-Planning/Facilities-and-Sites",
+    "Recycling drop-off: asphalt shingles, electronic waste, scrap metal, single stream, white goods and whole tires (City page). WM: single stream recycling at no charge; other items including appliances, tires and electronic waste accepted for an additional charge. The facility cannot accept hazardous or liquid waste",
+    "Single stream recycling free; appliances, tires and electronic waste for an additional charge (WM); call 720-876-2624 for fees",
+    "City and County of Denver owns the DADS landfill; Waste Management of Colorado operates it. WM location details (hours, fees): https://www.wmsolutions.com/locations/details/id/53",D18))
+add("Las Vegas",
+  F("Republic Services Henderson Transfer Station (electronics drop-off)","560 Cape Horn Dr, Henderson, NV 89011",
+    "Daily 7am–3pm",
+    "https://www.republicservices.com/municipality/southern-nevada",
+    "Household electronics, TVs, ovens, microwave ovens, jet stream ovens and general kitchen appliances (accepted at no charge, 7 days a week 7am–3pm); refrigerators accepted for a charge",
+    "No charge for household electronics, TVs and kitchen appliances; refrigerators charged",
+    "Republic Services of Southern Nevada transfer station; the Henderson HHW drop-off also operates here on scheduled HHW days. Phone 702.599.5768; Republic customer service 702.735.5151. Facility hours: https://www.republicservices.com/municipality/southern-nevada/service-information",D18))
+# Re-verified against the official pages on 2026-12-18 (text unchanged from Dec 16 apart from a share-widget label on the CVWMA Henrico page): DC DPW special waste page and its Eventbrite list (no 2027 date posted),
+# Bring One for the Chipper Jan 9 2027 (rva.gov press release), CVWMA Henrico (past), Cleveland first-Friday HHW (City page), Securis (2026 only),
+# Baltimore Sisson (Aug–Dec 2026 only), SWALCO (twice a month except December), nola.gov drop-off ("Recycling Drop-Off Closed For 2027").
+# Also source-backed answer fills: St. Louis County HHW South/North (hhwstl.com FAQ), River City Recycling & Transfer Station (wasteline.org),
+# Household Chemicals & Computer Recycling Facility Chicago and Cherry Creek Recycling and Compost Drop-off (their own pages).
+REVERIFIED18D=REVERIFIED16D|{"St. Louis County HHW – South","St. Louis County HHW – North","River City Recycling & Transfer Station (Omaha bulky drop-off)","Household Chemicals & Computer Recycling Facility","Cherry Creek Recycling and Compost Drop-off"}
+for m in M:
+    for f in m["facilities"]:
+        if f["name"] in REVERIFIED18D: f["checked"]=D18
+
 # Stable facility URLs and reviewed answers live in a separate source-backed seed file.
 # A changed listing invalidates old answers instead of silently carrying them forward.
 import hashlib, re

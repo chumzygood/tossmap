@@ -732,7 +732,7 @@
     "fees": "Free",
     "notes": "",
     "source": "https://www.chicago.gov/city/en/depts/env/supp_info/environmental-permitting-and-inspection/hccrf.html",
-    "checked": "2026-11-28",
+    "checked": "2026-12-18",
     "slug": "household-chemicals-computer-recycling-facility",
     "questions": {
      "residents_only": {
@@ -860,7 +860,7 @@
     "fees": "Free for all Illinois residents",
     "notes": "Solid Waste Agency of Lake County (SWALCO) Household Chemical Waste program, residential waste only; no business, commercial or institutional waste. Containers larger than a standard 5-gallon bucket are not collected; no more than 20 gallons of any one waste type. Book an appointment through SWALCO; mobile collection events run April–October around Lake County. Item list: https://www.swalco.org/167/HCW-Accepted-Unacceptable-Items . 847-377-4950",
     "source": "https://www.swalco.org/165/Household-Chemical-Waste-HCW",
-    "checked": "2026-12-16",
+    "checked": "2026-12-18",
     "slug": "swalco-gurnee-household-chemical-waste-drop-off",
     "questions": {
      "residents_only": {
@@ -4996,7 +4996,7 @@
     "fees": "Free for Denver residents",
     "notes": "City and County of Denver drop-off near S. Quebec St. and E. Cherry Creek South Dr.; enter going south on Cherry Creek South Dr. Denver residents only, with proof of residency; 2 visits per resident per day; common residential vehicles only (no commercial vehicles, box trucks or trailers).",
     "source": "https://www.denvergov.org/My-Property/Recycle-Compost-Trash/Recycle/Cherry-Creek-Recycling-and-Compost-Drop-off",
-    "checked": "2026-12-02",
+    "checked": "2026-12-18",
     "slug": "cherry-creek-recycling-and-compost-drop-off",
     "questions": {
      "residents_only": {
@@ -5032,8 +5032,8 @@
       "evidence": ""
      },
      "motor_oil": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "no",
+      "evidence": "City and County of Denver Cherry Creek Recycling and Compost Drop-off page (https://www.denvergov.org/My-Property/Recycle-Compost-Trash/Recycle/Cherry-Creek-Recycling-and-Compost-Drop-off, fetched 2026-12-18): “Only household recycling and compost material accepted.” City and County of Denver Cherry Creek Recycling and Compost Drop-off page (https://www.denvergov.org/My-Property/Recycle-Compost-Trash/Recycle/Cherry-Creek-Recycling-and-Compost-Drop-off, fetched 2026-12-18): “No paint or hazardous material accepted.”"
      },
      "household_chemicals": {
       "answer": "no",
@@ -5050,7 +5050,263 @@
     },
     "operator": "City and County of Denver Solid Waste Management",
     "source_notice": "",
-    "questions_reviewed": "2026-12-02"
+    "questions_reviewed": "2026-12-18"
+   },
+   {
+    "name": "Douglas County GreenWorks (HHW & electronics, Sedalia)",
+    "address": "5675 Delva Way, Sedalia, CO 80135 (next to Core Electric and the Sedalia Landfill)",
+    "hours": "Mon–Sat 8am–5pm, by reservation (last appointment 4:30pm); closed Sun and County holidays",
+    "accepts": "Household hazardous waste: paints and coatings (latex, oil-based, stains, varnishes, aerosol, thinners), automotive fluids (motor oil, oil filters, antifreeze, brake and transmission fluid, small fuel quantities), garden chemicals, household cleaners and chemicals, household batteries (alkaline, lithium, rechargeable, button cell). Electronics recycling: computers, tablets, monitors, TVs (2 per visit, 5 per year), printers, fax machines, keyboards and mice, DVD/VCR players, cell phones, game consoles, stereo equipment and more",
+    "fees": "Free for Douglas County residents",
+    "notes": "Douglas County Government GreenWorks. Douglas County residents only; schedule a reservation before dropping off and bring proof of residency (ID or other proof) and the appointment confirmation. HHW limits: containers no larger than 5 gallons for liquids, 10 gallons cumulative per visit; batteries and granular material 20 lb per visit. Electronics details: https://www.douglasco.gov/greenworks/electronics/ . GreenWorks 303-660-7480",
+    "source": "https://www.douglasco.gov/greenworks/household/",
+    "checked": "2026-12-18",
+    "slug": "douglas-county-greenworks-sedalia",
+    "questions": {
+     "residents_only": {
+      "answer": "yes",
+      "evidence": "Douglas County GreenWorks Household Hazardous Waste page (https://www.douglasco.gov/greenworks/household/, fetched 2026-12-18): “Douglas County residents must schedule an appointment before dropping off household hazardous waste at the GreenWorks site. The household hazardous waste program is free for Douglas County residents. Be ready to provide proof of residency at time of drop-off.” Douglas County GreenWorks Electronics Recycling page (https://www.douglasco.gov/greenworks/electronics/, fetched 2026-12-18): “This service is for Douglas County residents only.”"
+     },
+     "id_required": {
+      "answer": "yes",
+      "evidence": "Douglas County GreenWorks Household Hazardous Waste page (https://www.douglasco.gov/greenworks/household/, fetched 2026-12-18): “Be ready to provide proof of residency at time of drop-off.” Douglas County GreenWorks Electronics Recycling page (https://www.douglasco.gov/greenworks/electronics/, fetched 2026-12-18): “Bring your ID or other proof of residency.”"
+     },
+     "appointment_required": {
+      "answer": "yes",
+      "evidence": "Douglas County GreenWorks Household Hazardous Waste page (https://www.douglasco.gov/greenworks/household/, fetched 2026-12-18): “Reservations are required.” Douglas County GreenWorks Electronics Recycling page (https://www.douglasco.gov/greenworks/electronics/, fetched 2026-12-18): “reservations are required”"
+     },
+     "fee_charged": {
+      "answer": "no",
+      "evidence": "Douglas County GreenWorks Household Hazardous Waste page (https://www.douglasco.gov/greenworks/household/, fetched 2026-12-18): “The household hazardous waste program is free for Douglas County residents.” Douglas County GreenWorks Electronics Recycling page (https://www.douglasco.gov/greenworks/electronics/, fetched 2026-12-18): “Electronics recycling is free for Douglas County residents.”"
+     },
+     "tires": {
+      "answer": "no",
+      "evidence": "Douglas County GreenWorks Household Hazardous Waste page (https://www.douglasco.gov/greenworks/household/, fetched 2026-12-18): “Accepted Items Paints and coating: latex, oil-based, stains, varnishes, aerosol, and thinners. Automotive fluids: motor oil, oil filters, antifreeze, brake fluid, transmission fluid, small fuel quantities (in durable, leakproof fuel containers). Garden chemicals: pesticides, herbicides, fertilizers, rodent control products. Household cleaners and chemicals: solvents, degreasers, disinfectants, and bleach. Household batteries: alkaline, lithium, rechargeable, and button cell. Please note: Items not explicitly identified above cannot be accepted at this time.” (tires are not on the accepted list)"
+     },
+     "paint": {
+      "answer": "yes",
+      "evidence": "Douglas County GreenWorks Household Hazardous Waste page (https://www.douglasco.gov/greenworks/household/, fetched 2026-12-18): “Accepted Items Paints and coating: latex, oil-based, stains, varnishes, aerosol, and thinners. Automotive fluids: motor oil, oil filters, antifreeze, brake fluid, transmission fluid, small fuel quantities (in durable, leakproof fuel containers). Garden chemicals: pesticides, herbicides, fertilizers, rodent control products. Household cleaners and chemicals: solvents, degreasers, disinfectants, and bleach. Household batteries: alkaline, lithium, rechargeable, and button cell. Please note: Items not explicitly identified above cannot be accepted at this time.”"
+     },
+     "e_waste": {
+      "answer": "yes",
+      "evidence": "Douglas County GreenWorks Electronics Recycling page (https://www.douglasco.gov/greenworks/electronics/, fetched 2026-12-18): “Accepted Items Computers (desktop and laptop) Tablets Monitors Televisions”"
+     },
+     "batteries": {
+      "answer": "yes",
+      "evidence": "Douglas County GreenWorks Household Hazardous Waste page (https://www.douglasco.gov/greenworks/household/, fetched 2026-12-18): “Accepted Items Paints and coating: latex, oil-based, stains, varnishes, aerosol, and thinners. Automotive fluids: motor oil, oil filters, antifreeze, brake fluid, transmission fluid, small fuel quantities (in durable, leakproof fuel containers). Garden chemicals: pesticides, herbicides, fertilizers, rodent control products. Household cleaners and chemicals: solvents, degreasers, disinfectants, and bleach. Household batteries: alkaline, lithium, rechargeable, and button cell. Please note: Items not explicitly identified above cannot be accepted at this time.”"
+     },
+     "motor_oil": {
+      "answer": "yes",
+      "evidence": "Douglas County GreenWorks Household Hazardous Waste page (https://www.douglasco.gov/greenworks/household/, fetched 2026-12-18): “Accepted Items Paints and coating: latex, oil-based, stains, varnishes, aerosol, and thinners. Automotive fluids: motor oil, oil filters, antifreeze, brake fluid, transmission fluid, small fuel quantities (in durable, leakproof fuel containers). Garden chemicals: pesticides, herbicides, fertilizers, rodent control products. Household cleaners and chemicals: solvents, degreasers, disinfectants, and bleach. Household batteries: alkaline, lithium, rechargeable, and button cell. Please note: Items not explicitly identified above cannot be accepted at this time.”"
+     },
+     "household_chemicals": {
+      "answer": "yes",
+      "evidence": "Douglas County GreenWorks Household Hazardous Waste page (https://www.douglasco.gov/greenworks/household/, fetched 2026-12-18): “Accepted Items Paints and coating: latex, oil-based, stains, varnishes, aerosol, and thinners. Automotive fluids: motor oil, oil filters, antifreeze, brake fluid, transmission fluid, small fuel quantities (in durable, leakproof fuel containers). Garden chemicals: pesticides, herbicides, fertilizers, rodent control products. Household cleaners and chemicals: solvents, degreasers, disinfectants, and bleach. Household batteries: alkaline, lithium, rechargeable, and button cell. Please note: Items not explicitly identified above cannot be accepted at this time.”"
+     },
+     "quantity_limits": {
+      "answer": "yes",
+      "evidence": "Douglas County GreenWorks Household Hazardous Waste page (https://www.douglasco.gov/greenworks/household/, fetched 2026-12-18): “Maximum allowable container size is 5 gallons for liquids. Maximum cumulative container volume limited to 10 gallons/visit. Batteries and granular/powered material limited to 20 pounds per visit.” Douglas County GreenWorks Electronics Recycling page (https://www.douglasco.gov/greenworks/electronics/, fetched 2026-12-18): “2 TVs per visit and 5 per year, no matter the size”"
+     },
+     "businesses_accepted": {
+      "answer": "no",
+      "evidence": "Douglas County GreenWorks Household Hazardous Waste page (https://www.douglasco.gov/greenworks/household/, fetched 2026-12-18): “generated through household use and is not business or commercial subject to federal or state waste regulations” (GreenWorks Terms and Conditions)"
+     }
+    },
+    "operator": "Douglas County Government (GreenWorks)",
+    "source_notice": "",
+    "questions_reviewed": "2026-12-18"
+   },
+   {
+    "name": "Veolia Colorado Household Hazardous Waste Recycling Center (Henderson)",
+    "address": "9131 E. 96th Avenue, Henderson, CO",
+    "hours": "April–October: Wednesdays 8am–4pm and one Saturday per month 9am–2pm; November–March: one Wednesday per month 8am–4pm. Appointment required",
+    "accepts": "Most household hazardous waste (antifreeze, degreasers, cleaners, insecticides, paints and stains, alkaline/automotive/rechargeable batteries, used motor oil, oil filters, gasoline, solvents, propane cylinders, fire extinguishers and more) and electronics (computers, monitors, laptops, tablets, televisions, keyboards, printers, DVD/VCR players, stereos, game consoles). Not accepted: radioactive material, medical material, DEA controlled substances, explosives, tires, compost, trash, Christmas trees",
+    "fees": "$30 facility fee plus $1.66 per pound for chemical and electronic waste unless otherwise noted; architectural paints and coatings free; credit cards only",
+    "notes": "Veolia operator site. Available to Adams and neighboring county residents year-round by appointment (book online or call 303-526-8155). Adams County HHW voucher program (unincorporated Adams County, Bennett, Northglenn): https://adamscountyco.gov/our-county/community-economic-development/environmental-programs/recycling-waste-diversion/",
+    "source": "https://hhwdisposal.com/colorado/",
+    "checked": "2026-12-18",
+    "slug": "veolia-colorado-hhw-recycling-center-henderson",
+    "questions": {
+     "residents_only": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "id_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "appointment_required": {
+      "answer": "yes",
+      "evidence": "Veolia Colorado Household Hazardous Waste Recycling Center page (https://hhwdisposal.com/colorado/, fetched 2026-12-18): “The Center accepts credit cards only, and you must schedule an appointment for drop off.”"
+     },
+     "fee_charged": {
+      "answer": "yes",
+      "evidence": "Veolia Colorado Household Hazardous Waste Recycling Center page (https://hhwdisposal.com/colorado/, fetched 2026-12-18): “Unless otherwise noted, chemical and electronic waste can be dropped off at the center for a $30 facility fee, plus $1.66 per pound. All architectural paints and coatings are FREE!”"
+     },
+     "tires": {
+      "answer": "no",
+      "evidence": "Veolia Colorado Household Hazardous Waste Recycling Center page (https://hhwdisposal.com/colorado/, fetched 2026-12-18): “Unacceptable Materials The following items are not accepted. … Tires, Compost, Trash, Christmas Trees”"
+     },
+     "paint": {
+      "answer": "yes",
+      "evidence": "Veolia Colorado Household Hazardous Waste Recycling Center page (https://hhwdisposal.com/colorado/, fetched 2026-12-18): “Used Paint Recycling Paint disposal is free!”"
+     },
+     "e_waste": {
+      "answer": "yes",
+      "evidence": "Veolia Colorado Household Hazardous Waste Recycling Center page (https://hhwdisposal.com/colorado/, fetched 2026-12-18): “We recycle computers, computer monitors, laptops, notebooks, tablets, televisions, and peripherals such as keyboards, mice, printers, fax machines, DVD and VCR players, radios, stereos, and video game consoles.”"
+     },
+     "batteries": {
+      "answer": "yes",
+      "evidence": "Veolia Colorado Household Hazardous Waste Recycling Center page (https://hhwdisposal.com/colorado/, fetched 2026-12-18): “Examples of acceptable items include: … Alkalkine Batteries … Automotive Batteries Rechargeable Batteries”"
+     },
+     "motor_oil": {
+      "answer": "yes",
+      "evidence": "Veolia Colorado Household Hazardous Waste Recycling Center page (https://hhwdisposal.com/colorado/, fetched 2026-12-18): “Examples of acceptable items include: … Used Motor Oil”"
+     },
+     "household_chemicals": {
+      "answer": "yes",
+      "evidence": "Veolia Colorado Household Hazardous Waste Recycling Center page (https://hhwdisposal.com/colorado/, fetched 2026-12-18): “Veolia’s Colorado Recycling Center accepts most types of household hazardous waste materials and electronics.”"
+     },
+     "quantity_limits": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "businesses_accepted": {
+      "answer": "not stated by source",
+      "evidence": ""
+     }
+    },
+    "operator": "Veolia",
+    "source_notice": "",
+    "questions_reviewed": "2026-12-18"
+   },
+   {
+    "name": "Boulder County Hazardous Materials Management Facility (HMMF)",
+    "address": "1901 63rd St, Boulder, CO 80301 (west of the Boulder County Recycling Center)",
+    "hours": "Wed–Sat 8:30am–4pm; Mon closed; Tue closed to residents (business waste by appointment only); Sun closed. Holiday closures listed on the County page",
+    "accepts": "Household hazardous waste: auto products (antifreeze, auto and motorcycle batteries, brake fluid, gasoline, diesel, used or unused oil, oil filters), all alkaline, rechargeable and button cell batteries, cleaners, e-cigarettes and vape devices, hobby products, household products (aerosols, CFLs, fluorescent tubes, mercury thermometers, pool chemicals), lawn and garden chemicals, paint (latex and oil-based, lacquers, stains, varnishes), sharps in approved containers. Not accepted: computers and electronic equipment, appliances, asbestos, fire extinguishers, large propane tanks",
+    "fees": "No charge to residents of Boulder County, Broomfield City and County, and the Town of Erie; voluntary cash donations accepted. Businesses pay a fee",
+    "notes": "Boulder County Government. Appointments are not required to drop off materials (residents); business waste by appointment on Tuesdays. Containers larger than 5 gallons are not accepted. 720-564-2251. Accepted items: https://bouldercounty.gov/environment/hazardous-waste/accepted/ ; fees: https://bouldercounty.gov/environment/hazardous-waste/frequently-asked-questions/",
+    "source": "https://bouldercounty.gov/environment/hazardous-waste/management-facility/",
+    "checked": "2026-12-18",
+    "slug": "boulder-county-hazardous-materials-management-facility",
+    "questions": {
+     "residents_only": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "id_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "appointment_required": {
+      "answer": "no",
+      "evidence": "Boulder County Hazardous Materials Management Facility page (https://bouldercounty.gov/environment/hazardous-waste/management-facility/, fetched 2026-12-18): “Appointments are not required to drop-off materials” (Tuesday: “Business waste accepted by appointment only”)"
+     },
+     "fee_charged": {
+      "answer": "no",
+      "evidence": "Boulder County Hazardous Waste FAQ (https://bouldercounty.gov/environment/hazardous-waste/frequently-asked-questions/, fetched 2026-12-18): “There is no charge to residents of Boulder County, Broomfield City and County, and all of the Town of Erie. Each city pays for the participation of its residents and the County pays for the participation of small town and unincorporated area residents. Businesses pay a fee to drop off wastes.”"
+     },
+     "tires": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "paint": {
+      "answer": "yes",
+      "evidence": "Boulder County “Household Hazardous Wastes Accepted for Disposal” page (https://bouldercounty.gov/environment/hazardous-waste/accepted/, fetched 2026-12-18): “Paint Lacquers and stains Latex (water-based) paint Model airplane paints Oil-based (alkyd) paints”"
+     },
+     "e_waste": {
+      "answer": "no",
+      "evidence": "Boulder County “Household Hazardous Wastes Accepted for Disposal” page (https://bouldercounty.gov/environment/hazardous-waste/accepted/, fetched 2026-12-18): “Computers and electronic equipment Please consult the Options for Electronics Recycling list for disposal options.” (listed under “Wastes Not Accepted”)"
+     },
+     "batteries": {
+      "answer": "yes",
+      "evidence": "Boulder County “Household Hazardous Wastes Accepted for Disposal” page (https://bouldercounty.gov/environment/hazardous-waste/accepted/, fetched 2026-12-18): “We accept all alkaline, rechargeable and button cell batteries for recycling or disposal”"
+     },
+     "motor_oil": {
+      "answer": "yes",
+      "evidence": "Boulder County “Household Hazardous Wastes Accepted for Disposal” page (https://bouldercounty.gov/environment/hazardous-waste/accepted/, fetched 2026-12-18): “Oil – used or unused”"
+     },
+     "household_chemicals": {
+      "answer": "yes",
+      "evidence": "Boulder County “Household Hazardous Wastes Accepted for Disposal” page (https://bouldercounty.gov/environment/hazardous-waste/accepted/, fetched 2026-12-18): “Lawn and Garden Products Fertilizers Fungicides Herbicides Insecticides Pesticides”"
+     },
+     "quantity_limits": {
+      "answer": "yes",
+      "evidence": "Boulder County “Household Hazardous Wastes Accepted for Disposal” page (https://bouldercounty.gov/environment/hazardous-waste/accepted/, fetched 2026-12-18): “Containers larger than 5 gallons are not accepted.”"
+     },
+     "businesses_accepted": {
+      "answer": "yes",
+      "evidence": "Boulder County Hazardous Waste FAQ (https://bouldercounty.gov/environment/hazardous-waste/frequently-asked-questions/, fetched 2026-12-18): “Businesses pay a fee to drop off wastes.” Boulder County Hazardous Materials Management Facility page (https://bouldercounty.gov/environment/hazardous-waste/management-facility/, fetched 2026-12-18): “Tuesday: Closed (Business waste accepted by appointment only)”"
+     }
+    },
+    "operator": "Boulder County Government",
+    "source_notice": "",
+    "questions_reviewed": "2026-12-18"
+   },
+   {
+    "name": "Denver Arapahoe Disposal Site (DADS) recycling drop-off (tires & e-waste)",
+    "address": "3500 South Gun Club Road, Aurora, CO 80018",
+    "hours": "Mon–Fri 6am–7:30pm; Sat 7am–5pm; Sun closed (WM). Closed New Year's Day, Memorial Day, Independence Day, Labor Day and Thanksgiving; call ahead on some holidays",
+    "accepts": "Recycling drop-off: asphalt shingles, electronic waste, scrap metal, single stream, white goods and whole tires (City page). WM: single stream recycling at no charge; other items including appliances, tires and electronic waste accepted for an additional charge. The facility cannot accept hazardous or liquid waste",
+    "fees": "Single stream recycling free; appliances, tires and electronic waste for an additional charge (WM); call 720-876-2624 for fees",
+    "notes": "City and County of Denver owns the DADS landfill; Waste Management of Colorado operates it. WM location details (hours, fees): https://www.wmsolutions.com/locations/details/id/53",
+    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Public-Health-Environment/Environmental-Quality/Environmental-Land-Use-and-Planning/Facilities-and-Sites",
+    "checked": "2026-12-18",
+    "slug": "dads-recycling-drop-off-tires-e-waste",
+    "questions": {
+     "residents_only": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "id_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "appointment_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "fee_charged": {
+      "answer": "yes",
+      "evidence": "WM location details for Denver Arapahoe Disposal Site (https://www.wmsolutions.com/locations/details/id/53, fetched 2026-12-18): “The recycling center at this facility accepts single stream recycling at no charge. Other various items, including appliances, tires and electronic waste are accepted for an additional charge. This facility cannot accept hazardous or liquid waste.” City and County of Denver “Facilities and Sites” page (https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Public-Health-Environment/Environmental-Quality/Environmental-Land-Use-and-Planning/Facilities-and-Sites, fetched 2026-12-18): “Fees apply to some materials.”"
+     },
+     "tires": {
+      "answer": "yes",
+      "evidence": "City and County of Denver “Facilities and Sites” page (https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Public-Health-Environment/Environmental-Quality/Environmental-Land-Use-and-Planning/Facilities-and-Sites, fetched 2026-12-18): “Additionally, recycling drop-off of the following materials is available at DADS: asphalt shingles, electronic waste, scrap metal, single stream, white goods, and whole tires. Fees apply to some materials.” WM location details for Denver Arapahoe Disposal Site (https://www.wmsolutions.com/locations/details/id/53, fetched 2026-12-18): “The recycling center at this facility accepts single stream recycling at no charge. Other various items, including appliances, tires and electronic waste are accepted for an additional charge. This facility cannot accept hazardous or liquid waste.”"
+     },
+     "paint": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "e_waste": {
+      "answer": "yes",
+      "evidence": "City and County of Denver “Facilities and Sites” page (https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Public-Health-Environment/Environmental-Quality/Environmental-Land-Use-and-Planning/Facilities-and-Sites, fetched 2026-12-18): “Additionally, recycling drop-off of the following materials is available at DADS: asphalt shingles, electronic waste, scrap metal, single stream, white goods, and whole tires. Fees apply to some materials.” WM location details for Denver Arapahoe Disposal Site (https://www.wmsolutions.com/locations/details/id/53, fetched 2026-12-18): “The recycling center at this facility accepts single stream recycling at no charge. Other various items, including appliances, tires and electronic waste are accepted for an additional charge. This facility cannot accept hazardous or liquid waste.”"
+     },
+     "batteries": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "motor_oil": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "household_chemicals": {
+      "answer": "no",
+      "evidence": "WM location details for Denver Arapahoe Disposal Site (https://www.wmsolutions.com/locations/details/id/53, fetched 2026-12-18): “This facility cannot accept hazardous or liquid waste.”"
+     },
+     "quantity_limits": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "businesses_accepted": {
+      "answer": "not stated by source",
+      "evidence": ""
+     }
+    },
+    "operator": "Waste Management of Colorado (for the City and County of Denver)",
+    "source_notice": "",
+    "questions_reviewed": "2026-12-18"
    }
   ],
   "note": "Denver's own program is at-your-door pickup ($15, once per year; 1-800-449-7587). Source: https://denvergov.org/My-Property/Recycle-Compost-Trash/Recycle/Household-Hazardous-Waste/Household-Hazardous-Waste-At-Your-Door-Collection"
@@ -6252,7 +6508,7 @@
     "fees": "Free",
     "notes": "DC residents only; register in advance on Eventbrite; bring proof of residency and registration. The Nov 14 event has been held; no later 2026–27 date is listed yet.",
     "source": "https://dpw.dc.gov/specialwaste",
-    "checked": "2026-12-16",
+    "checked": "2026-12-18",
     "slug": "dpw-special-waste-collection-event-rfk-stadium-lot-8",
     "questions": {
      "residents_only": {
@@ -6835,6 +7091,70 @@
     "operator": "Republic Services of Southern Nevada",
     "source_notice": "",
     "questions_reviewed": "2026-12-13"
+   },
+   {
+    "name": "Republic Services Henderson Transfer Station (electronics drop-off)",
+    "address": "560 Cape Horn Dr, Henderson, NV 89011",
+    "hours": "Daily 7am–3pm",
+    "accepts": "Household electronics, TVs, ovens, microwave ovens, jet stream ovens and general kitchen appliances (accepted at no charge, 7 days a week 7am–3pm); refrigerators accepted for a charge",
+    "fees": "No charge for household electronics, TVs and kitchen appliances; refrigerators charged",
+    "notes": "Republic Services of Southern Nevada transfer station; the Henderson HHW drop-off also operates here on scheduled HHW days. Phone 702.599.5768; Republic customer service 702.735.5151. Facility hours: https://www.republicservices.com/municipality/southern-nevada/service-information",
+    "source": "https://www.republicservices.com/municipality/southern-nevada",
+    "checked": "2026-12-18",
+    "slug": "republic-services-henderson-transfer-station-electronics",
+    "questions": {
+     "residents_only": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "id_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "appointment_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "fee_charged": {
+      "answer": "no",
+      "evidence": "Republic Services of Southern Nevada page (https://www.republicservices.com/municipality/southern-nevada, fetched 2026-12-18): “Both our Cheyenne Transfer Station and Henderson Transfer station will accept the following items 7 days per week from 7 a.m. - 3 p.m. at no charge: Household electronics Ovens Microwave ovens TVs” (refrigerators are accepted for a charge)"
+     },
+     "tires": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "paint": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "e_waste": {
+      "answer": "yes",
+      "evidence": "Republic Services of Southern Nevada page (https://www.republicservices.com/municipality/southern-nevada, fetched 2026-12-18): “Both our Cheyenne Transfer Station and Henderson Transfer station will accept the following items 7 days per week from 7 a.m. - 3 p.m. at no charge: Household electronics Ovens Microwave ovens TVs”"
+     },
+     "batteries": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "motor_oil": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "household_chemicals": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "quantity_limits": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "businesses_accepted": {
+      "answer": "not stated by source",
+      "evidence": ""
+     }
+    },
+    "operator": "Republic Services of Southern Nevada",
+    "source_notice": "",
+    "questions_reviewed": "2026-12-18"
    }
   ],
   "note": ""
@@ -8492,7 +8812,7 @@
     "fees": "Free",
     "notes": "Baltimore City residents only; materials in original labeled packaging; no commercial vehicles. 410-396-7250",
     "source": "https://www.baltimorecity.gov/publicworks/recycling-services/household-hazardous-waste-recycling",
-    "checked": "2026-12-16",
+    "checked": "2026-12-18",
     "slug": "sisson-street-residential-recycling-center-hhw-days",
     "questions": {
      "residents_only": {
@@ -11844,7 +12164,7 @@
     "fees": "Free, except latex paint and water-based coatings: $1.00 per container, quart size and larger (credit card only)",
     "notes": "Under The Sink is the Omaha region's household chemicals disposal facility. Open to Douglas and Sarpy County households only; no waste from farms, businesses, offices, schools or institutions. Saturday drop-off by appointment only (home must be in Douglas or Sarpy County). Holiday schedule: closed Thu–Sat Nov 26–28, 2026 and Dec 25, 2026. 402-444-7465",
     "source": "https://www.underthesink.org/drop-off-info/location-hours/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-18",
     "slug": "under-the-sink",
     "questions": {
      "residents_only": {
@@ -11908,7 +12228,7 @@
     "fees": "City of Omaha cost-share: one-time $15 administrative fee per calendar year buys 4 dump vouchers (car load usually 1 voucher, pickup/van/trailer usually 2); loads over 1,500 lb may be charged the scale rate. Residents outside Omaha pay the full cost of disposal. Cashless. Hard hat $12, vest $6 if needed",
     "notes": "Private transfer station under contract with the City of Omaha. Omaha residents must ask for the \"city's cost share program\" before dumping and bring two proofs of residency (one each from: vehicle registration, state-issued ID, OPPD bill, MUD bill; names and street addresses must match). Maximum 4 subsidized loads per household per calendar year; loads must be tarped; safety vest and hard hat required outside the vehicle. Staff may refuse items and individuals, such as non-Omaha residents or commercial haulers. 402-889-8721",
     "source": "https://www.wasteline.org/special-waste-information/bulky-item-disposal/",
-    "checked": "2026-12-09",
+    "checked": "2026-12-18",
     "slug": "river-city-recycling-transfer-station-omaha",
     "questions": {
      "residents_only": {
@@ -11928,8 +12248,8 @@
       "evidence": "City of Omaha Wasteline Bulky Item Disposal page (https://www.wasteline.org/special-waste-information/bulky-item-disposal/, fetched 2026-12-09): “A one time $15.00 administrative fee is collected at the first visit each calendar year, and purchases 4 dump vouchers.”"
      },
      "tires": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "no",
+      "evidence": "City of Omaha Wasteline Bulky Item Disposal page (https://www.wasteline.org/special-waste-information/bulky-item-disposal/, fetched 2026-12-18): “They Will NOT Accept Appliances” … City of Omaha Wasteline Bulky Item Disposal page (https://www.wasteline.org/special-waste-information/bulky-item-disposal/, fetched 2026-12-18): “Tires (See tires.wasteline.org for collection events)”"
      },
      "paint": {
       "answer": "no",
@@ -11962,7 +12282,7 @@
     },
     "operator": "River City Transfer (City of Omaha bulky-waste contract)",
     "source_notice": "",
-    "questions_reviewed": "2026-12-09"
+    "questions_reviewed": "2026-12-18"
    }
   ],
   "note": ""
@@ -12180,7 +12500,7 @@
     "fees": "",
     "notes": "Reservation + proof of address",
     "source": "https://www.hhwstl.com/locations",
-    "checked": "2026-11-02",
+    "checked": "2026-12-18",
     "slug": "st-louis-county-hhw-south",
     "questions": {
      "residents_only": {
@@ -12200,24 +12520,24 @@
       "evidence": "St. Louis Household Hazardous Waste (HHWSTL) Facility Locations page (https://www.hhwstl.com/locations, fetched 2026-12-03): Cost Confirmation: “The first 50 pounds of hazardous waste are free. Anything over 50 pounds is $1.70 per pound. There is a 500 pound total limit. All residents will pay the full cost to recycle latex paint - $0.50 per pound.”"
      },
      "tires": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "no",
+      "evidence": "HHWSTL FAQs page (https://www.hhwstl.com/faqs, fetched 2026-12-18): “4. What materials are not accepted at the facility? Explosives and ammunition, radioactive waste, smoke detectors, holiday lights, medical waste (prescriptions, medical equipment, medicines), appliances, asbestos related material, ballasts, construction debris, household trash, tires, electronics, TVs/monitors, unknown cylinders, helium tanks, light fixtures and other bulky items and any hazardous material generated by a business or commercial entity.”"
      },
      "paint": {
       "answer": "yes",
       "evidence": "Household hazardous waste (paint, chemicals, pesticides, automotive fluids, batteries, bulbs)"
      },
      "e_waste": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "no",
+      "evidence": "HHWSTL FAQs page (https://www.hhwstl.com/faqs, fetched 2026-12-18): “4. What materials are not accepted at the facility? Explosives and ammunition, radioactive waste, smoke detectors, holiday lights, medical waste (prescriptions, medical equipment, medicines), appliances, asbestos related material, ballasts, construction debris, household trash, tires, electronics, TVs/monitors, unknown cylinders, helium tanks, light fixtures and other bulky items and any hazardous material generated by a business or commercial entity.”"
      },
      "batteries": {
       "answer": "yes",
       "evidence": "Household hazardous waste (paint, chemicals, pesticides, automotive fluids, batteries, bulbs)"
      },
      "motor_oil": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "yes",
+      "evidence": "HHWSTL FAQs page (https://www.hhwstl.com/faqs, fetched 2026-12-18): “3. What materials are accepted at the facility? Residentially generated wastes including: paints (oil-based, craft and hobby paints), stains, varnishes, … solvents and strippers, aerosol cans, motor oil and filters, gas cylinders”"
      },
      "household_chemicals": {
       "answer": "yes",
@@ -12234,7 +12554,7 @@
     },
     "operator": "not stated by source",
     "source_notice": "",
-    "questions_reviewed": "2026-12-03"
+    "questions_reviewed": "2026-12-18"
    },
    {
     "name": "St. Louis County HHW – North",
@@ -12244,7 +12564,7 @@
     "fees": "",
     "notes": "Reservation + proof of address",
     "source": "https://www.hhwstl.com/locations",
-    "checked": "2026-11-02",
+    "checked": "2026-12-18",
     "slug": "st-louis-county-hhw-north",
     "questions": {
      "residents_only": {
@@ -12264,24 +12584,24 @@
       "evidence": "St. Louis Household Hazardous Waste (HHWSTL) Facility Locations page (https://www.hhwstl.com/locations, fetched 2026-12-03): Cost Confirmation: “The first 50 pounds of hazardous waste are free. Anything over 50 pounds is $1.70 per pound. There is a 500 pound total limit. All residents will pay the full cost to recycle latex paint - $0.50 per pound.”"
      },
      "tires": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "no",
+      "evidence": "HHWSTL FAQs page (https://www.hhwstl.com/faqs, fetched 2026-12-18): “4. What materials are not accepted at the facility? Explosives and ammunition, radioactive waste, smoke detectors, holiday lights, medical waste (prescriptions, medical equipment, medicines), appliances, asbestos related material, ballasts, construction debris, household trash, tires, electronics, TVs/monitors, unknown cylinders, helium tanks, light fixtures and other bulky items and any hazardous material generated by a business or commercial entity.”"
      },
      "paint": {
       "answer": "yes",
       "evidence": "Household hazardous waste (paint, chemicals, pesticides, automotive fluids, batteries, bulbs)"
      },
      "e_waste": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "no",
+      "evidence": "HHWSTL FAQs page (https://www.hhwstl.com/faqs, fetched 2026-12-18): “4. What materials are not accepted at the facility? Explosives and ammunition, radioactive waste, smoke detectors, holiday lights, medical waste (prescriptions, medical equipment, medicines), appliances, asbestos related material, ballasts, construction debris, household trash, tires, electronics, TVs/monitors, unknown cylinders, helium tanks, light fixtures and other bulky items and any hazardous material generated by a business or commercial entity.”"
      },
      "batteries": {
       "answer": "yes",
       "evidence": "Household hazardous waste (paint, chemicals, pesticides, automotive fluids, batteries, bulbs)"
      },
      "motor_oil": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "yes",
+      "evidence": "HHWSTL FAQs page (https://www.hhwstl.com/faqs, fetched 2026-12-18): “3. What materials are accepted at the facility? Residentially generated wastes including: paints (oil-based, craft and hobby paints), stains, varnishes, … solvents and strippers, aerosol cans, motor oil and filters, gas cylinders”"
      },
      "household_chemicals": {
       "answer": "yes",
@@ -12298,7 +12618,7 @@
     },
     "operator": "not stated by source",
     "source_notice": "",
-    "questions_reviewed": "2026-12-03"
+    "questions_reviewed": "2026-12-18"
    },
    {
     "name": "St. Charles County Recycle Works Central (e-waste & seasonal HHW)",
@@ -14620,7 +14940,7 @@
     "fees": "Free",
     "notes": "City of Cleveland residents only",
     "source": "https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste",
-    "checked": "2026-12-16",
+    "checked": "2026-12-18",
     "slug": "carr-center-division-of-waste",
     "questions": {
      "residents_only": {
@@ -14684,7 +15004,7 @@
     "fees": "Free for qualifying resident drop-offs; fee may apply beyond tire/dump limits",
     "notes": "City of Cleveland residents only; proof of residency required for drop-off",
     "source": "https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste",
-    "checked": "2026-12-16",
+    "checked": "2026-12-18",
     "slug": "ridge-road-transfer-station",
     "questions": {
      "residents_only": {
@@ -18276,7 +18596,7 @@
     "fees": "Fees apply to some items (e.g. computers/laptops with hard drives $5, LCD TV $25, CRT TV $28–$35, LCD monitor $10); many items free. Credit or debit cards only (no cash or checks)",
     "notes": "Central Virginia Waste Management Authority (CVWMA) contractor Securis runs this monthly event; CVWMA says it is open to all residents of Central Virginia. Item list and fee table: https://securis.com/events/richmond-recycling-events/",
     "source": "https://cvwma.com/cvwma-locations/henrico-2/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-18",
     "slug": "securis-first-saturday-electronics-recycling-henrico",
     "questions": {
      "residents_only": {
@@ -19236,7 +19556,7 @@
     "fees": "TVs: $28–$40 each depending on type and size (credit/debit card accepted)",
     "notes": "Henrico County electronics recycling and paper shredding event for county residents, hosted by the Henrico County Solid Waste Division (event organizers listed: Henrico County Police Department and Henrico County Public Utilities) and listed on the CVWMA events calendar.",
     "source": "https://cvwma.com/event/henrico-county-e-cycling-and-paper-shredding-event/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-18",
     "slug": "henrico-county-e-cycling-shredding-event-western-government-center",
     "questions": {
      "residents_only": {
@@ -19300,7 +19620,7 @@
     "fees": "Tree recycling and paper shredding free. Electronics: many items free; fees for some (CVWMA event listing): TVs $23–$37 by type and size; monitors $10 LCD, $21 CRT; hard drives $6; cell phones and tablets $6 (removable battery) or $10 (internal battery); printers $5.25 under 25 lb, $16 over 25 lb; floor-model copiers $40. Credit or debit accepted",
     "notes": "City of Richmond Department of Public Works and the Clean City Commission, 18th annual event, for Richmond residents only; no commercial or business items. Fee list also on CVWMA's event page: https://cvwma.com/event/richmonds-bring-one-for-the-chipper/ . AskPublicWorks@rva.gov",
     "source": "https://www.rva.gov/press-releases-and-announcements-public-works/news/bring-one-chipper-richmonds-annual-christmas",
-    "checked": "2026-12-16",
+    "checked": "2026-12-18",
     "slug": "richmond-bring-one-for-the-chipper-e-cycling-event",
     "questions": {
      "residents_only": {
@@ -19372,7 +19692,7 @@
     "fees": "Free",
     "notes": "Orleans Parish residents only; businesses excluded. Household chemical HHW is annual Collection Day only (2026 was April 11). The City page (checked 2026-12-09) shows the heading \"Recycling Drop-Off Closed For 2027\" and links a Local Recycling Options list (https://nola.gov/nola/media/311/Files/Local-Recycling-Options.pdf): Best Buy for electronics, Liberty Tire for tires, Home Depot and Lowe's for batteries and light bulbs; eligible City-collected homes can request a 311 Large Item Pick Up for electronics and up to 4 waste tires per weekly collection",
     "source": "https://nola.gov/recycling-drop-off/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-18",
     "slug": "recycling-drop-off-center",
     "questions": {
      "residents_only": {
@@ -19426,7 +19746,7 @@
     },
     "operator": "not stated by source",
     "source_notice": "",
-    "questions_reviewed": "2026-12-16"
+    "questions_reviewed": "2026-12-18"
    },
    {
     "name": "Jefferson Parish Metairie Drop-Off Site",

@@ -1,8 +1,8 @@
 # TossMap
 
-> Every TossMap listing is verified against an official government or facility-operator source. Each of the 324 sites includes that source link and a last-checked date. The data is unique because it is a source-backed, dated record — not an unverified aggregate. TossMap does not operate the listed facilities.
+> Every TossMap listing is verified against an official government or facility-operator source. Each of the 329 sites includes that source link and a last-checked date. The data is unique because it is a source-backed, dated record — not an unverified aggregate. TossMap does not operate the listed facilities.
 
-TossMap lists 324 drop-off sites across 54 US metro areas in 31 states. Listings include accepted materials, addresses, hours, fees and eligibility notes when the official source provides them. Rules and hours can change. Confirm with the linked operator before driving; a listing does not guarantee acceptance, availability or free service. Do not treat household waste listings as permission to bring commercial waste.
+TossMap lists 329 drop-off sites across 54 US metro areas in 31 states. Listings include accepted materials, addresses, hours, fees and eligibility notes when the official source provides them. Rules and hours can change. Confirm with the linked operator before driving; a listing does not guarantee acceptance, availability or free service. Do not treat household waste listings as permission to bring commercial waste.
 
 A complete plain-text dump of every listing is in [llms-full.txt](https://tossmap.com/llms-full.txt).
 API for agents: https://api.tossmap.com/llms.txt — paid per call in USDC via x402; free coverage checks and 3 free searches/day. After that, searches cost $0.01, facility records $0.005, and the full dataset snapshot $2. A one-city snapshot costs $0.25 at GET https://api.tossmap.com/v1/snapshot/{metro} and returns every listing for one metro. Metro slugs are listed at https://api.tossmap.com/v1/coverage.
@@ -10,12 +10,12 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 
 ## Find a drop-off
 - [Cities and materials](https://tossmap.com/): directory index
-- [Paint](https://tossmap.com/paint/): 186 official listings in 51 metro areas
-- [Electronics (e-waste)](https://tossmap.com/e-waste/): 202 official listings in 49 metro areas
-- [Tires](https://tossmap.com/tires/): 176 official listings in 44 metro areas
-- [Batteries](https://tossmap.com/batteries/): 206 official listings in 54 metro areas
-- [Motor oil](https://tossmap.com/motor-oil/): 165 official listings in 47 metro areas
-- [Household chemicals](https://tossmap.com/household-chemicals/): 168 official listings in 49 metro areas
+- [Paint](https://tossmap.com/paint/): 189 official listings in 51 metro areas
+- [Electronics (e-waste)](https://tossmap.com/e-waste/): 206 official listings in 49 metro areas
+- [Tires](https://tossmap.com/tires/): 177 official listings in 45 metro areas
+- [Batteries](https://tossmap.com/batteries/): 209 official listings in 54 metro areas
+- [Motor oil](https://tossmap.com/motor-oil/): 170 official listings in 47 metro areas
+- [Household chemicals](https://tossmap.com/household-chemicals/): 171 official listings in 49 metro areas
 
 ## Cities
 - [Albuquerque, NM](https://tossmap.com/nm/albuquerque/)
@@ -162,6 +162,10 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 - [Rooney Road Recycling Center — Denver, CO](https://tossmap.com/co/denver/rooney-road-recycling-center/)
 - [Blue Star Recyclers (electronics drop-off) — Denver, CO](https://tossmap.com/co/denver/blue-star-recyclers-denver/)
 - [Cherry Creek Recycling and Compost Drop-off — Denver, CO](https://tossmap.com/co/denver/cherry-creek-recycling-and-compost-drop-off/)
+- [Douglas County GreenWorks (HHW & electronics, Sedalia) — Denver, CO](https://tossmap.com/co/denver/douglas-county-greenworks-sedalia/)
+- [Veolia Colorado Household Hazardous Waste Recycling Center (Henderson) — Denver, CO](https://tossmap.com/co/denver/veolia-colorado-hhw-recycling-center-henderson/)
+- [Boulder County Hazardous Materials Management Facility (HMMF) — Denver, CO](https://tossmap.com/co/denver/boulder-county-hazardous-materials-management-facility/)
+- [Denver Arapahoe Disposal Site (DADS) recycling drop-off (tires & e-waste) — Denver, CO](https://tossmap.com/co/denver/dads-recycling-drop-off-tires-e-waste/)
 - [ERG Environmental Services (Wayne County HHW) — Detroit, MI](https://tossmap.com/mi/detroit/erg-environmental-services-wayne-county-hhw/)
 - [SOCRRA Recycling Drop-off Center (HHW & electronics) — Detroit, MI](https://tossmap.com/mi/detroit/socrra-recycling-drop-off-center-troy/)
 - [Detroit DPW Southfield Yard (bulk, yard waste & tires) — Detroit, MI](https://tossmap.com/mi/detroit/detroit-dpw-southfield-yard/)
@@ -223,6 +227,7 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 - [Republic Services HHW – North Las Vegas — Las Vegas, NV](https://tossmap.com/nv/las-vegas/republic-services-hhw-north-las-vegas/)
 - [Republic Services HHW – Henderson — Las Vegas, NV](https://tossmap.com/nv/las-vegas/republic-services-hhw-henderson/)
 - [Republic Services Cheyenne Transfer Station (electronics drop-off) — Las Vegas, NV](https://tossmap.com/nv/las-vegas/republic-services-cheyenne-transfer-station-electronics/)
+- [Republic Services Henderson Transfer Station (electronics drop-off) — Las Vegas, NV](https://tossmap.com/nv/las-vegas/republic-services-henderson-transfer-station-electronics/)
 - [S.A.F.E. Center – Nicole Bernson — Los Angeles, CA](https://tossmap.com/ca/los-angeles/s-a-f-e-center-nicole-bernson/)
 - [S.A.F.E. Center – Gaffey St — Los Angeles, CA](https://tossmap.com/ca/los-angeles/s-a-f-e-center-gaffey-st/)
 - [S.A.F.E. Center – Hyperion — Los Angeles, CA](https://tossmap.com/ca/los-angeles/s-a-f-e-center-hyperion/)

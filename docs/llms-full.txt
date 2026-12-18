@@ -1,6 +1,6 @@
 # TossMap — full facility listings
 
-Every listing below is verified against an official government or facility-operator source and includes that source URL and a last-checked date. TossMap lists 324 drop-off sites across 54 US metro areas in 31 states. TossMap does not operate these facilities. Rules and hours can change; confirm with the official source before driving.
+Every listing below is verified against an official government or facility-operator source and includes that source URL and a last-checked date. TossMap lists 329 drop-off sites across 54 US metro areas in 31 states. TossMap does not operate these facilities. Rules and hours can change; confirm with the official source before driving.
 
 A shorter index is in https://tossmap.com/llms.txt.
 
@@ -457,8 +457,48 @@ Materials accepted: Household recycling and compost materials (everything accept
 Hours: Tue–Fri 9am–noon and 1–4:30pm; Sat 8am–noon and 1–3pm; closed Sundays, Mondays and City holidays (also closed Dec 25–28)
 Fees: Free for Denver residents
 Official source: https://www.denvergov.org/My-Property/Recycle-Compost-Trash/Recycle/Cherry-Creek-Recycling-and-Compost-Drop-off
-Last checked: 2026-12-02
+Last checked: 2026-12-18
 TossMap page: https://tossmap.com/co/denver/cherry-creek-recycling-and-compost-drop-off/
+
+Name: Douglas County GreenWorks (HHW & electronics, Sedalia)
+City/state: Denver, CO
+Address: 5675 Delva Way, Sedalia, CO 80135 (next to Core Electric and the Sedalia Landfill)
+Materials accepted: Household hazardous waste: paints and coatings (latex, oil-based, stains, varnishes, aerosol, thinners), automotive fluids (motor oil, oil filters, antifreeze, brake and transmission fluid, small fuel quantities), garden chemicals, household cleaners and chemicals, household batteries (alkaline, lithium, rechargeable, button cell). Electronics recycling: computers, tablets, monitors, TVs (2 per visit, 5 per year), printers, fax machines, keyboards and mice, DVD/VCR players, cell phones, game consoles, stereo equipment and more
+Hours: Mon–Sat 8am–5pm, by reservation (last appointment 4:30pm); closed Sun and County holidays
+Fees: Free for Douglas County residents
+Official source: https://www.douglasco.gov/greenworks/household/
+Last checked: 2026-12-18
+TossMap page: https://tossmap.com/co/denver/douglas-county-greenworks-sedalia/
+
+Name: Veolia Colorado Household Hazardous Waste Recycling Center (Henderson)
+City/state: Denver, CO
+Address: 9131 E. 96th Avenue, Henderson, CO
+Materials accepted: Most household hazardous waste (antifreeze, degreasers, cleaners, insecticides, paints and stains, alkaline/automotive/rechargeable batteries, used motor oil, oil filters, gasoline, solvents, propane cylinders, fire extinguishers and more) and electronics (computers, monitors, laptops, tablets, televisions, keyboards, printers, DVD/VCR players, stereos, game consoles). Not accepted: radioactive material, medical material, DEA controlled substances, explosives, tires, compost, trash, Christmas trees
+Hours: April–October: Wednesdays 8am–4pm and one Saturday per month 9am–2pm; November–March: one Wednesday per month 8am–4pm. Appointment required
+Fees: $30 facility fee plus $1.66 per pound for chemical and electronic waste unless otherwise noted; architectural paints and coatings free; credit cards only
+Official source: https://hhwdisposal.com/colorado/
+Last checked: 2026-12-18
+TossMap page: https://tossmap.com/co/denver/veolia-colorado-hhw-recycling-center-henderson/
+
+Name: Boulder County Hazardous Materials Management Facility (HMMF)
+City/state: Denver, CO
+Address: 1901 63rd St, Boulder, CO 80301 (west of the Boulder County Recycling Center)
+Materials accepted: Household hazardous waste: auto products (antifreeze, auto and motorcycle batteries, brake fluid, gasoline, diesel, used or unused oil, oil filters), all alkaline, rechargeable and button cell batteries, cleaners, e-cigarettes and vape devices, hobby products, household products (aerosols, CFLs, fluorescent tubes, mercury thermometers, pool chemicals), lawn and garden chemicals, paint (latex and oil-based, lacquers, stains, varnishes), sharps in approved containers. Not accepted: computers and electronic equipment, appliances, asbestos, fire extinguishers, large propane tanks
+Hours: Wed–Sat 8:30am–4pm; Mon closed; Tue closed to residents (business waste by appointment only); Sun closed. Holiday closures listed on the County page
+Fees: No charge to residents of Boulder County, Broomfield City and County, and the Town of Erie; voluntary cash donations accepted. Businesses pay a fee
+Official source: https://bouldercounty.gov/environment/hazardous-waste/management-facility/
+Last checked: 2026-12-18
+TossMap page: https://tossmap.com/co/denver/boulder-county-hazardous-materials-management-facility/
+
+Name: Denver Arapahoe Disposal Site (DADS) recycling drop-off (tires & e-waste)
+City/state: Denver, CO
+Address: 3500 South Gun Club Road, Aurora, CO 80018
+Materials accepted: Recycling drop-off: asphalt shingles, electronic waste, scrap metal, single stream, white goods and whole tires (City page). WM: single stream recycling at no charge; other items including appliances, tires and electronic waste accepted for an additional charge. The facility cannot accept hazardous or liquid waste
+Hours: Mon–Fri 6am–7:30pm; Sat 7am–5pm; Sun closed (WM). Closed New Year's Day, Memorial Day, Independence Day, Labor Day and Thanksgiving; call ahead on some holidays
+Fees: Single stream recycling free; appliances, tires and electronic waste for an additional charge (WM); call 720-876-2624 for fees
+Official source: https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Public-Health-Environment/Environmental-Quality/Environmental-Land-Use-and-Planning/Facilities-and-Sites
+Last checked: 2026-12-18
+TossMap page: https://tossmap.com/co/denver/dads-recycling-drop-off-tires-e-waste/
 
 ## District of Columbia
 
@@ -481,7 +521,7 @@ Materials accepted: HHW (paints, chemicals, batteries, CFLs, motor oil, auto flu
 Hours: Event: Sat Dec 12, 2026, 8am–2pm (registration required; no entry after 2pm)
 Fees: Free
 Official source: https://dpw.dc.gov/specialwaste
-Last checked: 2026-12-16
+Last checked: 2026-12-18
 TossMap page: https://tossmap.com/dc/washington/dpw-special-waste-collection-event-rfk-stadium-lot-8/
 
 Name: Fairfax County I-66 Transfer Station (HHW & e-waste)
@@ -983,7 +1023,7 @@ Materials accepted: Chemicals, oil-based paint, solvents, CFLs, computers & elec
 Hours: Tue 7am–12pm; Thu 2–7pm; 1st Sat 8am–3pm
 Fees: Free
 Official source: https://www.chicago.gov/city/en/depts/env/supp_info/environmental-permitting-and-inspection/hccrf.html
-Last checked: 2026-11-28
+Last checked: 2026-12-18
 TossMap page: https://tossmap.com/il/chicago/household-chemicals-computer-recycling-facility/
 
 Name: Naperville Household Hazardous Waste Facility
@@ -1003,7 +1043,7 @@ Materials accepted: Automotive fluids (gas, antifreeze, used oil, brake fluid), 
 Hours: Year-round drop-off twice a month except December, by appointment only (recent sessions Saturdays 7am–2pm; no December 2026 sessions, and SWALCO's calendar lists no 2027 dates yet)
 Fees: Free for all Illinois residents
 Official source: https://www.swalco.org/165/Household-Chemical-Waste-HCW
-Last checked: 2026-12-16
+Last checked: 2026-12-18
 TossMap page: https://tossmap.com/il/chicago/swalco-gurnee-household-chemical-waste-drop-off/
 
 ## Indiana
@@ -1095,7 +1135,7 @@ Materials accepted: E-waste (computers, laptops, phones, keyboards, monitors, pr
 Hours: Saturdays 8am–1pm (the City page now says the Recycling Drop-Off is closed for 2027)
 Fees: Free
 Official source: https://nola.gov/recycling-drop-off/
-Last checked: 2026-12-16
+Last checked: 2026-12-18
 TossMap page: https://tossmap.com/la/new-orleans/recycling-drop-off-center/
 
 Name: Jefferson Parish Metairie Drop-Off Site
@@ -1199,7 +1239,7 @@ Materials accepted: Automotive fluids, batteries, household cleaners, fungicides
 Hours: Collection days: Dec 4–5, 2026, 9am–5pm (held; this was the last 2026 session, and the City page lists no 2027 dates yet)
 Fees: Free
 Official source: https://www.baltimorecity.gov/publicworks/recycling-services/household-hazardous-waste-recycling
-Last checked: 2026-12-16
+Last checked: 2026-12-18
 TossMap page: https://tossmap.com/md/baltimore/sisson-street-residential-recycling-center-hhw-days/
 
 Name: Eastern Residential Recycling Center
@@ -1427,7 +1467,7 @@ Materials accepted: Household hazardous waste (paint, chemicals, pesticides, aut
 Hours: Thu–Fri 8:30am–12pm & 1–5:30pm; select Sats
 Fees: not listed
 Official source: https://www.hhwstl.com/locations
-Last checked: 2026-11-02
+Last checked: 2026-12-18
 TossMap page: https://tossmap.com/mo/st-louis/st-louis-county-hhw-south/
 
 Name: St. Louis County HHW – North
@@ -1437,7 +1477,7 @@ Materials accepted: Household hazardous waste (paint, chemicals, pesticides, aut
 Hours: Wed 8:30am–12pm & 1–5:30pm; select Sats
 Fees: not listed
 Official source: https://www.hhwstl.com/locations
-Last checked: 2026-11-02
+Last checked: 2026-12-18
 TossMap page: https://tossmap.com/mo/st-louis/st-louis-county-hhw-north/
 
 Name: St. Charles County Recycle Works Central (e-waste & seasonal HHW)
@@ -1471,7 +1511,7 @@ Materials accepted: Household hazardous waste: latex and oil-based paint, spray 
 Hours: Wed 9am–4:45pm; Thu 9am–6:15pm; Fri 9am–4:45pm; Sat by appointment
 Fees: Free, except latex paint and water-based coatings: $1.00 per container, quart size and larger (credit card only)
 Official source: https://www.underthesink.org/drop-off-info/location-hours/
-Last checked: 2026-12-16
+Last checked: 2026-12-18
 TossMap page: https://tossmap.com/ne/omaha/under-the-sink/
 
 Name: River City Recycling & Transfer Station (Omaha bulky drop-off)
@@ -1481,7 +1521,7 @@ Materials accepted: Bulky items: auto parts, bicycles and tricycles, boxes, conc
 Hours: Easter to Thanksgiving: Mon–Fri 6am–4pm, Sat 6am–1pm. Thanksgiving to Easter: Mon–Fri 6am–4pm, Sat 7am–11:30am
 Fees: City of Omaha cost-share: one-time $15 administrative fee per calendar year buys 4 dump vouchers (car load usually 1 voucher, pickup/van/trailer usually 2); loads over 1,500 lb may be charged the scale rate. Residents outside Omaha pay the full cost of disposal. Cashless. Hard hat $12, vest $6 if needed
 Official source: https://www.wasteline.org/special-waste-information/bulky-item-disposal/
-Last checked: 2026-12-09
+Last checked: 2026-12-18
 TossMap page: https://tossmap.com/ne/omaha/river-city-recycling-transfer-station-omaha/
 
 ## Nevada
@@ -1517,6 +1557,16 @@ Fees: No charge for household electronics, TVs and kitchen appliances; refrigera
 Official source: https://www.republicservices.com/municipality/southern-nevada
 Last checked: 2026-12-13
 TossMap page: https://tossmap.com/nv/las-vegas/republic-services-cheyenne-transfer-station-electronics/
+
+Name: Republic Services Henderson Transfer Station (electronics drop-off)
+City/state: Las Vegas, NV
+Address: 560 Cape Horn Dr, Henderson, NV 89011
+Materials accepted: Household electronics, TVs, ovens, microwave ovens, jet stream ovens and general kitchen appliances (accepted at no charge, 7 days a week 7am–3pm); refrigerators accepted for a charge
+Hours: Daily 7am–3pm
+Fees: No charge for household electronics, TVs and kitchen appliances; refrigerators charged
+Official source: https://www.republicservices.com/municipality/southern-nevada
+Last checked: 2026-12-18
+TossMap page: https://tossmap.com/nv/las-vegas/republic-services-henderson-transfer-station-electronics/
 
 ## New Mexico
 
@@ -1775,7 +1825,7 @@ Materials accepted: E-waste: computers and cell phones (Mon–Fri; no TVs). HHW 
 Hours: Recycling, shredding & computer/cell-phone disposal: Mon–Fri 9am–3pm. HHW: first Friday of each month only, 9am–3pm (the Dec 4, 2026 session has passed; the City page does not give the next date)
 Fees: Free
 Official source: https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste
-Last checked: 2026-12-16
+Last checked: 2026-12-18
 TossMap page: https://tossmap.com/oh/cleveland/carr-center-division-of-waste/
 
 Name: Ridge Road Transfer Station
@@ -1785,7 +1835,7 @@ Materials accepted: Passenger tires without rims (residents; up to 4 free dumps/
 Hours: Recycling: Mon–Sat 9am–3pm. Regular waste disposal: Sat 9am–3pm. HHW: first Friday of each month only, 9am–3pm (the Dec 4, 2026 session has passed; the City page does not give the next date). Bulky/tire drop-off for residents (limits apply)
 Fees: Free for qualifying resident drop-offs; fee may apply beyond tire/dump limits
 Official source: https://www.clevelandohio.gov/city-hall/departments/public-works/divisions/waste/waste
-Last checked: 2026-12-16
+Last checked: 2026-12-18
 TossMap page: https://tossmap.com/oh/cleveland/ridge-road-transfer-station/
 
 Name: Cuyahoga County Solid Waste District HQ (electronics drop-off bins)
@@ -3111,7 +3161,7 @@ Materials accepted: Electronics: computers, laptops, monitors and TVs (including
 Hours: First Saturday of each month, 10am–2pm (the Dec 5, 2026 event has been held; Securis's published schedule covers 2026 only and lists no 2027 dates yet)
 Fees: Fees apply to some items (e.g. computers/laptops with hard drives $5, LCD TV $25, CRT TV $28–$35, LCD monitor $10); many items free. Credit or debit cards only (no cash or checks)
 Official source: https://cvwma.com/cvwma-locations/henrico-2/
-Last checked: 2026-12-16
+Last checked: 2026-12-18
 TossMap page: https://tossmap.com/va/richmond/securis-first-saturday-electronics-recycling-henrico/
 
 Name: Hanover Route 301 Transfer Station
@@ -3261,7 +3311,7 @@ Materials accepted: Electronics: computer systems and accessories, printers, cop
 Hours: Event: Sat Dec 12, 2026, 10am–1pm
 Fees: TVs: $28–$40 each depending on type and size (credit/debit card accepted)
 Official source: https://cvwma.com/event/henrico-county-e-cycling-and-paper-shredding-event/
-Last checked: 2026-12-16
+Last checked: 2026-12-18
 TossMap page: https://tossmap.com/va/richmond/henrico-county-e-cycling-shredding-event-western-government-center/
 
 Name: Richmond Bring One for the Chipper (tree, shredding & e-cycling event)
@@ -3271,7 +3321,7 @@ Materials accepted: Electronics: computer systems (hard drive or CPU) and access
 Hours: Event: Sat Jan 9, 2027, 10am–2pm (drive-through)
 Fees: Tree recycling and paper shredding free. Electronics: many items free; fees for some (CVWMA event listing): TVs $23–$37 by type and size; monitors $10 LCD, $21 CRT; hard drives $6; cell phones and tablets $6 (removable battery) or $10 (internal battery); printers $5.25 under 25 lb, $16 over 25 lb; floor-model copiers $40. Credit or debit accepted
 Official source: https://www.rva.gov/press-releases-and-announcements-public-works/news/bring-one-chipper-richmonds-annual-christmas
-Last checked: 2026-12-16
+Last checked: 2026-12-18
 TossMap page: https://tossmap.com/va/richmond/richmond-bring-one-for-the-chipper-e-cycling-event/
 
 ### Virginia Beach, VA
