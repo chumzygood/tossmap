@@ -67,6 +67,15 @@ SEO_OVERRIDE={
  # Dec 18 2026 weekly SEO pass: shorten the longest titles (69-70 characters) to 65 or fewer.
  "/":("TossMap: where to dump paint, hazardous waste, e-waste & tires",
    "Find official drop-off sites for paint, chemicals, batteries, electronics and tires in 50+ US metros: addresses, hours, fees and sources, checked regularly."),
+ # Dec 24 2026 CTR pass: match titles/metas to the queries Search Console shows (Nov 26-Dec 22).
+ # /batteries/ ranks ~1.8 for "household battery disposal" (4 impressions, 0 clicks); /paint/ shows for "old paint disposal near me";
+ # /ga/atlanta/ shows for "recycle center atlanta ga" and similar (43 impressions, 0 clicks, position ~87).
+ "/batteries/":("Household battery disposal & recycling near me | TossMap",
+   "Household battery disposal near you: 209 official drop-off sites in 54 US metros. See which battery types each site takes, plus hours and source links."),
+ "/paint/":("Old paint disposal near me: 189 official drop-off sites | TossMap",
+   "Where to dispose of old paint near you: 189 official drop-off sites in 51 US metros. Some take only oil-based paint; each listing says what it accepts."),
+ "/ga/atlanta/":("Atlanta recycling & drop-off centers for paint, e-waste & tires",
+   "4 official drop-off sites in Atlanta, GA, including CHaRM and Cobb County Transfer Station, for paint, electronics, tires and batteries, with source links."),
  "/la/new-orleans/":("Where to dump e-waste, tires & batteries in New Orleans | TossMap",
    "10 official drop-off sites in New Orleans, LA for electronics, tires, batteries, motor oil: addresses, hours, fees and source links, last checked 2026-12-18."),
  "/co/denver/veolia-colorado-hhw-recycling-center-henderson/":("Veolia Colorado HHW Recycling Center, Henderson: Denver CO",
