@@ -1,6 +1,6 @@
 # TossMap — full facility listings
 
-Every listing below is verified against an official government or facility-operator source and includes that source URL and a last-checked date. TossMap lists 329 drop-off sites across 54 US metro areas in 31 states. TossMap does not operate these facilities. Rules and hours can change; confirm with the official source before driving.
+Every listing below is verified against an official government or facility-operator source and includes that source URL and a last-checked date. TossMap lists 332 drop-off sites across 54 US metro areas in 31 states. TossMap does not operate these facilities. Rules and hours can change; confirm with the official source before driving.
 
 A shorter index is in https://tossmap.com/llms.txt.
 
@@ -1012,6 +1012,16 @@ Official source: https://www.honolulu.gov/env/ref/waste-drop-off-locations/
 Last checked: 2026-12-01
 TossMap page: https://tossmap.com/hi/honolulu/hawaiian-earth-recycling-wahiawa/
 
+Name: T&N Computer Recycling (Ala Loa Street, Kaneohe)
+City/state: Honolulu, HI
+Address: Ala Loa Street (behind Windward Mall-Regal Theaters), Kaneohe, HI 96744
+Materials accepted: Covered electronic devices under Hawaii's Electronic Device Recycling and Recovery Law: computers, monitors, laptops, tablets and e-readers, printers, TVs (9 in. screen or larger), fax machines, VCRs, DVD players and recorders, portable digital music players, household routers and modems, and peripherals (keyboards, mice, cords, power supplies and adapters, computer or TV speakers and sound bars, video game consoles)
+Hours: Mon–Fri 9:15am–4:45pm; Sat 8am–3:30pm; closed for lunch 12:30–1pm
+Fees: not listed
+Official source: https://health.hawaii.gov/ewaste/e-waste-collection-locations/
+Last checked: 2026-12-25
+TossMap page: https://tossmap.com/hi/honolulu/t-n-computer-recycling-ala-loa-street-kaneohe/
+
 ## Illinois
 
 ### Chicago, IL
@@ -1079,6 +1089,16 @@ Fees: Televisions $20 each; the County pages list no other drop-off fees
 Official source: https://www.hamiltoncounty.in.gov/262/Household-Hazardous-Waste
 Last checked: 2026-12-09
 TossMap page: https://tossmap.com/in/indianapolis/hamilton-county-hhw-drop-off-center-noblesville/
+
+Name: RecycleForce (electronics drop-off)
+City/state: Indianapolis, IN
+Address: 816 N. Sherman Drive, Indianapolis, IN 46201
+Materials accepted: Electronics, basically anything with a cord: computers, laptops, monitors, TVs (CRT, flatscreen, projection), printers, scanners, fax machines, cell phones, game systems, VCRs/DVD players, copiers, toner cartridges and more; refrigerators, freezers, air conditioners and dehumidifiers; metals, residential Styrofoam (limited quantities), cardboard and paper, plastic bottles, jugs and tubs, metal cans, glass jars. Not accepted: paint or other household hazardous waste, smoke detectors, items contaminated with chemicals, food waste or trash
+Hours: Mon–Fri 8:30am–4pm; Sat 9am–1pm (drop off only)
+Fees: Free except TVs and monitors (requested donation $25) and refrigerant-bearing devices such as refrigerators, freezers, air conditioners and dehumidifiers (requested donation $20)
+Official source: https://www.recycleforce.org/materials-we-recycle
+Last checked: 2026-12-25
+TossMap page: https://tossmap.com/in/indianapolis/recycleforce-electronics-drop-off/
 
 ## Kentucky
 
@@ -1413,6 +1433,16 @@ Fees: Free for residents of Ramsey, Anoka, Carver, Dakota, Hennepin, Scott and W
 Official source: https://www.ramseycountymn.gov/residents/recycling-waste/environmental-center
 Last checked: 2026-12-06
 TossMap page: https://tossmap.com/mn/minneapolis/ramsey-county-environmental-center/
+
+Name: Minneapolis South Transfer Station (tires & electronics)
+City/state: Minneapolis, MN
+Address: 2850 20th Ave S, Minneapolis, MN 55407
+Materials accepted: Household garbage and furniture, large recyclable items, household appliances and electronics, mattresses and box springs, scrap metal, shingles, building materials, tires (limit of eight per voucher). Do not bring: asbestos, automobile parts, dirt and sod, fire damaged items, hazardous materials, liquids, paint or paint cans, railroad ties, yard waste
+Hours: Tue–Fri 12:30–7:30pm; Sat 8:30am–3:30pm (stops accepting items 7:15pm Tue–Fri and 3:15pm Sat; closes early before some major holidays)
+Fees: City garbage customers use vouchers (up to six cleanup vouchers and two tire vouchers a year); extra fees go on the utility bill if over the voucher limit, e.g. appliance, electronic item or mattress $25 each, tires $6 each (17 in. or smaller). Without City garbage service but with a Minneapolis water bill: pay-per-use pass, $15 administrative fee, $40 minimum. No cash, checks or credit cards at the station
+Official source: https://www.minneapolismn.gov/resident-services/garbage-recycling-cleanup/garbage/garbage-drop-off-site/drop-off-items-and-fees/
+Last checked: 2026-12-25
+TossMap page: https://tossmap.com/mn/minneapolis/minneapolis-south-transfer-station-tires-electronics/
 
 ## Missouri
 

@@ -1,8 +1,8 @@
 # TossMap
 
-> Every TossMap listing is verified against an official government or facility-operator source. Each of the 329 sites includes that source link and a last-checked date. The data is unique because it is a source-backed, dated record — not an unverified aggregate. TossMap does not operate the listed facilities.
+> Every TossMap listing is verified against an official government or facility-operator source. Each of the 332 sites includes that source link and a last-checked date. The data is unique because it is a source-backed, dated record — not an unverified aggregate. TossMap does not operate the listed facilities.
 
-TossMap lists 329 drop-off sites across 54 US metro areas in 31 states. Listings include accepted materials, addresses, hours, fees and eligibility notes when the official source provides them. Rules and hours can change. Confirm with the linked operator before driving; a listing does not guarantee acceptance, availability or free service. Do not treat household waste listings as permission to bring commercial waste.
+TossMap lists 332 drop-off sites across 54 US metro areas in 31 states. Listings include accepted materials, addresses, hours, fees and eligibility notes when the official source provides them. Rules and hours can change. Confirm with the linked operator before driving; a listing does not guarantee acceptance, availability or free service. Do not treat household waste listings as permission to bring commercial waste.
 
 A complete plain-text dump of every listing is in [llms-full.txt](https://tossmap.com/llms-full.txt).
 API for agents: https://api.tossmap.com/llms.txt — paid per call in USDC via x402; free coverage checks and 3 free searches/day. After that, searches cost $0.01, facility records $0.005, and the full dataset snapshot $2. A one-city snapshot costs $0.25 at GET https://api.tossmap.com/v1/snapshot/{metro} and returns every listing for one metro. Metro slugs are listed at https://api.tossmap.com/v1/coverage.
@@ -11,8 +11,8 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 ## Find a drop-off
 - [Cities and materials](https://tossmap.com/): directory index
 - [Paint](https://tossmap.com/paint/): 189 official listings in 51 metro areas
-- [Electronics (e-waste)](https://tossmap.com/e-waste/): 206 official listings in 49 metro areas
-- [Tires](https://tossmap.com/tires/): 177 official listings in 45 metro areas
+- [Electronics (e-waste)](https://tossmap.com/e-waste/): 209 official listings in 49 metro areas
+- [Tires](https://tossmap.com/tires/): 178 official listings in 45 metro areas
 - [Batteries](https://tossmap.com/batteries/): 209 official listings in 54 metro areas
 - [Motor oil](https://tossmap.com/motor-oil/): 170 official listings in 47 metro areas
 - [Household chemicals](https://tossmap.com/household-chemicals/): 171 official listings in 49 metro areas
@@ -202,6 +202,7 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 - [Waimānalo Gulch Sanitary Landfill — Honolulu, HI](https://tossmap.com/hi/honolulu/waimanalo-gulch-sanitary-landfill/)
 - [PVT Landfill (construction & demolition debris) — Honolulu, HI](https://tossmap.com/hi/honolulu/pvt-landfill-construction-demolition/)
 - [Hawaiian Earth Recycling (green waste & food waste composting) — Honolulu, HI](https://tossmap.com/hi/honolulu/hawaiian-earth-recycling-wahiawa/)
+- [T&N Computer Recycling (Ala Loa Street, Kaneohe) — Honolulu, HI](https://tossmap.com/hi/honolulu/t-n-computer-recycling-ala-loa-street-kaneohe/)
 - [Environmental Service Center – South — Houston, TX](https://tossmap.com/tx/houston/environmental-service-center-south/)
 - [Environmental Service Center – North — Houston, TX](https://tossmap.com/tx/houston/environmental-service-center-north/)
 - [Residential Drop-Off Center – North — Houston, TX](https://tossmap.com/tx/houston/residential-drop-off-center-north/)
@@ -215,6 +216,7 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 - [ToxDrop – Traders Point Collection Facility — Indianapolis, IN](https://tossmap.com/in/indianapolis/toxdrop-traders-point-collection-facility/)
 - [ToxDrop – Perry Township Government Center — Indianapolis, IN](https://tossmap.com/in/indianapolis/toxdrop-perry-township-government-center/)
 - [Hamilton County HHW Drop-Off Center (Noblesville) — Indianapolis, IN](https://tossmap.com/in/indianapolis/hamilton-county-hhw-drop-off-center-noblesville/)
+- [RecycleForce (electronics drop-off) — Indianapolis, IN](https://tossmap.com/in/indianapolis/recycleforce-electronics-drop-off/)
 - [Household Hazardous Waste Facility — Jacksonville, FL](https://tossmap.com/fl/jacksonville/household-hazardous-waste-facility/)
 - [Trail Ridge Landfill — Jacksonville, FL](https://tossmap.com/fl/jacksonville/trail-ridge-landfill/)
 - [St. Johns County Tillman Ridge Transfer Station (HHW, electronics & tires) — Jacksonville, FL](https://tossmap.com/fl/jacksonville/st-johns-county-tillman-ridge-transfer-station/)
@@ -255,6 +257,7 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 - [Hennepin County Drop-off – Brooklyn Park — Minneapolis, MN](https://tossmap.com/mn/minneapolis/hennepin-county-drop-off-brooklyn-park/)
 - [Hennepin County Drop-off – Bloomington — Minneapolis, MN](https://tossmap.com/mn/minneapolis/hennepin-county-drop-off-bloomington/)
 - [Ramsey County Environmental Center (HHW & electronics) — Minneapolis, MN](https://tossmap.com/mn/minneapolis/ramsey-county-environmental-center/)
+- [Minneapolis South Transfer Station (tires & electronics) — Minneapolis, MN](https://tossmap.com/mn/minneapolis/minneapolis-south-transfer-station-tires-electronics/)
 - [East Convenience Center — Nashville, TN](https://tossmap.com/tn/nashville/east-convenience-center/)
 - [Ezell Pike Convenience Center — Nashville, TN](https://tossmap.com/tn/nashville/ezell-pike-convenience-center/)
 - [Omohundro Convenience Center — Nashville, TN](https://tossmap.com/tn/nashville/omohundro-convenience-center/)

@@ -3372,8 +3372,8 @@
       "evidence": "Travis County Disposal & Recycling page, 1431 Citizens Collection Center (https://www.traviscountytx.gov/tnr/environmental-quality/conserve/disposal-recycling, fetched 2026-12-15): “This includes animal carcasses and brush/woody debris. Tires” (listed under “Materials Not Accepted”)"
      },
      "paint": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "no",
+      "evidence": "Travis County Recycling and Disposal page, 1431 Citizens Collection Center (https://www.traviscountytx.gov/tnr/environmental-quality/conserve/disposal-recycling, fetched 2026-12-25): “Materials Accepted Household Trash Only Materials Not Accepted Business/commercial waste Household hazardous waste” (paint is household hazardous waste)"
      },
      "e_waste": {
       "answer": "not stated by source",
@@ -3384,8 +3384,8 @@
       "evidence": ""
      },
      "motor_oil": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "no",
+      "evidence": "Travis County Recycling and Disposal page, 1431 Citizens Collection Center (https://www.traviscountytx.gov/tnr/environmental-quality/conserve/disposal-recycling, fetched 2026-12-25): “Materials Accepted Household Trash Only Materials Not Accepted Business/commercial waste Household hazardous waste” (motor oil is household hazardous waste)"
      },
      "household_chemicals": {
       "answer": "no",
@@ -3402,7 +3402,7 @@
     },
     "operator": "Travis County Transportation and Natural Resources",
     "source_notice": "",
-    "questions_reviewed": "2026-12-15"
+    "questions_reviewed": "2026-12-25"
    }
   ],
   "note": ""
@@ -5507,6 +5507,70 @@
     "operator": "Hamilton County (Indiana) Solid Waste District",
     "source_notice": "",
     "questions_reviewed": "2026-12-09"
+   },
+   {
+    "name": "RecycleForce (electronics drop-off)",
+    "address": "816 N. Sherman Drive, Indianapolis, IN 46201",
+    "hours": "Mon–Fri 8:30am–4pm; Sat 9am–1pm (drop off only)",
+    "accepts": "Electronics, basically anything with a cord: computers, laptops, monitors, TVs (CRT, flatscreen, projection), printers, scanners, fax machines, cell phones, game systems, VCRs/DVD players, copiers, toner cartridges and more; refrigerators, freezers, air conditioners and dehumidifiers; metals, residential Styrofoam (limited quantities), cardboard and paper, plastic bottles, jugs and tubs, metal cans, glass jars. Not accepted: paint or other household hazardous waste, smoke detectors, items contaminated with chemicals, food waste or trash",
+    "fees": "Free except TVs and monitors (requested donation $25) and refrigerant-bearing devices such as refrigerators, freezers, air conditioners and dehumidifiers (requested donation $20)",
+    "notes": "RecycleForce, a nonprofit electronics recycler (Indiana E-Waste Registered Recycler). The City of Indianapolis ToxDrop page (https://www.indy.gov/activity/hazardous-waste-dropoff-sites) says residents can also drop off electronics directly at RecycleForce's facility during its normal hours. Drop-off at the southwest corner of the building; honk and an employee will help unload. 317.532.1367",
+    "source": "https://www.recycleforce.org/materials-we-recycle",
+    "checked": "2026-12-25",
+    "slug": "recycleforce-electronics-drop-off",
+    "questions": {
+     "residents_only": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "id_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "appointment_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "fee_charged": {
+      "answer": "yes",
+      "evidence": "RecycleForce Recycling Services page (https://www.recycleforce.org/recycling-services, fetched 2026-12-25): “It’s free with the exception of TVs & Monitors, refrigerant-bearing and HVAC items.” RecycleForce Materials We Recycle page (https://www.recycleforce.org/materials-we-recycle, fetched 2026-12-25): “CRT Monitors – Requested donation: $25”"
+     },
+     "tires": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "paint": {
+      "answer": "no",
+      "evidence": "RecycleForce Recycling Services page (https://www.recycleforce.org/recycling-services, fetched 2026-12-25): “Can you take my paint or other household hazardous waste? We don’t accept these materials.”"
+     },
+     "e_waste": {
+      "answer": "yes",
+      "evidence": "RecycleForce Recycling Services page (https://www.recycleforce.org/recycling-services, fetched 2026-12-25): “We can recycle your electronics, basically anything with a cord.” RecycleForce Materials We Recycle page (https://www.recycleforce.org/materials-we-recycle, fetched 2026-12-25): “Televisions & Monitors”"
+     },
+     "batteries": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "motor_oil": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "household_chemicals": {
+      "answer": "no",
+      "evidence": "RecycleForce Recycling Services page (https://www.recycleforce.org/recycling-services, fetched 2026-12-25): “Can you take my paint or other household hazardous waste? We don’t accept these materials.”"
+     },
+     "quantity_limits": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "businesses_accepted": {
+      "answer": "yes",
+      "evidence": "RecycleForce Materials We Recycle page (https://www.recycleforce.org/materials-we-recycle, fetched 2026-12-25): “Companies that wish to utilize our recycling services must contact us to arrange a drop-off.”"
+     }
+    },
+    "operator": "RecycleForce (nonprofit electronics recycler)",
+    "source_notice": "",
+    "questions_reviewed": "2026-12-25"
    }
   ],
   "note": ""
@@ -7052,8 +7116,8 @@
       "evidence": ""
      },
      "fee_charged": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "no",
+      "evidence": "Republic Services of Southern Nevada page (https://www.republicservices.com/municipality/southern-nevada, fetched 2026-12-25): “Both our Cheyenne Transfer Station and Henderson Transfer station will accept the following items 7 days per week from 7 a.m. - 3 p.m. at no charge: Household electronics Ovens Microwave ovens TVs” (refrigerators are accepted for a charge)"
      },
      "tires": {
       "answer": "not stated by source",
@@ -7090,7 +7154,7 @@
     },
     "operator": "Republic Services of Southern Nevada",
     "source_notice": "",
-    "questions_reviewed": "2026-12-13"
+    "questions_reviewed": "2026-12-25"
    },
    {
     "name": "Republic Services Henderson Transfer Station (electronics drop-off)",
@@ -7619,6 +7683,70 @@
     "operator": "Ramsey County",
     "source_notice": "",
     "questions_reviewed": "2026-12-06"
+   },
+   {
+    "name": "Minneapolis South Transfer Station (tires & electronics)",
+    "address": "2850 20th Ave S, Minneapolis, MN 55407",
+    "hours": "Tue–Fri 12:30–7:30pm; Sat 8:30am–3:30pm (stops accepting items 7:15pm Tue–Fri and 3:15pm Sat; closes early before some major holidays)",
+    "accepts": "Household garbage and furniture, large recyclable items, household appliances and electronics, mattresses and box springs, scrap metal, shingles, building materials, tires (limit of eight per voucher). Do not bring: asbestos, automobile parts, dirt and sod, fire damaged items, hazardous materials, liquids, paint or paint cans, railroad ties, yard waste",
+    "fees": "City garbage customers use vouchers (up to six cleanup vouchers and two tire vouchers a year); extra fees go on the utility bill if over the voucher limit, e.g. appliance, electronic item or mattress $25 each, tires $6 each (17 in. or smaller). Without City garbage service but with a Minneapolis water bill: pay-per-use pass, $15 administrative fee, $40 minimum. No cash, checks or credit cards at the station",
+    "notes": "City of Minneapolis Solid Waste & Recycling. For City customers only: you must have City garbage or water service. Call 612-673-2917 during office hours (Mon–Fri 8am–4:30pm) to request a voucher or pass before going; show a current state-issued ID. Commercial vehicles (USDOT registration) not allowed. Vouchers: https://www.minneapolismn.gov/resident-services/garbage-recycling-cleanup/garbage/garbage-drop-off-site/garbage-vouchers/",
+    "source": "https://www.minneapolismn.gov/resident-services/garbage-recycling-cleanup/garbage/garbage-drop-off-site/drop-off-items-and-fees/",
+    "checked": "2026-12-25",
+    "slug": "minneapolis-south-transfer-station-tires-electronics",
+    "questions": {
+     "residents_only": {
+      "answer": "yes",
+      "evidence": "City of Minneapolis Drop-Off Items & Fees page (https://www.minneapolismn.gov/resident-services/garbage-recycling-cleanup/garbage/garbage-drop-off-site/drop-off-items-and-fees/, fetched 2026-12-25): “South Transfer Station is for City customers only” City of Minneapolis Drop-Off Items & Fees page (https://www.minneapolismn.gov/resident-services/garbage-recycling-cleanup/garbage/garbage-drop-off-site/drop-off-items-and-fees/, fetched 2026-12-25): “You must have City garbage or water service to use the site.” City of Minneapolis Pay to drop off garbage page (https://www.minneapolismn.gov/resident-services/garbage-recycling-cleanup/garbage/garbage-drop-off-site/garbage-pay-to-drop-off-garbage/, fetched 2026-12-25): “Property must be within the City of Minneapolis limits.”"
+     },
+     "id_required": {
+      "answer": "yes",
+      "evidence": "City of Minneapolis How To Go to the Drop-off Site page (https://www.minneapolismn.gov/resident-services/garbage-recycling-cleanup/garbage/garbage-drop-off-site/garbage-dropoff-guidelines/, fetched 2026-12-25): “You will have to show a current state-issued ID.”"
+     },
+     "appointment_required": {
+      "answer": "yes",
+      "evidence": "City of Minneapolis How To Go to the Drop-off Site page (https://www.minneapolismn.gov/resident-services/garbage-recycling-cleanup/garbage/garbage-drop-off-site/garbage-dropoff-guidelines/, fetched 2026-12-25): “You must call our office to request a voucher or a pay per use pass before bringing your items to the South Transfer Station.” https://www.minneapolismn.gov/resident-services/garbage-recycling-cleanup/garbage/garbage-drop-off-site/garbage-vouchers/ Vouchers for Garbage Drop-off - City of Minneapolis --> Skip Navigation Skip to 311 Help Translate English Español Hmoob Soomaaliga ລາວ Oromiffa Tiếng Việt Sitemap News Report an Issue Resident Services Explore Topic Resident Services Property & Housing Property Information Search Housing Renting Renters Rental Property Owners Owning a Home Healthy Homes Renovation Grants Lead-paint Child Lead Testing Events Child With Lead Poisoning Lead-safe Housing Information Testing for Lead in Soil Asthma Bed Bugs Radon Weatherize Your Home Property Maintenance Homelessness Prevention & Response Property Values & Taxes Market Value Homestead Property Tax Exemption Property Tax Statements Special Assessments Buying & Selling Preservation & Landmarks Utility Billing Start Restart or Shut off Utility Service Ways to Pay Your Utility Bill Rates & Fees Sample Utility Bill Water Meters Types of Water Meters Water Meter-Reading Appointments Ways to Save Utility Services Water Water Services Water Quality Tap Water Is Safe Look, Taste & Smell Lead in Water Service Lines and Faucets Water Tests Tips Fluoride PFAS Forever Chemicals Sewer Solid Waste & Recycling Stormwater Residential Stormwater Credits Commercial Stormwater Credits Best Management Practices Animals & Pets Pet Adoption Find a Lost Pet Report Finding a Stray Animal Pet Licenses & Animal Permits Vaccines & Microchips Animal Rescue Animal Complaints & Issues Dangerous Animals Volunteer & Donate Contact MACC Garbage, Recycling & Cleanup How Service Starts Garbage Accepted Garbage Garbage Carts & Collection Garbage Drop-Off Site Drop-Off Items & Fees How To Go to the Drop-off Site Vouchers for Garbage Drop-off Pay to drop off garbage Special Cleanups Recycling Accepted Recycling Recycling Carts & Collection Recycling Rules Recycling Drop-Off Sites Recycling Facility Tour Organics Recycling Organics Recycling Signup Start Collecting Organics Accepted Organics Organics Recycling Rules Organics Sorting Tips Organics Drop-Off Sites Reduce Home Food Waste Large Item Collection Yard Waste Disposal Guide Collection for Businesses & Large Buildings Recycling at Apartment Buildings Business Recycling Community Cleanup Graffiti Prevent Graffiti Paint Over Graffiti Remove Graffiti Illegal Dumping Garbage & Recycling at Events Community & Neighborhoods Public Safety Emergency in the City Police Public Safety Ways to Report a Crime or Incident Police Reports & Data Requests Frequently Requested Police Information Critical Incidents Police Report Requests Accident Reports Arrest Records Body Camera Data Request Jail Roster Clearance Letters Sex Offender Community Notification Crime Maps & Dashboards Investigations & Settlement Agreement Court-Enforceable Settlement Agreement DOJ Consent Decree Investigation and Reform Timelines Unarmed Public Safety Responses Victim Help Steps in the Legal Process How We Help Restraining Order Order for Protection Victim Compensation Tips About Testifying Prevent & Prepare Crime Prevention Crime Prevention & Safety Tips Block Clubs Avoid Scams Fire Safety Fire Prevention Fireworks Safety Recreational Fires Barbeque Grills Emergency Preparedness Complaints & Compliments Workforce Development Business Services Explore Topic Business Services Business Assistance Doing Business with the City Get Started Calls for Bids & Requests for Proposals eSupplier Instructions Invoices & Payments Target Market Contract Compliance Affirmative Action Plan Prevailing Wage Small and Underutilized Businesses Compliance Reporting Tools HUD Section 3 Community Planning & Development RFPs Working in Minneapolis Sick & Safe Time Minimum Wage Wage Theft Prevention Licenses, Permits & Inspections Business General Information Animal-Related Business Licenses Horse and Carriage License Animal Pet Care & Grooming Alcohol & Tobacco New Business Applications Additional Applications Change in Owner, Officer or Operations Corporate Name Change Corporate Shares Purchase Expansion of Premises Internal Transfer of Shares New Corporate Officer New Shareholder New Manager Operations Amend Your Business Plan Change Your Entertainment Change Your License Type Alcohol Service Resources Employee Training Tips Liquor Licensee Tips Safe Alcohol Sales & Service Sample Policy Adult Entertainment Tobacco Dealers License Body Art, Massage, Sauna & Tanning Contractors Trade Licenses Billboard Erector or Billposting License Building Wrecker License Gas Fitter License HVAC Class A or B License Oil Burner Installer License Plumbing License Refrigeration Systems Installer License Residential Specialty Contractor License Sign Hanger or Sign Painter License Steam & Hot Water Systems Installer License Skilled Work Licenses Asphalt Shingles & Roofing Material License Courtesy Bench License Fire Extinguisher Servicing License Fuel Dealer License Recycling Salvage Yard License Resin Manufacturing License Tree Servicing License Window Cleaner License Competency Cards Licensed Contractors Residential Specialty Contractors Mechanical and Heating Contractors Plumbing Contractors Sign Contractors Solid Waste Wrecking Contractors Storage Containers Companies Door-to-Door & Secondhand Sales License Donation Collection Bin License Pawnbroker License Peddler & Solicitor License Peddler License Solicitor License Youth Fundraising License Precious Metal Dealer License Secondhand Goods License Food & Restaurants Caterer or Community Kitchen Caterer Community Kitchen Food Shelf or Community Food Distribution Food Shelf Community Food Distribution Food Truck or Cart Food Truck Food Cart Sidewalk Food Cart Indoor or Kiosk Food Cart Grocery or Ice Cream Truck Grocery Truck Ice Cream Truck Grocery or Convenience Store Butcher Shop Convenience Store Food Distributor Grocery Store Grocery Accessory Store Micro Food Wholesaler Institutional Food Market License Restaurant, Coffee Shop or Sidewalk Cafe Restaurant Sidewalk Cafe Street Cafe Vending Machine Dry Cleaning & Laundry License Entertainment & Recreation Amusement License Billiards License Dance License Extended Hours of Operation License Place of Entertainment License Pools License Rental Hall License Shooting Gallery License Theater License Innovative & Emerging Small Business Vehicles Commercial Vehicle Permit Pedicab & Pedal Car Licenses Pedicabs License Pedal Car License Ride-Share Company License Taxi License Taxi Driver License Taxi Company License Taxicab License Trucks & Towing Licenses Tow Truck License Garbage & Waste Removal License Garbage Truck License Liquid Waste Hauler License Vehicle Services License Car Sharing License Motor Scooter License Motor Vehicle Booting License Parking Lot License Parking Ramp Certification Retail Business Licenses Car Wash License Gas Station License Motor Vehicle Dealer License Repair Garage License Used Parts Dealer License Valet Parking License Lodging Bed & Breakfast License Emergency Shelters License Hotels & Motels Lodging Facilities Short-Term Rental Hosting License Pests Construction Permits Express Limited Permits for Contractors Building Requirements by Project Building Safety Building Code Plan Review On-site Inspections Plan Review and Inspection Resources Condemned Properties Certificate of Occupancy Construction Permits Overview Permit Applicants Permit Application Process Types of Construction Permits Permit Fees ProjectDox Instructions Standard Specifications & Detail Plates Tank Permit Zoning and Land Use Environmental Permits Fire Permits & Registrations Commercial Building Registration Fire Prevention Requirements Fire Operational Permit Fire Protection Permits Kitchen Exhaust Duct Cleaning Permit Condo Registration & Renewal Fireworks Sales Permit Housing Code Rental Licenses Streets Sidewalks & Utilities Critical Parking Permits Critical Parking Permits Details Visitor Permits Details Obstruction Permit Use of City Property or Right-of-Way Encroachment & Right-to-Entry Permits Special Boulevard Cover & Garden Permit Banner & Seasonal Decorations Permit Bus Bench Permits Malls & Plaza Use Permit Curb Zones Apply for a Curb Zone Types of Curb Zones Curb Zone Fees Sidewalk Inspection Permit Utility Connections Permits Hydrant Use Permit Special & Temporary Events Planning & Zoning Zoning Maps Applications & Handouts Inclusionary Zoning Environmental Reviews Zoning Code Amendments Things to Do Explore Topic Things to Do Events 2026 Events July Black Business Week Police Community Engagement Session August Minneapolis Mile of Music September Dinner du Nord Open Streets Battle of the Badges BBQ Family Gathering Concert Series September October Latino Business Week Family Gathering Concert Series October Eliminating Health Disparities Summit Minneapolis Amplified November Family Gathering Concert Series November Sounds of the Season December Sounds of the Season Human Rights Day Celebration Parks & Recreation Farmers Markets Public Art Getting Around Explore Topic Getting Around Walking Bicycling Bicycle Share Bicycle Safety & Rules Bicycle Parking Bicycle Parking Rules Bicycle Racks for Businesses Bicycle Riding Driving Near Bicycles Bike Lane Markings Bicycles on Public Transit Scooters Rent a Scooter Scooter Rules Park a Scooter Ride a Scooter Scooter Rental Companies Public Transit Parking & Driving Street Parking & Meters Parking Meters Critical Parking Street Parking Rules City Parking Signs No Parking More Parking Rules Parking Ramps & Lots Accessible Parking Traffic Calming Electric Vehicles Minneapolis Impound Lot Street Sweeping Snow Season Snow Emergencies Snow Emergency Updates Snow Emergency Parking Rules Winter Weather & Snow Emergencies Winter Parking Restrictions Snow Clearing Guidelines Sidewalk Snow Clearing Rules Clearing Around Carts Free Sand for Sidewalks Rideshare Government Explore Topic Government Jobs at the City Job Openings Apply for a Job Featured Jobs Leadership Jobs Apply for an Internal Job Apply for an Internship Our Hiring Process Application Process Common Questions about Hiring Veterans Preference Why Work at the City Hear Our Employees Hear from the Leaders of Minneapolis Great Benefits Firefighter Jobs Job Qualifications Getting Hired Pre-employment Tests Firefighter Training Police Jobs Apply for a police job Become a Community Service Officer Become a Cadet Become Recruits & Laterals Pre-employment Tests Minneapolis Police Academy Police Job Benefits Public Works Jobs Public Works Service Worker jobs Become a Public Works Service Worker Job Types Job Qualifications PW Pre-employment Tests Auto Mechanic Jobs Job Types Become an Auto Mechanic Trainee Job Qualifications Public Works Internships Internship Types Become a Public Works intern Internship Qualifications PW Internship Pre-employment Tests Public Works Job Fairs & Events Job Fairs Information Sessions Mayor About the Mayor Issues & Priorities Affordable Housing Economic Inclusion Community Safety Climate Action Good Governance Immigrant & Refugee Affairs Public Health Transportation & Public Works Budget & Finance Mayor's Staff Speeches Contact the Mayor Newsletters Executive Orders City Council Find My Ward Council Members Ward 1 - Elliott Payne Ward 2 - Robin Wonsley Ward 3 - Michael Rainville Ward 4 - LaTrisha Vetaw Ward 5 - Pearll Warren Ward 6 - Jamal Osman Ward 7 - Elizabeth Shaffer Ward 8 - Soren Stevenson Ward 9 - Jason Chavez Ward 10 - Aisha Chughtai Ward 11 - Jamison Whiting Ward 12 - Aurin Chowdhury Ward 13 - Linea Palmisano Meetings Public Notices Participate in a Meeting Public Comment Meeting Video About City Council Legislative Department Council Leadership Council Rules Legislative Glossary External Appointments Committees Budget Committee Business, Housing & Zoning Committee Climate & Infrastructure Committee Committee of the Whole Enterprise & Labor Relations Committee Public Health, Safety & Equity Committee Intergovernmental Relations Committee Audit Committee Media Contacts City Council News Bulletin Departments 311 Service Center 911 Arts & Cultural Affairs Assessing City Attorney City Auditor Communications City Clerk Civil Rights Community Planning & Economic Development Community Safety Emergency Management Finance & Property Services Fire Health Human Resources Information Technology Intergovernmental Relations Neighborhood & Community Relations Neighborhood Safety Performance Management & Innovation Police Public Service Public Works Racial Equity, Inclusion & Belonging Regulatory Services Boards & Commissions Charter & Code of Ordinances Amending the Charter Current Proposals Charter History Government Structure Ethics in Government Code City Policies Elections Government Data MinneapolisData Performance Management Request Public Data How We Respond to Data Requests Challenges & Appeals City Data Inventory Data Fees Data About You Proof of Identity Tips for Requesting Data Records the City Does Not Provide City Budget Annual Budget Process Budget Planning Steps Quick Facts American Rescue Plan Local Government Aid Related Budget Data Budget Archive Projects Programs & Initiatives --> Search Menu Search the city Search Home Resident Services Garbage, Recycling & Cleanup Garbage Garbage Drop-Off Site Vouchers for Garbage Drop-off Search the city Search Vouchers for garbage drop-off If you have City garbage service, you get vouchers to use the transfer station each year. You must request a voucher in advance. Holiday hours The South Transfer Station will be closing at 3 p.m. on Thursday, December 24 (Christmas Eve) and Thursday, December 31 (New Years Eve) and will be closed on Friday, December 25 (Christmas Day) and Friday, January 1 (New Years Day). It will be open normal hours both Saturdays. Residents who plan to use the Transfer Station on these dates must request a voucher before 4:30 on Thursday, December 24. Find other disposal options Voucher overview If you have City garbage collection, you get vouchers to use the South Transfer Station each year. Up to six cleanup vouchers - each good for up to 2,000 pounds of household garbage and construction and demolition debris, and up to two large recyclable items including appliances, electronics and mattresses. Up to two tire vouchers - each good for up to 8 tires. We accept tires with or without rims. Each voucher can be used for one load in a single trip using one vehicle . Material dropped off using a voucher must come from the property the voucher was issued for. Request a voucher Know before you go The South Transfer Station is open Tuesday to Saturday, but you have to request a voucher before you go. You cannot show up without one, and you cannot schedule a voucher on-site at the South Transfer Station. The voucher holder must remain on site throughout the process. If you are the utility bill payer for the property, you must call us to request a voucher. Vouchers can only be issued during normal office hours. When you call to schedule a time, you'll be asked for: The specific week (Tuesday to Friday) or specific Saturday you want to drop off your items The name of the person who will be bringing the materials to the transfer station Confirmation that the address on this person's ID matches the address on the voucher If the address on the persons ID does not match the voucher address, you will be asked to show a current utility bill (water bill) at the transfer station. The materials you plan to bring to the transfer station Call us to request a voucher Authorize someone else to use your voucher You can authorize someone else to use your vouchers Friend or family member Contractor or garbage hauler who works for you Property tax payer A renter of the property An employee, if the property is a business If you're a business or management company Both an employee's name and the company name will be on the voucher The employee listed on the Voucher Authorization Form must be the person who goes to the South Transfer Station The employee must show a valid state-issued ID We do not accept electronic signatures. Go to Voucher Authorization Form How to drop-off items without a voucher If you do not have City garbage collection, but do have a City utility (water) bill, you can request a pay per use pass. How to get and use a pay per use pass More information Drop-off items and fees Directions and hours Pay to drop off garbage Disposal guide Contact us Solid Waste & Recycling - South Transfer Station Public Works Facebook Email Solid Waste & Recycling Phone 612-673-2917 You must call to request a voucher. Office hours 8 a.m. - 4:30 p.m. Monday – Friday South Transfer Station Address 2850 20th Ave S Minneapolis, MN 55407 Get directions South Transfer Station Hours Tues. - Fri. 12:30 - 7:30 p.m. Sat. 8:30 a.m. - 3:30 p.m. Last updated on December 21, 2026 Quick Links Sitemap Jobs Request public data Things to do For City employees --> Sitemap Jobs Request public data Things to do For City Employees Contact Us 311 Help Building locations Departments Report an issue --> 311 Help Building locations Departments Report an issue Follow & Share Sign Up for News & Alerts Twitter Facebook LinkedIn YouTube Instagram About this site Privacy policy Terms of use Accessibility Copyright © 311 Help Need help? We're here for you. Ask 311 about City services or report non-emergency issues. You can access 311 in many ways, including: Make a request with 311 Report an issue See various ways to contact 311 Email us Call us Close Resident Services Property & Housing Property Information Search Housing Renting Renters Rental Property Owners Owning a Home Healthy Homes Renovation Grants Lead-paint Child Lead Testing Events Child With Lead Poisoning Lead-safe Housing Information Testing for Lead in Soil Asthma Bed Bugs Radon Weatherize Your Home Property Maintenance Homelessness Prevention & Response Property Values & Taxes Market Value Homestead Property Tax Exemption Property Tax Statements Special Assessments Buying & Selling Preservation & Landmarks Utility Billing Start Restart or Shut off Utility Service Ways to Pay Your Utility Bill Rates & Fees Sample Utility Bill Water Meters Types of Water Meters Water Meter-Reading Appointments Ways to Save Utility Services Water Water Services Water Quality Tap Water Is Safe Look, Taste & Smell Lead in Water Service Lines and Faucets Water Tests Tips Fluoride PFAS Forever Chemicals Sewer Solid Waste & Recycling Stormwater Residential Stormwater Credits Commercial Stormwater Credits Best Management Practices Animals & Pets Pet Adoption Find a Lost Pet Report Finding a Stray Animal Pet Licenses & Animal Permits Vaccines & Microchips Animal Rescue Animal Complaints & Issues Dangerous Animals Volunteer & Donate Contact MACC Garbage, Recycling & Cleanup How Service Starts Garbage Accepted Garbage Garbage Carts & Collection Garbage Drop-Off Site Drop-Off Items & Fees How To Go to the Drop-off Site Vouchers for Garbage Drop-off Pay to drop off garbage Special Cleanups Recycling Accepted Recycling Recycling Carts & Collection Recycling Rules Recycling Drop-Off Sites Recycling Facility Tour Organics Recycling Organics Recycling Signup Start Collecting Organics Accepted Organics Organics Recycling Rules Organics Sorting Tips Organics Drop-Off Sites Reduce Home Food Waste Large Item Collection Yard Waste Disposal Guide Collection for Businesses & Large Buildings Recycling at Apartment Buildings Business Recycling Community Cleanup Graffiti Prevent Graffiti Paint Over Graffiti Remove Graffiti Illegal Dumping Garbage & Recycling at Events Community & Neighborhoods Public Safety Emergency in the City Police Public Safety Ways to Report a Crime or Incident Police Reports & Data Requests Frequently Requested Police Information Critical Incidents Police Report Requests Accident Reports Arrest Records Body Camera Data Request Jail Roster Clearance Letters Sex Offender Community Notification Crime Maps & Dashboards Investigations & Settlement Agreement Court-Enforceable Settlement Agreement DOJ Consent Decree Investigation and Reform Timelines Unarmed Public Safety Responses Victim Help Steps in the Legal Process How We Help Restraining Order Order for Protection Victim Compensation Tips About Testifying Prevent & Prepare Crime Prevention Crime Prevention & Safety Tips Block Clubs Avoid Scams Fire Safety Fire Prevention Fireworks Safety Recreational Fires Barbeque Grills Emergency Preparedness Complaints & Compliments Workforce Development Business Services Business Assistance Doing Business with the City Get Started Calls for Bids & Requests for Proposals eSupplier Instructions Invoices & Payments Target Market Contract Compliance Affirmative Action Plan Prevailing Wage Small and Underutilized Businesses Compliance Reporting Tools HUD Section 3 Community Planning & Development RFPs Working in Minneapolis Sick & Safe Time Minimum Wage Wage Theft Prevention Licenses, Permits & Inspections Business General Information Animal-Related Business Licenses Horse and Carriage License Animal Pet Care & Grooming Alcohol & Tobacco New Business Applications Additional Applications Change in Owner, Officer or Operations Corporate Name Change Corporate Shares Purchase Expansion of Premises Internal Transfer of Shares New Corporate Officer New Shareholder New Manager Operations Amend Your Business Plan Change Your Entertainment Change Your License Type Alcohol Service Resources Employee Training Tips Liquor Licensee Tips Safe Alcohol Sales & Service Sample Policy Adult Entertainment Tobacco Dealers License Body Art, Massage, Sauna & Tanning Contractors Trade Licenses Billboard Erector or Billposting License Building Wrecker License Gas Fitter License HVAC Class A or B License Oil Burner Installer License Plumbing License Refrigeration Systems Installer License Residential Specialty Contractor License Sign Hanger or Sign Painter License Steam & Hot Water Systems Installer License Skilled Work Licenses Asphalt Shingles & Roofing Material License Courtesy Bench License Fire Extinguisher Servicing License Fuel Dealer License Recycling Salvage Yard License Resin Manufacturing License Tree Servicing License Window Cleaner License Competency Cards Licensed Contractors Residential Specialty Contractors Mechanical and Heating Contractors Plumbing Contractors Sign Contractors Solid Waste Wrecking Contractors Storage Containers Companies Door-to-Door & Secondhand Sales License Donation Collection Bin License Pawnbroker License Peddler & Solicitor License Peddler License Solicitor License Youth Fundraising License Precious Metal Dealer License Secondhand Goods License Food & Restaurants Caterer or Community Kitchen Caterer Community Kitchen Food Shelf or Community Food Distribution Food Shelf Community Food Distribution Food Truck or Cart Food Truck Food Cart Sidewalk Food Cart Indoor or Kiosk Food Cart Grocery or Ice Cream Truck Grocery Truck Ice Cream Truck Grocery or Convenience Store Butcher Shop Convenience Store Food Distributor Grocery Store Grocery Accessory Store Micro Food Wholesaler Institutional Food Market License Restaurant, Coffee Shop or Sidewalk Cafe Restaurant Sidewalk Cafe Street Cafe Vending Machine Dry Cleaning & Laundry License Entertainment & Recreation Amusement License Billiards License Dance License Extended Hours of Operation License Place of Entertainment License Pools License Rental Hall License Shooting Gallery License Theater License Innovative & Emerging Small Business Vehicles Commercial Vehicle Permit Pedicab & Pedal Car Licenses Pedicabs License Pedal Car License Ride-Share Company License Taxi License Taxi Driver License Taxi Company License Taxicab License Trucks & Towing Licenses Tow Truck License Garbage & Waste Removal License Garbage Truck License Liquid Waste Hauler License Vehicle Services License Car Sharing License Motor Scooter License Motor Vehicle Booting License Parking Lot License Parking Ramp Certification Retail Business Licenses Car Wash License Gas Station License Motor Vehicle Dealer License Repair Garage License Used Parts Dealer License Valet Parking License Lodging Bed & Breakfast License Emergency Shelters License Hotels & Motels Lodging Facilities Short-Term Rental Hosting License Pests Construction Permits Express Limited Permits for Contractors Building Requirements by Project Building Safety Building Code Plan Review On-site Inspections Plan Review and Inspection Resources Condemned Properties Certificate of Occupancy Construction Permits Overview Permit Applicants Permit Application Process Types of Construction Permits Permit Fees ProjectDox Instructions Standard Specifications & Detail Plates Tank Permit Zoning and Land Use Environmental Permits Fire Permits & Registrations Commercial Building Registration Fire Prevention Requirements Fire Operational Permit Fire Protection Permits Kitchen Exhaust Duct Cleaning Permit Condo Registration & Renewal Fireworks Sales Permit Housing Code Rental Licenses Streets Sidewalks & Utilities Critical Parking Permits Critical Parking Permits Details Visitor Permits Details Obstruction Permit Use of City Property or Right-of-Way Encroachment & Right-to-Entry Permits Special Boulevard Cover & Garden Permit Banner & Seasonal Decorations Permit Bus Bench Permits Malls & Plaza Use Permit Curb Zones Apply for a Curb Zone Types of Curb Zones Curb Zone Fees Sidewalk Inspection Permit Utility Connections Permits Hydrant Use Permit Special & Temporary Events Planning & Zoning Zoning Maps Applications & Handouts Inclusionary Zoning Environmental Reviews Zoning Code Amendments Things to Do Events 2026 Events July Black Business Week Police Community Engagement Session August Minneapolis Mile of Music September Dinner du Nord Open Streets Battle of the Badges BBQ Family Gathering Concert Series September October Latino Business Week Family Gathering Concert Series October Eliminating Health Disparities Summit Minneapolis Amplified November Family Gathering Concert Series November Sounds of the Season December Sounds of the Season Human Rights Day Celebration Parks & Recreation Farmers Markets Public Art Getting Around Walking Bicycling Bicycle Share Bicycle Safety & Rules Bicycle Parking Bicycle Parking Rules Bicycle Racks for Businesses Bicycle Riding Driving Near Bicycles Bike Lane Markings Bicycles on Public Transit Scooters Rent a Scooter Scooter Rules Park a Scooter Ride a Scooter Scooter Rental Companies Public Transit Parking & Driving Street Parking & Meters Parking Meters Critical Parking Street Parking Rules City Parking Signs No Parking More Parking Rules Parking Ramps & Lots Accessible Parking Traffic Calming Electric Vehicles Minneapolis Impound Lot Street Sweeping Snow Season Snow Emergencies Snow Emergency Updates Snow Emergency Parking Rules Winter Weather & Snow Emergencies Winter Parking Restrictions Snow Clearing Guidelines Sidewalk Snow Clearing Rules Clearing Around Carts Free Sand for Sidewalks Rideshare Government Jobs at the City Job Openings Apply for a Job Featured Jobs Leadership Jobs Apply for an Internal Job Apply for an Internship Our Hiring Process Application Process Common Questions about Hiring Veterans Preference Why Work at the City Hear Our Employees Hear from the Leaders of Minneapolis Great Benefits Firefighter Jobs Job Qualifications Getting Hired Pre-employment Tests Firefighter Training Police Jobs Apply for a police job Become a Community Service Officer Become a Cadet Become Recruits & Laterals Pre-employment Tests Minneapolis Police Academy Police Job Benefits Public Works Jobs Public Works Service Worker jobs Become a Public Works Service Worker Job Types Job Qualifications PW Pre-employment Tests Auto Mechanic Jobs Job Types Become an Auto Mechanic Trainee Job Qualifications Public Works Internships Internship Types Become a Public Works intern Internship Qualifications PW Internship Pre-employment Tests Public Works Job Fairs & Events Job Fairs Information Sessions Mayor About the Mayor Issues & Priorities Affordable Housing Economic Inclusion Community Safety Climate Action Good Governance Immigrant & Refugee Affairs Public Health Transportation & Public Works Budget & Finance Mayor's Staff Speeches Contact the Mayor Newsletters Executive Orders City Council Find My Ward Council Members Ward 1 - Elliott Payne Ward 2 - Robin Wonsley Ward 3 - Michael Rainville Ward 4 - LaTrisha Vetaw Ward 5 - Pearll Warren Ward 6 - Jamal Osman Ward 7 - Elizabeth Shaffer Ward 8 - Soren Stevenson Ward 9 - Jason Chavez Ward 10 - Aisha Chughtai Ward 11 - Jamison Whiting Ward 12 - Aurin Chowdhury Ward 13 - Linea Palmisano Meetings Public Notices Participate in a Meeting Public Comment Meeting Video About City Council Legislative Department Council Leadership Council Rules Legislative Glossary External Appointments Committees Budget Committee Business, Housing & Zoning Committee Climate & Infrastructure Committee Committee of the Whole Enterprise & Labor Relations Committee Public Health, Safety & Equity Committee Intergovernmental Relations Committee Audit Committee Media Contacts City Council News Bulletin Departments 311 Service Center 911 Arts & Cultural Affairs Assessing City Attorney City Auditor Communications City Clerk Civil Rights Community Planning & Economic Development Community Safety Emergency Management Finance & Property Services Fire Health Human Resources Information Technology Intergovernmental Relations Neighborhood & Community Relations Neighborhood Safety Performance Management & Innovation Police Public Service Public Works Racial Equity, Inclusion & Belonging Regulatory Services Boards & Commissions Charter & Code of Ordinances Amending the Charter Current Proposals Charter History Government Structure Ethics in Government Code City Policies Elections Government Data MinneapolisData Performance Management Request Public Data How We Respond to Data Requests Challenges & Appeals City Data Inventory Data Fees Data About You Proof of Identity Tips for Requesting Data Records the City Does Not Provide City Budget Annual Budget Process Budget Planning Steps Quick Facts American Rescue Plan Local Government Aid Related Budget Data Budget Archive Projects Programs & Initiatives Explore topic 311 Help Translate English Español Hmoob Soomaaliga ລາວ Oromiffa Tiếng Việt Sitemap News Report an Issue “You cannot show up without one, and you cannot schedule a voucher on-site at the South Transfer Station.”"
+     },
+     "fee_charged": {
+      "answer": "yes",
+      "evidence": "City of Minneapolis Drop-Off Items & Fees page (https://www.minneapolismn.gov/resident-services/garbage-recycling-cleanup/garbage/garbage-drop-off-site/drop-off-items-and-fees/, fetched 2026-12-25): “Extra fees will be added to the utility bill for the property.” City of Minneapolis Drop-Off Items & Fees page (https://www.minneapolismn.gov/resident-services/garbage-recycling-cleanup/garbage/garbage-drop-off-site/drop-off-items-and-fees/, fetched 2026-12-25): “Tire – 17\" or smaller 8 tires $6 each” City of Minneapolis Drop-Off Items & Fees page (https://www.minneapolismn.gov/resident-services/garbage-recycling-cleanup/garbage/garbage-drop-off-site/drop-off-items-and-fees/, fetched 2026-12-25): “Appliance, electronic item, mattress or box spring 2 items $25 each” (voucher customers within limits; pay-per-use pass: City of Minneapolis Drop-Off Items & Fees page (https://www.minneapolismn.gov/resident-services/garbage-recycling-cleanup/garbage/garbage-drop-off-site/drop-off-items-and-fees/, fetched 2026-12-25): “Minimum charge $40”)"
+     },
+     "tires": {
+      "answer": "yes",
+      "evidence": "City of Minneapolis Drop-Off Items & Fees page (https://www.minneapolismn.gov/resident-services/garbage-recycling-cleanup/garbage/garbage-drop-off-site/drop-off-items-and-fees/, fetched 2026-12-25): “Tires – Limit of eight per voucher”"
+     },
+     "paint": {
+      "answer": "no",
+      "evidence": "City of Minneapolis Drop-Off Items & Fees page (https://www.minneapolismn.gov/resident-services/garbage-recycling-cleanup/garbage/garbage-drop-off-site/drop-off-items-and-fees/, fetched 2026-12-25): “Do not bring” … City of Minneapolis Drop-Off Items & Fees page (https://www.minneapolismn.gov/resident-services/garbage-recycling-cleanup/garbage/garbage-drop-off-site/drop-off-items-and-fees/, fetched 2026-12-25): “Paint or paint cans”"
+     },
+     "e_waste": {
+      "answer": "yes",
+      "evidence": "City of Minneapolis Drop-Off Items & Fees page (https://www.minneapolismn.gov/resident-services/garbage-recycling-cleanup/garbage/garbage-drop-off-site/drop-off-items-and-fees/, fetched 2026-12-25): “Household appliances and electronics”"
+     },
+     "batteries": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "motor_oil": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "household_chemicals": {
+      "answer": "no",
+      "evidence": "City of Minneapolis Drop-Off Items & Fees page (https://www.minneapolismn.gov/resident-services/garbage-recycling-cleanup/garbage/garbage-drop-off-site/drop-off-items-and-fees/, fetched 2026-12-25): “Do not bring” … City of Minneapolis Drop-Off Items & Fees page (https://www.minneapolismn.gov/resident-services/garbage-recycling-cleanup/garbage/garbage-drop-off-site/drop-off-items-and-fees/, fetched 2026-12-25): “Hazardous materials”"
+     },
+     "quantity_limits": {
+      "answer": "yes",
+      "evidence": "City of Minneapolis Drop-Off Items & Fees page (https://www.minneapolismn.gov/resident-services/garbage-recycling-cleanup/garbage/garbage-drop-off-site/drop-off-items-and-fees/, fetched 2026-12-25): “Tires – Limit of eight per voucher”; City of Minneapolis Drop-Off Items & Fees page (https://www.minneapolismn.gov/resident-services/garbage-recycling-cleanup/garbage/garbage-drop-off-site/drop-off-items-and-fees/, fetched 2026-12-25): “Large recyclable items - Limit of two per voucher”"
+     },
+     "businesses_accepted": {
+      "answer": "not stated by source",
+      "evidence": ""
+     }
+    },
+    "operator": "City of Minneapolis Solid Waste & Recycling",
+    "source_notice": "",
+    "questions_reviewed": "2026-12-25"
    }
   ],
   "note": ""
@@ -14828,8 +14956,8 @@
       "evidence": "E-waste (computers, laptops, phones, printers, speakers, home entertainment, mixed electronics); TVs and monitors; car and bike tires (on or off rim) and bike inner tubes; batteries; lightbulbs (LED, CFL, tube)"
      },
      "paint": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "no",
+      "evidence": "Cincinnati Recycling & Reuse Hub “What We Don't Take” page (https://www.cincinnatirecyclingandreusehub.org/what-we-dont-take, fetched 2026-12-25): “ITEMS NOT ACCEPTED AT THE HUB” … Cincinnati Recycling & Reuse Hub “What We Don't Take” page (https://www.cincinnatirecyclingandreusehub.org/what-we-dont-take, fetched 2026-12-25): “Paint, lacquer, thinners”"
      },
      "e_waste": {
       "answer": "yes",
@@ -14840,8 +14968,8 @@
       "evidence": "E-waste (computers, laptops, phones, printers, speakers, home entertainment, mixed electronics); TVs and monitors; car and bike tires (on or off rim) and bike inner tubes; batteries; lightbulbs (LED, CFL, tube)"
      },
      "motor_oil": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "no",
+      "evidence": "Cincinnati Recycling & Reuse Hub “What We Don't Take” page (https://www.cincinnatirecyclingandreusehub.org/what-we-dont-take, fetched 2026-12-25): “ITEMS NOT ACCEPTED AT THE HUB” … Cincinnati Recycling & Reuse Hub “What We Don't Take” page (https://www.cincinnatirecyclingandreusehub.org/what-we-dont-take, fetched 2026-12-25): “Gas/oil based products”"
      },
      "household_chemicals": {
       "answer": "no",
@@ -14858,7 +14986,7 @@
     },
     "operator": "Cincinnati Recycling & Reuse Hub",
     "source_notice": "",
-    "questions_reviewed": "2026-11-09"
+    "questions_reviewed": "2026-12-25"
    },
    {
     "name": "Boone County Recycling Center (Burlington KY)",
@@ -21486,6 +21614,70 @@
     "operator": "Hawaiian Earth Recycling (City and County of Honolulu green waste contractor)",
     "source_notice": "",
     "questions_reviewed": "2026-12-01"
+   },
+   {
+    "name": "T&N Computer Recycling (Ala Loa Street, Kaneohe)",
+    "address": "Ala Loa Street (behind Windward Mall-Regal Theaters), Kaneohe, HI 96744",
+    "hours": "Mon–Fri 9:15am–4:45pm; Sat 8am–3:30pm; closed for lunch 12:30–1pm",
+    "accepts": "Covered electronic devices under Hawaii's Electronic Device Recycling and Recovery Law: computers, monitors, laptops, tablets and e-readers, printers, TVs (9 in. screen or larger), fax machines, VCRs, DVD players and recorders, portable digital music players, household routers and modems, and peripherals (keyboards, mice, cords, power supplies and adapters, computer or TV speakers and sound bars, video game consoles)",
+    "fees": "",
+    "notes": "Listed by the Hawaii State Department of Health as an Oahu collection location for covered electronic devices; T&N also has listed locations at 1436 S Beretania Street, 548 Kapahulu Avenue and 693 North King Street, Honolulu. (808) 371-0281. T&N's own drop-off page (https://www.tncomputerrecycling.com/gallery) lists its Kaneohe site as 47-703 Kamehameha Hwy, Kaneohe, open Wed–Sat; call to confirm the address before visiting",
+    "source": "https://health.hawaii.gov/ewaste/e-waste-collection-locations/",
+    "checked": "2026-12-25",
+    "slug": "t-n-computer-recycling-ala-loa-street-kaneohe",
+    "questions": {
+     "residents_only": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "id_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "appointment_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "fee_charged": {
+      "answer": "no",
+      "evidence": "T&N Computer Recycling Free Drop-off Locations page (https://www.tncomputerrecycling.com/gallery, fetched 2026-12-25; its site schedule is labelled valid to 01-01-2026, the acceptance rules are not dated): “FREE Electronics & Television Drop-off Locations”"
+     },
+     "tires": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "paint": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "e_waste": {
+      "answer": "yes",
+      "evidence": "Hawaii State Department of Health E-waste Collection Locations page (https://health.hawaii.gov/ewaste/e-waste-collection-locations/, fetched 2026-12-25): “Recycling Options for Computers, Monitors, Laptops, Tablets/E-Readers, Printers, Television, facsimile machines, videocassette recorders” City & County of Honolulu (Oahu): Hawaii State Department of Health E-waste Collection Locations page (https://health.hawaii.gov/ewaste/e-waste-collection-locations/, fetched 2026-12-25): “T & N Computer Recycling 1436 S Beretania Street, Honolulu 96814” … Hawaii State Department of Health E-waste Collection Locations page (https://health.hawaii.gov/ewaste/e-waste-collection-locations/, fetched 2026-12-25): “Ala Loa Street (behind Windward Mall-Regal Theaters), Kaneohe 96744 Hours: Monday-Friday: 9:15 am – 4:45 pm, Saturday: 8:00 am – 3:30 pm, Closed for lunch from 12:30 pm – 1:00 pm”"
+     },
+     "batteries": {
+      "answer": "no",
+      "evidence": "Loose batteries (UPS units with the battery inside are accepted) — T&N Computer Recycling Free Drop-off Locations page (https://www.tncomputerrecycling.com/gallery, fetched 2026-12-25; its site schedule is labelled valid to 01-01-2026, the acceptance rules are not dated): “Non-Acceptable items: … NO BATTERIES OF ANY KIND”; Acceptable: T&N Computer Recycling Free Drop-off Locations page (https://www.tncomputerrecycling.com/gallery, fetched 2026-12-25; its site schedule is labelled valid to 01-01-2026, the acceptance rules are not dated): “UPS back up battery with Battery in unit”"
+     },
+     "motor_oil": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "household_chemicals": {
+      "answer": "no",
+      "evidence": "T&N Computer Recycling Free Drop-off Locations page (https://www.tncomputerrecycling.com/gallery, fetched 2026-12-25; its site schedule is labelled valid to 01-01-2026, the acceptance rules are not dated): “Non-Acceptable items: … NO HAZARDOUS MATERIALS”"
+     },
+     "quantity_limits": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "businesses_accepted": {
+      "answer": "not stated by source",
+      "evidence": ""
+     }
+    },
+    "operator": "T&N Computer Recycling (Hawaii DOH-listed collector)",
+    "source_notice": "",
+    "questions_reviewed": "2026-12-25"
    }
   ],
   "note": "Household chemical HHW is appointment-only at city drop-off events (200-appointment cap). The final 2026 event was held Sat Nov 7; 2027 dates are TBD. Call (808) 768-3201 or email hhw@honolulu.gov. Source: https://www.honolulu.gov/env/ref/hhw-2/ (checked 2026-11-10)"

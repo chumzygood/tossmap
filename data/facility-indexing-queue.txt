@@ -145,6 +145,7 @@ https://tossmap.com/hi/honolulu/t-n-computer-recycling-north-king/
 https://tossmap.com/hi/honolulu/waimanalo-gulch-sanitary-landfill/
 https://tossmap.com/hi/honolulu/pvt-landfill-construction-demolition/
 https://tossmap.com/hi/honolulu/hawaiian-earth-recycling-wahiawa/
+https://tossmap.com/hi/honolulu/t-n-computer-recycling-ala-loa-street-kaneohe/
 https://tossmap.com/la/new-orleans/recycling-drop-off-center/
 https://tossmap.com/la/new-orleans/jefferson-parish-metairie-drop-off-site/
 https://tossmap.com/la/new-orleans/jefferson-parish-marrero-drop-off-site/
@@ -257,6 +258,10 @@ https://tossmap.com/ca/fresno/environmental-compliance-center/
 https://tossmap.com/ca/fresno/cedar-avenue-recycling-transfer-station-carts/
 https://tossmap.com/ca/fresno/american-avenue-disposal-site/
 https://tossmap.com/ca/fresno/city-of-clovis-hhw-drop-off-center/
+https://tossmap.com/in/indianapolis/toxdrop-traders-point-collection-facility/
+https://tossmap.com/in/indianapolis/toxdrop-perry-township-government-center/
+https://tossmap.com/in/indianapolis/hamilton-county-hhw-drop-off-center-noblesville/
+https://tossmap.com/in/indianapolis/recycleforce-electronics-drop-off/
 https://tossmap.com/mo/kansas-city/household-hazardous-waste-facility/
 https://tossmap.com/mo/kansas-city/kcmo-waste-tire-drop-off-environmental-campus/
 https://tossmap.com/mo/kansas-city/johnson-county-household-hazardous-waste-facility/
@@ -269,6 +274,10 @@ https://tossmap.com/wi/milwaukee/mmsd-south-drop-off-center/
 https://tossmap.com/wi/milwaukee/mmsd-13th-street-drop-off/
 https://tossmap.com/wi/milwaukee/city-of-milwaukee-industrial-road-drop-off-center/
 https://tossmap.com/wi/milwaukee/city-of-milwaukee-lincoln-avenue-drop-off-center/
+https://tossmap.com/mn/minneapolis/hennepin-county-drop-off-brooklyn-park/
+https://tossmap.com/mn/minneapolis/hennepin-county-drop-off-bloomington/
+https://tossmap.com/mn/minneapolis/ramsey-county-environmental-center/
+https://tossmap.com/mn/minneapolis/minneapolis-south-transfer-station-tires-electronics/
 https://tossmap.com/tn/nashville/east-convenience-center/
 https://tossmap.com/tn/nashville/ezell-pike-convenience-center/
 https://tossmap.com/tn/nashville/omohundro-convenience-center/
@@ -305,15 +314,9 @@ https://tossmap.com/dc/washington/fort-totten-transfer-station-tires/
 https://tossmap.com/dc/washington/dpw-special-waste-collection-event-rfk-stadium-lot-8/
 https://tossmap.com/dc/washington/fairfax-county-i-66-transfer-station-hhw-e-waste/
 https://tossmap.com/dc/washington/fairfax-county-i-95-landfill-complex-hhw-e-waste/
-https://tossmap.com/in/indianapolis/toxdrop-traders-point-collection-facility/
-https://tossmap.com/in/indianapolis/toxdrop-perry-township-government-center/
-https://tossmap.com/in/indianapolis/hamilton-county-hhw-drop-off-center-noblesville/
 https://tossmap.com/tn/memphis/shelby-county-hhw-facility/
 https://tossmap.com/tn/memphis/collins-yard-convenience-center/
 https://tossmap.com/tn/memphis/farrisview-convenience-center/
-https://tossmap.com/mn/minneapolis/hennepin-county-drop-off-brooklyn-park/
-https://tossmap.com/mn/minneapolis/hennepin-county-drop-off-bloomington/
-https://tossmap.com/mn/minneapolis/ramsey-county-environmental-center/
 https://tossmap.com/ok/oklahoma-city/household-hazardous-waste-collection-center/
 https://tossmap.com/ok/oklahoma-city/city-of-norman-household-hazardous-waste-facility/
 https://tossmap.com/ok/oklahoma-city/moore-recycling-center/

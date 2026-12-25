@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18",
+  "generated": "2026-12-25",
   "note": "Free sample of 10 listings from the TossMap website dataset. This is not the complete dataset.",
   "disclaimer": "Confirm with the operator before driving; a listing does not guarantee acceptance.",
   "license": "CC BY 4.0",
@@ -215,11 +215,11 @@
       "fee_charged": "yes",
       "businesses_accepted": "not stated by source",
       "quantity_limits": "not stated by source",
-      "paint": "not stated by source",
+      "paint": "no",
       "e_waste": "yes",
       "tires": "yes",
       "batteries": "yes",
-      "motor_oil": "not stated by source",
+      "motor_oil": "no",
       "household_chemicals": "no"
     },
     {

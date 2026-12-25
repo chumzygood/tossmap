@@ -1859,6 +1859,28 @@ for m in M:
     for f in m["facilities"]:
         if f["name"] in REVERIFIED18D: f["checked"]=D18
 
+# --- Dec 25 2026 weekly pass additions (each verified against cited official source on 2026-12-25) ---
+D25="2026-12-25"
+HIED="Covered electronic devices under Hawaii's Electronic Device Recycling and Recovery Law: computers, monitors, laptops, tablets and e-readers, printers, TVs (9 in. screen or larger), fax machines, VCRs, DVD players and recorders, portable digital music players, household routers and modems, and peripherals (keyboards, mice, cords, power supplies and adapters, computer or TV speakers and sound bars, video game consoles)"
+add("Honolulu",
+  F("T&N Computer Recycling (Ala Loa Street, Kaneohe)","Ala Loa Street (behind Windward Mall-Regal Theaters), Kaneohe, HI 96744",
+    "Mon–Fri 9:15am–4:45pm; Sat 8am–3:30pm; closed for lunch 12:30–1pm",
+    "https://health.hawaii.gov/ewaste/e-waste-collection-locations/",HIED,"",
+    "Listed by the Hawaii State Department of Health as an Oahu collection location for covered electronic devices; T&N also has listed locations at 1436 S Beretania Street, 548 Kapahulu Avenue and 693 North King Street, Honolulu. (808) 371-0281. T&N's own drop-off page (https://www.tncomputerrecycling.com/gallery) lists its Kaneohe site as 47-703 Kamehameha Hwy, Kaneohe, open Wed–Sat; call to confirm the address before visiting",D25))
+add("Minneapolis",
+  F("Minneapolis South Transfer Station (tires & electronics)","2850 20th Ave S, Minneapolis, MN 55407",
+    "Tue–Fri 12:30–7:30pm; Sat 8:30am–3:30pm (stops accepting items 7:15pm Tue–Fri and 3:15pm Sat; closes early before some major holidays)",
+    "https://www.minneapolismn.gov/resident-services/garbage-recycling-cleanup/garbage/garbage-drop-off-site/drop-off-items-and-fees/",
+    "Household garbage and furniture, large recyclable items, household appliances and electronics, mattresses and box springs, scrap metal, shingles, building materials, tires (limit of eight per voucher). Do not bring: asbestos, automobile parts, dirt and sod, fire damaged items, hazardous materials, liquids, paint or paint cans, railroad ties, yard waste",
+    "City garbage customers use vouchers (up to six cleanup vouchers and two tire vouchers a year); extra fees go on the utility bill if over the voucher limit, e.g. appliance, electronic item or mattress $25 each, tires $6 each (17 in. or smaller). Without City garbage service but with a Minneapolis water bill: pay-per-use pass, $15 administrative fee, $40 minimum. No cash, checks or credit cards at the station",
+    "City of Minneapolis Solid Waste & Recycling. For City customers only: you must have City garbage or water service. Call 612-673-2917 during office hours (Mon–Fri 8am–4:30pm) to request a voucher or pass before going; show a current state-issued ID. Commercial vehicles (USDOT registration) not allowed. Vouchers: https://www.minneapolismn.gov/resident-services/garbage-recycling-cleanup/garbage/garbage-drop-off-site/garbage-vouchers/",D25))
+add("Indianapolis",
+  F("RecycleForce (electronics drop-off)","816 N. Sherman Drive, Indianapolis, IN 46201",
+    "Mon–Fri 8:30am–4pm; Sat 9am–1pm (drop off only)",
+    "https://www.recycleforce.org/materials-we-recycle",
+    "Electronics, basically anything with a cord: computers, laptops, monitors, TVs (CRT, flatscreen, projection), printers, scanners, fax machines, cell phones, game systems, VCRs/DVD players, copiers, toner cartridges and more; refrigerators, freezers, air conditioners and dehumidifiers; metals, residential Styrofoam (limited quantities), cardboard and paper, plastic bottles, jugs and tubs, metal cans, glass jars. Not accepted: paint or other household hazardous waste, smoke detectors, items contaminated with chemicals, food waste or trash",
+    "Free except TVs and monitors (requested donation $25) and refrigerant-bearing devices such as refrigerators, freezers, air conditioners and dehumidifiers (requested donation $20)",
+    "RecycleForce, a nonprofit electronics recycler (Indiana E-Waste Registered Recycler). The City of Indianapolis ToxDrop page (https://www.indy.gov/activity/hazardous-waste-dropoff-sites) says residents can also drop off electronics directly at RecycleForce's facility during its normal hours. Drop-off at the southwest corner of the building; honk and an employee will help unload. 317.532.1367",D25))
 # Stable facility URLs and reviewed answers live in a separate source-backed seed file.
 # A changed listing invalidates old answers instead of silently carrying them forward.
 import hashlib, re
