@@ -130,6 +130,28 @@ SEO_OVERRIDE={
    "Henrico Springfield Road Public Use Area, 10600 Fords Country Lane, Glen Allen: 7:30am–7pm, $5/trip, free oil, gas, antifreeze, oil-based paint. Residents only."),
  "/fl/jacksonville/":("Jacksonville Household Hazardous Waste Facility: hours | TossMap",
    "Jacksonville Household Hazardous Waste Facility, 2675 Commonwealth Ave: Tue–Sat 8am–5pm, free for Duval residents. Paint, motor oil, batteries, bulbs, e-waste."),
+ # Dec 27 2026 CTR pass: next highest-impression zero-click pages (Nov 28-Dec 26), skipping pages changed in the Dec 24/Dec 25 CTR passes.
+ # /ca/sacramento/ left alone: its query impressions are SF6 cylinder recycling and unrelated recyclers (BAS, Taft), not these listings.
+ # Off-topic queries not used: "device terms honolulu"; "cw recycling indianapolis"; "iron city express"; Tradebe (Chicago); "recycle for cash" and Goodwill Powhatan (Richmond).
+ # /tx/fort-worth/ top query "antifreeze recycling near me" is not used: no Fort Worth listing names antifreeze.
+ "/hi/honolulu/":("Kaneohe recycling & Honolulu e-waste drop-off | TossMap",
+   "Kaneohe recycling: T&N Computer Recycling on Ala Loa Street takes covered electronics. 19 official Honolulu drop-off sites, with hours, fees and source links."),
+ "/in/indianapolis/":("Indianapolis TV & e-waste disposal drop-off | TossMap",
+   "TV and e-waste disposal in Indianapolis: RecycleForce, 816 N. Sherman Drive, takes TVs and electronics. 4 official drop-off sites, with hours and sources."),
+ "/pa/pittsburgh/":("Pittsburgh recycling drop-off sites & Noble Environmental",
+   "Recycling in Pittsburgh: 4 official drop-off sites, including Noble Environmental at 3001 Railroad St, plus city sites for tires and yard waste."),
+ "/il/chicago/":("Chicago paint disposal & household drop-off sites | TossMap",
+   "Chicago paint disposal drop-off sites: 3 official locations. The North Branch facility takes oil-based paint, chemicals and electronics. Hours and sources."),
+ "/tx/austin/":("Austin hazardous waste disposal drop-off sites | TossMap",
+   "Austin hazardous waste disposal: 4 official drop-off sites, including the Recycle & Reuse Drop-off Center for paint, chemicals, batteries and automotive fluids."),
+ "/tx/fort-worth/":("Fort Worth recycling & motor oil drop-off sites | TossMap",
+   "Recycling services in Fort Worth: 5 official drop-off sites. City drop-off stations take motor oil, paint, tires and electronics for residents, with sources."),
+ "/va/richmond/":("Recycling in Richmond, VA: drop-off sites | TossMap",
+   "Recycling in Richmond, VA: 29 official drop-off sites in the Richmond area for paint, electronics, tires and batteries, with hours, fees and source links."),
+ "/il/chicago/household-chemicals-computer-recycling-facility/":("1150 N North Branch St: Chicago chemical & computer recycling",
+   "Household Chemicals & Computer Recycling Facility, 1150 N North Branch St, Chicago, IL 60642. Chemicals, oil-based paint, computers and electronics."),
+ "/ok/tulsa/the-met-central-tulsa-recycling-center/":("The M.e.t. recycling center, Tulsa: hours & drop-off",
+   "The M.e.t. Central Tulsa Recycling Center, 3825 S. 79th E. Ave, daily 9:30am-3:30pm. A Tulsa recycling center for electronics, batteries and motor oil."),
  # Dec 25 2026 weekly SEO pass: shorten titles over 65 characters (meta descriptions unchanged).
  "/nc/":("NC hazardous waste, paint & e-waste drop-off sites | TossMap",
    "12 official drop-off sites in North Carolina (Charlotte, Raleigh) for paint, electronics, tires and more, with source links."),
