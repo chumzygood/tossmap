@@ -214,6 +214,113 @@ for m in D: states.setdefault((m["state"],m["st"]),[]).append(m)
 cpath=lambda m:f"/{slug(m['st'])}/{slug(m['city'])}/"
 fpath=lambda f,m:cpath(m)+f["slug"]+"/"
 
+# ---------------------------------------------------------------------------
+# Dec 28 2026 striking-distance pass. Search Console (Nov 30-Dec 27, dataState all):
+# these facility pages sit at average positions ~6-31 with impressions but almost no clicks.
+# Each gets a quick-reference block and query-matched questions built ONLY from that
+# listing's own fields, plus descriptive internal links from the home page, its city page,
+# the material hubs that list it and the other facility pages in its metro.
+# FAQPage JSON-LD is left as the standard 12-question set (tests check it); the new
+# questions are visible HTML only.
+STRIKING={
+ "/ca/san-jose/smart-station-recycling-center-sunnyvale/":"SMaRT Station hours and drop-off rules (Sunnyvale)",
+ "/tx/houston/environmental-service-center-south/":"Environmental Service Center South hours, Houston",
+ "/il/chicago/swalco-gurnee-household-chemical-waste-drop-off/":"SWALCO Gurnee household chemical waste drop-off",
+ "/ga/atlanta/charm-dekalb/":"Live Thrive CHaRM DeKalb drop-off (Decatur)",
+ "/oh/columbus/georgesville-waste-and-reuse-convenience-center/":"Georgesville Road convenience center, Columbus",
+ "/az/phoenix/north-gateway-transfer-station/":"City of Phoenix North Gateway Transfer Station",
+ "/va/richmond/east-richmond-road-convenience-center/":"East Richmond Road Convenience Center",
+ "/co/denver/rooney-road-recycling-center/":"Rooney Road Recycling Center hours and fees",
+ "/co/denver/cherry-creek-recycling-and-compost-drop-off/":"Cherry Creek Recycling and Compost Drop-off, Denver",
+ "/ca/los-angeles/s-a-f-e-center-washington-blvd/":"S.A.F.E. Center on Washington Blvd, Los Angeles",
+ "/ma/boston/cambridge-dpw-recycling-center/":"Cambridge DPW Recycling Center, 147 Hampshire St",
+ "/ca/fresno/environmental-compliance-center/":"Environmental Compliance Center, Fresno",
+ "/mo/st-louis/st-louis-county-hhw-south/":"St. Louis County HHW South (Hoffmeister Ave)",
+ "/ca/san-jose/santa-clara-county-hhw-san-jose/":"Santa Clara County HHW drop-off, San Jose",
+ "/ca/san-diego/oceanside-household-hazardous-waste-facility/":"Oceanside Household Hazardous Waste Facility",
+ "/fl/orlando/mcleod-road-transfer-station/":"McLeod Road Transfer Station, Orlando",
+ "/az/tucson/sahuarita-transfer-station-pima-county/":"Sahuarita Transfer Station (Pima County)",
+ "/la/new-orleans/liberty-tire-recycling-new-orleans/":"Liberty Tire Recycling, New Orleans",
+ "/hi/honolulu/waimanalo-convenience-center/":"Waimanalo Convenience Center hours",
+ "/va/richmond/dinwiddie-convenience-center/":"Dinwiddie Convenience Center hours",
+}
+STRIKING_INDEX={}
+for _m in D:
+    for _f in _m["facilities"]:
+        _p=fpath(_f,_m)
+        if _p in STRIKING: STRIKING_INDEX[_p]=(_f,_m)
+_missing=[p for p in STRIKING if p not in STRIKING_INDEX]
+if _missing: raise SystemExit(f"STRIKING paths not found: {_missing}")
+
+def _short_name(f): return re.sub(r"\s*\([^)]*\)","",f["name"]).strip()
+def _yn(f,key): return (f["questions"].get(key) or {}).get("answer","")
+def _dot(s):
+    s=(s or "").strip()
+    return s if not s or s[-1] in ".!?" else s+"."
+
+def quick_reference(f,m):
+    fp=fpath(f,m)
+    if fp not in STRIKING: return ""
+    fees=(f.get("fees") or "").strip()
+    if not fees:
+        fc=_yn(f,"fee_charged")
+        fees={"yes":"The source records that a fee is charged but does not list the amount; check the official source.",
+              "no":"The source records no fee for the listed service."}.get(fc,"Not stated by source; check the official source.")
+    items=[("Address",f.get("address")),("Hours",f.get("hours")),("Fees",fees),
+           ("Accepted materials",f.get("accepts")),("Eligibility, ID and other notes",f.get("notes"))]
+    rows="".join(f"<dt><strong>{e(k)}</strong></dt><dd>{e(v.strip())}</dd>" for k,v in items if v and v.strip())
+    return (f'<section class="card" id="quick-reference"><h2>{e(_short_name(f))}: quick reference</h2><dl>{rows}</dl>'
+            f'<p class="meta">Taken from this listing\'s official source, last checked {e(f["checked"])}. <a href="{e(f["source"])}" rel="noopener">Check the official source</a> before you go.</p></section>')
+
+def striking_questions(f,m):
+    fp=fpath(f,m)
+    if fp not in STRIKING: return ""
+    n=_short_name(f); qas=[]
+    if f.get("hours"): qas.append((f"What are the hours at {n}?",f"{n} hours: {_dot(f['hours'])}"))
+    if f.get("address"): qas.append((f"Where is {n}?",f"{n} is at {_dot(f['address'])}"))
+    fees=(f.get("fees") or "").strip()
+    if fees: qas.append((f"What does it cost to drop off at {n}?",f"Fees: {_dot(fees)}"))
+    elif _yn(f,"fee_charged")=="yes": qas.append((f"What does it cost to drop off at {n}?","The source records that a fee is charged but does not list the amount. Check the official source for current fees."))
+    ap=_yn(f,"appointment_required")
+    if ap in ("yes","no"):
+        qas.append((f"Do I need an appointment at {n}?",("Yes, the source says an appointment is required." if ap=="yes" else "No, the source says no appointment is needed.")+(f" Hours: {_dot(f['hours'])}" if f.get("hours") else "")))
+    ro=_yn(f,"residents_only")
+    if ro in ("yes","no") or f.get("notes"):
+        lead={"yes":"Residents only: yes. ","no":"Residents only: no. "}.get(ro,"")
+        qas.append((f"Who can use {n}?",(lead+(f"Notes: {_dot(f['notes'])}" if f.get("notes") else "")).strip()))
+    if f.get("accepts"): qas.append((f"What does {n} accept?",f"Accepted materials: {_dot(f['accepts'])}"))
+    return (f'<h2>Questions about {e(n)}</h2>'+"".join(f"<h3>{e(q)}</h3><p>{e(a)}</p>" for q,a in qas)
+            +f'<p class="meta">Answers repeat this listing\'s source-backed details, last checked {e(f["checked"])}.</p>')
+
+def _striking_in_city(m, exclude=None):
+    return [(f,fpath(f,m)) for f in m["facilities"] if fpath(f,m) in STRIKING and fpath(f,m)!=exclude]
+
+def city_striking_links(m):
+    xs=_striking_in_city(m)
+    if not xs: return ""
+    return ('<p>Hours, fees and rules for specific sites: '+" · ".join(f'<a href="{p}">{e(STRIKING[p])}</a>' for f,p in xs)+"</p>")
+
+def sibling_striking_links(f,m):
+    xs=_striking_in_city(m, exclude=fpath(f,m))
+    if not xs: return ""
+    return (f'<p>Also in the {e(m["city"])} directory: '+" · ".join(f'<a href="{p}">{e(STRIKING[p])}</a>' for _,p in xs)+"</p>")
+
+def material_striking_links(s):
+    xs=[(f,m,p) for p,(f,m) in STRIKING_INDEX.items() if any(x[0]==s for x in mats(f))]
+    if not xs: return ""
+    xs.sort(key=lambda x:list(STRIKING).index(x[2]))
+    return ('<p>Hours, fees and rules for specific sites: '+" · ".join(f'<a href="{p}">{e(STRIKING[p])}</a>' for f,m,p in xs)+"</p>")
+
+def home_striking_links():
+    lis=[]
+    for p in STRIKING:
+        f,m=STRIKING_INDEX[p]
+        hrs=(f.get("hours") or "").strip()
+        lis.append(f'<li><a href="{p}">{e(STRIKING[p])}</a> ({e(m["city"])}, {e(m["st"])})'+(f'<span class="meta"> · Hours: {e(hrs)}</span>' if hrs else "")+"</li>")
+    return ("<h2>Drop-off guides: hours, fees and rules</h2><p>Facility pages with the address, hours, fees, accepted materials and eligibility rules for one drop-off site, each linked to its official source.</p><ul>"
+            +"".join(lis)+"</ul>")
+# ---------------------------------------------------------------------------
+
 MAT_H1={"household-chemicals":"hazardous waste","tires":"tires","e-waste":"e-waste","paint":"paint","motor-oil":"motor oil","batteries":"batteries"}  # city H1 priority order
 MAT_SHORT={"e-waste":"electronics","household-chemicals":"household chemicals","motor-oil":"motor oil","paint":"paint","tires":"tires","batteries":"batteries"}
 ORG_ID=BASE+"/#organization"
@@ -973,7 +1080,7 @@ def facility_page(f,m):
         entities.append({"@type":"Question","name":label,"acceptedAnswer":{"@type":"Answer","text":text}})
     materials=" · ".join(f'<a href="/{ms}/">{e(n)}</a>' for ms,n,_ in mats(f))
     others=[o for o in m["facilities"] if o is not f]
-    body=(vis+f'<h1>{e(H1_OVERRIDE.get(fp,f["name"]))}</h1>'+facility_direct_answer(f,m)+PAGE_INTRO.get(fp,"")+facility_overview(f,m)
+    body=(vis+f'<h1>{e(H1_OVERRIDE.get(fp,f["name"]))}</h1>'+facility_direct_answer(f,m)+PAGE_INTRO.get(fp,"")+quick_reference(f,m)+facility_overview(f,m)
           +(f'<p class="note">{e(f["source_notice"])}</p>' if f.get("source_notice") else "")
           +(f'<p class="note"><strong>Past event:</strong> {e(past_event_note(f))}</p>' if is_past_event(f) else "")
           +'<section class="card"><h2>Before you go</h2><dl>'
@@ -983,10 +1090,12 @@ def facility_page(f,m):
           +f'</dl><p><a href="{e(f["source"])}" rel="noopener">Official source and current rules</a> · Updated {e(format_updated(f["checked"]))}. Last checked {e(f["checked"])}. · <a href="{fix_mailto(fp)}">Is this info wrong? Suggest a fix</a></p></section>'
           +f'<h2>Common questions</h2><p class="meta">Question set reviewed {e(f.get("questions_reviewed",f["checked"]))}.</p><p>Yes and no apply only to the material types, users and conditions in the accompanying evidence. A fee answer of no means the listed service is free under those conditions; it does not waive eligibility rules. “Not stated by source” means no explicit answer is recorded in our source-backed listing, not that the source has no further information. Check the official source before driving.</p>'
           +'<table class="questions"><caption>Facility requirements and material acceptance</caption><thead><tr><th scope="col">Question</th><th scope="col">Answer and source-backed detail</th></tr></thead><tbody>'+''.join(rows)+'</tbody></table>'
+          +striking_questions(f,m)
           +(f'<h2>Browse accepted materials</h2><p>{materials}</p>' if materials else '')
           # City-scoped internal links: each material hub has a per-city section (#city-st) listing every site there that takes it.
           +(f'<p>More in {e(m["city"])}: '+" · ".join(f'<a href="/{ms}/#{slug(m["city"])}-{slug(m["st"])}">{e({"tires":"tire","batteries":"battery"}.get(ms,n.split(" (")[0].lower()))} drop-off in {e(m["city"])}</a>' for ms,n,_ in mats(f))+'</p>' if materials else '')
           +f'<p><a href="{cpath(m)}">All drop-off options in {e(m["city"])}</a> · <a href="/{slug(m['st'])}/">More drop-off sites in {e(m["state"])}</a></p>'
+          +sibling_striking_links(f,m)
           +('<h2>Other facilities in this city directory</h2><ul>'+''.join(f'<li><a href="{fpath(o,m)}">{e(o["name"])}</a> — {e(o["address"])}</li>' for o in others)+'</ul>' if others else '<p>No other facilities are currently listed in this city directory. Follow the city link above for local guidance.</p>')
           +'<p class="note">Use the exact acceptance notes above: paint types, battery types, item limits and event dates matter. Do not mix chemicals or assume a material is accepted because a similar item is listed. Confirm availability with the operator.</p>')
     place=facility_place(f,m)
@@ -1075,7 +1184,7 @@ for (sn,st),ms in sorted(states.items()):
         named=CITY_NAMED.get((m["st"],m["city"]))
         if named and any(f["name"]==named for f in fs): h1=f'{named}: where to dump {and_list(hl) if hl else "household hazardous waste"} in {m["city"]}, {st}'
         h1=H1_OVERRIDE.get(cp,h1)
-        body=(vis+f'<h1>{e(h1)}</h1>'+city_direct_answer(m, have)+freshness_html(fs)+note+ans_html
+        body=(vis+f'<h1>{e(h1)}</h1>'+city_direct_answer(m, have)+freshness_html(fs)+note+city_striking_links(m)+ans_html
               +"".join(fac(f,m) for f in fs)+("<p>No permanent drop-off site listed yet. See the note above for event-based or alternate official options, and check back after the next source review.</p>" if not fs else "")
               +weekend_block(m)
               +(('<h2>By material</h2>'+"".join(f'<h3><a href="/{s}/">{e(n)} drop-off</a></h3><ul>'+"".join(f'<li><a href="{fpath(f,m)}">{e(f["name"])}</a></li>' for f in m["facilities"] if any(x[0]==s for x in mats(f)))+"</ul>" for s,n in have)) if have else "")
@@ -1139,7 +1248,7 @@ for s,n,_ in MAT:
     title,h1,desc=material_seo(s,n,nsites,nmetros)
     ans_html,faq=faq_block(material_page_qas(s,n,nsites,nmetros))
     body=(vis+f"<h1>{e(h1)}</h1>"+freshness_html([f for _,fs in hits for f in fs])+f"<p>{plural(nsites,'official drop-off site')} in {plural(nmetros,'metro area')} list {e(low)} as accepted. Rules, limits and residency requirements vary, so check each listing's source link before you go.</p>"
-      +ans_html
+      +ans_html+material_striking_links(s)
       +"<ul class=grid>"+"".join(f'<li><a href="#{slug(m["city"])}-{slug(m["st"])}">{e(m["city"])}, {m["st"]}</a></li>' for m in ms)+"</ul>"
       +"".join(f'<h2 id="{slug(m["city"])}-{slug(m["st"])}">{e(low.capitalize())} drop-off in <a href="{cpath(m)}">{e(m["city"])}, {m["st"]}</a></h2><ul>'
                +"".join(f'<li><a href="{fpath(f,m)}">{e(f["name"])}</a> — {e(f["address"])}<span class="meta"> · checked {f["checked"]}</span></li>' for f in fs)+"</ul>" for m,fs in hits)
@@ -1165,7 +1274,7 @@ home_events=(f"<h2>Upcoming collection days</h2><p class=\"meta\">As of {TODAY}.
 home_recent=("<h2>Recently added or re-checked</h2><ul>"+"".join(f'<li><a href="{fpath(f,m)}">{e(f["name"])}</a> — {e(m["city"])}, {m["st"]}<span class="meta"> · checked {f["checked"]}</span></li>' for c,m,f in recent)+"</ul>")
 home=(f"<h1>Where do I take paint, chemicals, batteries, electronics &amp; tires?</h1><p>{n} drop-off sites from official government and operator sources across {len(D)} US metros. Every listing links to its source and shows when we last checked it.</p>"
  "<h2>By material</h2><p class=tags>"+" ".join(f'<a href="/{s}/">{e(nm)}</a>' for s,nm,_ in MAT)+"</p>"
- "<h2>By city</h2><ul class=grid>"+"".join(f'<li><a href="{cpath(m)}">{e(m["city"])}, {m["st"]}</a></li>' for m in sorted(D,key=lambda x:x["city"]))+"</ul><h2>By state</h2><ul class=grid>"+"".join(f'<li><a href="/{slug(st)}/">{e(sn)}</a></li>' for sn,st in sorted(states))+"</ul>"+home_events+home_recent+'<h2>Dataset for developers and AI agents</h2><p>The listings on this site are also available as a structured dataset, with a free sample and paid API access for agents. See the <a href="/data/">TossMap data page</a>.</p>'+signup_box())
+ "<h2>By city</h2><ul class=grid>"+"".join(f'<li><a href="{cpath(m)}">{e(m["city"])}, {m["st"]}</a></li>' for m in sorted(D,key=lambda x:x["city"]))+"</ul><h2>By state</h2><ul class=grid>"+"".join(f'<li><a href="/{slug(st)}/">{e(sn)}</a></li>' for sn,st in sorted(states))+"</ul>"+home_events+home_striking_links()+home_recent+'<h2>Dataset for developers and AI agents</h2><p>The listings on this site are also available as a structured dataset, with a free sample and paid API access for agents. See the <a href="/data/">TossMap data page</a>.</p>'+signup_box())
 page("/","TossMap: where to dump paint, hazardous waste, e-waste & tires by city","Find official drop-off sites for paint, chemicals, batteries, electronics and tires in 50+ US metros: addresses, hours, fees and sources, checked regularly.",home,
      [{"@type":"Organization","@id":ORG_ID,"name":"TossMap","url":BASE+"/"},{"@type":"WebSite","@id":BASE+"/#website","name":"TossMap","url":BASE+"/","publisher":{"@id":ORG_ID}}],max(f["checked"] for m in D for f in m["facilities"]))
 page("/privacy.html","Privacy policy: no cookies, and we do not sell your email | TossMap","TossMap privacy policy: no cookies on our pages; newsletter sign-ups are handled by Kit and we do not sell your email.","<h1>Privacy</h1><p>TossMap sets no cookies. We use GoatCounter, a privacy-friendly analytics service that does not track individuals.</p><p>If you sign up for the <a href=\"/newsletter/\">TossMap newsletter</a>, your email is collected by Kit, our email provider, so we can send drop-off updates. We do not sell your email. Kit will send a confirmation email first, and you can unsubscribe anytime.</p><p>If ads are added, ad partners may use cookies; this page will be updated before that happens.</p><p>Listings come from public government sources and may change; confirm with the source before visiting.</p>")
