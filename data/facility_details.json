@@ -19243,5 +19243,290 @@
    }
   },
   "questions_reviewed": "2026-12-25"
+ },
+ "GA|Atlanta|Keep North Fulton Beautiful Recycling Center (Sandy Springs)": {
+  "slug": "keep-north-fulton-beautiful-recycling-center-sandy-springs",
+  "operator": "Keep North Fulton Beautiful (Keep America Beautiful affiliate)",
+  "source": "https://keepnorthfultonbeautiful.org/what-we-do-%26-dont-accept",
+  "source_checked": "2026-12-29",
+  "listing_fingerprint": "aa2109a9c87a0bb93276c80f6c9549b890198f20a56b4553e7d51867a78474d4",
+  "questions": {
+   "residents_only": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "id_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "appointment_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "fee_charged": {
+    "answer": "yes",
+    "evidence": "Keep North Fulton Beautiful What We Do & Don't Accept page (https://keepnorthfultonbeautiful.org/what-we-do-%26-dont-accept, fetched 2026-12-29): “Items We Accept with Fees” Keep North Fulton Beautiful What We Do & Don't Accept page (https://keepnorthfultonbeautiful.org/what-we-do-%26-dont-accept, fetched 2026-12-29): “Car tires — $7 each”"
+   },
+   "tires": {
+    "answer": "yes",
+    "evidence": "Keep North Fulton Beautiful What We Do & Don't Accept page (https://keepnorthfultonbeautiful.org/what-we-do-%26-dont-accept, fetched 2026-12-29): “Car tires — $7 each”"
+   },
+   "paint": {
+    "answer": "yes",
+    "evidence": "Keep North Fulton Beautiful What We Do & Don't Accept page (https://keepnorthfultonbeautiful.org/what-we-do-%26-dont-accept, fetched 2026-12-29): “$25 for 5-gallon buckets,” Keep North Fulton Beautiful What We Do & Don't Accept page (https://keepnorthfultonbeautiful.org/what-we-do-%26-dont-accept, fetched 2026-12-29): “$5 for 1-gallon cans”"
+   },
+   "e_waste": {
+    "answer": "yes",
+    "evidence": "Keep North Fulton Beautiful What We Do & Don't Accept page (https://keepnorthfultonbeautiful.org/what-we-do-%26-dont-accept, fetched 2026-12-29): “Cell phones, laptops, tablets” Keep North Fulton Beautiful What We Do & Don't Accept page (https://keepnorthfultonbeautiful.org/what-we-do-%26-dont-accept, fetched 2026-12-29): “Miscellaneous electronics”"
+   },
+   "batteries": {
+    "answer": "yes",
+    "evidence": "Keep North Fulton Beautiful What We Do & Don't Accept page (https://keepnorthfultonbeautiful.org/what-we-do-%26-dont-accept, fetched 2026-12-29): “Single-use alkaline (AA, AAA, C, D, 9V), car batteries & vapes—10¢ each / $2 per lb.”"
+   },
+   "motor_oil": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "household_chemicals": {
+    "answer": "no",
+    "evidence": "Keep North Fulton Beautiful What We Do & Don't Accept page (https://keepnorthfultonbeautiful.org/what-we-do-%26-dont-accept, fetched 2026-12-29): “Items We Do Not Accept: Hazardous chemicals—gasoline, pesticides, cleaning fluid,”"
+   },
+   "quantity_limits": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "businesses_accepted": {
+    "answer": "not stated by source",
+    "evidence": ""
+   }
+  }
+ },
+ "GA|Atlanta|Roswell Recycling Center": {
+  "slug": "roswell-recycling-center",
+  "operator": "City of Roswell",
+  "source": "https://www.roswellgov.com/facilities/roswell-recycling-center/",
+  "source_checked": "2026-12-29",
+  "listing_fingerprint": "b01227f54916cbcde9df6f7dcb893fcc9b66ccfbc3555e86d1756d34728b2ba3",
+  "questions": {
+   "residents_only": {
+    "answer": "yes",
+    "evidence": "City of Roswell Recycling Center page (https://www.roswellgov.com/facilities/roswell-recycling-center/, fetched 2026-12-29): “Services are currently limited to City of Roswell residents and businesses only.”"
+   },
+   "id_required": {
+    "answer": "yes",
+    "evidence": "City of Roswell Recycling Center page (https://www.roswellgov.com/facilities/roswell-recycling-center/, fetched 2026-12-29): “A photo ID showing an address within Roswell city limits is required.”"
+   },
+   "appointment_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "fee_charged": {
+    "answer": "yes",
+    "evidence": "City of Roswell Recycling Center page (https://www.roswellgov.com/facilities/roswell-recycling-center/, fetched 2026-12-29): “Paint per gallon: $3.82 each (not accepted from businesses).”"
+   },
+   "tires": {
+    "answer": "yes",
+    "evidence": "City of Roswell Recycling Center page (https://www.roswellgov.com/facilities/roswell-recycling-center/, fetched 2026-12-29): “Tires - off the rim: $2 each”"
+   },
+   "paint": {
+    "answer": "yes",
+    "evidence": "City of Roswell Recycling Center page (https://www.roswellgov.com/facilities/roswell-recycling-center/, fetched 2026-12-29): “The Center will accept paint (fees apply), motor oil, anti-freeze, and cooking oil”"
+   },
+   "e_waste": {
+    "answer": "yes",
+    "evidence": "City of Roswell Recycling Center page (https://www.roswellgov.com/facilities/roswell-recycling-center/, fetched 2026-12-29): “larger items including appliances, tires, batteries, cell phones, printer cartridges, electronics, televisions, motor oil, and antifreeze”"
+   },
+   "batteries": {
+    "answer": "yes",
+    "evidence": "City of Roswell Recycling Center page (https://www.roswellgov.com/facilities/roswell-recycling-center/, fetched 2026-12-29): “larger items including appliances, tires, batteries, cell phones, printer cartridges, electronics, televisions, motor oil, and antifreeze” Single-use alkaline batteries are not accepted: City of Roswell Recycling Center page (https://www.roswellgov.com/facilities/roswell-recycling-center/, fetched 2026-12-29): “single-use alkaline batteries”"
+   },
+   "motor_oil": {
+    "answer": "yes",
+    "evidence": "City of Roswell Recycling Center page (https://www.roswellgov.com/facilities/roswell-recycling-center/, fetched 2026-12-29): “The Center will accept paint (fees apply), motor oil, anti-freeze, and cooking oil”"
+   },
+   "household_chemicals": {
+    "answer": "no",
+    "evidence": "City of Roswell Recycling Center page (https://www.roswellgov.com/facilities/roswell-recycling-center/, fetched 2026-12-29): “What items are not accepted? Chemicals and fuels (also known as Household Hazardous Waste)”"
+   },
+   "quantity_limits": {
+    "answer": "yes",
+    "evidence": "City of Roswell Recycling Center page (https://www.roswellgov.com/facilities/roswell-recycling-center/, fetched 2026-12-29): “may bring a maximum of 2- 5-gallon containers or 10 containers up to 1 gallon per residency, per day”"
+   },
+   "businesses_accepted": {
+    "answer": "yes",
+    "evidence": "City of Roswell Recycling Center page (https://www.roswellgov.com/facilities/roswell-recycling-center/, fetched 2026-12-29): “Roswell businesses may visit the Center Wednesday through Friday during normal operating hours. There is a fee for business use.”"
+   }
+  }
+ },
+ "CO|Denver|Eco-Cycle/City of Boulder Center for Hard-to-Recycle Materials (CHaRM)": {
+  "slug": "eco-cycle-city-of-boulder-center-for-hard-to-recycle-materials-charm",
+  "operator": "Eco-Cycle (nonprofit), with the City of Boulder",
+  "source": "https://ecocycle.org/charm/",
+  "source_checked": "2026-12-29",
+  "listing_fingerprint": "815ad6ce6f4e36886549578379973ecc8de02d9c4e076a764fc48927c1077550",
+  "questions": {
+   "residents_only": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "id_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "appointment_required": {
+    "answer": "no",
+    "evidence": "Eco-Cycle CHaRM page (https://ecocycle.org/charm/, fetched 2026-12-29): “CHaRM does not take appointments, so please feel welcome to visit anytime during business hours.”"
+   },
+   "fee_charged": {
+    "answer": "yes",
+    "evidence": "Eco-Cycle CHaRM page (https://ecocycle.org/charm/, fetched 2026-12-29): “Every walk-up customer or vehicle bringing drop-off materials must pay at minimum a $3 facility-use fee.”"
+   },
+   "tires": {
+    "answer": "no",
+    "evidence": "Automotive tires: Eco-Cycle CHaRM What We Accept page (https://ecocycle.org/services-and-facilities/charm/what-we-accept/, fetched 2026-12-29): “CHaRM is not able to recycle automotive tires or any type of tire aside from those made for bicycles.”"
+   },
+   "paint": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "e_waste": {
+    "answer": "yes",
+    "evidence": "Eco-Cycle CHaRM What We Accept page (https://ecocycle.org/services-and-facilities/charm/what-we-accept/, fetched 2026-12-29): “Includes computer towers (CPUs), laptops, all-in-one computers, tablets, and all kinds of mobile phones.”"
+   },
+   "batteries": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "motor_oil": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "household_chemicals": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "quantity_limits": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "businesses_accepted": {
+    "answer": "yes",
+    "evidence": "Eco-Cycle CHaRM page (https://ecocycle.org/charm/, fetched 2026-12-29): “Bringing materials from your business?” Eco-Cycle CHaRM page (https://ecocycle.org/charm/, fetched 2026-12-29): “Contact us (hauling@ecocycle.org) to learn about special bulk rates for businesses”"
+   }
+  }
+ },
+ "CO|Denver|SustainAbility Hard-To-Recycle Center (Arvada)": {
+  "slug": "sustainability-hard-to-recycle-center-arvada",
+  "operator": "SustainAbility Recycling",
+  "source": "https://www.sustainability-recycling.com/hard-to-recycle",
+  "source_checked": "2026-12-29",
+  "listing_fingerprint": "a7bd2d2ddb56f1f697773bb941b9d2a1ca84c6cfe744edb9fc0c1a458258695b",
+  "questions": {
+   "residents_only": {
+    "answer": "no",
+    "evidence": "SustainAbility drop-off locations page (https://www.sustainability-recycling.com/contact, fetched 2026-12-29): “Arvada Hard-To-Recycle Center: Our drop-off site is open to the public during operating hours.”"
+   },
+   "id_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "appointment_required": {
+    "answer": "no",
+    "evidence": "SustainAbility drop-off locations page (https://www.sustainability-recycling.com/contact, fetched 2026-12-29): “You do not need an appointment to bring materials.”"
+   },
+   "fee_charged": {
+    "answer": "yes",
+    "evidence": "SustainAbility Hard-To-Recycle Center Arvada page (https://www.sustainability-recycling.com/hard-to-recycle, fetched 2026-12-29): “Mixed e-waste: $0.40/lb” SustainAbility Hard-To-Recycle Center Arvada page (https://www.sustainability-recycling.com/hard-to-recycle, fetched 2026-12-29): “$0.50/container handling fee”"
+   },
+   "tires": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "paint": {
+    "answer": "yes",
+    "evidence": "SustainAbility Hard-To-Recycle Center Arvada page (https://www.sustainability-recycling.com/hard-to-recycle, fetched 2026-12-29): “Interior & exterior paints: Latex, acrylic, water-based, alkyd, oil-based, enamel (including textured coatings)”"
+   },
+   "e_waste": {
+    "answer": "yes",
+    "evidence": "SustainAbility Hard-To-Recycle Center Arvada page (https://www.sustainability-recycling.com/hard-to-recycle, fetched 2026-12-29): “### Electronics (e-waste)” SustainAbility Hard-To-Recycle Center Arvada page (https://www.sustainability-recycling.com/hard-to-recycle, fetched 2026-12-29): “Computers, laptops, cell phones, tablets: FREE”"
+   },
+   "batteries": {
+    "answer": "no",
+    "evidence": "SustainAbility Hard-To-Recycle Center Arvada page (https://www.sustainability-recycling.com/hard-to-recycle, fetched 2026-12-29): “Electronics, NO: - Batteries”"
+   },
+   "motor_oil": {
+    "answer": "no",
+    "evidence": "SustainAbility Hard-To-Recycle Center Arvada page (https://www.sustainability-recycling.com/hard-to-recycle, fetched 2026-12-29): “Vegetable oil, NO: - Motor oil”"
+   },
+   "household_chemicals": {
+    "answer": "no",
+    "evidence": "SustainAbility Hard-To-Recycle Center Arvada page (https://www.sustainability-recycling.com/hard-to-recycle, fetched 2026-12-29): “Electronics, NO: - Hazardous waste”"
+   },
+   "quantity_limits": {
+    "answer": "yes",
+    "evidence": "SustainAbility Hard-To-Recycle Center Arvada page (https://www.sustainability-recycling.com/hard-to-recycle, fetched 2026-12-29): “LIMIT: 10 CRT's per customer per day” SustainAbility Hard-To-Recycle Center Arvada page (https://www.sustainability-recycling.com/hard-to-recycle, fetched 2026-12-29): “LIMIT: 30 containers per customer per day”"
+   },
+   "businesses_accepted": {
+    "answer": "not stated by source",
+    "evidence": ""
+   }
+  }
+ },
+ "LA|New Orleans|The Green Project (paint recycling drop-off)": {
+  "slug": "the-green-project-paint-recycling-drop-off",
+  "operator": "The Green Project (nonprofit)",
+  "source": "https://www.thegreenproject.org/paint-recycling",
+  "source_checked": "2026-12-29",
+  "listing_fingerprint": "a435e2faee0b2428b2967340aac7f942416abbec4d3f4fe58ce77ed9c74b46d9",
+  "questions": {
+   "residents_only": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "id_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "appointment_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "fee_charged": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "tires": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "paint": {
+    "answer": "yes",
+    "evidence": "The Green Project Paint Recycling page (https://www.thegreenproject.org/paint-recycling, fetched 2026-12-29): “community members may drop-off usable paint for recycling to The Green Project (2831 Marais St.)” The Green Project Paint Recycling page (https://www.thegreenproject.org/paint-recycling, fetched 2026-12-29): “Paint must be latex or water-based.”"
+   },
+   "e_waste": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "batteries": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "motor_oil": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "household_chemicals": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "quantity_limits": {
+    "answer": "yes",
+    "evidence": "The Green Project Paint Recycling page (https://www.thegreenproject.org/paint-recycling, fetched 2026-12-29): “Limit to 10 gallons per drop-off, per household or businesses.”"
+   },
+   "businesses_accepted": {
+    "answer": "yes",
+    "evidence": "The Green Project Paint Recycling page (https://www.thegreenproject.org/paint-recycling, fetched 2026-12-29): “Limit to 10 gallons per drop-off, per household or businesses.”"
+   }
+  }
  }
 }

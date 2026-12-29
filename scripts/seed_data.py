@@ -1881,6 +1881,47 @@ add("Indianapolis",
     "Electronics, basically anything with a cord: computers, laptops, monitors, TVs (CRT, flatscreen, projection), printers, scanners, fax machines, cell phones, game systems, VCRs/DVD players, copiers, toner cartridges and more; refrigerators, freezers, air conditioners and dehumidifiers; metals, residential Styrofoam (limited quantities), cardboard and paper, plastic bottles, jugs and tubs, metal cans, glass jars. Not accepted: paint or other household hazardous waste, smoke detectors, items contaminated with chemicals, food waste or trash",
     "Free except TVs and monitors (requested donation $25) and refrigerant-bearing devices such as refrigerators, freezers, air conditioners and dehumidifiers (requested donation $20)",
     "RecycleForce, a nonprofit electronics recycler (Indiana E-Waste Registered Recycler). The City of Indianapolis ToxDrop page (https://www.indy.gov/activity/hazardous-waste-dropoff-sites) says residents can also drop off electronics directly at RecycleForce's facility during its normal hours. Drop-off at the southwest corner of the building; honk and an employee will help unload. 317.532.1367",D25))
+# --- Dec 29 2026 pass additions (each verified against cited official government or operator source on 2026-12-29) ---
+D29B="2026-12-29"
+add("Atlanta",
+  F("Keep North Fulton Beautiful Recycling Center (Sandy Springs)","470 Morgan Falls Road, Sandy Springs, GA 30350",
+    "Mon, Tue, Thu, Fri & Sat 9am–5pm; closed Wed (processing day) and Sun; closed New Year's Day, Memorial Day, Independence Day, Labor Day, Thanksgiving and Christmas; closed when Fulton County Schools are closed",
+    "https://keepnorthfultonbeautiful.org/what-we-do-%26-dont-accept",
+    "Electronics: cell phones, laptops, tablets, miscellaneous electronics, electronic appliances, computer accessories, printer cartridges, VHS/CDs; TVs and monitors (fee); batteries: single-use alkaline, car batteries and vapes, power tool batteries (fee); fluorescent bulbs (fee); paint (fee); car tires (fee); refrigerant appliances such as window AC units, dehumidifiers, refrigerators and freezers (fee); scrap metal, cardboard, glass bottles and jars, paper, plastics #1, #2 and #5, cooking fats, oils and grease. Not accepted: hazardous chemicals (gasoline, pesticides, cleaning fluid), aerosol cans, Styrofoam, mattresses, yard waste",
+    "Recyclables and most electronics free to drop off. Fees: CRT TVs $30; LCD TVs 60 in. and up $25, under 60 in. $15; computer monitors $5; printers $5 tabletop, $20 floor model; single-use alkaline, car batteries and vapes 10 cents each or $2 per lb; power tool batteries $3 each; paint $25 per 5-gallon bucket, $5 per 1-gallon can, $2 for quarts, pints and spray cans; car tires $7 each; refrigerant recovery $30 per unit",
+    "Keep North Fulton Beautiful, the Keep America Beautiful affiliate that runs the Sandy Springs recycling center; the City of Sandy Springs says it partners with Keep North Fulton Beautiful for recycling services, including electronics recycling (https://www.sandyspringsga.gov/garbage-recycling/). Pay at the office window before dropping off fee items. Hours, address and closures: https://keepnorthfultonbeautiful.org/contact-us. (470) 990-9906",
+    checked=D29B),
+  F("Roswell Recycling Center","11570 Maxwell Road, Alpharetta, GA 30009",
+    "Tue–Sat 8:30am–5pm; closed Sun, Mon and holidays",
+    "https://www.roswellgov.com/facilities/roswell-recycling-center/",
+    "Plastic, paper, metal and glass; appliances, tires, batteries, cell phones, printer cartridges, electronics, televisions, motor oil and antifreeze; paint (fees apply). Not accepted: chemicals and fuels (household hazardous waste), single-use alkaline batteries, mattresses and box springs, rear projection or wood console televisions, porcelain, wood or other construction debris, spray paint cans",
+    "Residential fees: paint $3.82 per gallon; tires $2 each off the rim, $5 each on the rim; televisions (flat screen or CRT) $5 each; computer (flat screen or CRT) $5 each; fluorescent bulbs $1 each; appliances containing refrigerant/Freon $25 each. Business fees differ. Cash, check, credit or debit",
+    "City of Roswell facility. Services are currently limited to City of Roswell residents and businesses only; a photo ID showing an address within Roswell city limits is required. Roswell businesses may visit Wednesday through Friday; there is a fee for business use. Paint: maximum of 2 five-gallon containers or 10 containers up to 1 gallon per residency per day, liquid latex and/or oil-based paint in original labeled containers. (770) 442-8822",
+    checked=D29B))
+add("Denver",
+  F("Eco-Cycle/City of Boulder Center for Hard-to-Recycle Materials (CHaRM)","6400 Arapahoe Rd., Boulder, CO 80303",
+    "Mon–Sat 9am–5pm; closed Sun. Holiday hours: closed Fri Dec 25, Sat Dec 26, Fri Jan 1 and Sat Jan 2; closes early at 1pm on Thu Dec 31 and at 4pm on Fri Jan 8",
+    "https://ecocycle.org/charm/",
+    "Hard-to-recycle materials including electronics: computers, mobile phones and tablets; displays, monitors and TVs; printers and miscellaneous electronics; small plastic appliances; cables and wire; printer cartridges; plus scrap metal, refrigerant appliances, smoke detectors, fire extinguishers, mattresses, rigid white foam, plastic bags and film, and more. Not accepted: automotive tires (only bicycle tires or tubes)",
+    "$3 facility fee per vehicle or walk-up customer (waived for customers arriving by bicycle), rising to $4 per vehicle on January 4, 2027; some materials have additional item fees, e.g. displays, monitors, TVs, printers and miscellaneous electronics. Computers, mobile phones and tablets have no item fee. Fee chart: https://ecocycle.org/services-and-facilities/charm/what-we-accept/",
+    "Eco-Cycle nonprofit facility co-located with Resource Central on Recycle Row. CHaRM does not take appointments; visit anytime during business hours. Businesses can contact hauling@ecocycle.org about bulk rates and business accounts. (303) 444-6634",
+    checked=D29B),
+  F("SustainAbility Hard-To-Recycle Center (Arvada)","6340 W 56th Ave, Arvada, CO 80002",
+    "Mon–Thu 9am–4pm; Fri–Sat 9am–3pm; Sun closed. Closed Dec 25, Dec 26 and Jan 1, 2027; may close in inclement weather, call ahead",
+    "https://www.sustainability-recycling.com/hard-to-recycle",
+    "Electronics (mixed electronics, flat screen TVs and monitors, CRT screens and monitors; limit 10 CRTs per customer per day); paint (interior and exterior latex, acrylic, oil-based, enamel, stains, primers, varnishes and similar; limit 30 containers per customer per day); mattresses and box springs; ink and toner; CDs, DVDs, VHS and cassette tapes; compost and vegetable oil (Arvada only). Not accepted: batteries, light bulbs, oil, gas, hazardous waste, broken CRT screens; paint thinners, solvents, aerosol paints, auto and marine paints",
+    "Computers, laptops, cell phones and tablets free; mixed e-waste $0.40/lb; screens $0.59/lb; paint $0.50 per container handling fee; mattresses $30 each. The page also notes \"no fee after $2 entrance fee\". Payment at drop-off: cash, checks and credit cards",
+    "SustainAbility Recycling operator site, open to the public during operating hours; no appointment needed. The City of Arvada says it partners with SustainAbility for hard-to-recycle items (https://www.arvadaco.gov/716). Hours, address and closures: https://www.sustainability-recycling.com/contact. 303.425.9226",
+    checked=D29B))
+add("New Orleans",
+  F("The Green Project (paint recycling drop-off)","2831 Marais Street, New Orleans, LA 70117",
+    "Paint drop-off Thu–Sat 11am–5pm, via the double doors on Press St. by the marble yard",
+    "https://www.thegreenproject.org/paint-recycling",
+    "Usable latex and water-based paint for recycling. Not accepted: oil-based paints, stains or spray paint; paint that is hardened, dried out or not usable; cans less than 1/3 full",
+    "Limit 10 gallons per drop-off per household or business; households or businesses dropping off 11 or more gallons may make a $1 donation for every additional gallon",
+    "The Green Project, a nonprofit in the St. Roch neighborhood. Paint must be in its original container with a readable label and in usable condition. (504) 945-0240",
+    checked=D29B))
+
 # Stable facility URLs and reviewed answers live in a separate source-backed seed file.
 # A changed listing invalidates old answers instead of silently carrying them forward.
 import hashlib, re

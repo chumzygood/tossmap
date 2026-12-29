@@ -63,6 +63,11 @@ def crumbs(items):
 # Hand-written titles/metas for pages that get Search Console impressions (Nov 24 review). Every claim is checked against the listing data;
 # keep titles near 60 chars and metas near 155. Pages not listed here use the generated templates.
 SEO_OVERRIDE={
+ "/co/denver/eco-cycle-city-of-boulder-center-for-hard-to-recycle-materials-charm/":("Eco-Cycle CHaRM Boulder: hard-to-recycle & electronics drop-off",
+   "Eco-Cycle/City of Boulder CHaRM, 6400 Arapahoe Rd, Boulder: electronics and hard-to-recycle drop-off, Mon-Sat 9am-5pm, no appointment, $3 facility fee."),
+ # Dec 29 2026: Maricopa County Tire Collection Site ranks position 1 for "tire disposal phoenix" and "tires disposal near me" (Dec 1-28, 0 clicks).
+ "/az/phoenix/maricopa-county-tire-collection-site-mesa/":("Tire disposal Phoenix: Maricopa County Tire Collection Site, Mesa",
+   "Tire disposal in the Phoenix area: Maricopa County Tire Collection Site, 11400 E. Pecos Rd, Mesa. Mon-Sat 6am-3:30pm; program tires no charge if requirements are met."),
  # Dec 5 2026: shorten the four longest facility titles (69-70 characters) to under 60.
  # Dec 18 2026 weekly SEO pass: shorten the longest titles (69-70 characters) to 65 or fewer.
  "/":("TossMap: where to dump paint, hazardous waste, e-waste & tires",
@@ -75,7 +80,7 @@ SEO_OVERRIDE={
  "/paint/":("Old paint disposal near me: 189 official drop-off sites | TossMap",
    "Where to dispose of old paint near you: 189 official drop-off sites in 51 US metros. Some take only oil-based paint; each listing says what it accepts."),
  "/ga/atlanta/":("Atlanta recycling & drop-off centers for paint, e-waste & tires",
-   "4 official drop-off sites in Atlanta, GA, including CHaRM and Cobb County Transfer Station, for paint, electronics, tires and batteries, with source links."),
+   "6 official drop-off sites in the Atlanta, GA area, including CHaRM, Sandy Springs and Roswell, for paint, electronics, tires and batteries, with hours and fees."),
  # Dec 25 2026 CTR pass: next highest-impression zero-click pages (Nov 26-Dec 24), skipping /batteries/, /paint/ and /ga/atlanta/.
  # Off-topic queries (SF6 on San Diego, HI-5 on Hawaii, WM Denver East, Poway/San Marcos/Carlsbad) are not used in titles.
  "/ca/san-diego/":("San Diego e-waste drop-off & TV recycling | TossMap",
@@ -83,7 +88,7 @@ SEO_OVERRIDE={
  "/ca/":("California recycling & e-waste drop-off sites | TossMap",
    "30 official drop-off sites in 7 California metros, including Los Angeles, San Diego and San Francisco, for e-waste, paint, tires and hazardous waste."),
  "/co/denver/":("Denver recycling & paint disposal drop-off sites | TossMap",
-   "7 official Denver drop-off sites, including Cherry Creek Recycling, for paint disposal, recycling, electronics, tires and hazardous waste, with source links."),
+   "9 official Denver-area drop-off sites, including Cherry Creek, Boulder and Arvada, for paint disposal, recycling, electronics, tires and hazardous waste, with hours and fees."),
  "/co/":("Colorado waste & recycling drop-off sites | TossMap",
    "Colorado waste drop-off: 7 official sites in the Denver metro for paint, electronics, tires, batteries, motor oil and household chemicals, with source links."),
  "/hi/":("Hawaii recycling on Oahu: Waipahu & Kapahulu | TossMap",
@@ -1155,6 +1160,62 @@ def and_list(xs): return ", ".join(xs[:-1])+" and "+xs[-1] if len(xs)>1 else "".
 def fac_link_text(f):
     names=[MAT_SHORT[s] for s,_,_ in mats(f)]
     return e(f["name"])+(f" — {e(and_list(names))}" if names else "")
+# Dec 29 2026 metro guide sections for /ga/atlanta/ and /co/denver/. Every cell is copied from that
+# facility's own listing fields or its source-backed question answers in data/facilities.json.
+METRO_GUIDE_INTRO={
+ ("GA","Atlanta"):"Atlanta recycling and drop-off centers compared: the City of Atlanta says it has no household hazardous waste collection program and points residents to CHaRM (atlantaga.gov). The sites below are the permanent drop-offs listed for the Atlanta area, with who can use each one, whether an appointment is needed, and what it costs.",
+ ("CO","Denver"):"Denver recycling and paint disposal drop-off sites compared. Denver's own household hazardous waste program is at-your-door pickup, so drop-off happens at county and operator sites around the metro. The table shows who each site serves, whether an appointment is needed, and the fees each source lists.",
+}
+def _qa(f,key): return (f["questions"].get(key) or {}).get("answer","not stated by source")
+def _who(f):
+    a=_qa(f,"residents_only")
+    return {"yes":"Residents only","no":"Not limited to residents"}.get(a,"Not stated by source")
+def _appt(f):
+    a=_qa(f,"appointment_required")
+    return {"yes":"Yes","no":"No"}.get(a,"Not stated by source")
+def _mat(f,key):
+    return {"yes":"Yes","no":"No"}.get(_qa(f,key),"Not stated")
+def _short(s,n=230):
+    s=(s or "").strip()
+    if not s: return "Not listed; check source"
+    if len(s)<=n: return s
+    cut=s[:n].rsplit(" ",1)[0].rstrip(";,.")
+    return cut+"…"
+def metro_guide(m):
+    intro=METRO_GUIDE_INTRO.get((m["st"],m["city"]))
+    if not intro: return ""
+    fs=m["facilities"]
+    rows=""
+    for f in fs:
+        rows+=(f'<tr><td><a href="{fpath(f,m)}">{e(f["name"])}</a><br><span class="meta">{e(f["address"])}</span></td>'
+               f'<td>{e(f["hours"])}</td><td>{e(_who(f))}</td><td>{e(_appt(f))}</td><td>{e(_short(f["fees"]))}</td>'
+               f'<td>{_mat(f,"paint")}</td><td>{_mat(f,"e_waste")}</td><td>{_mat(f,"tires")}</td></tr>')
+    table=('<div style="overflow-x:auto"><table class="questions"><caption>Drop-off sites in the '+e(m["city"])+' area: eligibility, appointments, fees and materials</caption>'
+           '<thead><tr><th scope="col">Site</th><th scope="col">Hours</th><th scope="col">Who can use it</th><th scope="col">Appointment</th><th scope="col">Fees</th>'
+           '<th scope="col">Paint</th><th scope="col">Electronics</th><th scope="col">Tires</th></tr></thead><tbody>'+rows+'</tbody></table></div>'
+           '<p class="meta">“Yes” and “No” come from each listing’s source-backed answers. “Not stated” means the listing’s source does not say; it does not mean no. Fees are shortened here; each facility page and its official source has the full fee text.</p>')
+    mats_html=""
+    for key,label,hub in [("paint","paint","paint"),("e_waste","electronics","e-waste"),("tires","tires","tires"),("batteries","batteries","batteries"),("motor_oil","motor oil","motor-oil"),("household_chemicals","household chemicals","household-chemicals")]:
+        yes=[f for f in fs if _qa(f,key)=="yes"]
+        if not yes: continue
+        mats_html+=(f'<h3>{e({"tires":"Tire"}.get(key,label[0].upper()+label[1:]))} drop-off in {e(m["city"])}</h3><ul>'
+                    +"".join(f'<li><a href="{fpath(f,m)}">{e(f["name"])}</a> ({e(f["address"])}): {e(f["hours"])}</li>' for f in yes)
+                    +f'</ul><p class="meta">More places: <a href="/{hub}/">{e(label)} drop-off sites by city</a>.</p>')
+    appt_yes=[f for f in fs if _qa(f,"appointment_required")=="yes"]
+    appt_no=[f for f in fs if _qa(f,"appointment_required")=="no"]
+    appt=""
+    if appt_yes or appt_no:
+        appt='<h3>Appointments</h3><ul>'
+        if appt_yes: appt+='<li>Appointment or reservation required: '+", ".join(f'<a href="{fpath(f,m)}">{e(f["name"])}</a>' for f in appt_yes)+'.</li>'
+        if appt_no: appt+='<li>No appointment needed, per the source: '+", ".join(f'<a href="{fpath(f,m)}">{e(f["name"])}</a>' for f in appt_no)+'.</li>'
+        appt+='</ul>'
+    res_yes=[f for f in fs if _qa(f,"residents_only")=="yes"]
+    res=""
+    if res_yes:
+        res='<h3>Residency rules</h3><ul>'+"".join(f'<li><a href="{fpath(f,m)}">{e(f["name"])}</a>: {e(_short(f["notes"],260))}</li>' for f in res_yes)+'</ul>'
+    return (f'<section class="card" id="compare"><h2>{e(m["city"])} drop-off sites compared</h2><p>{e(intro)}</p>{table}{appt}{res}'
+            f'<h3>Where to take each material</h3>{mats_html}</section>')
+
 # Weekend quick list on larger city pages, derived only from each listing's own hours text ("closed Sun" segments ignored).
 WKND=re.compile(r"(?i)\b(Sat|Sun)(urday|day)?s?\b|\bdaily\b|\b(7|seven) days\b")
 def weekend_block(m):
@@ -1186,6 +1247,7 @@ for (sn,st),ms in sorted(states.items()):
         h1=H1_OVERRIDE.get(cp,h1)
         body=(vis+f'<h1>{e(h1)}</h1>'+city_direct_answer(m, have)+freshness_html(fs)+note+city_striking_links(m)+ans_html
               +"".join(fac(f,m) for f in fs)+("<p>No permanent drop-off site listed yet. See the note above for event-based or alternate official options, and check back after the next source review.</p>" if not fs else "")
+              +metro_guide(m)
               +weekend_block(m)
               +(('<h2>By material</h2>'+"".join(f'<h3><a href="/{s}/">{e(n)} drop-off</a></h3><ul>'+"".join(f'<li><a href="{fpath(f,m)}">{e(f["name"])}</a></li>' for f in m["facilities"] if any(x[0]==s for x in mats(f)))+"</ul>" for s,n in have)) if have else "")
               +f'<p class="meta">Run a local site? <a href="/embed/">Embed this list for free</a>.</p>'+(f'<h2>Other cities in {e(sn)}</h2><ul>'+"".join(f'<li><a href="{cpath(o)}">{e(o["city"])}</a></li>' for o in nearby)+"</ul>" if nearby else "")

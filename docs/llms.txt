@@ -1,8 +1,8 @@
 # TossMap
 
-> Every TossMap listing is verified against an official government or facility-operator source. Each of the 332 sites includes that source link and a last-checked date. The data is unique because it is a source-backed, dated record — not an unverified aggregate. TossMap does not operate the listed facilities.
+> Every TossMap listing is verified against an official government or facility-operator source. Each of the 337 sites includes that source link and a last-checked date. The data is unique because it is a source-backed, dated record — not an unverified aggregate. TossMap does not operate the listed facilities.
 
-TossMap lists 332 drop-off sites across 54 US metro areas in 31 states. Listings include accepted materials, addresses, hours, fees and eligibility notes when the official source provides them. Rules and hours can change. Confirm with the linked operator before driving; a listing does not guarantee acceptance, availability or free service. Do not treat household waste listings as permission to bring commercial waste.
+TossMap lists 337 drop-off sites across 54 US metro areas in 31 states. Listings include accepted materials, addresses, hours, fees and eligibility notes when the official source provides them. Rules and hours can change. Confirm with the linked operator before driving; a listing does not guarantee acceptance, availability or free service. Do not treat household waste listings as permission to bring commercial waste.
 
 A complete plain-text dump of every listing is in [llms-full.txt](https://tossmap.com/llms-full.txt).
 API for agents: https://api.tossmap.com/llms.txt — paid per call in USDC via x402; free coverage checks and 3 free searches/day. After that, searches cost $0.01, facility records $0.005, and the full dataset snapshot $2. A one-city snapshot costs $0.25 at GET https://api.tossmap.com/v1/snapshot/{metro} and returns every listing for one metro. Metro slugs are listed at https://api.tossmap.com/v1/coverage.
@@ -10,11 +10,11 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 
 ## Find a drop-off
 - [Cities and materials](https://tossmap.com/): directory index
-- [Paint](https://tossmap.com/paint/): 189 official listings in 51 metro areas
-- [Electronics (e-waste)](https://tossmap.com/e-waste/): 209 official listings in 49 metro areas
-- [Tires](https://tossmap.com/tires/): 178 official listings in 45 metro areas
-- [Batteries](https://tossmap.com/batteries/): 209 official listings in 54 metro areas
-- [Motor oil](https://tossmap.com/motor-oil/): 170 official listings in 47 metro areas
+- [Paint](https://tossmap.com/paint/): 193 official listings in 52 metro areas
+- [Electronics (e-waste)](https://tossmap.com/e-waste/): 213 official listings in 49 metro areas
+- [Tires](https://tossmap.com/tires/): 180 official listings in 45 metro areas
+- [Batteries](https://tossmap.com/batteries/): 211 official listings in 54 metro areas
+- [Motor oil](https://tossmap.com/motor-oil/): 171 official listings in 47 metro areas
 - [Household chemicals](https://tossmap.com/household-chemicals/): 171 official listings in 49 metro areas
 
 ## Cities
@@ -82,6 +82,8 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 - [Seminole Road Landfill (tires) — Atlanta, GA](https://tossmap.com/ga/atlanta/seminole-road-landfill-dekalb-county/)
 - [Cobb County Transfer Station (tires & electronics) — Atlanta, GA](https://tossmap.com/ga/atlanta/cobb-county-transfer-station/)
 - [CHaRM DeKalb – Center for Hard to Recycle Materials — Atlanta, GA](https://tossmap.com/ga/atlanta/charm-dekalb/)
+- [Keep North Fulton Beautiful Recycling Center (Sandy Springs) — Atlanta, GA](https://tossmap.com/ga/atlanta/keep-north-fulton-beautiful-recycling-center-sandy-springs/)
+- [Roswell Recycling Center — Atlanta, GA](https://tossmap.com/ga/atlanta/roswell-recycling-center/)
 - [Recycle & Reuse Drop-off Center — Austin, TX](https://tossmap.com/tx/austin/recycle-reuse-drop-off-center/)
 - [Round Rock Recycling Center HHW Drop-Off (Deepwood) — Austin, TX](https://tossmap.com/tx/austin/round-rock-recycling-center-hhw-drop-off/)
 - [Hutto Recycling Center (Williamson County) — Austin, TX](https://tossmap.com/tx/austin/hutto-recycling-center-williamson-county/)
@@ -166,6 +168,8 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 - [Veolia Colorado Household Hazardous Waste Recycling Center (Henderson) — Denver, CO](https://tossmap.com/co/denver/veolia-colorado-hhw-recycling-center-henderson/)
 - [Boulder County Hazardous Materials Management Facility (HMMF) — Denver, CO](https://tossmap.com/co/denver/boulder-county-hazardous-materials-management-facility/)
 - [Denver Arapahoe Disposal Site (DADS) recycling drop-off (tires & e-waste) — Denver, CO](https://tossmap.com/co/denver/dads-recycling-drop-off-tires-e-waste/)
+- [Eco-Cycle/City of Boulder Center for Hard-to-Recycle Materials (CHaRM) — Denver, CO](https://tossmap.com/co/denver/eco-cycle-city-of-boulder-center-for-hard-to-recycle-materials-charm/)
+- [SustainAbility Hard-To-Recycle Center (Arvada) — Denver, CO](https://tossmap.com/co/denver/sustainability-hard-to-recycle-center-arvada/)
 - [ERG Environmental Services (Wayne County HHW) — Detroit, MI](https://tossmap.com/mi/detroit/erg-environmental-services-wayne-county-hhw/)
 - [SOCRRA Recycling Drop-off Center (HHW & electronics) — Detroit, MI](https://tossmap.com/mi/detroit/socrra-recycling-drop-off-center-troy/)
 - [Detroit DPW Southfield Yard (bulk, yard waste & tires) — Detroit, MI](https://tossmap.com/mi/detroit/detroit-dpw-southfield-yard/)
@@ -272,6 +276,7 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 - [Kenner Drop-Off Site for Bulk Waste — New Orleans, LA](https://tossmap.com/la/new-orleans/kenner-drop-off-site-for-bulk-waste/)
 - [St. Bernard Parish Paris Road Dump Site — New Orleans, LA](https://tossmap.com/la/new-orleans/st-bernard-parish-paris-road-dump-site/)
 - [St. Bernard Parish E.J. Gore Pump Station Dump Site — New Orleans, LA](https://tossmap.com/la/new-orleans/st-bernard-parish-ej-gore-pump-station-dump-site/)
+- [The Green Project (paint recycling drop-off) — New Orleans, LA](https://tossmap.com/la/new-orleans/the-green-project-paint-recycling-drop-off/)
 - [DSNY Special Waste Drop-Off – Bronx — New York, NY](https://tossmap.com/ny/new-york/dsny-special-waste-drop-off-bronx/)
 - [DSNY Special Waste Drop-Off – Brooklyn — New York, NY](https://tossmap.com/ny/new-york/dsny-special-waste-drop-off-brooklyn/)
 - [DSNY Special Waste Drop-Off – Manhattan — New York, NY](https://tossmap.com/ny/new-york/dsny-special-waste-drop-off-manhattan/)
