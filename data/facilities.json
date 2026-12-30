@@ -6619,6 +6619,70 @@
     "operator": "Metro Nashville Department of Waste Services",
     "source_notice": "",
     "questions_reviewed": "2026-12-16"
+   },
+   {
+    "name": "Grassland Convenience Center (Williamson County)",
+    "address": "1495 Sneed Road, Franklin, TN 37069",
+    "hours": "Mon–Fri 9am–5pm; Sat–Sun 7am–3pm (closed listed county holidays)",
+    "accepts": "E-waste collection site (will not accept flatscreen TVs at this time); residential used motor oil and used cooking oil; residential metal, cans, aluminum, plastic bottles/jugs (no plastic bags), glass, writing/printing paper, cardboard; residential household garbage, brush (3 ft or less) and residential C&D waste; Spring Back mattress collection; attended Goodwill Donation Express Center",
+    "fees": "Free for Williamson County residents",
+    "notes": "Williamson County residents only; all drivers must have a valid physical driver's license to enter. No commercial waste or rental property waste. Tennessee Tarp Law applies. (615) 371-1697",
+    "source": "https://www.williamsoncounty-tn.gov/1846/Convenience-Centers",
+    "checked": "2026-12-30",
+    "slug": "grassland-convenience-center-williamson-county",
+    "questions": {
+     "residents_only": {
+      "answer": "yes",
+      "evidence": "Williamson County Convenience Centers (https://www.williamsoncounty-tn.gov/1846/Convenience-Centers, fetched 2026-12-30): “All convenience and drop-off centers are for Williamson County resident use only.”"
+     },
+     "id_required": {
+      "answer": "yes",
+      "evidence": "Williamson County Convenience Centers (https://www.williamsoncounty-tn.gov/1846/Convenience-Centers, fetched 2026-12-30): “All drivers must have a valid physical drivers license in their possession to enter any Solid Waste property.”"
+     },
+     "appointment_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "fee_charged": {
+      "answer": "no",
+      "evidence": "Williamson County Convenience Centers (https://www.williamsoncounty-tn.gov/1846/Convenience-Centers, fetched 2026-12-30): “Williamson County Residents can continue to use the Convenience Centers at no charge.”"
+     },
+     "tires": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "paint": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "e_waste": {
+      "answer": "yes",
+      "evidence": "Williamson County Convenience Centers (https://www.williamsoncounty-tn.gov/1846/Convenience-Centers, fetched 2026-12-30): Grassland Convenience Center — “eWaste Collection Site (will not accept flatscreen TVs at this time)”."
+     },
+     "batteries": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "motor_oil": {
+      "answer": "yes",
+      "evidence": "Williamson County Convenience Centers (https://www.williamsoncounty-tn.gov/1846/Convenience-Centers, fetched 2026-12-30): Grassland Convenience Center — “Accepts for recycling: … Residential Used Motor Oil; and Residential Used Cooking Oil.”"
+     },
+     "household_chemicals": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "quantity_limits": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "businesses_accepted": {
+      "answer": "no",
+      "evidence": "Williamson County Convenience Centers (https://www.williamsoncounty-tn.gov/1846/Convenience-Centers, fetched 2026-12-30): “NO COMMERCIAL recycling or waste will be accepted at any convenience center location.”"
+     }
+    },
+    "operator": "Williamson County Solid Waste",
+    "source_notice": "",
+    "questions_reviewed": "2026-12-30"
    }
   ],
   "note": ""
@@ -13395,6 +13459,134 @@
     "operator": "City of Detroit Department of Public Works – Solid Waste Division",
     "source_notice": "",
     "questions_reviewed": "2026-12-13"
+   },
+   {
+    "name": "Detroit DPW Davison Yard (bulk, yard waste & tires)",
+    "address": "7901 W. Davison, Detroit, MI",
+    "hours": "Mon–Sat; Apr 1–Oct 31 8am–6pm, Nov 1–Mar 31 8am–4pm",
+    "accepts": "Bulk waste (up to 1,000 lb or 1 cu yd per person per day), yard waste, and up to 4 tires without rims. Not accepted: household garbage, remodeling/construction/demolition debris, building materials, chemicals/containers, car or truck parts, fuel tanks, tires with rims, more than 4 tires, tree logs over 8 in. diameter or 8 ft long",
+    "fees": "Free for Detroit residents",
+    "notes": "Detroit residents with proper ID; no commercial vehicles or construction debris. (313) 876-0004",
+    "source": "https://detroitmi.gov/departments/department-public-works/refuse-collection/bulk-yard-waste/free-citizen-bulk-drop-centers",
+    "checked": "2026-12-30",
+    "slug": "detroit-dpw-davison-yard",
+    "questions": {
+     "residents_only": {
+      "answer": "yes",
+      "evidence": "City of Detroit Free Citizen Bulk Drop Off Centers (https://detroitmi.gov/departments/department-public-works/refuse-collection/bulk-yard-waste/free-citizen-bulk-drop-centers, fetched 2026-12-30): “Detroit residents with proper ID may use DPW drop-off centers”"
+     },
+     "id_required": {
+      "answer": "yes",
+      "evidence": "City of Detroit Free Citizen Bulk Drop Off Centers (https://detroitmi.gov/departments/department-public-works/refuse-collection/bulk-yard-waste/free-citizen-bulk-drop-centers, fetched 2026-12-30): “Detroit residents with proper ID may use DPW drop-off centers”"
+     },
+     "appointment_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "fee_charged": {
+      "answer": "no",
+      "evidence": "City of Detroit Free Citizen Bulk Drop Off Centers (https://detroitmi.gov/departments/department-public-works/refuse-collection/bulk-yard-waste/free-citizen-bulk-drop-centers, fetched 2026-12-30): “Free Citizen Bulk Drop Off Centers”"
+     },
+     "tires": {
+      "answer": "yes",
+      "evidence": "City of Detroit Free Citizen Bulk Drop Off Centers (https://detroitmi.gov/departments/department-public-works/refuse-collection/bulk-yard-waste/free-citizen-bulk-drop-centers, fetched 2026-12-30): We do not accept “Tires with Rims” or “More than 4 Tires” (up to 4 tires without rims accepted)."
+     },
+     "paint": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "e_waste": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "batteries": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "motor_oil": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "household_chemicals": {
+      "answer": "no",
+      "evidence": "City of Detroit Free Citizen Bulk Drop Off Centers (https://detroitmi.gov/departments/department-public-works/refuse-collection/bulk-yard-waste/free-citizen-bulk-drop-centers, fetched 2026-12-30): We do not accept “Chemicals/Containers”."
+     },
+     "quantity_limits": {
+      "answer": "yes",
+      "evidence": "City of Detroit Free Citizen Bulk Drop Off Centers (https://detroitmi.gov/departments/department-public-works/refuse-collection/bulk-yard-waste/free-citizen-bulk-drop-centers, fetched 2026-12-30): “up to 1,000 pounds or 1 cubic yard (with a limit of 1,000 pounds of bulk per person per day)” and no “More than 4 Tires”."
+     },
+     "businesses_accepted": {
+      "answer": "no",
+      "evidence": "City of Detroit Free Citizen Bulk Drop Off Centers (https://detroitmi.gov/departments/department-public-works/refuse-collection/bulk-yard-waste/free-citizen-bulk-drop-centers, fetched 2026-12-30): “No construction debris or commercial vehicles accepted at Citizen Drop-Off Centers.”"
+     }
+    },
+    "operator": "City of Detroit Department of Public Works",
+    "source_notice": "",
+    "questions_reviewed": "2026-12-30"
+   },
+   {
+    "name": "Washtenaw County HHW Center (Salem Township / Northville)",
+    "address": "10843 Five Mile Road, Northville, MI 48168",
+    "hours": "Tue–Thu by appointment only",
+    "accepts": "Liquid latex paint, oil-based paint (liquid or dry), paint thinners, stains and varnishes; motor oil, antifreeze, gasoline and other automotive fluids; household, lithium and automotive (lead-acid) batteries; CFL/LED/fluorescent bulbs up to 4 ft; aerosols, flammables, cleaning/pool/photo chemicals, compressed gases (up to 20 lb: propane, butane, CO2, MAPP, refrigerants), cooking oil, fire extinguishers, mercury devices, medical sharps, smoke/CO detectors, handheld devices with built-in batteries (cell phones, tablets, MP3 players), and pesticides. Not accepted: tires, TVs, laptops, monitors, printers, cords/wires, appliances, medications, construction waste, trash, recyclables",
+    "fees": "",
+    "notes": "Serves Washtenaw County, Northville Township, and City of Northville residents (pesticides accepted from any Michigan resident or business under MDARD Clean Sweep). Limit 50 gallons per load; no commercial waste other than Clean Sweep pesticides. 734-222-3950",
+    "source": "https://www.washtenaw.org/287",
+    "checked": "2026-12-30",
+    "slug": "washtenaw-county-hhw-center-northville",
+    "questions": {
+     "residents_only": {
+      "answer": "yes",
+      "evidence": "Washtenaw County Household Hazardous Waste Disposal (https://www.washtenaw.org/287, fetched 2026-12-30): “To use this service, you must: 1. Be a Washtenaw County, Northville Township, or City of Northville resident” (pesticides are accepted regardless of residency or use)."
+     },
+     "id_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "appointment_required": {
+      "answer": "yes",
+      "evidence": "Washtenaw County Household Hazardous Waste Disposal (https://www.washtenaw.org/287, fetched 2026-12-30): “Appointments are required.” / “Tuesday through Thursday — By appointment only.”"
+     },
+     "fee_charged": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "tires": {
+      "answer": "no",
+      "evidence": "Washtenaw County Household Hazardous Waste Disposal (https://www.washtenaw.org/287, fetched 2026-12-30): Unaccepted Items List includes “Tires”."
+     },
+     "paint": {
+      "answer": "yes",
+      "evidence": "Washtenaw County Household Hazardous Waste Disposal (https://www.washtenaw.org/287, fetched 2026-12-30): “Latex Paint: Only latex paint that is still liquid is accepted.” and “Oil Paint: Accepted liquid or dry… Paint Thinners, Removers, Strippers, Solvents, Stains, and Varnishes”."
+     },
+     "e_waste": {
+      "answer": "no",
+      "evidence": "Washtenaw County Household Hazardous Waste Disposal (https://www.washtenaw.org/287, fetched 2026-12-30): Unaccepted Items List includes “Electronic Waste — TVs, Laptops, Monitors, Printers, Cords and Wires” (only handheld devices with built-in batteries such as cell phones, tablets and MP3 players are accepted)."
+     },
+     "batteries": {
+      "answer": "yes",
+      "evidence": "Washtenaw County Household Hazardous Waste Disposal (https://www.washtenaw.org/287, fetched 2026-12-30): Accepted Items includes “Batteries: Automotive (Lead Acid) Batteries, Household Batteries, Lithium Batteries”."
+     },
+     "motor_oil": {
+      "answer": "yes",
+      "evidence": "Washtenaw County Household Hazardous Waste Disposal (https://www.washtenaw.org/287, fetched 2026-12-30): Accepted Items includes “Automotive Fluids: Antifreeze, Brake or power steering fluid, Diesel fuel, Gasoline, Motor oil, Transmission fluid”."
+     },
+     "household_chemicals": {
+      "answer": "yes",
+      "evidence": "Washtenaw County Household Hazardous Waste Disposal (https://www.washtenaw.org/287, fetched 2026-12-30): Accepted Items includes “Acids and Bases”, “Aerosols”, “Flammables”, “Home Cleaning Products”, “Pesticides”, “Pool Chemicals”, and “Photography Chemicals”."
+     },
+     "quantity_limits": {
+      "answer": "yes",
+      "evidence": "Washtenaw County Household Hazardous Waste Disposal (https://www.washtenaw.org/287, fetched 2026-12-30): “Limit of 50 gallons per load.”"
+     },
+     "businesses_accepted": {
+      "answer": "no",
+      "evidence": "Washtenaw County Household Hazardous Waste Disposal (https://www.washtenaw.org/287, fetched 2026-12-30): “Wastes from businesses, government entities, and other organizations are not accepted.” (Exception: MDARD Clean Sweep pesticides.)"
+     }
+    },
+    "operator": "Washtenaw County (Household Hazardous Waste Program)",
+    "source_notice": "",
+    "questions_reviewed": "2026-12-30"
    }
   ],
   "note": ""

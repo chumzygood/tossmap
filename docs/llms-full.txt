@@ -1,6 +1,6 @@
 # TossMap — full facility listings
 
-Every listing below is verified against an official government or facility-operator source and includes that source URL and a last-checked date. TossMap lists 337 drop-off sites across 54 US metro areas in 31 states. TossMap does not operate these facilities. Rules and hours can change; confirm with the official source before driving.
+Every listing below is verified against an official government or facility-operator source and includes that source URL and a last-checked date. TossMap lists 340 drop-off sites across 54 US metro areas in 31 states. TossMap does not operate these facilities. Rules and hours can change; confirm with the official source before driving.
 
 A shorter index is in https://tossmap.com/llms.txt.
 
@@ -1450,6 +1450,26 @@ Official source: https://detroitmi.gov/departments/department-public-works/refus
 Last checked: 2026-12-13
 TossMap page: https://tossmap.com/mi/detroit/detroit-dpw-j-fons-yard/
 
+Name: Detroit DPW Davison Yard (bulk, yard waste & tires)
+City/state: Detroit, MI
+Address: 7901 W. Davison, Detroit, MI
+Materials accepted: Bulk waste (up to 1,000 lb or 1 cu yd per person per day), yard waste, and up to 4 tires without rims. Not accepted: household garbage, remodeling/construction/demolition debris, building materials, chemicals/containers, car or truck parts, fuel tanks, tires with rims, more than 4 tires, tree logs over 8 in. diameter or 8 ft long
+Hours: Mon–Sat; Apr 1–Oct 31 8am–6pm, Nov 1–Mar 31 8am–4pm
+Fees: Free for Detroit residents
+Official source: https://detroitmi.gov/departments/department-public-works/refuse-collection/bulk-yard-waste/free-citizen-bulk-drop-centers
+Last checked: 2026-12-30
+TossMap page: https://tossmap.com/mi/detroit/detroit-dpw-davison-yard/
+
+Name: Washtenaw County HHW Center (Salem Township / Northville)
+City/state: Detroit, MI
+Address: 10843 Five Mile Road, Northville, MI 48168
+Materials accepted: Liquid latex paint, oil-based paint (liquid or dry), paint thinners, stains and varnishes; motor oil, antifreeze, gasoline and other automotive fluids; household, lithium and automotive (lead-acid) batteries; CFL/LED/fluorescent bulbs up to 4 ft; aerosols, flammables, cleaning/pool/photo chemicals, compressed gases (up to 20 lb: propane, butane, CO2, MAPP, refrigerants), cooking oil, fire extinguishers, mercury devices, medical sharps, smoke/CO detectors, handheld devices with built-in batteries (cell phones, tablets, MP3 players), and pesticides. Not accepted: tires, TVs, laptops, monitors, printers, cords/wires, appliances, medications, construction waste, trash, recyclables
+Hours: Tue–Thu by appointment only
+Fees: not listed
+Official source: https://www.washtenaw.org/287
+Last checked: 2026-12-30
+TossMap page: https://tossmap.com/mi/detroit/washtenaw-county-hhw-center-northville/
+
 ## Minnesota
 
 ### Minneapolis, MN
@@ -2711,6 +2731,16 @@ Fees: Recycling, compostables and 3 bags + 1 bulk item free; other loads $10 und
 Official source: https://www.nashville.gov/departments/waste-services/convenience-centers
 Last checked: 2026-12-16
 TossMap page: https://tossmap.com/tn/nashville/anderson-lane-convenience-center/
+
+Name: Grassland Convenience Center (Williamson County)
+City/state: Nashville, TN
+Address: 1495 Sneed Road, Franklin, TN 37069
+Materials accepted: E-waste collection site (will not accept flatscreen TVs at this time); residential used motor oil and used cooking oil; residential metal, cans, aluminum, plastic bottles/jugs (no plastic bags), glass, writing/printing paper, cardboard; residential household garbage, brush (3 ft or less) and residential C&D waste; Spring Back mattress collection; attended Goodwill Donation Express Center
+Hours: Mon–Fri 9am–5pm; Sat–Sun 7am–3pm (closed listed county holidays)
+Fees: Free for Williamson County residents
+Official source: https://www.williamsoncounty-tn.gov/1846/Convenience-Centers
+Last checked: 2026-12-30
+TossMap page: https://tossmap.com/tn/nashville/grassland-convenience-center-williamson-county/
 
 ## Texas
 

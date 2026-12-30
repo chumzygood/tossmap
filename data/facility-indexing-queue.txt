@@ -190,6 +190,12 @@ https://tossmap.com/fl/miami/north-dade-trash-and-recycling-center/
 https://tossmap.com/fl/miami/palm-springs-north-trash-and-recycling-center/
 https://tossmap.com/fl/miami/sunset-kendall-trash-and-recycling-center/
 https://tossmap.com/fl/miami/moody-drive-trash-and-recycling-center/
+https://tossmap.com/mi/detroit/erg-environmental-services-wayne-county-hhw/
+https://tossmap.com/mi/detroit/socrra-recycling-drop-off-center-troy/
+https://tossmap.com/mi/detroit/detroit-dpw-southfield-yard/
+https://tossmap.com/mi/detroit/detroit-dpw-j-fons-yard/
+https://tossmap.com/mi/detroit/detroit-dpw-davison-yard/
+https://tossmap.com/mi/detroit/washtenaw-county-hhw-center-northville/
 https://tossmap.com/ca/san-francisco/recology-sf-household-hazardous-waste-facility/
 https://tossmap.com/ca/san-francisco/recology-sf-transfer-station-public-disposal-recycling-area/
 https://tossmap.com/ca/san-francisco/oakland-household-hazardous-waste-facility-alameda-county/
@@ -229,6 +235,11 @@ https://tossmap.com/fl/jacksonville/trail-ridge-landfill/
 https://tossmap.com/fl/jacksonville/st-johns-county-tillman-ridge-transfer-station/
 https://tossmap.com/fl/jacksonville/st-johns-county-stratton-road-transfer-station/
 https://tossmap.com/fl/jacksonville/clay-county-rosemary-hill-solid-waste-management-facility/
+https://tossmap.com/tn/nashville/east-convenience-center/
+https://tossmap.com/tn/nashville/ezell-pike-convenience-center/
+https://tossmap.com/tn/nashville/omohundro-convenience-center/
+https://tossmap.com/tn/nashville/anderson-lane-convenience-center/
+https://tossmap.com/tn/nashville/grassland-convenience-center-williamson-county/
 https://tossmap.com/fl/orlando/porter-transfer-station-hhw/
 https://tossmap.com/fl/orlando/orange-county-landfill/
 https://tossmap.com/fl/orlando/mcleod-road-transfer-station/
@@ -255,10 +266,6 @@ https://tossmap.com/oh/columbus/swaco-household-hazardous-waste-drop-off/
 https://tossmap.com/oh/columbus/swaco-recycling-convenience-center/
 https://tossmap.com/oh/columbus/alum-creek-waste-and-reuse-convenience-center/
 https://tossmap.com/oh/columbus/georgesville-waste-and-reuse-convenience-center/
-https://tossmap.com/mi/detroit/erg-environmental-services-wayne-county-hhw/
-https://tossmap.com/mi/detroit/socrra-recycling-drop-off-center-troy/
-https://tossmap.com/mi/detroit/detroit-dpw-southfield-yard/
-https://tossmap.com/mi/detroit/detroit-dpw-j-fons-yard/
 https://tossmap.com/ca/fresno/environmental-compliance-center/
 https://tossmap.com/ca/fresno/cedar-avenue-recycling-transfer-station-carts/
 https://tossmap.com/ca/fresno/american-avenue-disposal-site/
@@ -283,10 +290,6 @@ https://tossmap.com/mn/minneapolis/hennepin-county-drop-off-brooklyn-park/
 https://tossmap.com/mn/minneapolis/hennepin-county-drop-off-bloomington/
 https://tossmap.com/mn/minneapolis/ramsey-county-environmental-center/
 https://tossmap.com/mn/minneapolis/minneapolis-south-transfer-station-tires-electronics/
-https://tossmap.com/tn/nashville/east-convenience-center/
-https://tossmap.com/tn/nashville/ezell-pike-convenience-center/
-https://tossmap.com/tn/nashville/omohundro-convenience-center/
-https://tossmap.com/tn/nashville/anderson-lane-convenience-center/
 https://tossmap.com/pa/pittsburgh/noble-environmental-hhw-electronics-drop-off/
 https://tossmap.com/pa/pittsburgh/east-end-dpw-2nd-division-drop-off-tires/
 https://tossmap.com/pa/pittsburgh/hazelwood-dpw-3rd-division-drop-off-tires/

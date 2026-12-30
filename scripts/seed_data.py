@@ -1922,6 +1922,33 @@ add("New Orleans",
     "The Green Project, a nonprofit in the St. Roch neighborhood. Paint must be in its original container with a readable label and in usable condition. (504) 945-0240",
     checked=D29B))
 
+
+# Dec 30 2026: verified official Detroit and Nashville metro drop-off additions
+D30="2026-12-30"
+add("Detroit",
+  F("Detroit DPW Davison Yard (bulk, yard waste & tires)","7901 W. Davison, Detroit, MI",
+    "Mon–Sat; Apr 1–Oct 31 8am–6pm, Nov 1–Mar 31 8am–4pm",
+    "https://detroitmi.gov/departments/department-public-works/refuse-collection/bulk-yard-waste/free-citizen-bulk-drop-centers",
+    "Bulk waste (up to 1,000 lb or 1 cu yd per person per day), yard waste, and up to 4 tires without rims. Not accepted: household garbage, remodeling/construction/demolition debris, building materials, chemicals/containers, car or truck parts, fuel tanks, tires with rims, more than 4 tires, tree logs over 8 in. diameter or 8 ft long",
+    "Free for Detroit residents",
+    "Detroit residents with proper ID; no commercial vehicles or construction debris. (313) 876-0004",
+    checked=D30),
+  F("Washtenaw County HHW Center (Salem Township / Northville)","10843 Five Mile Road, Northville, MI 48168",
+    "Tue–Thu by appointment only",
+    "https://www.washtenaw.org/287",
+    "Liquid latex paint, oil-based paint (liquid or dry), paint thinners, stains and varnishes; motor oil, antifreeze, gasoline and other automotive fluids; household, lithium and automotive (lead-acid) batteries; CFL/LED/fluorescent bulbs up to 4 ft; aerosols, flammables, cleaning/pool/photo chemicals, compressed gases (up to 20 lb: propane, butane, CO2, MAPP, refrigerants), cooking oil, fire extinguishers, mercury devices, medical sharps, smoke/CO detectors, handheld devices with built-in batteries (cell phones, tablets, MP3 players), and pesticides. Not accepted: tires, TVs, laptops, monitors, printers, cords/wires, appliances, medications, construction waste, trash, recyclables",
+    "",
+    "Serves Washtenaw County, Northville Township, and City of Northville residents (pesticides accepted from any Michigan resident or business under MDARD Clean Sweep). Limit 50 gallons per load; no commercial waste other than Clean Sweep pesticides. 734-222-3950",
+    checked=D30))
+add("Nashville",
+  F("Grassland Convenience Center (Williamson County)","1495 Sneed Road, Franklin, TN 37069",
+    "Mon–Fri 9am–5pm; Sat–Sun 7am–3pm (closed listed county holidays)",
+    "https://www.williamsoncounty-tn.gov/1846/Convenience-Centers",
+    "E-waste collection site (will not accept flatscreen TVs at this time); residential used motor oil and used cooking oil; residential metal, cans, aluminum, plastic bottles/jugs (no plastic bags), glass, writing/printing paper, cardboard; residential household garbage, brush (3 ft or less) and residential C&D waste; Spring Back mattress collection; attended Goodwill Donation Express Center",
+    "Free for Williamson County residents",
+    "Williamson County residents only; all drivers must have a valid physical driver's license to enter. No commercial waste or rental property waste. Tennessee Tarp Law applies. (615) 371-1697",
+    checked=D30))
+
 # Stable facility URLs and reviewed answers live in a separate source-backed seed file.
 # A changed listing invalidates old answers instead of silently carrying them forward.
 import hashlib, re

@@ -63,6 +63,23 @@ def crumbs(items):
 # Hand-written titles/metas for pages that get Search Console impressions (Nov 24 review). Every claim is checked against the listing data;
 # keep titles near 60 chars and metas near 155. Pages not listed here use the generated templates.
 SEO_OVERRIDE={
+ # Dec 30 2026: query-matched titles/metas for near-top Cleveland, Detroit and Nashville metro and facility pages (GSC Dec 1-29).
+ "/oh/cleveland/":("Cleveland recycling & hazardous waste drop-off sites | TossMap",
+   "45 official drop-off sites in the Cleveland, OH area for electronics, paint, tires, batteries, motor oil and household chemicals, with hours, fees and sources."),
+ "/mi/detroit/":("Detroit dump, bulk, tire & hazardous waste drop-off | TossMap",
+   "6 official drop-off sites in the Detroit, MI metro — DPW bulk/tire yards, SOCRRA Troy, ERG Livonia and Washtenaw HHW Northville — with hours, rules and sources."),
+ "/mi/detroit/detroit-dpw-j-fons-yard/":("Detroit DPW J. Fons Yard: bulk & tire dump drop-off | TossMap",
+   "Free bulk waste, yard waste and tire drop-off for Detroit residents at DPW J. Fons Yard, 6451 E. McNichols. Mon–Fri 8am–4pm, Sat 8am–12pm; ID required."),
+ "/mi/detroit/detroit-dpw-southfield-yard/":("Detroit DPW Southfield Yard: free bulk & tire drop-off | TossMap",
+   "Free bulk disposal, yard waste and up to 4 tires (no rims) for Detroit residents at DPW Southfield Yard, 12255 Southfield Rd. Mon–Sat hours, rules and ID info."),
+ "/mi/detroit/socrra-recycling-drop-off-center-troy/":("SOCRRA Troy drop-off center: HHW, e-waste & appointments",
+   "SOCRRA Recycling Drop-off Center, 995 Coolidge, Troy, MI: household hazardous waste and electronics drop-off for member communities, appointment rules and hours."),
+ "/tn/nashville/":("Nashville convenience centers & recycling drop-offs | TossMap",
+   "5 official Nashville-area convenience centers and recycling drop-offs (East, Ezell Pike, Omohundro, Anderson Lane, Grassland) for e-waste, oil, tires and HHW."),
+ "/tn/nashville/east-convenience-center/":("Nashville East Convenience Center: hours, fees & drop-off",
+   "East Convenience Center, 943A Doctor Richard G. Adams Dr, Nashville: hours, accepted recycling, electronics, paint, tires and HHW rules with official source."),
+ "/tn/nashville/anderson-lane-convenience-center/":("Anderson Lane Convenience Center, Nashville: hours & drop-off",
+   "Anderson Lane Convenience Center, 939A Anderson Ln, Madison (Nashville): hours, fees, and accepted recycling, e-waste, motor oil and bulk drop-off items."),
  "/co/denver/eco-cycle-city-of-boulder-center-for-hard-to-recycle-materials-charm/":("Eco-Cycle CHaRM Boulder: hard-to-recycle & electronics drop-off",
    "Eco-Cycle/City of Boulder CHaRM, 6400 Arapahoe Rd, Boulder: electronics and hard-to-recycle drop-off, Mon-Sat 9am-5pm, no appointment, $3 facility fee."),
  # Dec 29 2026: Maricopa County Tire Collection Site ranks position 1 for "tire disposal phoenix" and "tires disposal near me" (Dec 1-28, 0 clicks).
@@ -228,6 +245,13 @@ fpath=lambda f,m:cpath(m)+f["slug"]+"/"
 # FAQPage JSON-LD is left as the standard 12-question set (tests check it); the new
 # questions are visible HTML only.
 STRIKING={
+ "/mi/detroit/detroit-dpw-j-fons-yard/":"Detroit DPW J. Fons Yard bulk and tire drop-off",
+ "/mi/detroit/detroit-dpw-southfield-yard/":"Detroit DPW Southfield Yard bulk and tire drop-off",
+ "/mi/detroit/socrra-recycling-drop-off-center-troy/":"SOCRRA Recycling Drop-off Center Troy (HHW & appointments)",
+ "/tn/nashville/east-convenience-center/":"Nashville East Convenience Center hours and drop-off",
+ "/tn/nashville/anderson-lane-convenience-center/":"Anderson Lane Convenience Center, Madison (Nashville)",
+ "/oh/cleveland/shaker-heights-public-works/":"Shaker Heights Public Works drop-off (tires, batteries, HHW)",
+ "/oh/cleveland/ret3-job-corp-electronics-drop-off/":"RET3 Job Corp. electronics drop-off, Cleveland",
  "/ca/san-jose/smart-station-recycling-center-sunnyvale/":"SMaRT Station hours and drop-off rules (Sunnyvale)",
  "/tx/houston/environmental-service-center-south/":"Environmental Service Center South hours, Houston",
  "/il/chicago/swalco-gurnee-household-chemical-waste-drop-off/":"SWALCO Gurnee household chemical waste drop-off",
@@ -1163,6 +1187,9 @@ def fac_link_text(f):
 # Dec 29 2026 metro guide sections for /ga/atlanta/ and /co/denver/. Every cell is copied from that
 # facility's own listing fields or its source-backed question answers in data/facilities.json.
 METRO_GUIDE_INTRO={
+ ("OH","Cleveland"):"Cleveland recycling and hazardous waste drop-off sites compared: Greater Cleveland splits drop-offs across City of Cleveland sites, Cuyahoga County Solid Waste District municipal service garages, and neighboring county facilities in Lake, Medina, Geauga and Lorain counties. Use the table to compare residency rules, appointments, fees and accepted materials.",
+ ("MI","Detroit"):"Detroit dump, bulk, tire and hazardous waste drop-off sites compared: Detroit residents use City DPW Citizen Bulk Drop-Off Centers (J. Fons, Southfield and Davison yards) for free bulk waste and tires, while household hazardous waste and electronics go to county or regional centers such as ERG Environmental Services (Livonia), SOCRRA (Troy) and Washtenaw County HHW (Northville).",
+ ("TN","Nashville"):"Nashville convenience centers and recycling drop-off sites compared: Metro Nashville operates four convenience centers (East, Ezell Pike, Omohundro and Anderson Lane) for Davidson County residents, and Williamson County operates Grassland Convenience Center in Franklin for Williamson County residents. Compare hours, residency rules, fees and accepted materials below.",
  ("GA","Atlanta"):"Atlanta recycling and drop-off centers compared: the City of Atlanta says it has no household hazardous waste collection program and points residents to CHaRM (atlantaga.gov). The sites below are the permanent drop-offs listed for the Atlanta area, with who can use each one, whether an appointment is needed, and what it costs.",
  ("CO","Denver"):"Denver recycling and paint disposal drop-off sites compared. Denver's own household hazardous waste program is at-your-door pickup, so drop-off happens at county and operator sites around the metro. The table shows who each site serves, whether an appointment is needed, and the fees each source lists.",
 }
@@ -1297,7 +1324,16 @@ for (sn,st),ms in sorted(states.items()):
     if len(st_desc)>160 and len(st_matl)>3: st_desc=f"{plural(nst,'official drop-off site')} in {sn} ({', '.join(m['city'] for m in ms[:3])}{f' and {len(ms)-3} more' if len(ms)>3 else ''}) for {', '.join(st_matl[:3])} and more, with source links."
     page(sp,(f"Hazardous waste, paint & e-waste drop-off in {sn} | TossMap" if len(sn)<=18 else f"Hazardous waste & e-waste drop-off in {sn} | TossMap"),
          st_desc,
-         vis+f'<h1>Hazardous waste drop-off in {e(sn)}</h1>'+freshness_html(st_fs)+f'<p>{plural(nst,"official drop-off site")} across {plural(len(ms),"metro area")} in {e(sn)}. Each city page lists addresses, hours, fees, eligibility rules and a link to the official source, with the date we last checked it.</p>'+"".join(state_city_block(m) for m in ms),
+         vis+f'<h1>Hazardous waste drop-off in {e(sn)}</h1>'+freshness_html(st_fs)+f'<p>{plural(nst,"official drop-off site")} across {plural(len(ms),"metro area")} in {e(sn)}. Each city page lists addresses, hours, fees, eligibility rules and a link to the official source, with the date we last checked it.</p>'+"".join(state_city_block(m) for m in ms)+(
+          '<section class="card" id="other-metros"><h2>Popular drop-off guides in other metros</h2>'
+          '<p>Looking for verified drop-off hours, residency rules and fees in other major metros? These guides cover municipal convenience centers, bulk/tire yards and county HHW sites:</p>'
+          '<ul>'
+          '<li><a href="/oh/cleveland/">Cleveland, OH recycling &amp; hazardous waste drop-off guide</a> — 45 sites, including <a href="/oh/cleveland/shaker-heights-public-works/">Shaker Heights Public Works</a> and <a href="/oh/cleveland/ret3-job-corp-electronics-drop-off/">RET3 Job Corp. electronics drop-off</a>.</li>'
+          '<li><a href="/mi/detroit/">Detroit, MI dump, bulk, tire &amp; HHW drop-off guide</a> — 6 sites, including <a href="/mi/detroit/detroit-dpw-j-fons-yard/">Detroit DPW J. Fons Yard</a>, <a href="/mi/detroit/detroit-dpw-southfield-yard/">Detroit DPW Southfield Yard</a> and <a href="/mi/detroit/socrra-recycling-drop-off-center-troy/">SOCRRA Troy drop-off center</a>.</li>'
+          '<li><a href="/tn/nashville/">Nashville, TN convenience centers &amp; recycling drop-off guide</a> — 5 sites, including <a href="/tn/nashville/east-convenience-center/">East Convenience Center</a> and <a href="/tn/nashville/anderson-lane-convenience-center/">Anderson Lane Convenience Center</a>.</li>'
+          '</ul></section>'
+          if sp in ("/va/","/ca/") else ""
+         ),
          # State hubs: CollectionPage + ItemList of the city pages they link to (same names and URLs as the visible list).
          [bl,st_collection,
           {"@type":"ItemList","@id":BASE+sp+"#cities","name":f"{sn} metro areas with official drop-off sites","numberOfItems":len(ms),"itemListElement":[{"@type":"ListItem","position":k+1,"name":f'{m["city"]}, {m["st"]}',"url":BASE+cpath(m)} for k,m in enumerate(ms)]}],
