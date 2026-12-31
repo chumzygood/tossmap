@@ -63,6 +63,13 @@ def crumbs(items):
 # Hand-written titles/metas for pages that get Search Console impressions (Nov 24 review). Every claim is checked against the listing data;
 # keep titles near 60 chars and metas near 155. Pages not listed here use the generated templates.
 SEO_OVERRIDE={
+ # Dec 31 2026: query-matched titles/metas for top-10 facility pages (GSC Dec 1-30).
+ "/az/tucson/pima-county-ina-road-waste-tire-collection-facility/":("Tucson tire disposal: Pima County Ina Road Waste Tire Facility",
+   "Tire disposal in Tucson: Pima County Ina Road Waste Tire Collection Facility, 5301 W. Ina Rd. Mon–Fri 8am–4pm. On-road tires $30/ton (min $15); fees and holidays."),
+ "/tx/austin/hutto-recycling-center-williamson-county/":("Hutto dump & recycling center: hours, paint & fees | TossMap",
+   "Hutto Recycling Center (Williamson County), 600 Landfill Road: Mon–Fri 7am–5pm, Sat 7am–noon. Latex paint, used oil and batteries; no electronics or tires."),
+ "/tx/austin/travis-county-1431-citizens-collection-center/":("Travis County 1431 Citizens Collection Center hours & fees | TossMap",
+   "Travis County 1431 Citizens Collection Center, 2625 Woodall Dr, Cedar Park (Austin area): Thu–Sat 8am–3:50pm, household trash only, $4.33 per cubic yard."),
  # Dec 30 2026: query-matched titles/metas for near-top Cleveland, Detroit and Nashville metro and facility pages (GSC Dec 1-29).
  "/oh/cleveland/":("Cleveland recycling & hazardous waste drop-off sites | TossMap",
    "45 official drop-off sites in the Cleveland, OH area for electronics, paint, tires, batteries, motor oil and household chemicals, with hours, fees and sources."),
@@ -79,7 +86,7 @@ SEO_OVERRIDE={
  "/tn/nashville/east-convenience-center/":("Nashville East Convenience Center: hours, fees & drop-off",
    "East Convenience Center, 943A Doctor Richard G. Adams Dr, Nashville: hours, accepted recycling, electronics, paint, tires and HHW rules with official source."),
  "/tn/nashville/anderson-lane-convenience-center/":("Anderson Lane Convenience Center, Nashville: hours & drop-off",
-   "Anderson Lane Convenience Center, 939A Anderson Ln, Madison (Nashville): hours, fees, and accepted recycling, e-waste, motor oil and bulk drop-off items."),
+   "Anderson Lane Convenience Center, 939A Anderson Ln, Madison (Nashville): Tue–Sat 8:30am–4:30pm. Recycling, compost and 3 bags + 1 bulk item free; fees for larger loads."),
  "/co/denver/eco-cycle-city-of-boulder-center-for-hard-to-recycle-materials-charm/":("Eco-Cycle CHaRM Boulder: hard-to-recycle & electronics drop-off",
    "Eco-Cycle/City of Boulder CHaRM, 6400 Arapahoe Rd, Boulder: electronics and hard-to-recycle drop-off, Mon-Sat 9am-5pm, no appointment, $3 facility fee."),
  # Dec 29 2026: Maricopa County Tire Collection Site ranks position 1 for "tire disposal phoenix" and "tires disposal near me" (Dec 1-28, 0 clicks).
@@ -272,6 +279,10 @@ STRIKING={
  "/la/new-orleans/liberty-tire-recycling-new-orleans/":"Liberty Tire Recycling, New Orleans",
  "/hi/honolulu/waimanalo-convenience-center/":"Waimanalo Convenience Center hours",
  "/va/richmond/dinwiddie-convenience-center/":"Dinwiddie Convenience Center hours",
+ # Dec 31 2026: top-10 facility pages (GSC Dec 1-30) re-verified against official sources.
+ "/az/tucson/pima-county-ina-road-waste-tire-collection-facility/":"Pima County Ina Road Waste Tire Collection Facility, Tucson (tire disposal hours & fees)",
+ "/tx/austin/hutto-recycling-center-williamson-county/":"Hutto Recycling Center (Williamson County) hours, paint & fees",
+ "/tx/austin/travis-county-1431-citizens-collection-center/":"Travis County 1431 Citizens Collection Center hours & fees (Cedar Park)",
 }
 STRIKING_INDEX={}
 for _m in D:
@@ -328,6 +339,23 @@ def city_striking_links(m):
     xs=_striking_in_city(m)
     if not xs: return ""
     return ('<p>Hours, fees and rules for specific sites: '+" · ".join(f'<a href="{p}">{e(STRIKING[p])}</a>' for f,p in xs)+"</p>")
+
+# Dec 31 2026: "Most-searched sites" block on metro pages, linking top-10 facility pages with descriptive anchors.
+MOST_SEARCHED={
+ ("MI","Detroit"):[("/mi/detroit/detroit-dpw-j-fons-yard/","Detroit DPW J. Fons Yard: free bulk, yard waste and tire drop-off (6451 E. McNichols)")],
+ ("TN","Nashville"):[("/tn/nashville/anderson-lane-convenience-center/","Anderson Lane Convenience Center hours, fees and drop-off (Madison)")],
+ ("TX","Austin"):[("/tx/austin/hutto-recycling-center-williamson-county/","Hutto Recycling Center (Williamson County): hours, latex paint, used oil and fees"),
+                  ("/tx/austin/travis-county-1431-citizens-collection-center/","Travis County 1431 Citizens Collection Center: hours and fees (household trash)")],
+ ("AZ","Tucson"):[("/az/tucson/pima-county-ina-road-waste-tire-collection-facility/","Tucson tire disposal: Pima County Ina Road Waste Tire Collection Facility hours and fees")],
+}
+def most_searched_block(m):
+    xs=MOST_SEARCHED.get((m["st"],m["city"]))
+    if not xs: return ""
+    paths={fpath(f,m) for f in m["facilities"]}
+    xs=[(p,t) for p,t in xs if p in paths]
+    if not xs: return ""
+    return ('<section id="most-searched"><h2>Most-searched sites</h2><p>Drop-off pages in the '+e(m["city"])+' area that appear near the top of Google results, with hours, fees and accepted materials from each official source.</p><ul>'
+            +"".join(f'<li><a href="{p}">{e(t)}</a></li>' for p,t in xs)+"</ul></section>")
 
 def sibling_striking_links(f,m):
     xs=_striking_in_city(m, exclude=fpath(f,m))
@@ -1274,6 +1302,7 @@ for (sn,st),ms in sorted(states.items()):
         h1=H1_OVERRIDE.get(cp,h1)
         body=(vis+f'<h1>{e(h1)}</h1>'+city_direct_answer(m, have)+freshness_html(fs)+note+city_striking_links(m)+ans_html
               +"".join(fac(f,m) for f in fs)+("<p>No permanent drop-off site listed yet. See the note above for event-based or alternate official options, and check back after the next source review.</p>" if not fs else "")
+              +most_searched_block(m)
               +metro_guide(m)
               +weekend_block(m)
               +(('<h2>By material</h2>'+"".join(f'<h3><a href="/{s}/">{e(n)} drop-off</a></h3><ul>'+"".join(f'<li><a href="{fpath(f,m)}">{e(f["name"])}</a></li>' for f in m["facilities"] if any(x[0]==s for x in mats(f)))+"</ul>" for s,n in have)) if have else "")

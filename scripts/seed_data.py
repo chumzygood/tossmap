@@ -1949,6 +1949,43 @@ add("Nashville",
     "Williamson County residents only; all drivers must have a valid physical driver's license to enter. No commercial waste or rental property waste. Tennessee Tarp Law applies. (615) 371-1697",
     checked=D30))
 
+# Dec 31 2026: re-verify the five top-10 facility pages against their official sources (text unchanged):
+# Detroit DPW J. Fons Yard (detroitmi.gov bulk drop centers + Free Dumping for Detroiters), Anderson Lane Convenience Center
+# (nashville.gov convenience centers + hours and locations), Travis County 1431 Citizens Collection Center (traviscountytx.gov),
+# Hutto Recycling Center (WM Williamson County Landfill page), Pima County Ina Road Waste Tire Collection Facility (pima.gov/588).
+D31="2026-12-31"
+REVERIFIED31={"Detroit DPW J. Fons Yard (bulk, yard waste & tires)","Anderson Lane Convenience Center",
+  "Travis County 1431 Citizens Collection Center","Hutto Recycling Center (Williamson County)",
+  "Pima County Ina Road Waste Tire Collection Facility"}
+for m in M:
+    for f in m["facilities"]:
+        if f["name"] in REVERIFIED31: f["checked"]=D31
+
+# Dec 31 2026: new verified listings from official City of Detroit and Williamson County, TN pages
+add("Detroit",
+  F("Detroit DPW Household Hazardous Waste (HHW) Receiving Facility","2000 E. Ferry Street (near I-75 and I-94)",
+    "Every Thursday 7:30am–2pm; every fourth Saturday of the month 8am–2pm",
+    "https://detroitmi.gov/departments/department-public-works/refuse-collection/household-hazardous-waste-information",
+    "Paint and paint products, aerosol cans, pesticides/herbicides, alkaline and auto batteries, fluorescent tubes, propane cylinders, mercury, corrosives (acids, bases), medical sharps, medicine (OTC), furniture polish, floor care products, gasoline, lighter fluid, kerosene, oil, antifreeze, fuel, pool chemicals, oxidizers, fire extinguishers, smoke detectors, and electronics (computer monitors, keyboards, microwave, mouse, computer terminals, laptop computers, printers, fax machines, scanners, cable boxes, cell phones, typewriters, televisions, DVDs/VCRs, gaming units). Not accepted: commercial waste, air conditioning units, ammunition or explosives, appliances, construction materials or debris, controlled substances, lab chemicals, miscellaneous car parts, non-standard gases, radioactive material, shock-sensitive materials, standard household trash, yard waste, unknown/unidentified gases",
+    "There is no charge",
+    "City of Detroit DPW. Open to Detroit residents only. (313) 923-2240. Facility page: https://detroitmi.gov/node/6481",
+    checked=D31))
+add("Nashville",
+  F("Landfill Convenience Center (Williamson County)","5750 Pinewood Road, Franklin, TN 37064 (at the Williamson County Landfill)",
+    "Mon–Fri 9am–5pm; Sat–Sun 7am–3pm (closed listed county holidays)",
+    "https://www.williamsoncounty-tn.gov/1846/Convenience-Centers",
+    "Special waste: residential automotive batteries, residential latex based paint, residential anti-freeze, and residential automotive tires (limit: 6 per household per day); eWaste Collection Site (will not accept flatscreen TVs at this time); Spring Back mattress collection; residential used motor oil and used cooking oil; residential metal, cans, aluminum, plastic bottles/jugs (no plastic bags), glass, writing/printing paper, cardboard; residential household garbage, brush (3 ft or less) and residential C&D waste",
+    "Free for Williamson County residents",
+    "Williamson County residents only; all drivers must have a valid physical driver's license to enter. No commercial waste or rental property waste. Tennessee Tarp Law applies. Unattended Goodwill clothing donation bin. (615) 790-0742",
+    checked=D31),
+  F("Nolensville Convenience Center (Williamson County)","1525 Owen Road, Brentwood, TN 37027",
+    "Mon–Fri 9am–5pm; Sat–Sun 7am–3pm (closed listed county holidays)",
+    "https://www.williamsoncounty-tn.gov/1846/Convenience-Centers",
+    "E-waste collection site (will not accept flatscreen TVs at this time); Spring Back mattress collection; residential used motor oil and used cooking oil; residential metal, cans, aluminum, plastic bottles/jugs (no plastic bags), glass, residential cardboard; residential household garbage, brush (3 ft or less) and residential C&D waste; attended Goodwill Donation Express Center",
+    "Free for Williamson County residents",
+    "Williamson County residents only; all drivers must have a valid physical driver's license to enter. No commercial waste or rental property waste. Tennessee Tarp Law applies. (615) 776-2717",
+    checked=D31))
+
 # Stable facility URLs and reviewed answers live in a separate source-backed seed file.
 # A changed listing invalidates old answers instead of silently carrying them forward.
 import hashlib, re

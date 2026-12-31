@@ -18030,7 +18030,7 @@
   "slug": "detroit-dpw-j-fons-yard",
   "operator": "City of Detroit Department of Public Works – Solid Waste Division",
   "source": "https://detroitmi.gov/departments/department-public-works/refuse-collection/bulk-yard-waste/free-citizen-bulk-drop-centers",
-  "source_checked": "2026-12-13",
+  "source_checked": "2026-12-31",
   "listing_fingerprint": "9d9840eb323d822e4053567eb9e499735996b21b75b2ced890b7dccf59ab1ec1",
   "questions": {
    "residents_only": {
@@ -18320,7 +18320,7 @@
   "slug": "pima-county-ina-road-waste-tire-collection-facility",
   "operator": "Pima County Department of Environmental Quality (operated by CRM of America)",
   "source": "https://www.pima.gov/588/Waste-Tire-Program",
-  "source_checked": "2026-12-14",
+  "source_checked": "2026-12-31",
   "listing_fingerprint": "5c04e054afe01c80cb405db0d7549dbe605eb0dcf75292c535d5d5accc5bba3e",
   "questions": {
    "residents_only": {
@@ -18378,7 +18378,7 @@
   "slug": "hutto-recycling-center-williamson-county",
   "operator": "WM (owned by Williamson County)",
   "source": "https://www.wm.com/us/en/facilities/williamson-county-landfill",
-  "source_checked": "2026-12-15",
+  "source_checked": "2026-12-31",
   "listing_fingerprint": "11dea7473e3461f4cbe84a0b4338c56779b68aa886afea0bac98a45986ed0143",
   "questions": {
    "residents_only": {
@@ -18436,7 +18436,7 @@
   "slug": "travis-county-1431-citizens-collection-center",
   "operator": "Travis County Transportation and Natural Resources",
   "source": "https://www.traviscountytx.gov/tnr/environmental-quality/conserve/disposal-recycling",
-  "source_checked": "2026-12-15",
+  "source_checked": "2026-12-31",
   "listing_fingerprint": "67640cab6f12b74939739574cddd47779b25f9321f3eb79a47ce6d80e6efba32",
   "questions": {
    "residents_only": {
@@ -18668,7 +18668,7 @@
   "slug": "anderson-lane-convenience-center",
   "operator": "Metro Nashville Department of Waste Services",
   "source": "https://www.nashville.gov/departments/waste-services/convenience-centers",
-  "source_checked": "2026-12-16",
+  "source_checked": "2026-12-31",
   "listing_fingerprint": "716be25853f005e57207f8a4c3c050db3cfa4e8bade7286459369e8e0a59070d",
   "questions": {
    "residents_only": {
@@ -19702,5 +19702,179 @@
    }
   },
   "questions_reviewed": "2026-12-30"
+ },
+ "MI|Detroit|Detroit DPW Household Hazardous Waste (HHW) Receiving Facility": {
+  "slug": "detroit-dpw-household-hazardous-waste-hhw-receiving-facility",
+  "operator": "City of Detroit Department of Public Works",
+  "source": "https://detroitmi.gov/departments/department-public-works/refuse-collection/household-hazardous-waste-information",
+  "source_checked": "2026-12-31",
+  "listing_fingerprint": "4126f2d22491e9e5bc9420e812146cdf33392cd0cefd3c119419c73d03551c9d",
+  "questions": {
+   "residents_only": {
+    "answer": "yes",
+    "evidence": "City of Detroit DPW HHW Receiving Facility (https://detroitmi.gov/node/6481, fetched 2026-12-31): “This facility is open to Detroit residents ONLY!”"
+   },
+   "id_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "appointment_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "fee_charged": {
+    "answer": "no",
+    "evidence": "City of Detroit Household Hazardous Waste Information (https://detroitmi.gov/departments/department-public-works/refuse-collection/household-hazardous-waste-information, fetched 2026-12-31): “There is no charge!”"
+   },
+   "tires": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "paint": {
+    "answer": "yes",
+    "evidence": "City of Detroit Household Hazardous Waste Information (https://detroitmi.gov/departments/department-public-works/refuse-collection/household-hazardous-waste-information, fetched 2026-12-31): Acceptable Items (Home Toxics/Electronics) include “Paint & Paint Products”."
+   },
+   "e_waste": {
+    "answer": "yes",
+    "evidence": "City of Detroit Household Hazardous Waste Information (https://detroitmi.gov/departments/department-public-works/refuse-collection/household-hazardous-waste-information, fetched 2026-12-31): Acceptable Items include “Computer Monitors”, “Laptop Computers”, “Printers”, “Cell Phones”, “Televisions”."
+   },
+   "batteries": {
+    "answer": "yes",
+    "evidence": "City of Detroit Household Hazardous Waste Information (https://detroitmi.gov/departments/department-public-works/refuse-collection/household-hazardous-waste-information, fetched 2026-12-31): Acceptable Items include “Batteries – Alkaline, Auto”."
+   },
+   "motor_oil": {
+    "answer": "yes",
+    "evidence": "City of Detroit Household Hazardous Waste Information (https://detroitmi.gov/departments/department-public-works/refuse-collection/household-hazardous-waste-information, fetched 2026-12-31): Acceptable Items include “Oil”."
+   },
+   "household_chemicals": {
+    "answer": "yes",
+    "evidence": "City of Detroit Household Hazardous Waste Information (https://detroitmi.gov/departments/department-public-works/refuse-collection/household-hazardous-waste-information, fetched 2026-12-31): Acceptable Items include “Pesticides/Herbicides”, “Corrosives – Acids, Bases”, “Pool Chemicals”."
+   },
+   "quantity_limits": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "businesses_accepted": {
+    "answer": "no",
+    "evidence": "City of Detroit Household Hazardous Waste Information (https://detroitmi.gov/departments/department-public-works/refuse-collection/household-hazardous-waste-information, fetched 2026-12-31): Unacceptable Items include “No Commercial waste”."
+   }
+  },
+  "questions_reviewed": "2026-12-31"
+ },
+ "TN|Nashville|Landfill Convenience Center (Williamson County)": {
+  "slug": "landfill-convenience-center-williamson-county",
+  "operator": "Williamson County Solid Waste",
+  "source": "https://www.williamsoncounty-tn.gov/1846/Convenience-Centers",
+  "source_checked": "2026-12-31",
+  "listing_fingerprint": "bb15beefc43d05b87a82192b64203689e422e455e7cff0ea69c786a77757a50c",
+  "questions": {
+   "residents_only": {
+    "answer": "yes",
+    "evidence": "Williamson County Convenience Centers (https://www.williamsoncounty-tn.gov/1846/Convenience-Centers, fetched 2026-12-31): “All convenience and drop-off centers are for Williamson County resident use only.”"
+   },
+   "id_required": {
+    "answer": "yes",
+    "evidence": "Williamson County Convenience Centers (https://www.williamsoncounty-tn.gov/1846/Convenience-Centers, fetched 2026-12-31): “All drivers must have a valid physical drivers license in their possession to enter any Solid Waste property.”"
+   },
+   "appointment_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "fee_charged": {
+    "answer": "no",
+    "evidence": "Williamson County Convenience Centers (https://www.williamsoncounty-tn.gov/1846/Convenience-Centers, fetched 2026-12-31): “Williamson County Residents can continue to use the Convenience Centers at no charge.”"
+   },
+   "tires": {
+    "answer": "yes",
+    "evidence": "Williamson County Convenience Centers (https://www.williamsoncounty-tn.gov/1846/Convenience-Centers, fetched 2026-12-31): Landfill Convenience Center — “Special Waste Accepted: Residential automotive batteries, residential latex based paint, residential anti-freeze, and residential automotive tires (limit: 6 per household per day).”"
+   },
+   "paint": {
+    "answer": "yes",
+    "evidence": "Williamson County Convenience Centers (https://www.williamsoncounty-tn.gov/1846/Convenience-Centers, fetched 2026-12-31): Landfill Convenience Center — “Special Waste Accepted: … residential latex based paint …”."
+   },
+   "e_waste": {
+    "answer": "yes",
+    "evidence": "Williamson County Convenience Centers (https://www.williamsoncounty-tn.gov/1846/Convenience-Centers, fetched 2026-12-31): “eWaste Collection Site (will not accept flatscreen TVs at this time)”."
+   },
+   "batteries": {
+    "answer": "yes",
+    "evidence": "Williamson County Convenience Centers (https://www.williamsoncounty-tn.gov/1846/Convenience-Centers, fetched 2026-12-31): Landfill Convenience Center — “Special Waste Accepted: Residential automotive batteries …”."
+   },
+   "motor_oil": {
+    "answer": "yes",
+    "evidence": "Williamson County Convenience Centers (https://www.williamsoncounty-tn.gov/1846/Convenience-Centers, fetched 2026-12-31): “Accepts for recycling: … Residential Used Motor Oil; and Residential Used Cooking Oil.”"
+   },
+   "household_chemicals": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "quantity_limits": {
+    "answer": "yes",
+    "evidence": "Williamson County Convenience Centers (https://www.williamsoncounty-tn.gov/1846/Convenience-Centers, fetched 2026-12-31): “residential automotive tires (limit: 6 per household per day)”."
+   },
+   "businesses_accepted": {
+    "answer": "no",
+    "evidence": "Williamson County Convenience Centers (https://www.williamsoncounty-tn.gov/1846/Convenience-Centers, fetched 2026-12-31): “NO COMMERCIAL recycling or waste will be accepted at any convenience center location.”"
+   }
+  },
+  "questions_reviewed": "2026-12-31"
+ },
+ "TN|Nashville|Nolensville Convenience Center (Williamson County)": {
+  "slug": "nolensville-convenience-center-williamson-county",
+  "operator": "Williamson County Solid Waste",
+  "source": "https://www.williamsoncounty-tn.gov/1846/Convenience-Centers",
+  "source_checked": "2026-12-31",
+  "listing_fingerprint": "263cfebb3e52d584b887e5697288ae02916da9f11ff3ad8e5514e47b5f34044d",
+  "questions": {
+   "residents_only": {
+    "answer": "yes",
+    "evidence": "Williamson County Convenience Centers (https://www.williamsoncounty-tn.gov/1846/Convenience-Centers, fetched 2026-12-31): “All convenience and drop-off centers are for Williamson County resident use only.”"
+   },
+   "id_required": {
+    "answer": "yes",
+    "evidence": "Williamson County Convenience Centers (https://www.williamsoncounty-tn.gov/1846/Convenience-Centers, fetched 2026-12-31): “All drivers must have a valid physical drivers license in their possession to enter any Solid Waste property.”"
+   },
+   "appointment_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "fee_charged": {
+    "answer": "no",
+    "evidence": "Williamson County Convenience Centers (https://www.williamsoncounty-tn.gov/1846/Convenience-Centers, fetched 2026-12-31): “Williamson County Residents can continue to use the Convenience Centers at no charge.”"
+   },
+   "tires": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "paint": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "e_waste": {
+    "answer": "yes",
+    "evidence": "Williamson County Convenience Centers (https://www.williamsoncounty-tn.gov/1846/Convenience-Centers, fetched 2026-12-31): “eWaste Collection Site (will not accept flatscreen TVs at this time)”."
+   },
+   "batteries": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "motor_oil": {
+    "answer": "yes",
+    "evidence": "Williamson County Convenience Centers (https://www.williamsoncounty-tn.gov/1846/Convenience-Centers, fetched 2026-12-31): “Accepts for recycling: … Residential Used Motor Oil; and Residential Used Cooking Oil.”"
+   },
+   "household_chemicals": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "quantity_limits": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "businesses_accepted": {
+    "answer": "no",
+    "evidence": "Williamson County Convenience Centers (https://www.williamsoncounty-tn.gov/1846/Convenience-Centers, fetched 2026-12-31): “NO COMMERCIAL recycling or waste will be accepted at any convenience center location.”"
+   }
+  },
+  "questions_reviewed": "2026-12-31"
  }
 }
