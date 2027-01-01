@@ -1,8 +1,8 @@
 # TossMap
 
-> Every TossMap listing is verified against an official government or facility-operator source. Each of the 349 sites includes that source link and a last-checked date. The data is unique because it is a source-backed, dated record — not an unverified aggregate. TossMap does not operate the listed facilities.
+> Every TossMap listing is verified against an official government or facility-operator source. Each of the 350 sites includes that source link and a last-checked date. The data is unique because it is a source-backed, dated record — not an unverified aggregate. TossMap does not operate the listed facilities.
 
-TossMap lists 349 drop-off sites across 54 US metro areas in 31 states. Listings include accepted materials, addresses, hours, fees and eligibility notes when the official source provides them. Rules and hours can change. Confirm with the linked operator before driving; a listing does not guarantee acceptance, availability or free service. Do not treat household waste listings as permission to bring commercial waste.
+TossMap lists 350 drop-off sites across 54 US metro areas in 31 states. Listings include accepted materials, addresses, hours, fees and eligibility notes when the official source provides them. Rules and hours can change. Confirm with the linked operator before driving; a listing does not guarantee acceptance, availability or free service. Do not treat household waste listings as permission to bring commercial waste.
 
 A complete plain-text dump of every listing is in [llms-full.txt](https://tossmap.com/llms-full.txt).
 API for agents: https://api.tossmap.com/llms.txt — paid per call in USDC via x402; free coverage checks and 3 free searches/day. After that, searches cost $0.01, facility records $0.005, and the full dataset snapshot $2. A one-city snapshot costs $0.25 at GET https://api.tossmap.com/v1/snapshot/{metro} and returns every listing for one metro. Metro slugs are listed at https://api.tossmap.com/v1/coverage.
@@ -11,7 +11,7 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 ## Find a drop-off
 - [Cities and materials](https://tossmap.com/): directory index
 - [Paint](https://tossmap.com/paint/): 197 official listings in 52 metro areas
-- [Electronics (e-waste)](https://tossmap.com/e-waste/): 220 official listings in 49 metro areas
+- [Electronics (e-waste)](https://tossmap.com/e-waste/): 221 official listings in 49 metro areas
 - [Tires](https://tossmap.com/tires/): 184 official listings in 46 metro areas
 - [Batteries](https://tossmap.com/batteries/): 214 official listings in 54 metro areas
 - [Motor oil](https://tossmap.com/motor-oil/): 176 official listings in 47 metro areas
@@ -154,6 +154,7 @@ MCP server for agents: https://api.tossmap.com/mcp (Streamable HTTP; tools: sear
 - [Shaker Heights Public Works (tires, batteries & HHW days) — Cleveland, OH](https://tossmap.com/oh/cleveland/shaker-heights-public-works/)
 - [RET3 Job Corp. (electronics drop-off) — Cleveland, OH](https://tossmap.com/oh/cleveland/ret3-job-corp-electronics-drop-off/)
 - [Berea Service Garage (computers, tires & HHW) — Cleveland, OH](https://tossmap.com/oh/cleveland/berea-service-garage-computers-tires-hhw/)
+- [PCs for People Cleveland (electronics recycling) — Cleveland, OH](https://tossmap.com/oh/cleveland/pcs-for-people-cleveland-electronics-recycling/)
 - [SWACO Household Hazardous Waste Drop-Off — Columbus, OH](https://tossmap.com/oh/columbus/swaco-household-hazardous-waste-drop-off/)
 - [SWACO Recycling Convenience Center — Columbus, OH](https://tossmap.com/oh/columbus/swaco-recycling-convenience-center/)
 - [Alum Creek Waste and Reuse Convenience Center — Columbus, OH](https://tossmap.com/oh/columbus/alum-creek-waste-and-reuse-convenience-center/)

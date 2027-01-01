@@ -63,6 +63,8 @@ def crumbs(items):
 # Hand-written titles/metas for pages that get Search Console impressions (Nov 24 review). Every claim is checked against the listing data;
 # keep titles near 60 chars and metas near 155. Pages not listed here use the generated templates.
 SEO_OVERRIDE={
+ "/la/new-orleans/st-bernard-parish-ej-gore-pump-station-dump-site/":("St. Bernard Parish E.J. Gore Dump Site: daily hours & address",
+   "E.J. Gore Pump Station dump site, 7701 E. Judge Perez Dr., St. Bernard Parish, LA: open daily 7am–3:45pm. Call Public Works about accepted materials."),
  # Dec 31 2026: query-matched titles/metas for top-10 facility pages (GSC Dec 1-30).
  "/az/tucson/pima-county-ina-road-waste-tire-collection-facility/":("Tucson tire disposal: Pima County Ina Road Waste Tire Facility",
    "Tire disposal in Tucson: Pima County Ina Road Waste Tire Collection Facility, 5301 W. Ina Rd. Mon–Fri 8am–4pm. On-road tires $30/ton (min $15); fees and holidays."),
@@ -72,7 +74,7 @@ SEO_OVERRIDE={
    "Travis County 1431 Citizens Collection Center, 2625 Woodall Dr, Cedar Park (Austin area): Thu–Sat 8am–3:50pm, household trash only, $4.33 per cubic yard."),
  # Dec 30 2026: query-matched titles/metas for near-top Cleveland, Detroit and Nashville metro and facility pages (GSC Dec 1-29).
  "/oh/cleveland/":("Cleveland recycling & hazardous waste drop-off sites | TossMap",
-   "45 official drop-off sites in the Cleveland, OH area for electronics, paint, tires, batteries, motor oil and household chemicals, with hours, fees and sources."),
+   "{cleveland_sites} official drop-off sites in the Cleveland, OH area for electronics, paint, tires, batteries, motor oil and household chemicals, with hours, fees and sources."),
  "/mi/detroit/":("Detroit dump, bulk, tire & hazardous waste drop-off | TossMap",
    "{detroit_sites} official drop-off sites in the Detroit, MI metro — DPW bulk/tire yards, SOCRRA Troy, ERG Livonia and Washtenaw HHW Northville — with hours, rules and sources."),
  "/mi/detroit/detroit-dpw-j-fons-yard/":("Detroit DPW J. Fons Yard: bulk & tire dump drop-off | TossMap",
@@ -219,14 +221,13 @@ SEO_OVERRIDE.update({
  '/hi/honolulu/':('Kaneohe recycling & Honolulu e-waste drop-off | TossMap', 'Kaneohe recycling: T&N Computer Recycling on Ala Loa Street takes covered electronics. 20 official Honolulu drop-off sites, with hours, fees and source links.'),
  '/hi/':('Hawaii recycling on Oahu: Waipahu & Kapahulu | TossMap', '20 official Hawaii drop-off sites on Oahu, including Waipahu Convenience Center on Waipahu Depot Street and T&N Computer Recycling on Kapahulu Avenue.'),
  '/il/chicago/':('Chicago paint disposal & household drop-off sites | TossMap', 'Chicago paint disposal drop-off sites: 4 official locations. The North Branch facility takes oil-based paint, chemicals and electronics. Hours and sources.'),
- '/oh/cleveland/':('Cleveland recycling & hazardous waste drop-off sites | TossMap', '46 official drop-off sites in the Cleveland, OH area for electronics, paint, tires, batteries, motor oil and household chemicals, with hours, fees and sources.'),
+ '/oh/cleveland/':('Cleveland recycling & hazardous waste drop-off sites | TossMap', '{cleveland_sites} official drop-off sites in the Cleveland, OH area for electronics, paint, tires, batteries, motor oil and household chemicals, with hours, fees and sources.'),
  '/va/richmond/':('Recycling in Richmond, VA: drop-off sites | TossMap', 'Recycling in Richmond, VA: 30 official drop-off sites in the Richmond area for paint, electronics, tires and batteries, with hours, fees and source links.'),
  '/dc/':('DC hazardous waste & e-waste drop-off | TossMap', '4 official drop-off sites in District of Columbia (Washington) for paint, electronics, tires, batteries, motor oil and household chemicals, with source links.'),
  '/ga/atlanta/charm-center-for-hard-to-recycle-materials/':('CHaRM Atlanta: hours & drop-off rules | TossMap', 'CHaRM Atlanta, Center for Hard to Recycle Materials, 1110 Hill St SE: by appointment Tue and Thu 9am–2pm, Sat 8am–2pm.'),
  '/tx/austin/travis-county-1431-citizens-collection-center/':('Travis County 1431 Collection Center: hours & fees | TossMap', 'Travis County 1431 Citizens Collection Center, 2625 Woodall Dr, Cedar Park (Austin area): Thu–Sat 8am–3:50pm, household trash only, $4.33 per cubic yard.'),
  '/ca/riverside/':('Riverside, CA paint, e-waste & battery drop-off | TossMap', '4 official drop-off sites in Riverside, CA for paint, electronics, tires, batteries: addresses, hours, fees and source links, last checked 2027-01-01.'),
  '/hi/honolulu/wahiawa-convenience-center/':('Wahiawa (Wahiawā) Convenience Center, Oahu | TossMap', "Wahiawa (Wahiawā) Convenience Center, 71-129 Wilikina Drive: daily 7am–6pm, closed Christmas and New Year's Day. Residents only; no green waste."),
- '/la/new-orleans/st-bernard-parish-ej-gore-pump-station-dump-site/':('E.J. Gore Pump Station Dump Site, St. Bernard Parish', 'St. Bernard Parish E.J. Gore Pump Station Dump Site in the New Orleans, LA area: address, hours, fees, eligibility and official source. Last checked 2026-12-12.'),
  '/mo/st-louis/':('St. Louis paint, e-waste & battery drop-off | TossMap', '4 official drop-off sites in St. Louis, MO for paint, electronics, batteries, motor oil: addresses, hours, fees and source links, last checked 2026-12-18.'),
  '/nm/albuquerque/':('Albuquerque paint, tire & battery drop-off | TossMap', '4 official drop-off sites in Albuquerque, NM for paint, tires, batteries, motor oil: addresses, hours, fees and source links, last checked 2026-12-01.'),
  '/co/denver/':('Denver recycling & paint disposal drop-off sites | TossMap', '9 official Denver-area drop-off sites, including Cherry Creek, Boulder and Arvada, for paint, recycling, electronics, tires and hazardous waste; hours and fees.'),
@@ -339,6 +340,8 @@ STRIKING={
  "/tx/austin/hutto-recycling-center-williamson-county/":"Hutto Recycling Center (Williamson County) hours, paint & fees",
  "/tx/austin/travis-county-1431-citizens-collection-center/":"Travis County 1431 Citizens Collection Center hours & fees (Cedar Park)",
 }
+ # Jan 1 2027: re-verified against St. Bernard Parish Public Works.
+STRIKING["/la/new-orleans/st-bernard-parish-ej-gore-pump-station-dump-site/"]="St. Bernard Parish E.J. Gore Pump Station dump site: daily hours and address"
 STRIKING_INDEX={}
 for _m in D:
     for _f in _m["facilities"]:
@@ -403,17 +406,50 @@ MOST_SEARCHED={
                   ("/tx/austin/travis-county-1431-citizens-collection-center/","Travis County 1431 Citizens Collection Center: hours and fees (household trash)")],
  ("AZ","Tucson"):[("/az/tucson/pima-county-ina-road-waste-tire-collection-facility/","Tucson tire disposal: Pima County Ina Road Waste Tire Collection Facility hours and fees")],
 }
+
+# Jan 1 2027: link Cleveland, Detroit and Jacksonville metro pages to their best-ranking
+# facility pages recorded in saved Search Console data (December 2026), and back.
+RANKED_LINKS={
+ ("OH","Cleveland"):[
+   ("/oh/cleveland/shaker-heights-public-works/","Shaker Heights Public Works: scrap tires, batteries and hazardous waste drop-off"),
+   ("/oh/cleveland/lake-county-solid-waste-facility/","Lake County Solid Waste Facility in Painesville: e-waste, tires and Saturday hazardous waste"),
+   ("/oh/cleveland/ret3-job-corp-electronics-drop-off/","RET3 Job Corp. electronics recycling drop-off in Cleveland")],
+ ("MI","Detroit"):[
+   ("/mi/detroit/detroit-dpw-j-fons-yard/","Detroit DPW J. Fons Yard: free bulk, yard waste and tire drop-off (6451 E. McNichols)"),
+   ("/mi/detroit/detroit-dpw-southfield-yard/","Detroit DPW Southfield Yard: bulk, yard waste and tire drop-off (12255 Southfield Rd.)")],
+ ("FL","Jacksonville"):[
+   ("/fl/jacksonville/st-johns-county-tillman-ridge-transfer-station/","St. Johns County Tillman Ridge Transfer Station in Elkton: hazardous waste, electronics and tires"),
+   ("/fl/jacksonville/clay-county-rosemary-hill-solid-waste-management-facility/","Clay County Rosemary Hill facility in Green Cove Springs: hazardous waste, electronics and tires")],
+}
+MOST_SEARCHED.update(RANKED_LINKS)
+
+def ranked_facility_links(f,m):
+    xs=RANKED_LINKS.get((m["st"],m["city"]))
+    if not xs: return ""
+    fp=fpath(f,m)
+    paths={fpath(o,m) for o in m["facilities"]}
+    sib=[(p,t) for p,t in xs if p!=fp and p in paths]
+    return ('<section id="related-drop-offs"><h2>More '+e(m["city"])+' area drop-off guides</h2><p><a href="'+cpath(m)+'">Compare '+e(m["city"])+', '+e(m["st"])+' hazardous waste, recycling and disposal drop-off sites</a></p>'
+            +("<ul>"+"".join(f'<li><a href="{p}">{e(t)}</a></li>' for p,t in sib)+"</ul>" if sib else "")+"</section>")
+
 def most_searched_block(m):
     xs=MOST_SEARCHED.get((m["st"],m["city"]))
     if not xs: return ""
     paths={fpath(f,m) for f in m["facilities"]}
     xs=[(p,t) for p,t in xs if p in paths]
     if not xs: return ""
-    return ('<section id="most-searched"><h2>Most-searched sites</h2><p>Drop-off pages in the '+e(m["city"])+' area that appear near the top of Google results, with hours, fees and accepted materials from each official source.</p><ul>'
+    intro=('Drop-off pages in the '+e(m["city"])+' area with the best recorded positions in Google results, with hours, fees and accepted materials from each official source.'
+           if (m["st"],m["city"])==("OH","Cleveland") else
+           'Drop-off pages in the '+e(m["city"])+' area that appear near the top of Google results, with hours, fees and accepted materials from each official source.')
+    if (m["st"],m["city"])==("FL","Jacksonville"):
+        intro='Jacksonville area drop-off pages that have appeared in Google results, with hours, fees and accepted materials from each official source.'
+    return ('<section id="most-searched"><h2>Most-searched sites</h2><p>'+intro+'</p><ul>'
             +"".join(f'<li><a href="{p}">{e(t)}</a></li>' for p,t in xs)+"</ul></section>")
 
 def sibling_striking_links(f,m):
     xs=_striking_in_city(m, exclude=fpath(f,m))
+    featured={p for p,_ in RANKED_LINKS.get((m["st"],m["city"]),[])}
+    xs=[(o,p) for o,p in xs if p not in featured]
     if not xs: return ""
     return (f'<p>Also in the {e(m["city"])} directory: '+" · ".join(f'<a href="{p}">{e(STRIKING[p])}</a>' for _,p in xs)+"</p>")
 
@@ -1207,6 +1243,7 @@ def facility_page(f,m):
           # City-scoped internal links: each material hub has a per-city section (#city-st) listing every site there that takes it.
           +(f'<p>More in {e(m["city"])}: '+" · ".join(f'<a href="/{ms}/#{slug(m["city"])}-{slug(m["st"])}">{e({"tires":"tire","batteries":"battery"}.get(ms,n.split(" (")[0].lower()))} drop-off in {e(m["city"])}</a>' for ms,n,_ in mats(f))+'</p>' if materials else '')
           +f'<p><a href="{cpath(m)}">All drop-off options in {e(m["city"])}</a> · <a href="/{slug(m['st'])}/">More drop-off sites in {e(m["state"])}</a></p>'
+          +ranked_facility_links(f,m)
           +sibling_striking_links(f,m)
           +('<h2>Other facilities in this city directory</h2><ul>'+''.join(f'<li><a href="{fpath(o,m)}">{e(o["name"])}</a> — {e(o["address"])}</li>' for o in others)+'</ul>' if others else '<p>No other facilities are currently listed in this city directory. Follow the city link above for local guidance.</p>')
           +'<p class="note">Use the exact acceptance notes above: paint types, battery types, item limits and event dates matter. Do not mix chemicals or assume a material is accepted because a similar item is listed. Confirm availability with the operator.</p>')

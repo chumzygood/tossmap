@@ -18771,6 +18771,70 @@
     "operator": "City of Berea Service Department",
     "source_notice": "",
     "questions_reviewed": "2027-01-01"
+   },
+   {
+    "name": "PCs for People Cleveland (electronics recycling)",
+    "address": "3126 St Clair Ave NE, Cleveland, OH 44114",
+    "hours": "Mon–Fri 10am–4:30pm; closed Sat–Sun; holiday closure December 24–January 1, reopening January 4",
+    "accepts": "Computer-related electronics, including computers and computer accessories of any age or condition. Not accepted: home appliances and light bulbs",
+    "fees": "PCs for People's e-waste FAQ lists free business and organization recycling for nearly all computer-related electronics; CRT (tube) computer monitors and televisions 55 cents per pound; multifunction copiers 22 cents per pound. Other individual drop-off fees are not stated",
+    "notes": "Take deliveries to the back delivery door and ring the doorbell. (877) 450-8585. Accepted items: https://www.pcsforpeople.org/faqs/",
+    "source": "https://www.pcsforpeople.org/locations/cleveland/",
+    "checked": "2027-01-01",
+    "slug": "pcs-for-people-cleveland-electronics-recycling",
+    "questions": {
+     "residents_only": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "id_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "appointment_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "fee_charged": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "tires": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "paint": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "e_waste": {
+      "answer": "yes",
+      "evidence": "PCs for People FAQs (https://www.pcsforpeople.org/faqs/, fetched 2027-01-01): “We accept nearly anything computer-related.” “Yes! We accept any computer, no matter its age, condition, or brand.”"
+     },
+     "batteries": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "motor_oil": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "household_chemicals": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "quantity_limits": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "businesses_accepted": {
+      "answer": "yes",
+      "evidence": "PCs for People Cleveland (https://www.pcsforpeople.org/locations/cleveland/, fetched 2027-01-01): “We also provide a valuable service to businesses through free, certified, sustainable e-recycling for computers and other retired technology.”"
+     }
+    },
+    "operator": "PCs for People",
+    "source_notice": "",
+    "questions_reviewed": "2027-01-01"
    }
   ],
   "note": ""
@@ -21295,7 +21359,7 @@
     "fees": "",
     "notes": "One of St. Bernard Parish's two public dump sites, listed on the Parish Department of Public Works page. Public Works 504-278-4300 (the other is at 5120 Paris Rd. in Chalmette)",
     "source": "https://sbpg.net/171/Public-Works",
-    "checked": "2026-12-12",
+    "checked": "2027-01-01",
     "slug": "st-bernard-parish-ej-gore-pump-station-dump-site",
     "questions": {
      "residents_only": {

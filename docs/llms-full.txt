@@ -1,6 +1,6 @@
 # TossMap — full facility listings
 
-Every listing below is verified against an official government or facility-operator source and includes that source URL and a last-checked date. TossMap lists 349 drop-off sites across 54 US metro areas in 31 states. TossMap does not operate these facilities. Rules and hours can change; confirm with the official source before driving.
+Every listing below is verified against an official government or facility-operator source and includes that source URL and a last-checked date. TossMap lists 350 drop-off sites across 54 US metro areas in 31 states. TossMap does not operate these facilities. Rules and hours can change; confirm with the official source before driving.
 
 A shorter index is in https://tossmap.com/llms.txt.
 
@@ -1315,7 +1315,7 @@ Materials accepted: Residential dump site (the Parish Public Works page does not
 Hours: Daily 7am–3:45pm
 Fees: not listed
 Official source: https://sbpg.net/171/Public-Works
-Last checked: 2026-12-12
+Last checked: 2027-01-01
 TossMap page: https://tossmap.com/la/new-orleans/st-bernard-parish-ej-gore-pump-station-dump-site/
 
 Name: The Green Project (paint recycling drop-off)
@@ -2427,6 +2427,16 @@ Fees: not listed
 Official source: https://cuyahogarecycles.org/recycle-in/berea/
 Last checked: 2027-01-01
 TossMap page: https://tossmap.com/oh/cleveland/berea-service-garage-computers-tires-hhw/
+
+Name: PCs for People Cleveland (electronics recycling)
+City/state: Cleveland, OH
+Address: 3126 St Clair Ave NE, Cleveland, OH 44114
+Materials accepted: Computer-related electronics, including computers and computer accessories of any age or condition. Not accepted: home appliances and light bulbs
+Hours: Mon–Fri 10am–4:30pm; closed Sat–Sun; holiday closure December 24–January 1, reopening January 4
+Fees: PCs for People's e-waste FAQ lists free business and organization recycling for nearly all computer-related electronics; CRT (tube) computer monitors and televisions 55 cents per pound; multifunction copiers 22 cents per pound. Other individual drop-off fees are not stated
+Official source: https://www.pcsforpeople.org/locations/cleveland/
+Last checked: 2027-01-01
+TossMap page: https://tossmap.com/oh/cleveland/pcs-for-people-cleveland-electronics-recycling/
 
 ### Columbus, OH
 

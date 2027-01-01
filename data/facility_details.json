@@ -17625,7 +17625,7 @@
   "slug": "st-bernard-parish-ej-gore-pump-station-dump-site",
   "operator": "St. Bernard Parish Department of Public Works",
   "source": "https://sbpg.net/171/Public-Works",
-  "source_checked": "2026-12-12",
+  "source_checked": "2027-01-01",
   "listing_fingerprint": "fbb0581e5a440ed8512e8f438282c47487cb52e9dd2631f5d5aa587e8b90e294",
   "questions": {
    "residents_only": {
@@ -20222,6 +20222,64 @@
    "businesses_accepted": {
     "answer": "not stated by source",
     "evidence": ""
+   }
+  },
+  "questions_reviewed": "2027-01-01"
+ },
+ "OH|Cleveland|PCs for People Cleveland (electronics recycling)": {
+  "slug": "pcs-for-people-cleveland-electronics-recycling",
+  "operator": "PCs for People",
+  "source": "https://www.pcsforpeople.org/locations/cleveland/",
+  "source_checked": "2027-01-01",
+  "listing_fingerprint": "53e0dfc7ee39cac366273b3f6779a4a7156976160e23619101a4690ceb8f843a",
+  "questions": {
+   "residents_only": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "id_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "appointment_required": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "fee_charged": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "tires": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "paint": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "e_waste": {
+    "answer": "yes",
+    "evidence": "PCs for People FAQs (https://www.pcsforpeople.org/faqs/, fetched 2027-01-01): “We accept nearly anything computer-related.” “Yes! We accept any computer, no matter its age, condition, or brand.”"
+   },
+   "batteries": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "motor_oil": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "household_chemicals": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "quantity_limits": {
+    "answer": "not stated by source",
+    "evidence": ""
+   },
+   "businesses_accepted": {
+    "answer": "yes",
+    "evidence": "PCs for People Cleveland (https://www.pcsforpeople.org/locations/cleveland/, fetched 2027-01-01): “We also provide a valuable service to businesses through free, certified, sustainable e-recycling for computers and other retired technology.”"
    }
   },
   "questions_reviewed": "2027-01-01"

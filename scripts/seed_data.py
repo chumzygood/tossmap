@@ -2008,6 +2008,20 @@ for _m in M:
   assert _m['note']=='Household chemical HHW is appointment-only at city drop-off events (200-appointment cap). The final 2026 event was held Sat Nov 7; 2027 dates are TBD. Call (808) 768-3201 or email hhw@honolulu.gov. Source: https://www.honolulu.gov/env/ref/hhw-2/ (checked 2026-11-10)'
   _m['note']='Household chemical HHW is appointment-only at city drop-off events (200-appointment cap). The final 2026 event was held Sat Nov 7; 2027 events: Jan 9 (registration closed as of Jan 1, 2027), Mar 13, May 1, Jul 10, Sep 4, Oct 2 and Nov 6. Call (808) 768-3201 or email hhw@honolulu.gov. Source: https://www.honolulu.gov/env/ref/hhw-2/ (checked 2027-01-01)'
 
+# Jan 1 2027: re-verified E.J. Gore against https://sbpg.net/171/Public-Works; added Cleveland electronics drop-off
+# from the operator's own pages https://www.pcsforpeople.org/locations/cleveland/ and https://www.pcsforpeople.org/faqs/.
+J1="2027-01-01"
+for m in M:
+    for f in m["facilities"]:
+        if m["st"]=="LA" and f["name"]=="St. Bernard Parish E.J. Gore Pump Station Dump Site": f["checked"]=J1
+add("Cleveland",
+  F("PCs for People Cleveland (electronics recycling)","3126 St Clair Ave NE, Cleveland, OH 44114",
+    "Mon–Fri 10am–4:30pm; closed Sat–Sun; holiday closure December 24–January 1, reopening January 4",
+    "https://www.pcsforpeople.org/locations/cleveland/",
+    "Computer-related electronics, including computers and computer accessories of any age or condition. Not accepted: home appliances and light bulbs",
+    "PCs for People's e-waste FAQ lists free business and organization recycling for nearly all computer-related electronics; CRT (tube) computer monitors and televisions 55 cents per pound; multifunction copiers 22 cents per pound. Other individual drop-off fees are not stated",
+    "Take deliveries to the back delivery door and ring the doorbell. (877) 450-8585. Accepted items: https://www.pcsforpeople.org/faqs/",
+    checked=J1))
 
 # Stable facility URLs and reviewed answers live in a separate source-backed seed file.
 # A changed listing invalidates old answers instead of silently carrying them forward.
