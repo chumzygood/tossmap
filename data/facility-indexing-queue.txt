@@ -27,6 +27,7 @@ https://tossmap.com/va/richmond/charles-city-munford-road-convenience-center/
 https://tossmap.com/va/richmond/dinwiddie-convenience-center/
 https://tossmap.com/va/richmond/henrico-county-e-cycling-shredding-event-western-government-center/
 https://tossmap.com/va/richmond/richmond-bring-one-for-the-chipper-e-cycling-event/
+https://tossmap.com/va/richmond/parker-field-annex-recycling-drop-off/
 https://tossmap.com/pa/philadelphia/sanitation-convenience-center-port-richmond/
 https://tossmap.com/pa/philadelphia/sanitation-convenience-center-northwest-philadelphia/
 https://tossmap.com/pa/philadelphia/sanitation-convenience-center-northeast-philadelphia/
@@ -97,6 +98,7 @@ https://tossmap.com/oh/cleveland/brooklyn-heights-service-garage/
 https://tossmap.com/oh/cleveland/east-cleveland-service-department/
 https://tossmap.com/oh/cleveland/shaker-heights-public-works/
 https://tossmap.com/oh/cleveland/ret3-job-corp-electronics-drop-off/
+https://tossmap.com/oh/cleveland/berea-service-garage-computers-tires-hhw/
 https://tossmap.com/ky/louisville/haz-bin/
 https://tossmap.com/ky/louisville/waste-reduction-center/
 https://tossmap.com/ky/louisville/floyd-county-recycling-center-new-albany/
@@ -129,6 +131,7 @@ https://tossmap.com/az/phoenix/maricopa-county-tire-collection-site-mesa/
 https://tossmap.com/il/chicago/household-chemicals-computer-recycling-facility/
 https://tossmap.com/il/chicago/naperville-household-hazardous-waste-facility/
 https://tossmap.com/il/chicago/swalco-gurnee-household-chemical-waste-drop-off/
+https://tossmap.com/il/chicago/cook-county-charm-center-electronics-south-holland/
 https://tossmap.com/hi/honolulu/kapa-a-transfer-station/
 https://tossmap.com/hi/honolulu/kawailoa-transfer-station/
 https://tossmap.com/hi/honolulu/ke-ehi-transfer-station/
@@ -148,6 +151,7 @@ https://tossmap.com/hi/honolulu/waimanalo-gulch-sanitary-landfill/
 https://tossmap.com/hi/honolulu/pvt-landfill-construction-demolition/
 https://tossmap.com/hi/honolulu/hawaiian-earth-recycling-wahiawa/
 https://tossmap.com/hi/honolulu/t-n-computer-recycling-ala-loa-street-kaneohe/
+https://tossmap.com/hi/honolulu/office-depot-e-waste-drop-off-dillingham-boulevard/
 https://tossmap.com/la/new-orleans/recycling-drop-off-center/
 https://tossmap.com/la/new-orleans/jefferson-parish-metairie-drop-off-site/
 https://tossmap.com/la/new-orleans/jefferson-parish-marrero-drop-off-site/
@@ -159,6 +163,7 @@ https://tossmap.com/la/new-orleans/kenner-drop-off-site-for-bulk-waste/
 https://tossmap.com/la/new-orleans/st-bernard-parish-paris-road-dump-site/
 https://tossmap.com/la/new-orleans/st-bernard-parish-ej-gore-pump-station-dump-site/
 https://tossmap.com/la/new-orleans/the-green-project-paint-recycling-drop-off/
+https://tossmap.com/la/new-orleans/glass-half-full-french-quarter-recycling-drop-off-new-orleans-jazz-museum/
 https://tossmap.com/co/denver/rooney-road-recycling-center/
 https://tossmap.com/co/denver/blue-star-recyclers-denver/
 https://tossmap.com/co/denver/cherry-creek-recycling-and-compost-drop-off/
@@ -301,6 +306,10 @@ https://tossmap.com/or/portland/metro-central-hazardous-waste/
 https://tossmap.com/or/portland/metro-south-hazardous-waste/
 https://tossmap.com/or/portland/metro-central-transfer-station/
 https://tossmap.com/or/portland/metro-south-transfer-station/
+https://tossmap.com/ca/riverside/agua-mansa-permanent-hhw-facility/
+https://tossmap.com/ca/riverside/lake-elsinore-hhw-facility/
+https://tossmap.com/ca/riverside/palm-springs-hhw-facility/
+https://tossmap.com/ca/riverside/badlands-landfill-tires-moreno-valley/
 https://tossmap.com/ca/sacramento/north-area-recovery-station-hhw-drop-off/
 https://tossmap.com/ca/sacramento/kiefer-landfill-tires-e-waste-abop/
 https://tossmap.com/ca/sacramento/elk-grove-special-waste-collection-center/
@@ -331,9 +340,6 @@ https://tossmap.com/tn/memphis/farrisview-convenience-center/
 https://tossmap.com/ok/oklahoma-city/household-hazardous-waste-collection-center/
 https://tossmap.com/ok/oklahoma-city/city-of-norman-household-hazardous-waste-facility/
 https://tossmap.com/ok/oklahoma-city/moore-recycling-center/
-https://tossmap.com/ca/riverside/agua-mansa-permanent-hhw-facility/
-https://tossmap.com/ca/riverside/lake-elsinore-hhw-facility/
-https://tossmap.com/ca/riverside/palm-springs-hhw-facility/
 https://tossmap.com/ca/san-jose/santa-clara-county-hhw-san-jose/
 https://tossmap.com/ca/san-jose/smart-station-recycling-center-sunnyvale/
 https://tossmap.com/ca/san-jose/palo-alto-household-hazardous-waste-station/

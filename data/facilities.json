@@ -915,6 +915,70 @@
     "operator": "Solid Waste Agency of Lake County (SWALCO)",
     "source_notice": "",
     "questions_reviewed": "2026-12-07"
+   },
+   {
+    "name": "Cook County CHaRM Center (electronics, South Holland)",
+    "address": "15800 State St., South Holland, IL 60473",
+    "hours": "Tue 8am–noon; Thu 1–5pm; 2nd & 4th Sat 9am–1pm; may close in inclement weather",
+    "accepts": "Electronics, computers and televisions (including TVs); household paper and cardboard, plastic, metal and glass recycling; clothing and textiles; some toys; #6 polystyrene. Commercial and industrial waste is not accepted.",
+    "fees": "Free for Cook County residents",
+    "notes": "Cook County partnership with South Suburban College. North side of campus in the overflow parking lot; enter at the traffic signal on State Street. No drop-offs outside operating hours.",
+    "source": "https://www.cookcountyil.gov/CHaRMCenter",
+    "checked": "2027-01-01",
+    "slug": "cook-county-charm-center-electronics-south-holland",
+    "questions": {
+     "residents_only": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "id_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "appointment_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "fee_charged": {
+      "answer": "no",
+      "evidence": "Official source (https://www.cookcountyil.gov/CHaRMCenter, fetched 2027-01-01): “Both facilities are largely funded by ARPA and are available to Cook County residents for free.”"
+     },
+     "tires": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "paint": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "e_waste": {
+      "answer": "yes",
+      "evidence": "Official source (https://www.cookcountyil.gov/CHaRMCenter, fetched 2027-01-01): “Computers and Accessories Accepted : Laptops, tablets, desktop PCs, flat screen monitors, cables and accessories” Official source (https://www.cookcountyil.gov/CHaRMCenter, fetched 2027-01-01): “TVs are now accepted every day the CHaRM Center is open.”"
+     },
+     "batteries": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "motor_oil": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "household_chemicals": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "quantity_limits": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "businesses_accepted": {
+      "answer": "no",
+      "evidence": "Official source (https://www.cookcountyil.gov/CHaRMCenter, fetched 2027-01-01): “Commercial and industrial waste is not accepted.”"
+     }
+    },
+    "operator": "Cook County and South Suburban College",
+    "source_notice": "",
+    "questions_reviewed": "2027-01-01"
    }
   ],
   "note": ""
@@ -1703,7 +1767,7 @@
    {
     "name": "Mesa Household Hazardous Materials Facility (tires & e-waste)",
     "address": "2412 N. Center St., Bldg. 2, Mesa, AZ 85201",
-    "hours": "Wed–Sat 7am–2pm; closed Sun–Tue and City holidays (2026–27 closures still ahead: Christmas Eve, Christmas Day, New Year's Day 2027)",
+    "hours": "Wed–Sat 7am–2pm; closed Sun–Tue and City holidays (listed closures: Christmas Eve and Christmas Day 2026, both past; New Year's Day 2027)",
     "accepts": "Appliances (limit 3 per day) and electronics: computers, monitors, flat-screen and tube TVs, printers, tablets, cell phones, stereos, DVD/VCR players, microwaves. Automotive products: car tires (no rims, limit 5 per day), motor oil, antifreeze, brake, power-steering and transmission fluid, gasoline, diesel, fuel additives, car batteries. Batteries (alkaline, automotive, marine, lithium-ion, rechargeable, cell phone and laptop); compressed gas and aerosols (propane, butane, helium, CO2); household cleaners; light bulbs; paint and craft supplies (latex and oil-based paint, stains, varnish, thinners, solvents, adhesives); pool and garden chemicals (fertilizer, weed killer, pest poison); cooking oil; fire extinguishers; fireworks; road flares; small arms ammunition; smoke detectors; thermometers and thermostats. Not accepted: commercial or industrial waste, construction waste (asbestos, carpet, railroad ties, treated wood), explosives and large ammunition, furniture and mattresses, medication, sharps and medical waste",
     "fees": "No additional cost for Mesa residents (funded by the Green & Clean utility fee)",
     "notes": "City of Mesa HHM facility for Mesa residents who pay the Green & Clean fee; Maricopa County island residents are not eligible. Bring proof of Mesa residency (driver's license with a Mesa address, or a Mesa utility bill or rent receipt with matching photo ID). No business or commercial waste. Drive-through: stay in your vehicle while staff unload; one visit per household per day. Automotive fluids limit 10 gallons per day in containers of 5 gallons or less; paint 20 gallons per day combined. Free Swap Shop inside (10 items per household). 480-644-4463 (voicemail), hhm.info@mesaaz.gov",
@@ -2836,8 +2900,8 @@
       "evidence": "Residents of participating cities; 214-553-1765"
      },
      "id_required": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "yes",
+      "evidence": "For the participant rate in participating cities — Official source (https://www.dallascounty.org/departments/consolidated-services/hhw/, fetched 2027-01-01): “Please bring your driver’s license and water bill or other utility bill as proof of address in a participating city.”"
      },
      "appointment_required": {
       "answer": "not stated by source",
@@ -2882,7 +2946,7 @@
     },
     "operator": "not stated by source",
     "source_notice": "",
-    "questions_reviewed": "2026-11-26"
+    "questions_reviewed": "2027-01-01"
    },
    {
     "name": "McCommas Bluff Landfill",
@@ -4136,7 +4200,7 @@
     "name": "SWACO Recycling Convenience Center",
     "address": "2566 Jackson Pike, Columbus, OH 43223",
     "hours": "Mon–Fri 9:30am–5pm; Sat 9am–4pm (see SWACO's 2026 holiday schedule for limited hours and closures)",
-    "accepts": "Tires (fee); car batteries; motor oil, oil filters and antifreeze; electronics: CRT and flat computer monitors, CRT and LCD TVs (fees), household electronics including cell phones, printers and VCRs, string lights; household batteries including alkaline and lithium-ion, and power batteries; paint: latex, oil-based and spray paint; fluorescent bulbs and CFLs; appliances (including Freon appliances); fats, oils and grease; food scraps; select yard waste; scrap metal; bicycles; Styrofoam; paper shredding; mattresses and box springs (until Nov 30, 2026); basic recycling (cardboard, paper, cartons, glass, cans, plastic bottles). Not accepted: soil or dirt, treated wood",
+    "accepts": "Tires (fee); car batteries; motor oil, oil filters and antifreeze; electronics: CRT and flat computer monitors, CRT and LCD TVs (fees), household electronics including cell phones, printers and VCRs, string lights; household batteries including alkaline and lithium-ion, and power batteries; paint: latex, oil-based and spray paint; fluorescent bulbs and CFLs; appliances (including Freon appliances); fats, oils and grease; food scraps; select yard waste; scrap metal; bicycles; Styrofoam; paper shredding; mattresses and box springs (limited-time recycling, per SWACO on 2027-01-01; must be dry and free of bedbugs, mold, blood or excessive staining); basic recycling (cardboard, paper, cartons, glass, cans, plastic bottles). Not accepted: soil or dirt, treated wood",
     "fees": "Fees for some items: tires $5.00 each; LCD TV $15.00; CRTs under 20 in. $25.00, under 35 in. $35.00, over 35 in. $45.00 (fees subject to change). Credit, debit or check only; 3% card processing fee",
     "notes": "Operated by the Solid Waste Authority of Central Ohio (SWACO) for Franklin County residents only. Household chemicals not taken here go to SWACO's free HHW Facility at 645 E. 8th Avenue. SWACO (614) 871-5100",
     "source": "https://www.swaco.org/disposal/facilities/recycling-convenience-center/",
@@ -7087,10 +7151,10 @@
    {
     "name": "Zero Waste Day Drop-Off – Millennium Park",
     "address": "315 Gardner St, West Roxbury, MA 02132",
-    "hours": "Event: Sat Nov 21, 2026, 8:30am–noon",
+    "hours": "Event: Sat Jun 26, 2027, 8:30am–noon. Also at this address: Sat Aug 14, 2027, 8:30am–noon",
     "accepts": "Hazardous chemicals (20 gal limit), oil-based paint, rechargeable/lithium batteries, electronics (computers, phones, TVs, printers), fluorescent bulbs/mercury items, car & bike tires (8 each), car batteries, propane tanks, fire extinguishers",
     "fees": "Free",
-    "notes": "Boston residents only; photo ID, utility bill or lease. Rescheduled from Sept 26. The Nov 21, 2026 event has been held, and as of Nov 26, 2026 the City's Zero Waste Days page says there are no related events available; no next date is posted.",
+    "notes": "Boston residents only; photo ID, utility bill or lease. The Nov 21, 2026 event has been held. Boston also lists 2027 Zero Waste Days on May 15 and Sep 25, 2027 at a different location (200 Frontage Road entrance, Central DPW Facility): https://www.boston.gov/departments/public-works/zero-waste-day (checked 2027-01-01).",
     "source": "https://www.boston.gov/departments/public-works/zero-waste-day",
     "checked": "2026-11-26",
     "slug": "zero-waste-day-drop-off-millennium-park",
@@ -7354,7 +7418,7 @@
     "hours": "Wed–Sat 9am–1pm on scheduled dates",
     "accepts": "Household hazardous waste in structurally sound, sealed containers: paint, oil/gasoline (limit 5 gallons), batteries, pesticide/fertilizer, flammable liquids, aerosol cans, drain and oven cleaners, adhesives, pool chemicals",
     "fees": "",
-    "notes": "HHW drop-off is Wednesday–Saturday 9am–1pm on South Valley weeks of Republic Services' rotating 2026 calendar (remaining 2026: Dec 9–12 and Dec 23–26), closed all holidays, at the Henderson Transfer Station. Household waste only: limit 40 lbs dry or 15 gallons liquid; gasoline 5 gallons. Recycling is accepted Monday–Sunday 7am–3pm. Phone 702.599.5768. 2026 calendar: https://www.republicservices.com/sites/default/files/legacy_documents/Muni/Southern%20Nevada/2026-HHW-Calendar.pdf",
+    "notes": "HHW drop-off is Wednesday–Saturday 9am–1pm on South Valley weeks of Republic Services' rotating 2026 calendar (the final listed 2026 dates, Dec 9–12 and Dec 23–26, have passed; confirm current HHW dates with Republic Services before going), closed all holidays, at the Henderson Transfer Station. Household waste only: limit 40 lbs dry or 15 gallons liquid; gasoline 5 gallons. Recycling is accepted Monday–Sunday 7am–3pm. Phone 702.599.5768. 2026 calendar: https://www.republicservices.com/sites/default/files/legacy_documents/Muni/Southern%20Nevada/2026-HHW-Calendar.pdf",
     "source": "https://www.republicservices.com/municipality/southern-nevada/service-information",
     "checked": "2026-12-01",
     "slug": "republic-services-hhw-henderson",
@@ -10295,7 +10359,7 @@
    {
     "name": "City of Olathe Household Hazardous Waste Facility",
     "address": "1420 S Robinson Dr., Olathe, KS 66061",
-    "hours": "By appointment only: Wed–Fri 10am–6pm; Sat 8am–2pm. Monthly no-appointment HHW drop-off event (next: Sat Dec 12, 2026, 8am–2pm; electronic waste not accepted at the event)",
+    "hours": "By appointment only: Wed–Fri 10am–6pm; Sat 8am–2pm. Monthly no-appointment HHW drop-off event (the Dec 12, 2026 event has been held; check the City page for the next date; electronic waste not accepted at the event)",
     "accepts": "Aerosol cans, antifreeze and motor oil, household cleaners, cooking oil, diesel, gasoline and kerosene, fertilizers, fluorescent bulbs (non-PCB), latex and oil-based paints (up to 25 gallons), stains and varnish, thinners and solvents, pesticides, batteries (car, lithium, nickel-cadmium), propane tanks; electronic waste at appointments only, for Olathe residents only (photo ID required). Not accepted: tires, ammunition, explosives, smoke detectors, fire extinguishers, medical waste, Freon items, oxygen tanks",
     "fees": "No charge for Johnson County residents",
     "notes": "City of Olathe year-round HHW program for Johnson County residents only; business waste is not accepted. Liquids must be in containers of 5 gallons or less and labeled if not in the original container; containers are not returned. Product Re-Use Store next door at 1436 S Robinson Dr. (Mon–Fri 10am–3pm). 913-971-9311",
@@ -13252,13 +13316,13 @@
       "evidence": "St. Charles County Recycle Works – Central page (https://www.sccmo.org/892/Recycle-Works---Central, fetched 2026-12-09): Antifreeze: “The limit is 10 gallons per month.” Fluorescent bulbs: “We accept up to 5 fluorescent bulbs per month from St. Charles County residents only at no charge.”"
      },
      "businesses_accepted": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "no",
+      "evidence": "Household hazardous waste — Official source (https://www.sccmo.org/892/Recycle-Works---Central, fetched 2027-01-01): “HHW will be accepted from residential use only. No commercial or agricultural use products will be accepted.”"
      }
     },
     "operator": "St. Charles County Public Health, Environmental Division",
     "source_notice": "",
-    "questions_reviewed": "2026-12-09"
+    "questions_reviewed": "2027-01-01"
    },
    {
     "name": "St. Charles County Recycle Works West (e-waste & seasonal HHW)",
@@ -13316,13 +13380,13 @@
       "evidence": "St. Charles County Recycle Works – West page (https://www.sccmo.org/877/Recycle-Works-West, fetched 2026-12-09): Antifreeze: “The limit is 10 gallons per month.” Fluorescent bulbs: “We accept up to 5 fluorescent bulbs per month from St. Charles County residents only at no charge.”"
      },
      "businesses_accepted": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "no",
+      "evidence": "Household hazardous waste — Official source (https://www.sccmo.org/877/Recycle-Works-West, fetched 2027-01-01): “HHW will be accepted from residential use only; no commercial or agricultural use products will be accepted.”"
      }
     },
     "operator": "St. Charles County Public Health, Environmental Division",
     "source_notice": "",
-    "questions_reviewed": "2026-12-09"
+    "questions_reviewed": "2027-01-01"
    }
   ],
   "note": ""
@@ -14371,6 +14435,70 @@
     "operator": "not stated by source",
     "source_notice": "",
     "questions_reviewed": "2026-12-03"
+   },
+   {
+    "name": "Badlands Landfill (tires, Moreno Valley)",
+    "address": "31125 Ironwood Avenue, Moreno Valley, CA 92555",
+    "hours": "Mon–Sat 6am–4:30pm; gates close promptly at closing time; closed on designated holidays",
+    "accepts": "Passenger/light duty tires from residential customers only (limit five per residential customer per day); routine refuse. No commercial tires, out-of-county tires, equipment tires or oversize tires. Landfills do not accept hazardous waste.",
+    "fees": "$6.00 surcharge per tire; landfill gate fees may also apply",
+    "notes": "Operated by the Riverside County Department of Waste Resources. Separate tires from other solid waste. Tires may be refused to prevent the landfill from exceeding tire storage limits. Hours: https://rcwaste.rivco.gov/routine-waste ; fees: https://rcwaste.rivco.gov/landfill-fees",
+    "source": "https://rcwaste.rivco.gov/tires",
+    "checked": "2027-01-01",
+    "slug": "badlands-landfill-tires-moreno-valley",
+    "questions": {
+     "residents_only": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "id_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "appointment_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "fee_charged": {
+      "answer": "yes",
+      "evidence": "Riverside County Waste Resources Tires page (https://rcwaste.rivco.gov/tires, fetched 2027-01-01): “A surcharge of $6.00/tire will apply.”"
+     },
+     "tires": {
+      "answer": "yes",
+      "evidence": "Riverside County Waste Resources Tires page (https://rcwaste.rivco.gov/tires, fetched 2027-01-01): “Tires are accepted only at the Badlands, Blythe, and Lamb Canyon landfills for recycling with the following restrictions:” Riverside County Waste Resources Tires page (https://rcwaste.rivco.gov/tires, fetched 2027-01-01): “Passenger/light duty tires from residential customers only.”"
+     },
+     "paint": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "e_waste": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "batteries": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "motor_oil": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "household_chemicals": {
+      "answer": "no",
+      "evidence": "Riverside County Waste Resources Routine Waste page (https://rcwaste.rivco.gov/routine-waste, fetched 2027-01-01): “Landfills do not accept hazardous waste.”"
+     },
+     "quantity_limits": {
+      "answer": "yes",
+      "evidence": "Riverside County Waste Resources Tires page (https://rcwaste.rivco.gov/tires, fetched 2027-01-01): “Limited to five tires per residential customer per day.”"
+     },
+     "businesses_accepted": {
+      "answer": "no",
+      "evidence": "Tires — Riverside County Waste Resources Tires page (https://rcwaste.rivco.gov/tires, fetched 2027-01-01): “No commercial tires.”"
+     }
+    },
+    "operator": "Riverside County Department of Waste Resources",
+    "source_notice": "",
+    "questions_reviewed": "2027-01-01"
    }
   ],
   "note": ""
@@ -15848,8 +15976,8 @@
       "evidence": ""
      },
      "appointment_required": {
-      "answer": "not stated by source",
-      "evidence": ""
+      "answer": "yes",
+      "evidence": "Some items only — Official source (https://cuyahogarecycles.org/what_we_accept/, fetched 2027-01-01): “Some items are accepted by appointment only.” Official source (https://cuyahogarecycles.org/what_we_accept/, fetched 2027-01-01): “The District accepts rechargeable batteries year-round for recovery, by appointment only.”"
      },
      "fee_charged": {
       "answer": "not stated by source",
@@ -15890,7 +16018,7 @@
     },
     "operator": "not stated by source",
     "source_notice": "",
-    "questions_reviewed": "2026-11-10"
+    "questions_reviewed": "2027-01-01"
    },
    {
     "name": "Maple Heights Service Garage (HHW drop-off)",
@@ -17495,12 +17623,12 @@
    {
     "name": "Bay Village Service Garage (HHW drop-off)",
     "address": "31300 Naigle Road, Bay Village, OH",
-    "hours": "Seasonal: last Friday of each month, March–October, 7:30am–3pm; 2026 Saturday drop-offs Apr 25 and Sep 26, 8am–noon. No drop-off dates in January, February, November or December",
+    "hours": "2027 (checked 2027-01-01): last Friday of each month, March–October, 7:30am–3pm; additional drop-offs May 1 and Sep 25, 2027, 9am–noon. No drop-off dates in January, February, November or December",
     "accepts": "computer equipment including cell phones (no TVs); scrap tires (20 in. or less, no rims); household hazardous waste (oil-based paint, solvents, automotive fluids, aerosols, pesticides, pool chemicals, household cleaners); no latex paint, ammunition, medical waste, or smoke detectors.",
     "fees": "Free (Cuyahoga County HHW program)",
     "notes": "Drop-off is at the Bay Village Service Garage; the District says most communities accept waste only from their own residents, so call the city before going. Cuyahoga County Solid Waste District HHW program (Ohio): free to all Cuyahoga County households; examples include oil- or solvent-based paint, solvents, automotive fluids, aerosols, pesticides, pool chemicals and household cleaners. The District's own facility is not open to the public. Bay Village Service Department (440) 871-1221",
     "source": "https://cuyahogarecycles.org/recycle-in/bay-village/household_hazardous_waste/",
-    "checked": "2026-11-26",
+    "checked": "2027-01-01",
     "slug": "bay-village-service-garage-hhw",
     "questions": {
      "residents_only": {
@@ -17559,12 +17687,12 @@
    {
     "name": "Euclid Service Garage (HHW drop-off)",
     "address": "25200 Lakeland Boulevard, Euclid, OH",
-    "hours": "Seasonal (2026): Mar 8–13, Jun 7–12 and Sep 13–18, 8am–3pm. All 2026 windows have passed; the District has not posted 2027 dates yet",
+    "hours": "Seasonal (2027): Mar 8–12, Jun 7–11 and Sep 13–17, 8am–3pm",
     "accepts": "computer equipment including cell phones (no TVs); scrap tires (automotive only, 20 in. or less, no rims); household hazardous waste (oil-based paint, solvents, automotive fluids, aerosols, pesticides, pool chemicals, household cleaners); no latex paint.",
     "fees": "Free (Cuyahoga County HHW program)",
     "notes": "Drop-off is at the Euclid Service Garage; the District says most communities accept waste only from their own residents, so call the city before going. Cuyahoga County Solid Waste District HHW program (Ohio): free to all Cuyahoga County households; examples include oil- or solvent-based paint, solvents, automotive fluids, aerosols, pesticides, pool chemicals and household cleaners. The District's own facility is not open to the public.",
     "source": "https://cuyahogarecycles.org/recycle-in/euclid/household_hazardous_waste/",
-    "checked": "2026-11-26",
+    "checked": "2027-01-01",
     "slug": "euclid-service-garage-hhw",
     "questions": {
      "residents_only": {
@@ -17623,12 +17751,12 @@
    {
     "name": "North Olmsted Service Garage (HHW drop-off)",
     "address": "5200 Dover Center Road, North Olmsted, OH",
-    "hours": "Seasonal (2026): Apr 20–25, Jul 20–25 and Oct 19–24; Mon–Fri 7am–3pm, Sat 9am–noon. All 2026 windows have passed; the District has not posted 2027 dates yet",
+    "hours": "Seasonal (2027): Apr 19–24, Jul 19–24 and Oct 18–23; Mon–Fri 7am–3pm, Sat 9am–noon",
     "accepts": "computer equipment including cell phones (no TVs); scrap tires (automotive only, 20 in. or less, no rims); household hazardous waste (oil-based paint, solvents, automotive fluids, aerosols, pesticides, pool chemicals, household cleaners); no latex paint.",
     "fees": "Free (Cuyahoga County HHW program)",
     "notes": "Drop-off is at the North Olmsted Service Garage, on the south side of city hall; the District says most communities accept waste only from their own residents, so call the city before going. Cuyahoga County Solid Waste District HHW program (Ohio): free to all Cuyahoga County households; examples include oil- or solvent-based paint, solvents, automotive fluids, aerosols, pesticides, pool chemicals and household cleaners. The District's own facility is not open to the public.",
     "source": "https://cuyahogarecycles.org/recycle-in/north-olmsted/household_hazardous_waste/",
-    "checked": "2026-11-26",
+    "checked": "2027-01-01",
     "slug": "north-olmsted-service-garage-hhw",
     "questions": {
      "residents_only": {
@@ -17751,12 +17879,12 @@
    {
     "name": "Garfield Heights Service Garage (scrap tires & HHW drop-off)",
     "address": "13600 McCracken Road, Garfield Heights, OH",
-    "hours": "Scrap tires: year-round, Mon–Fri 7:30am–3pm. HHW (2026): May 4–8, May 11–15, Sep 8–11 and Sep 14–18, Mon–Fri 7:30am–3pm. All 2026 HHW windows have passed; the District has not posted 2027 dates yet",
-    "accepts": "Year-round: scrap tires (automotive only, 20 in. or less, no rims). Seasonal: Household hazardous waste (oil-based paint, solvents, automotive fluids, aerosols, pesticides, pool chemicals, household cleaners). No latex paint",
+    "hours": "Scrap tires (2027): Sep 20–Oct 8, Mon–Fri 7:30am–3pm. HHW (2027): May 3–14 and Sep 6–17, Mon–Fri 7:30am–3pm",
+    "accepts": "Seasonal (2027, Sep 20–Oct 8): scrap tires (automotive only, 20 in. or less, no rims). Seasonal: Household hazardous waste (oil-based paint, solvents, automotive fluids, aerosols, pesticides, pool chemicals, household cleaners). No latex paint",
     "fees": "HHW free (Cuyahoga County HHW program); tire drop-off fee not stated by source",
     "notes": "City of Garfield Heights Service Garage. Service Department (216) 475-1107. the District says most communities accept waste only from their own residents, so call the city before going. Cuyahoga County Solid Waste District HHW program (Ohio): free to all Cuyahoga County households; examples include oil- or solvent-based paint, solvents, automotive fluids, aerosols, pesticides, pool chemicals and household cleaners. The District's own facility is not open to the public.",
     "source": "https://cuyahogarecycles.org/recycle-in/garfield-heights/",
-    "checked": "2026-11-26",
+    "checked": "2027-01-01",
     "slug": "garfield-heights-service-garage-tires-hhw",
     "questions": {
      "residents_only": {
@@ -17777,7 +17905,7 @@
      },
      "tires": {
       "answer": "yes",
-      "evidence": "CuyahogaRecycles Garfield Heights page (https://cuyahogarecycles.org/recycle-in/garfield-heights/, fetched 2026-11-26): “Garfield Heights has a year-round drop-off for scrap tires at the Garfield Heights Service Garage. Automotive only (20\" or less) and no tires on rims. Hours are Monday-Friday 7:30 AM-3:00 PM. Service Garage: 13600 McCracken Road, Garfield Heights”"
+      "evidence": "Only Sep 20–Oct 8, 2027 — Official source (https://cuyahogarecycles.org/recycle-in/garfield-heights/, fetched 2027-01-01): “In 2027, Garfield Heights will have a drop-off for scrap tires from September 20-October 8 at the Garfield Heights Service Garage. Automotive only (20\" or less) and no tires on rims. Hours are Monday-Friday 7:30 AM-3:00 PM. Service Garage: 13600 McCracken Road, Garfield Heights”"
      },
      "paint": {
       "answer": "yes",
@@ -17797,7 +17925,7 @@
      },
      "household_chemicals": {
       "answer": "yes",
-      "evidence": "CuyahogaRecycles Garfield Heights page (https://cuyahogarecycles.org/recycle-in/garfield-heights/, fetched 2026-11-26): “In 2026, Garfield Heights will have a drop-off for household hazardous waste on May 4-8, May 11-15, September 8-11, and September 14-18 at the Garfield Heights Service Garage. Hours are Monday-Friday 7:30 AM-3:00 PM. No latex paint. Service Garage: 13600 McCracken Road, Garfield Heights” CuyahogaRecycles community HHW page (fetched 2026-11-26): examples of HHW include “solvents, paint thinner, varnishes and polyurethanes, … automotive fluids, aerosols, … pesticides, pool chemicals, hand sanitizer, and household cleaners.”"
+      "evidence": "Official source (https://cuyahogarecycles.org/recycle-in/garfield-heights/, fetched 2027-01-01): “In 2027, Garfield Heights will have a drop-off for household hazardous waste on May 3-14 and September 6-17 at the Garfield Heights Service Garage. Hours are Monday-Friday 7:30 AM-3:00 PM. No latex paint.” Official source (https://cuyahogarecycles.org/recycle-in/parma/household_hazardous_waste/, fetched 2027-01-01): “pesticides, pool chemicals, hand sanitizer, and household cleaners.”"
      },
      "quantity_limits": {
       "answer": "yes",
@@ -18007,12 +18135,12 @@
    {
     "name": "Middleburg Heights Service Department (computers, tires & HHW)",
     "address": "7375 Engle Road, Middleburg Heights, OH",
-    "hours": "Computer equipment and scrap tires: year-round, Wed & Fri 8am–3pm. HHW (2026): Sat Apr 25 9am–noon; Fri Aug 14 and Fri Oct 30 8am–3pm. All 2026 HHW dates have passed; the District has not posted 2027 dates yet",
+    "hours": "Computer equipment and scrap tires: year-round, Wed & Fri 8am–3pm. HHW (2027): Sat May 1, 9am–noon; Fri Aug 13 and Fri Oct 29, 8am–3pm",
     "accepts": "Year-round: computer equipment including cell phones (no TVs); scrap tires (automotive only, 20 in. or less, no rims); clean, dry, flattened cardboard. Seasonal: Household hazardous waste (oil-based paint, solvents, automotive fluids, aerosols, pesticides, pool chemicals, household cleaners). No latex paint",
     "fees": "HHW free (Cuyahoga County HHW program); fees for computers and tires not stated by source",
-    "notes": "City of Middleburg Heights Service Department. Shredding events in 2026 were June 6, Aug 15 and Nov 7 (all held). the District says most communities accept waste only from their own residents, so call the city before going. Cuyahoga County Solid Waste District HHW program (Ohio): free to all Cuyahoga County households; examples include oil- or solvent-based paint, solvents, automotive fluids, aerosols, pesticides, pool chemicals and household cleaners. The District's own facility is not open to the public.",
+    "notes": "City of Middleburg Heights Service Department. Shredding events in 2027: Apr 17, Jun 5 and Oct 16, 9am–noon. the District says most communities accept waste only from their own residents, so call the city before going. Cuyahoga County Solid Waste District HHW program (Ohio): free to all Cuyahoga County households; examples include oil- or solvent-based paint, solvents, automotive fluids, aerosols, pesticides, pool chemicals and household cleaners. The District's own facility is not open to the public.",
     "source": "https://cuyahogarecycles.org/recycle-in/middleburg-heights/",
-    "checked": "2026-11-27",
+    "checked": "2027-01-01",
     "slug": "middleburg-heights-service-department",
     "questions": {
      "residents_only": {
@@ -18579,6 +18707,70 @@
     "operator": "RET3 Job Corp. (nonprofit electronics recycler)",
     "source_notice": "",
     "questions_reviewed": "2026-11-30"
+   },
+   {
+    "name": "Berea Service Garage (computers, tires & HHW)",
+    "address": "400 Barrett Road, Berea, OH",
+    "hours": "Drop-off days in 2027: May 14–15 and Sep 17–18; call for hours",
+    "accepts": "Computer equipment and cell phones (no TVs); scrap automotive tires (20 in. or less, no tires on rims; two per household); fluorescent bulbs; household hazardous waste (no latex paint)",
+    "fees": "",
+    "notes": "City of Berea Service Department. No businesses; proof of residency is required. (440) 826-5853. Listed by the Cuyahoga County Solid Waste District.",
+    "source": "https://cuyahogarecycles.org/recycle-in/berea/",
+    "checked": "2027-01-01",
+    "slug": "berea-service-garage-computers-tires-hhw",
+    "questions": {
+     "residents_only": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "id_required": {
+      "answer": "yes",
+      "evidence": "Official source (https://cuyahogarecycles.org/recycle-in/berea, fetched 2027-01-01): “In 2027, Berea will have a drop-off for household hazardous waste on May 14-15 and September 17-18 at the Berea Service Garage. Call for hours. No businesses. Proof of residency is required. No latex paint. Service Garage: 400 Barrett Road, Berea”"
+     },
+     "appointment_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "fee_charged": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "tires": {
+      "answer": "yes",
+      "evidence": "Official source (https://cuyahogarecycles.org/recycle-in/berea, fetched 2027-01-01): “In 2027, Berea will have a drop-off for scrap tires on May 14-15 and September 17-18 at the Berea Service Garage. Call for hours. Accepts two tires per household; no businesses. Proof of residency is required. Automotive only (20\" or less) and no tires on rims. Service Garage: 400 Barrett Road, Berea”"
+     },
+     "paint": {
+      "answer": "yes",
+      "evidence": "Oil-based paint only; no latex paint — Official source (https://cuyahogarecycles.org/recycle-in/berea, fetched 2027-01-01): “In 2027, Berea will have a drop-off for household hazardous waste on May 14-15 and September 17-18 at the Berea Service Garage. Call for hours. No businesses. Proof of residency is required. No latex paint. Service Garage: 400 Barrett Road, Berea” Official source (https://cuyahogarecycles.org/recycle-in/berea/household_hazardous_waste/, fetched 2027-01-01): “oil or solvent-based paint, sealers, primers, or coatings”"
+     },
+     "e_waste": {
+      "answer": "yes",
+      "evidence": "Official source (https://cuyahogarecycles.org/recycle-in/berea, fetched 2027-01-01): “In 2027, Berea will have a drop-off for computer equipment on May 14-15 and September 17-18 at the Berea Service Garage. Call for hours. No businesses. Proof of residency is required. No TVs accepted. Service Garage: 400 Barrett Road, Berea”"
+     },
+     "batteries": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "motor_oil": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "household_chemicals": {
+      "answer": "yes",
+      "evidence": "Official source (https://cuyahogarecycles.org/recycle-in/berea, fetched 2027-01-01): “In 2027, Berea will have a drop-off for household hazardous waste on May 14-15 and September 17-18 at the Berea Service Garage. Call for hours. No businesses. Proof of residency is required. No latex paint. Service Garage: 400 Barrett Road, Berea”"
+     },
+     "quantity_limits": {
+      "answer": "yes",
+      "evidence": "Official source (https://cuyahogarecycles.org/recycle-in/berea, fetched 2027-01-01): “In 2027, Berea will have a drop-off for scrap tires on May 14-15 and September 17-18 at the Berea Service Garage. Call for hours. Accepts two tires per household; no businesses. Proof of residency is required. Automotive only (20\" or less) and no tires on rims. Service Garage: 400 Barrett Road, Berea”"
+     },
+     "businesses_accepted": {
+      "answer": "no",
+      "evidence": "Official source (https://cuyahogarecycles.org/recycle-in/berea, fetched 2027-01-01): “In 2027, Berea will have a drop-off for scrap tires on May 14-15 and September 17-18 at the Berea Service Garage. Call for hours. Accepts two tires per household; no businesses. Proof of residency is required. Automotive only (20\" or less) and no tires on rims. Service Garage: 400 Barrett Road, Berea”"
+     }
+    },
+    "operator": "City of Berea Service Department",
+    "source_notice": "",
+    "questions_reviewed": "2027-01-01"
    }
   ],
   "note": ""
@@ -19359,7 +19551,7 @@
    {
     "name": "Securis First Saturday Electronics Recycling (CVWMA)",
     "address": "8419 Glazebrook Ave, Henrico, VA",
-    "hours": "First Saturday of each month, 10am–2pm (the Dec 5, 2026 event has been held; Securis's published schedule covers 2026 only and lists no 2027 dates yet)",
+    "hours": "First Saturday of each month, 10am–2pm (CVWMA lists Jan 2, Feb 6 and Mar 6, 2027; the Dec 5, 2026 event has been held)",
     "accepts": "Electronics: computers, laptops, monitors and TVs (including CRTs), printers, cell phones and tablets, cables, game systems, stereos, networking gear, small household electronics, holiday lights. NOT accepted: alkaline batteries, light bulbs, mercury devices, items containing Freon, any liquids, chemicals, oils or powders",
     "fees": "Fees apply to some items (e.g. computers/laptops with hard drives $5, LCD TV $25, CRT TV $28–$35, LCD monitor $10); many items free. Credit or debit cards only (no cash or checks)",
     "notes": "Central Virginia Waste Management Authority (CVWMA) contractor Securis runs this monthly event; CVWMA says it is open to all residents of Central Virginia. Item list and fee table: https://securis.com/events/richmond-recycling-events/",
@@ -20443,6 +20635,70 @@
     "operator": "City of Richmond Department of Public Works and Clean City Commission",
     "source_notice": "",
     "questions_reviewed": "2026-12-05"
+   },
+   {
+    "name": "Parker Field Annex Recycling Drop-Off",
+    "address": "1710 Robin Hood Road, Richmond, VA",
+    "hours": "7am–dusk",
+    "accepts": "Cardboard, mixed paper, aluminum and steel cans, food and beverage cartons, glass bottles and jars, and plastic bottles, jugs and tubs (clean and free of food waste). Not accepted: plastic bags, plastic bagged recyclables, Styrofoam, food-contaminated items, sheets or balls of aluminum foil, shredded paper, hoses or cords",
+    "fees": "",
+    "notes": "CVWMA drop-off recycling container in the City of Richmond.",
+    "source": "https://cvwma.com/cvwma-locations/richmond/",
+    "checked": "2027-01-01",
+    "slug": "parker-field-annex-recycling-drop-off",
+    "questions": {
+     "residents_only": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "id_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "appointment_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "fee_charged": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "tires": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "paint": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "e_waste": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "batteries": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "motor_oil": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "household_chemicals": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "quantity_limits": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "businesses_accepted": {
+      "answer": "not stated by source",
+      "evidence": ""
+     }
+    },
+    "operator": "not stated by source",
+    "source_notice": "",
+    "questions_reviewed": "2027-01-01"
    }
   ],
   "note": ""
@@ -21158,6 +21414,70 @@
     "operator": "The Green Project (nonprofit)",
     "source_notice": "",
     "questions_reviewed": "2026-12-29"
+   },
+   {
+    "name": "Glass Half Full French Quarter Recycling Drop-Off (New Orleans Jazz Museum)",
+    "address": "400 Esplanade Ave, New Orleans, LA 70116",
+    "hours": "Tue 11am–2:30pm",
+    "accepts": "Glass; plastics #1 and #2; aluminum; cardboard/paper. All materials must be clean and dry",
+    "fees": "Free of charge for residents",
+    "notes": "Operated by Glass Half Full with the French Quarter Management District. Crush aluminum cans and break down cardboard boxes. Glass Half Full is listed for glass recycling in the City of New Orleans Local Recycling Options list (https://nola.gov/nola/media/311/Files/Local-Recycling-Options.pdf).",
+    "source": "https://glasshalffull.co/fq-recycling",
+    "checked": "2027-01-01",
+    "slug": "glass-half-full-french-quarter-recycling-drop-off-new-orleans-jazz-museum",
+    "questions": {
+     "residents_only": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "id_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "appointment_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "fee_charged": {
+      "answer": "no",
+      "evidence": "Official source (https://glasshalffull.co/glass-recycling, fetched 2027-01-01): “Glass Half Full is committed to providing accessible, transparent recycling services for our community, free of charge.” Official source (https://glasshalffull.co/glass-recycling, fetched 2027-01-01): “Our drop-offs are free of charge for residents”"
+     },
+     "tires": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "paint": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "e_waste": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "batteries": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "motor_oil": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "household_chemicals": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "quantity_limits": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "businesses_accepted": {
+      "answer": "not stated by source",
+      "evidence": ""
+     }
+    },
+    "operator": "Glass Half Full",
+    "source_notice": "",
+    "questions_reviewed": "2027-01-01"
    }
   ],
   "note": ""
@@ -22382,8 +22702,72 @@
     "operator": "T&N Computer Recycling (Hawaii DOH-listed collector)",
     "source_notice": "",
     "questions_reviewed": "2026-12-25"
+   },
+   {
+    "name": "Office Depot (e-waste drop-off, Dillingham Boulevard)",
+    "address": "1505 Dillingham Boulevard, Honolulu, HI 96817",
+    "hours": "call 808-845-5784",
+    "accepts": "E-waste: computers, monitors, laptops, tablets and e-readers, printers, televisions and other covered electronic devices and peripherals listed by the Hawaii Department of Health",
+    "fees": "",
+    "notes": "Listed by the Hawaii State Department of Health as a City & County of Honolulu (Oahu) e-waste collection location. Call first: 808-845-5784.",
+    "source": "https://health.hawaii.gov/ewaste/e-waste-collection-locations/",
+    "checked": "2027-01-01",
+    "slug": "office-depot-e-waste-drop-off-dillingham-boulevard",
+    "questions": {
+     "residents_only": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "id_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "appointment_required": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "fee_charged": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "tires": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "paint": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "e_waste": {
+      "answer": "yes",
+      "evidence": "Official source (https://health.hawaii.gov/ewaste/e-waste-collection-locations/, fetched 2027-01-01): “Recycling Options for Computers, Monitors, Laptops, Tablets/E-Readers, Printers, Television” Official source (https://health.hawaii.gov/ewaste/e-waste-collection-locations/, fetched 2027-01-01): “Office Depot 1505 Dillingham Boulevard Honolulu, 96817 Please call for information: 808-845-5784”"
+     },
+     "batteries": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "motor_oil": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "household_chemicals": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "quantity_limits": {
+      "answer": "not stated by source",
+      "evidence": ""
+     },
+     "businesses_accepted": {
+      "answer": "not stated by source",
+      "evidence": ""
+     }
+    },
+    "operator": "Office Depot (Hawaii DOH-listed collector)",
+    "source_notice": "",
+    "questions_reviewed": "2027-01-01"
    }
   ],
-  "note": "Household chemical HHW is appointment-only at city drop-off events (200-appointment cap). The final 2026 event was held Sat Nov 7; 2027 dates are TBD. Call (808) 768-3201 or email hhw@honolulu.gov. Source: https://www.honolulu.gov/env/ref/hhw-2/ (checked 2026-11-10)"
+  "note": "Household chemical HHW is appointment-only at city drop-off events (200-appointment cap). The final 2026 event was held Sat Nov 7; 2027 events: Jan 9 (registration closed as of Jan 1, 2027), Mar 13, May 1, Jul 10, Sep 4, Oct 2 and Nov 6. Call (808) 768-3201 or email hhw@honolulu.gov. Source: https://www.honolulu.gov/env/ref/hhw-2/ (checked 2027-01-01)"
  }
 ]

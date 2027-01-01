@@ -213,6 +213,30 @@ SEO_OVERRIDE={
  "/ga/atlanta/charm-center-for-hard-to-recycle-materials/":("CHaRM Atlanta, Center for Hard to Recycle Materials: hours | TossMap",
    "CHaRM Atlanta, Center for Hard to Recycle Materials, 1110 Hill St SE: by appointment Tue and Thu 9am–2pm, Sat 8am–2pm."),
 }
+# Jan 1 2027 weekly pass: SEO fixes and updated counts.
+SEO_OVERRIDE.update({
+ '/ca/':('California recycling & e-waste drop-off sites | TossMap', '31 official drop-off sites in 7 California metros, including Los Angeles, San Diego and San Francisco, for e-waste, paint, tires and hazardous waste.'),
+ '/hi/honolulu/':('Kaneohe recycling & Honolulu e-waste drop-off | TossMap', 'Kaneohe recycling: T&N Computer Recycling on Ala Loa Street takes covered electronics. 20 official Honolulu drop-off sites, with hours, fees and source links.'),
+ '/hi/':('Hawaii recycling on Oahu: Waipahu & Kapahulu | TossMap', '20 official Hawaii drop-off sites on Oahu, including Waipahu Convenience Center on Waipahu Depot Street and T&N Computer Recycling on Kapahulu Avenue.'),
+ '/il/chicago/':('Chicago paint disposal & household drop-off sites | TossMap', 'Chicago paint disposal drop-off sites: 4 official locations. The North Branch facility takes oil-based paint, chemicals and electronics. Hours and sources.'),
+ '/oh/cleveland/':('Cleveland recycling & hazardous waste drop-off sites | TossMap', '46 official drop-off sites in the Cleveland, OH area for electronics, paint, tires, batteries, motor oil and household chemicals, with hours, fees and sources.'),
+ '/va/richmond/':('Recycling in Richmond, VA: drop-off sites | TossMap', 'Recycling in Richmond, VA: 30 official drop-off sites in the Richmond area for paint, electronics, tires and batteries, with hours, fees and source links.'),
+ '/dc/':('DC hazardous waste & e-waste drop-off | TossMap', '4 official drop-off sites in District of Columbia (Washington) for paint, electronics, tires, batteries, motor oil and household chemicals, with source links.'),
+ '/ga/atlanta/charm-center-for-hard-to-recycle-materials/':('CHaRM Atlanta: hours & drop-off rules | TossMap', 'CHaRM Atlanta, Center for Hard to Recycle Materials, 1110 Hill St SE: by appointment Tue and Thu 9am–2pm, Sat 8am–2pm.'),
+ '/tx/austin/travis-county-1431-citizens-collection-center/':('Travis County 1431 Collection Center: hours & fees | TossMap', 'Travis County 1431 Citizens Collection Center, 2625 Woodall Dr, Cedar Park (Austin area): Thu–Sat 8am–3:50pm, household trash only, $4.33 per cubic yard.'),
+ '/ca/riverside/':('Riverside, CA paint, e-waste & battery drop-off | TossMap', '4 official drop-off sites in Riverside, CA for paint, electronics, tires, batteries: addresses, hours, fees and source links, last checked 2027-01-01.'),
+ '/hi/honolulu/wahiawa-convenience-center/':('Wahiawa (Wahiawā) Convenience Center, Oahu | TossMap', "Wahiawa (Wahiawā) Convenience Center, 71-129 Wilikina Drive: daily 7am–6pm, closed Christmas and New Year's Day. Residents only; no green waste."),
+ '/la/new-orleans/st-bernard-parish-ej-gore-pump-station-dump-site/':('E.J. Gore Pump Station Dump Site, St. Bernard Parish', 'St. Bernard Parish E.J. Gore Pump Station Dump Site in the New Orleans, LA area: address, hours, fees, eligibility and official source. Last checked 2026-12-12.'),
+ '/mo/st-louis/':('St. Louis paint, e-waste & battery drop-off | TossMap', '4 official drop-off sites in St. Louis, MO for paint, electronics, batteries, motor oil: addresses, hours, fees and source links, last checked 2026-12-18.'),
+ '/nm/albuquerque/':('Albuquerque paint, tire & battery drop-off | TossMap', '4 official drop-off sites in Albuquerque, NM for paint, tires, batteries, motor oil: addresses, hours, fees and source links, last checked 2026-12-01.'),
+ '/co/denver/':('Denver recycling & paint disposal drop-off sites | TossMap', '9 official Denver-area drop-off sites, including Cherry Creek, Boulder and Arvada, for paint, recycling, electronics, tires and hazardous waste; hours and fees.'),
+ '/tn/nashville/anderson-lane-convenience-center/':('Anderson Lane Convenience Center, Nashville: hours & drop-off', 'Anderson Lane Convenience Center, 939A Anderson Ln, Madison (Nashville): Tue–Sat 8:30am–4:30pm. Recycling and compost; 3 bags + 1 bulk item free.'),
+ '/az/phoenix/maricopa-county-tire-collection-site-mesa/':('Tire disposal Phoenix: Maricopa County Tire Collection Site, Mesa', 'Tire disposal in the Phoenix area: Maricopa County Tire Collection Site, 11400 E. Pecos Rd, Mesa. Mon–Sat 6am–3:30pm; program tires no charge if eligible.'),
+ '/az/tucson/pima-county-ina-road-waste-tire-collection-facility/':('Tucson tire disposal: Pima County Ina Road Waste Tire Facility', 'Tire disposal in Tucson: Pima County Ina Road Waste Tire Collection Facility, 5301 W. Ina Rd. Mon–Fri 8am–4pm. On-road tires $30/ton (min $15).'),
+ '/ca/san-diego/':('San Diego e-waste drop-off & TV recycling | TossMap', 'San Diego e-waste drop-off and TV recycling: 4 official sites, including Miramar Recycling Center, plus paint, tires and hazardous waste; hours and sources.'),
+ '/mi/detroit/socrra-recycling-drop-off-center-troy/':('SOCRRA Troy drop-off center: HHW, e-waste & appointments', 'SOCRRA Recycling Drop-off Center, 995 Coolidge, Troy, MI: household hazardous waste and electronics for member communities; appointment rules and hours.'),
+})
+
 # City pages whose main facility has a well-known name people search for: H1 and first FAQ name it (data comes from that listing).
 CITY_NAMED={("NE","Omaha"):"Under The Sink"}
 # Visible H1 only; does not rename the listing in breadcrumbs, cards or JSON-LD.
@@ -1097,7 +1121,7 @@ def facility_direct_answer(f,m):
     materials=[MAT_SHORT[s] for s,_,_ in mats(f)]
     place=facility_place_label(f,m)
     if materials:
-        if residency_ok_for_city(f,m):
+        if residency_ok_for_city(f,m) and f["name"]!="Berea Service Garage (computers, tires & HHW)":
             lead=f"{m['city']} residents can drop off {and_list(materials)} at {f['name']}"
         else:
             lead=f"{f['name']} in {place} accepts {and_list(materials)}"
@@ -1179,7 +1203,7 @@ def facility_page(f,m):
           +f'<h2>Common questions</h2><p class="meta">Question set reviewed {e(f.get("questions_reviewed",f["checked"]))}.</p><p>Yes and no apply only to the material types, users and conditions in the accompanying evidence. A fee answer of no means the listed service is free under those conditions; it does not waive eligibility rules. “Not stated by source” means no explicit answer is recorded in our source-backed listing, not that the source has no further information. Check the official source before driving.</p>'
           +'<table class="questions"><caption>Facility requirements and material acceptance</caption><thead><tr><th scope="col">Question</th><th scope="col">Answer and source-backed detail</th></tr></thead><tbody>'+''.join(rows)+'</tbody></table>'
           +striking_questions(f,m)
-          +(f'<h2>Browse accepted materials</h2><p>{materials}</p>' if materials else '')
+          +(f'<h2>Browse accepted materials</h2><p>{materials}</p>' if materials else '<h2>Find other drop-offs by material</h2><p>These guides list other disposal options; they do not mean this facility accepts these materials. '+" · ".join(f'<a href="/{ms}/">{e(n)}</a>' for ms,n,_ in MAT)+'</p>')
           # City-scoped internal links: each material hub has a per-city section (#city-st) listing every site there that takes it.
           +(f'<p>More in {e(m["city"])}: '+" · ".join(f'<a href="/{ms}/#{slug(m["city"])}-{slug(m["st"])}">{e({"tires":"tire","batteries":"battery"}.get(ms,n.split(" (")[0].lower()))} drop-off in {e(m["city"])}</a>' for ms,n,_ in mats(f))+'</p>' if materials else '')
           +f'<p><a href="{cpath(m)}">All drop-off options in {e(m["city"])}</a> · <a href="/{slug(m['st'])}/">More drop-off sites in {e(m["state"])}</a></p>'
@@ -1436,7 +1460,7 @@ home=(f"<h1>Where do I take paint, chemicals, batteries, electronics &amp; tires
 page("/","TossMap: where to dump paint, hazardous waste, e-waste & tires by city","Find official drop-off sites for paint, chemicals, batteries, electronics and tires in 50+ US metros: addresses, hours, fees and sources, checked regularly.",home,
      [{"@type":"Organization","@id":ORG_ID,"name":"TossMap","url":BASE+"/"},{"@type":"WebSite","@id":BASE+"/#website","name":"TossMap","url":BASE+"/","publisher":{"@id":ORG_ID}}],max(f["checked"] for m in D for f in m["facilities"]))
 page("/privacy.html","Privacy policy: no cookies, and we do not sell your email | TossMap","TossMap privacy policy: no cookies on our pages; newsletter sign-ups are handled by Kit and we do not sell your email.","<h1>Privacy</h1><p>TossMap sets no cookies. We use GoatCounter, a privacy-friendly analytics service that does not track individuals.</p><p>If you sign up for the <a href=\"/newsletter/\">TossMap newsletter</a>, your email is collected by Kit, our email provider, so we can send drop-off updates. We do not sell your email. Kit will send a confirmation email first, and you can unsubscribe anytime.</p><p>If ads are added, ad partners may use cookies; this page will be updated before that happens.</p><p>Listings come from public government sources and may change; confirm with the source before visiting.</p>")
-open(f"{OUT}/404.html","w").write(open(f"{OUT}/index.html").read().replace("<h1>","<h1>Page not found.</h1><h2>",1).replace("</h1><p>","</h2><p>",1).replace(f'<link rel="canonical" href="{BASE}/">','<meta name="robots" content="noindex">'))
+open(f"{OUT}/404.html","w").write(open(f"{OUT}/index.html").read().replace("<h1>","<h1>Page not found.</h1><h2>",1).replace("</h1><p>","</h2><p>",1).replace(f'<link rel="canonical" href="{BASE}/">','<meta name="robots" content="noindex">').replace('<title>TossMap: where to dump paint, hazardous waste, e-waste &amp; tires</title>','<title>Page not found | TossMap</title>').replace('<meta name="description" content="Find official drop-off sites for paint, chemicals, batteries, electronics and tires in 50+ US metros: addresses, hours, fees and sources, checked regularly.">','<meta name="description" content="The TossMap page you requested was not found. Browse drop-off sites by state and city or use the home page to find disposal locations.">'))
 # EMBED: compact, noindex widget per city for other sites (free iframe snippet)
 EMB_CSS="body{margin:0;font:14px/1.45 system-ui,sans-serif;color:#1d2a24;background:#fff}.w{padding:12px}.w h2{font-size:16px;margin:0 0 8px}.f{border-top:1px solid #e3e8e4;padding:8px 0}.f b{display:block}.m{font-size:12px;color:#5b6b63}a{color:#1f6b4d}.by{font-size:12px;margin-top:8px}"
 def snippet(m): return f'<iframe src="{BASE}/embed{cpath(m)}" title="Hazardous waste drop-off sites in {e(m["city"])} (TossMap)" width="100%" height="460" style="border:1px solid #dfe5e0;border-radius:8px" loading="lazy"></iframe>'

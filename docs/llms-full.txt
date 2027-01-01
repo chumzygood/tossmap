@@ -1,6 +1,6 @@
 # TossMap — full facility listings
 
-Every listing below is verified against an official government or facility-operator source and includes that source URL and a last-checked date. TossMap lists 343 drop-off sites across 54 US metro areas in 31 states. TossMap does not operate these facilities. Rules and hours can change; confirm with the official source before driving.
+Every listing below is verified against an official government or facility-operator source and includes that source URL and a last-checked date. TossMap lists 349 drop-off sites across 54 US metro areas in 31 states. TossMap does not operate these facilities. Rules and hours can change; confirm with the official source before driving.
 
 A shorter index is in https://tossmap.com/llms.txt.
 
@@ -32,7 +32,7 @@ Name: Mesa Household Hazardous Materials Facility (tires & e-waste)
 City/state: Phoenix, AZ
 Address: 2412 N. Center St., Bldg. 2, Mesa, AZ 85201
 Materials accepted: Appliances (limit 3 per day) and electronics: computers, monitors, flat-screen and tube TVs, printers, tablets, cell phones, stereos, DVD/VCR players, microwaves. Automotive products: car tires (no rims, limit 5 per day), motor oil, antifreeze, brake, power-steering and transmission fluid, gasoline, diesel, fuel additives, car batteries. Batteries (alkaline, automotive, marine, lithium-ion, rechargeable, cell phone and laptop); compressed gas and aerosols (propane, butane, helium, CO2); household cleaners; light bulbs; paint and craft supplies (latex and oil-based paint, stains, varnish, thinners, solvents, adhesives); pool and garden chemicals (fertilizer, weed killer, pest poison); cooking oil; fire extinguishers; fireworks; road flares; small arms ammunition; smoke detectors; thermometers and thermostats. Not accepted: commercial or industrial waste, construction waste (asbestos, carpet, railroad ties, treated wood), explosives and large ammunition, furniture and mattresses, medication, sharps and medical waste
-Hours: Wed–Sat 7am–2pm; closed Sun–Tue and City holidays (2026–27 closures still ahead: Christmas Eve, Christmas Day, New Year's Day 2027)
+Hours: Wed–Sat 7am–2pm; closed Sun–Tue and City holidays (listed closures: Christmas Eve and Christmas Day 2026, both past; New Year's Day 2027)
 Fees: No additional cost for Mesa residents (funded by the Green & Clean utility fee)
 Official source: https://www.mesaaz.gov/Utilities/Trash-Recycling/Resident-Programs/Household-Hazardous-Materials
 Last checked: 2026-12-07
@@ -247,6 +247,16 @@ Fees: not listed
 Official source: https://rcwaste.org/household-hazardous-waste
 Last checked: 2026-11-02
 TossMap page: https://tossmap.com/ca/riverside/palm-springs-hhw-facility/
+
+Name: Badlands Landfill (tires, Moreno Valley)
+City/state: Riverside, CA
+Address: 31125 Ironwood Avenue, Moreno Valley, CA 92555
+Materials accepted: Passenger/light duty tires from residential customers only (limit five per residential customer per day); routine refuse. No commercial tires, out-of-county tires, equipment tires or oversize tires. Landfills do not accept hazardous waste.
+Hours: Mon–Sat 6am–4:30pm; gates close promptly at closing time; closed on designated holidays
+Fees: $6.00 surcharge per tire; landfill gate fees may also apply
+Official source: https://rcwaste.rivco.gov/tires
+Last checked: 2027-01-01
+TossMap page: https://tossmap.com/ca/riverside/badlands-landfill-tires-moreno-valley/
 
 ### Sacramento, CA
 
@@ -1062,6 +1072,16 @@ Official source: https://health.hawaii.gov/ewaste/e-waste-collection-locations/
 Last checked: 2026-12-25
 TossMap page: https://tossmap.com/hi/honolulu/t-n-computer-recycling-ala-loa-street-kaneohe/
 
+Name: Office Depot (e-waste drop-off, Dillingham Boulevard)
+City/state: Honolulu, HI
+Address: 1505 Dillingham Boulevard, Honolulu, HI 96817
+Materials accepted: E-waste: computers, monitors, laptops, tablets and e-readers, printers, televisions and other covered electronic devices and peripherals listed by the Hawaii Department of Health
+Hours: call 808-845-5784
+Fees: not listed
+Official source: https://health.hawaii.gov/ewaste/e-waste-collection-locations/
+Last checked: 2027-01-01
+TossMap page: https://tossmap.com/hi/honolulu/office-depot-e-waste-drop-off-dillingham-boulevard/
+
 ## Illinois
 
 ### Chicago, IL
@@ -1095,6 +1115,16 @@ Fees: Free for all Illinois residents
 Official source: https://www.swalco.org/165/Household-Chemical-Waste-HCW
 Last checked: 2026-12-18
 TossMap page: https://tossmap.com/il/chicago/swalco-gurnee-household-chemical-waste-drop-off/
+
+Name: Cook County CHaRM Center (electronics, South Holland)
+City/state: Chicago, IL
+Address: 15800 State St., South Holland, IL 60473
+Materials accepted: Electronics, computers and televisions (including TVs); household paper and cardboard, plastic, metal and glass recycling; clothing and textiles; some toys; #6 polystyrene. Commercial and industrial waste is not accepted.
+Hours: Tue 8am–noon; Thu 1–5pm; 2nd & 4th Sat 9am–1pm; may close in inclement weather
+Fees: Free for Cook County residents
+Official source: https://www.cookcountyil.gov/CHaRMCenter
+Last checked: 2027-01-01
+TossMap page: https://tossmap.com/il/chicago/cook-county-charm-center-electronics-south-holland/
 
 ## Indiana
 
@@ -1298,6 +1328,16 @@ Official source: https://www.thegreenproject.org/paint-recycling
 Last checked: 2026-12-29
 TossMap page: https://tossmap.com/la/new-orleans/the-green-project-paint-recycling-drop-off/
 
+Name: Glass Half Full French Quarter Recycling Drop-Off (New Orleans Jazz Museum)
+City/state: New Orleans, LA
+Address: 400 Esplanade Ave, New Orleans, LA 70116
+Materials accepted: Glass; plastics #1 and #2; aluminum; cardboard/paper. All materials must be clean and dry
+Hours: Tue 11am–2:30pm
+Fees: Free of charge for residents
+Official source: https://glasshalffull.co/fq-recycling
+Last checked: 2027-01-01
+TossMap page: https://tossmap.com/la/new-orleans/glass-half-full-french-quarter-recycling-drop-off-new-orleans-jazz-museum/
+
 ## Maryland
 
 ### Baltimore, MD
@@ -1380,7 +1420,7 @@ Name: Zero Waste Day Drop-Off – Millennium Park
 City/state: Boston, MA
 Address: 315 Gardner St, West Roxbury, MA 02132
 Materials accepted: Hazardous chemicals (20 gal limit), oil-based paint, rechargeable/lithium batteries, electronics (computers, phones, TVs, printers), fluorescent bulbs/mercury items, car & bike tires (8 each), car batteries, propane tanks, fire extinguishers
-Hours: Event: Sat Nov 21, 2026, 8:30am–noon
+Hours: Event: Sat Jun 26, 2027, 8:30am–noon. Also at this address: Sat Aug 14, 2027, 8:30am–noon
 Fees: Free
 Official source: https://www.boston.gov/departments/public-works/zero-waste-day
 Last checked: 2026-11-26
@@ -1562,7 +1602,7 @@ Name: City of Olathe Household Hazardous Waste Facility
 City/state: Kansas City, MO
 Address: 1420 S Robinson Dr., Olathe, KS 66061
 Materials accepted: Aerosol cans, antifreeze and motor oil, household cleaners, cooking oil, diesel, gasoline and kerosene, fertilizers, fluorescent bulbs (non-PCB), latex and oil-based paints (up to 25 gallons), stains and varnish, thinners and solvents, pesticides, batteries (car, lithium, nickel-cadmium), propane tanks; electronic waste at appointments only, for Olathe residents only (photo ID required). Not accepted: tires, ammunition, explosives, smoke detectors, fire extinguishers, medical waste, Freon items, oxygen tanks
-Hours: By appointment only: Wed–Fri 10am–6pm; Sat 8am–2pm. Monthly no-appointment HHW drop-off event (next: Sat Dec 12, 2026, 8am–2pm; electronic waste not accepted at the event)
+Hours: By appointment only: Wed–Fri 10am–6pm; Sat 8am–2pm. Monthly no-appointment HHW drop-off event (the Dec 12, 2026 event has been held; check the City page for the next date; electronic waste not accepted at the event)
 Fees: No charge for Johnson County residents
 Official source: https://www.olatheks.gov/government/utilities/trash-recycling-yard-waste/household-hazardous-waste
 Last checked: 2026-12-06
@@ -2212,30 +2252,30 @@ Name: Bay Village Service Garage (HHW drop-off)
 City/state: Cleveland, OH
 Address: 31300 Naigle Road, Bay Village, OH
 Materials accepted: computer equipment including cell phones (no TVs); scrap tires (20 in. or less, no rims); household hazardous waste (oil-based paint, solvents, automotive fluids, aerosols, pesticides, pool chemicals, household cleaners); no latex paint, ammunition, medical waste, or smoke detectors.
-Hours: Seasonal: last Friday of each month, March–October, 7:30am–3pm; 2026 Saturday drop-offs Apr 25 and Sep 26, 8am–noon. No drop-off dates in January, February, November or December
+Hours: 2027 (checked 2027-01-01): last Friday of each month, March–October, 7:30am–3pm; additional drop-offs May 1 and Sep 25, 2027, 9am–noon. No drop-off dates in January, February, November or December
 Fees: Free (Cuyahoga County HHW program)
 Official source: https://cuyahogarecycles.org/recycle-in/bay-village/household_hazardous_waste/
-Last checked: 2026-11-26
+Last checked: 2027-01-01
 TossMap page: https://tossmap.com/oh/cleveland/bay-village-service-garage-hhw/
 
 Name: Euclid Service Garage (HHW drop-off)
 City/state: Cleveland, OH
 Address: 25200 Lakeland Boulevard, Euclid, OH
 Materials accepted: computer equipment including cell phones (no TVs); scrap tires (automotive only, 20 in. or less, no rims); household hazardous waste (oil-based paint, solvents, automotive fluids, aerosols, pesticides, pool chemicals, household cleaners); no latex paint.
-Hours: Seasonal (2026): Mar 8–13, Jun 7–12 and Sep 13–18, 8am–3pm. All 2026 windows have passed; the District has not posted 2027 dates yet
+Hours: Seasonal (2027): Mar 8–12, Jun 7–11 and Sep 13–17, 8am–3pm
 Fees: Free (Cuyahoga County HHW program)
 Official source: https://cuyahogarecycles.org/recycle-in/euclid/household_hazardous_waste/
-Last checked: 2026-11-26
+Last checked: 2027-01-01
 TossMap page: https://tossmap.com/oh/cleveland/euclid-service-garage-hhw/
 
 Name: North Olmsted Service Garage (HHW drop-off)
 City/state: Cleveland, OH
 Address: 5200 Dover Center Road, North Olmsted, OH
 Materials accepted: computer equipment including cell phones (no TVs); scrap tires (automotive only, 20 in. or less, no rims); household hazardous waste (oil-based paint, solvents, automotive fluids, aerosols, pesticides, pool chemicals, household cleaners); no latex paint.
-Hours: Seasonal (2026): Apr 20–25, Jul 20–25 and Oct 19–24; Mon–Fri 7am–3pm, Sat 9am–noon. All 2026 windows have passed; the District has not posted 2027 dates yet
+Hours: Seasonal (2027): Apr 19–24, Jul 19–24 and Oct 18–23; Mon–Fri 7am–3pm, Sat 9am–noon
 Fees: Free (Cuyahoga County HHW program)
 Official source: https://cuyahogarecycles.org/recycle-in/north-olmsted/household_hazardous_waste/
-Last checked: 2026-11-26
+Last checked: 2027-01-01
 TossMap page: https://tossmap.com/oh/cleveland/north-olmsted-service-garage-hhw/
 
 Name: Westlake Service Center (HHW drop-off)
@@ -2251,11 +2291,11 @@ TossMap page: https://tossmap.com/oh/cleveland/westlake-service-center-hhw/
 Name: Garfield Heights Service Garage (scrap tires & HHW drop-off)
 City/state: Cleveland, OH
 Address: 13600 McCracken Road, Garfield Heights, OH
-Materials accepted: Year-round: scrap tires (automotive only, 20 in. or less, no rims). Seasonal: Household hazardous waste (oil-based paint, solvents, automotive fluids, aerosols, pesticides, pool chemicals, household cleaners). No latex paint
-Hours: Scrap tires: year-round, Mon–Fri 7:30am–3pm. HHW (2026): May 4–8, May 11–15, Sep 8–11 and Sep 14–18, Mon–Fri 7:30am–3pm. All 2026 HHW windows have passed; the District has not posted 2027 dates yet
+Materials accepted: Seasonal (2027, Sep 20–Oct 8): scrap tires (automotive only, 20 in. or less, no rims). Seasonal: Household hazardous waste (oil-based paint, solvents, automotive fluids, aerosols, pesticides, pool chemicals, household cleaners). No latex paint
+Hours: Scrap tires (2027): Sep 20–Oct 8, Mon–Fri 7:30am–3pm. HHW (2027): May 3–14 and Sep 6–17, Mon–Fri 7:30am–3pm
 Fees: HHW free (Cuyahoga County HHW program); tire drop-off fee not stated by source
 Official source: https://cuyahogarecycles.org/recycle-in/garfield-heights/
-Last checked: 2026-11-26
+Last checked: 2027-01-01
 TossMap page: https://tossmap.com/oh/cleveland/garfield-heights-service-garage-tires-hhw/
 
 Name: Strongsville Service Garage & Transfer Station (computers, tires & HHW)
@@ -2292,10 +2332,10 @@ Name: Middleburg Heights Service Department (computers, tires & HHW)
 City/state: Cleveland, OH
 Address: 7375 Engle Road, Middleburg Heights, OH
 Materials accepted: Year-round: computer equipment including cell phones (no TVs); scrap tires (automotive only, 20 in. or less, no rims); clean, dry, flattened cardboard. Seasonal: Household hazardous waste (oil-based paint, solvents, automotive fluids, aerosols, pesticides, pool chemicals, household cleaners). No latex paint
-Hours: Computer equipment and scrap tires: year-round, Wed & Fri 8am–3pm. HHW (2026): Sat Apr 25 9am–noon; Fri Aug 14 and Fri Oct 30 8am–3pm. All 2026 HHW dates have passed; the District has not posted 2027 dates yet
+Hours: Computer equipment and scrap tires: year-round, Wed & Fri 8am–3pm. HHW (2027): Sat May 1, 9am–noon; Fri Aug 13 and Fri Oct 29, 8am–3pm
 Fees: HHW free (Cuyahoga County HHW program); fees for computers and tires not stated by source
 Official source: https://cuyahogarecycles.org/recycle-in/middleburg-heights/
-Last checked: 2026-11-27
+Last checked: 2027-01-01
 TossMap page: https://tossmap.com/oh/cleveland/middleburg-heights-service-department/
 
 Name: Medina County Recycling Center (specialty waste & HHW drop-off)
@@ -2378,6 +2418,16 @@ Official source: https://ret3.org/donate/
 Last checked: 2026-11-30
 TossMap page: https://tossmap.com/oh/cleveland/ret3-job-corp-electronics-drop-off/
 
+Name: Berea Service Garage (computers, tires & HHW)
+City/state: Cleveland, OH
+Address: 400 Barrett Road, Berea, OH
+Materials accepted: Computer equipment and cell phones (no TVs); scrap automotive tires (20 in. or less, no tires on rims; two per household); fluorescent bulbs; household hazardous waste (no latex paint)
+Hours: Drop-off days in 2027: May 14–15 and Sep 17–18; call for hours
+Fees: not listed
+Official source: https://cuyahogarecycles.org/recycle-in/berea/
+Last checked: 2027-01-01
+TossMap page: https://tossmap.com/oh/cleveland/berea-service-garage-computers-tires-hhw/
+
 ### Columbus, OH
 
 Name: SWACO Household Hazardous Waste Drop-Off
@@ -2393,7 +2443,7 @@ TossMap page: https://tossmap.com/oh/columbus/swaco-household-hazardous-waste-dr
 Name: SWACO Recycling Convenience Center
 City/state: Columbus, OH
 Address: 2566 Jackson Pike, Columbus, OH 43223
-Materials accepted: Tires (fee); car batteries; motor oil, oil filters and antifreeze; electronics: CRT and flat computer monitors, CRT and LCD TVs (fees), household electronics including cell phones, printers and VCRs, string lights; household batteries including alkaline and lithium-ion, and power batteries; paint: latex, oil-based and spray paint; fluorescent bulbs and CFLs; appliances (including Freon appliances); fats, oils and grease; food scraps; select yard waste; scrap metal; bicycles; Styrofoam; paper shredding; mattresses and box springs (until Nov 30, 2026); basic recycling (cardboard, paper, cartons, glass, cans, plastic bottles). Not accepted: soil or dirt, treated wood
+Materials accepted: Tires (fee); car batteries; motor oil, oil filters and antifreeze; electronics: CRT and flat computer monitors, CRT and LCD TVs (fees), household electronics including cell phones, printers and VCRs, string lights; household batteries including alkaline and lithium-ion, and power batteries; paint: latex, oil-based and spray paint; fluorescent bulbs and CFLs; appliances (including Freon appliances); fats, oils and grease; food scraps; select yard waste; scrap metal; bicycles; Styrofoam; paper shredding; mattresses and box springs (limited-time recycling, per SWACO on 2027-01-01; must be dry and free of bedbugs, mold, blood or excessive staining); basic recycling (cardboard, paper, cartons, glass, cans, plastic bottles). Not accepted: soil or dirt, treated wood
 Hours: Mon–Fri 9:30am–5pm; Sat 9am–4pm (see SWACO's 2026 holiday schedule for limited hours and closures)
 Fees: Fees for some items: tires $5.00 each; LCD TV $15.00; CRTs under 20 in. $25.00, under 35 in. $35.00, over 35 in. $45.00 (fees subject to change). Credit, debit or check only; 3% card processing fee
 Official source: https://www.swaco.org/disposal/facilities/recycling-convenience-center/
@@ -3298,7 +3348,7 @@ Name: Securis First Saturday Electronics Recycling (CVWMA)
 City/state: Richmond, VA
 Address: 8419 Glazebrook Ave, Henrico, VA
 Materials accepted: Electronics: computers, laptops, monitors and TVs (including CRTs), printers, cell phones and tablets, cables, game systems, stereos, networking gear, small household electronics, holiday lights. NOT accepted: alkaline batteries, light bulbs, mercury devices, items containing Freon, any liquids, chemicals, oils or powders
-Hours: First Saturday of each month, 10am–2pm (the Dec 5, 2026 event has been held; Securis's published schedule covers 2026 only and lists no 2027 dates yet)
+Hours: First Saturday of each month, 10am–2pm (CVWMA lists Jan 2, Feb 6 and Mar 6, 2027; the Dec 5, 2026 event has been held)
 Fees: Fees apply to some items (e.g. computers/laptops with hard drives $5, LCD TV $25, CRT TV $28–$35, LCD monitor $10); many items free. Credit or debit cards only (no cash or checks)
 Official source: https://cvwma.com/cvwma-locations/henrico-2/
 Last checked: 2026-12-18
@@ -3463,6 +3513,16 @@ Fees: Tree recycling and paper shredding free. Electronics: many items free; fee
 Official source: https://www.rva.gov/press-releases-and-announcements-public-works/news/bring-one-chipper-richmonds-annual-christmas
 Last checked: 2026-12-18
 TossMap page: https://tossmap.com/va/richmond/richmond-bring-one-for-the-chipper-e-cycling-event/
+
+Name: Parker Field Annex Recycling Drop-Off
+City/state: Richmond, VA
+Address: 1710 Robin Hood Road, Richmond, VA
+Materials accepted: Cardboard, mixed paper, aluminum and steel cans, food and beverage cartons, glass bottles and jars, and plastic bottles, jugs and tubs (clean and free of food waste). Not accepted: plastic bags, plastic bagged recyclables, Styrofoam, food-contaminated items, sheets or balls of aluminum foil, shredded paper, hoses or cords
+Hours: 7am–dusk
+Fees: not listed
+Official source: https://cvwma.com/cvwma-locations/richmond/
+Last checked: 2027-01-01
+TossMap page: https://tossmap.com/va/richmond/parker-field-annex-recycling-drop-off/
 
 ### Virginia Beach, VA
 
