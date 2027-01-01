@@ -74,7 +74,7 @@ SEO_OVERRIDE={
  "/oh/cleveland/":("Cleveland recycling & hazardous waste drop-off sites | TossMap",
    "45 official drop-off sites in the Cleveland, OH area for electronics, paint, tires, batteries, motor oil and household chemicals, with hours, fees and sources."),
  "/mi/detroit/":("Detroit dump, bulk, tire & hazardous waste drop-off | TossMap",
-   "6 official drop-off sites in the Detroit, MI metro — DPW bulk/tire yards, SOCRRA Troy, ERG Livonia and Washtenaw HHW Northville — with hours, rules and sources."),
+   "{detroit_sites} official drop-off sites in the Detroit, MI metro — DPW bulk/tire yards, SOCRRA Troy, ERG Livonia and Washtenaw HHW Northville — with hours, rules and sources."),
  "/mi/detroit/detroit-dpw-j-fons-yard/":("Detroit DPW J. Fons Yard: bulk & tire dump drop-off | TossMap",
    "Free bulk waste, yard waste and tire drop-off for Detroit residents at DPW J. Fons Yard, 6451 E. McNichols. Mon–Fri 8am–4pm, Sat 8am–12pm; ID required."),
  "/mi/detroit/detroit-dpw-southfield-yard/":("Detroit DPW Southfield Yard: free bulk & tire drop-off | TossMap",
@@ -82,7 +82,7 @@ SEO_OVERRIDE={
  "/mi/detroit/socrra-recycling-drop-off-center-troy/":("SOCRRA Troy drop-off center: HHW, e-waste & appointments",
    "SOCRRA Recycling Drop-off Center, 995 Coolidge, Troy, MI: household hazardous waste and electronics drop-off for member communities, appointment rules and hours."),
  "/tn/nashville/":("Nashville convenience centers & recycling drop-offs | TossMap",
-   "5 official Nashville-area convenience centers and recycling drop-offs (East, Ezell Pike, Omohundro, Anderson Lane, Grassland) for e-waste, oil, tires and HHW."),
+   "{nashville_sites} official Nashville-area convenience centers and recycling drop-offs for e-waste, oil, tires and HHW, with hours, fees and sources."),
  "/tn/nashville/east-convenience-center/":("Nashville East Convenience Center: hours, fees & drop-off",
    "East Convenience Center, 943A Doctor Richard G. Adams Dr, Nashville: hours, accepted recycling, electronics, paint, tires and HHW rules with official source."),
  "/tn/nashville/anderson-lane-convenience-center/":("Anderson Lane Convenience Center, Nashville: hours & drop-off",
@@ -100,9 +100,16 @@ SEO_OVERRIDE={
  # /batteries/ ranks ~1.8 for "household battery disposal" (4 impressions, 0 clicks); /paint/ shows for "old paint disposal near me";
  # /ga/atlanta/ shows for "recycle center atlanta ga" and similar (43 impressions, 0 clicks, position ~87).
  "/batteries/":("Household battery disposal & recycling near me | TossMap",
-   "Household battery disposal near you: 209 official drop-off sites in 54 US metros. See which battery types each site takes, plus hours and source links."),
- "/paint/":("Old paint disposal near me: 189 official drop-off sites | TossMap",
-   "Where to dispose of old paint near you: 189 official drop-off sites in 51 US metros. Some take only oil-based paint; each listing says what it accepts."),
+   "Household battery disposal near you: {batteries_sites} official drop-off sites in {batteries_metros} US metros. See which battery types each site takes, plus hours and source links."),
+ "/paint/":("Old paint disposal near me: {paint_sites} official drop-off sites | TossMap",
+   "Where to dispose of old paint near you: {paint_sites} official drop-off sites in {paint_metros} US metros. Some take only oil-based paint; each listing says what it accepts."),
+ # Dec 31 2026 intent pass (GSC Dec 3-30): /md/baltimore/ disclosed queries are recycling-center searches
+ # ("md recycling center", "baltimore county recycling center", "recycle center baltimore"); /ca/fresno/ disclosed
+ # queries are mostly antifreeze, coolant and automotive-fluid disposal. Counts are filled from facilities.json.
+ "/md/baltimore/":("Baltimore & Baltimore County recycling drop-off | TossMap",
+   "{baltimore_sites} official drop-off sites in Baltimore City and Baltimore County for recycling, paint, electronics, tires and motor oil, with hours, fees and residency rules."),
+ "/ca/fresno/":("Fresno antifreeze, paint & recycling drop-off | TossMap",
+   "{fresno_sites} drop-off sites in the Fresno and Clovis area for antifreeze, automotive fluids, paint, electronics and tires. Compare hours, limits, fees and sources."),
  "/ga/atlanta/":("Atlanta recycling & drop-off centers for paint, e-waste & tires",
    "6 official drop-off sites in the Atlanta, GA area, including CHaRM, Sandy Springs and Roswell, for paint, electronics, tires and batteries, with hours and fees."),
  # Dec 25 2026 CTR pass: next highest-impression zero-click pages (Nov 26-Dec 24), skipping /batteries/, /paint/ and /ga/atlanta/.
@@ -114,13 +121,13 @@ SEO_OVERRIDE={
  "/co/denver/":("Denver recycling & paint disposal drop-off sites | TossMap",
    "9 official Denver-area drop-off sites, including Cherry Creek, Boulder and Arvada, for paint disposal, recycling, electronics, tires and hazardous waste, with hours and fees."),
  "/co/":("Colorado waste & recycling drop-off sites | TossMap",
-   "Colorado waste drop-off: 7 official sites in the Denver metro for paint, electronics, tires, batteries, motor oil and household chemicals, with source links."),
+   "Colorado waste drop-off: {colorado_sites} official sites in the Denver metro for paint, electronics, tires, batteries, motor oil and household chemicals, with source links."),
  "/hi/":("Hawaii recycling on Oahu: Waipahu & Kapahulu | TossMap",
    "19 official Hawaii drop-off sites on Oahu, including Waipahu Convenience Center on Waipahu Depot Street and T&N Computer Recycling on Kapahulu Avenue."),
  "/va/richmond/henrico-county-e-cycling-shredding-event-western-government-center/":("Henrico County paper shredding & e-cycling event | TossMap",
    "Henrico County E-Cycling & Paper Shredding Event, Western Government Center, 4301 E. Parham Road. Held Sat Dec 12, 2026, 10am-1pm, for county residents."),
  "/la/new-orleans/":("Where to dump e-waste, tires & batteries in New Orleans | TossMap",
-   "10 official drop-off sites in New Orleans, LA for electronics, tires, batteries, motor oil: addresses, hours, fees and source links, last checked 2026-12-18."),
+   "{new_orleans_sites} official drop-off sites in New Orleans, LA for electronics, tires, batteries, motor oil: addresses, hours, fees and source links, last checked 2026-12-18."),
  "/co/denver/veolia-colorado-hhw-recycling-center-henderson/":("Veolia Colorado HHW Recycling Center, Henderson: Denver CO",
    "Veolia Colorado Household Hazardous Waste Recycling Center in the Denver, CO area: hours, fees, accepted materials and official source. Checked 2026-12-18."),
  "/ca/fresno/cedar-avenue-recycling-transfer-station-carts/":("Cedar Avenue Recycling & Transfer Station (CARTS), Fresno CA",
@@ -210,6 +217,8 @@ SEO_OVERRIDE={
 CITY_NAMED={("NE","Omaha"):"Under The Sink"}
 # Visible H1 only; does not rename the listing in breadcrumbs, cards or JSON-LD.
 H1_OVERRIDE={
+ "/md/baltimore/":"Recycling centers and drop-off sites in Baltimore, MD",
+ "/ca/fresno/":"Where to drop off paint, antifreeze, tires and e-waste in Fresno, CA",
  "/or/portland/metro-south-hazardous-waste/":"Metro South Hazardous Waste drop-off (Oregon City, Portland metro)",
  "/fl/jacksonville/":"Jacksonville Household Hazardous Waste Facility: where to drop off paint, e-waste and chemicals",
  "/ca/san-jose/santa-clara-county-hhw-san-jose/":"Santa Clara County Household Hazardous Waste drop-off, San Jose",
@@ -221,13 +230,35 @@ H1_OVERRIDE={
 }
 # Optional sourced intro under the H1 (HTML). Used for spelling/disambiguation links only.
 PAGE_INTRO={
+ "/md/baltimore/":'<p>This page lists recycling and waste drop-off sites in Baltimore City and Baltimore County, including the Baltimore County sites in White Marsh, Cockeysville and Halethorpe.</p>',
+ "/ca/fresno/":'<h2>Where can I drop off antifreeze or automotive fluids near Fresno?</h2><p><a href="/ca/fresno/city-of-clovis-hhw-drop-off-center/">City of Clovis HHW Drop-Off Center</a> accepts antifreeze (up to 5 gallons) and is free for residential waste. <a href="/ca/fresno/environmental-compliance-center/">Environmental Compliance Center</a> in Fresno accepts automotive fluids and is free for residents. Confirm current rules with the official source before you go.</p>',
  "/hi/honolulu/wahiawa-convenience-center/":'<p>This City and County of Honolulu drop-off is also written as Wahiawa Convenience Center (without the macron over the last a).</p>',
  "/hi/honolulu/waimanalo-convenience-center/":'<p>Looking for the <a href="/hi/honolulu/wahiawa-convenience-center/">Wahiawa Convenience Center</a>? That is a separate City and County of Honolulu drop-off on Wilikina Drive, not this Waimānalo site.</p>',
 }
 def fix_mailto(path):
     return "mailto:toolshed@mail.grokbot.com?subject="+quote(f"TossMap fix: {path}", safe="")
+def _metro_n(st, city):
+    return sum(len(m["facilities"]) for m in D if m["st"]==st and m["city"]==city)
+def _state_n(st):
+    return sum(len(m["facilities"]) for m in D if m["st"]==st)
+def _mat_n(key):
+    fs=[(m,f) for m in D for f in m["facilities"] if f["questions"][key]["answer"]=="yes"]
+    return len(fs), len({id(m) for m,_ in fs})
+_ps,_pm=_mat_n("paint"); _bs,_bm=_mat_n("batteries")
+COUNT_TOKENS={
+ "paint_sites":_ps, "paint_metros":_pm, "batteries_sites":_bs, "batteries_metros":_bm,
+ "detroit_sites":_metro_n("MI","Detroit"), "nashville_sites":_metro_n("TN","Nashville"),
+ "new_orleans_sites":_metro_n("LA","New Orleans"), "colorado_sites":_state_n("CO"),
+ "baltimore_sites":_metro_n("MD","Baltimore"), "fresno_sites":_metro_n("CA","Fresno"),
+ "cleveland_sites":_metro_n("OH","Cleveland"),
+}
+def fill_counts(text):
+    """Replace {name_sites}/{name_metros} placeholders with counts computed from facilities.json."""
+    return re.sub(r"\{([a-z_]+_(?:sites|metros))\}", lambda mm: str(COUNT_TOKENS[mm.group(1)]), text)
 def page(path,title,desc,body,graph=(),checked=None):
     title,desc=SEO_OVERRIDE.get(path,(title,desc))
+    title,desc=fill_counts(title),fill_counts(desc)
+    body=fill_counts(body)
     urls.append((path,checked or STATIC_LASTMOD)); p=f"{OUT}{path}"+("index.html" if path.endswith("/") else "")
     os.makedirs(os.path.dirname(p),exist_ok=True)
     ld=ldscript({"@context":"https://schema.org","@graph":list(graph)}) if graph else ""
@@ -1300,7 +1331,7 @@ for (sn,st),ms in sorted(states.items()):
         named=CITY_NAMED.get((m["st"],m["city"]))
         if named and any(f["name"]==named for f in fs): h1=f'{named}: where to dump {and_list(hl) if hl else "household hazardous waste"} in {m["city"]}, {st}'
         h1=H1_OVERRIDE.get(cp,h1)
-        body=(vis+f'<h1>{e(h1)}</h1>'+city_direct_answer(m, have)+freshness_html(fs)+note+city_striking_links(m)+ans_html
+        body=(vis+f'<h1>{e(h1)}</h1>'+city_direct_answer(m, have)+PAGE_INTRO.get(cp,"")+freshness_html(fs)+note+city_striking_links(m)+ans_html
               +"".join(fac(f,m) for f in fs)+("<p>No permanent drop-off site listed yet. See the note above for event-based or alternate official options, and check back after the next source review.</p>" if not fs else "")
               +most_searched_block(m)
               +metro_guide(m)
@@ -1357,9 +1388,9 @@ for (sn,st),ms in sorted(states.items()):
           '<section class="card" id="other-metros"><h2>Popular drop-off guides in other metros</h2>'
           '<p>Looking for verified drop-off hours, residency rules and fees in other major metros? These guides cover municipal convenience centers, bulk/tire yards and county HHW sites:</p>'
           '<ul>'
-          '<li><a href="/oh/cleveland/">Cleveland, OH recycling &amp; hazardous waste drop-off guide</a> — 45 sites, including <a href="/oh/cleveland/shaker-heights-public-works/">Shaker Heights Public Works</a> and <a href="/oh/cleveland/ret3-job-corp-electronics-drop-off/">RET3 Job Corp. electronics drop-off</a>.</li>'
-          '<li><a href="/mi/detroit/">Detroit, MI dump, bulk, tire &amp; HHW drop-off guide</a> — 6 sites, including <a href="/mi/detroit/detroit-dpw-j-fons-yard/">Detroit DPW J. Fons Yard</a>, <a href="/mi/detroit/detroit-dpw-southfield-yard/">Detroit DPW Southfield Yard</a> and <a href="/mi/detroit/socrra-recycling-drop-off-center-troy/">SOCRRA Troy drop-off center</a>.</li>'
-          '<li><a href="/tn/nashville/">Nashville, TN convenience centers &amp; recycling drop-off guide</a> — 5 sites, including <a href="/tn/nashville/east-convenience-center/">East Convenience Center</a> and <a href="/tn/nashville/anderson-lane-convenience-center/">Anderson Lane Convenience Center</a>.</li>'
+          '<li><a href="/oh/cleveland/">Cleveland, OH recycling &amp; hazardous waste drop-off guide</a> — {cleveland_sites} sites, including <a href="/oh/cleveland/shaker-heights-public-works/">Shaker Heights Public Works</a> and <a href="/oh/cleveland/ret3-job-corp-electronics-drop-off/">RET3 Job Corp. electronics drop-off</a>.</li>'
+          '<li><a href="/mi/detroit/">Detroit, MI dump, bulk, tire &amp; HHW drop-off guide</a> — {detroit_sites} sites, including <a href="/mi/detroit/detroit-dpw-j-fons-yard/">Detroit DPW J. Fons Yard</a>, <a href="/mi/detroit/detroit-dpw-southfield-yard/">Detroit DPW Southfield Yard</a> and <a href="/mi/detroit/socrra-recycling-drop-off-center-troy/">SOCRRA Troy drop-off center</a>.</li>'
+          '<li><a href="/tn/nashville/">Nashville, TN convenience centers &amp; recycling drop-off guide</a> — {nashville_sites} sites, including <a href="/tn/nashville/east-convenience-center/">East Convenience Center</a> and <a href="/tn/nashville/anderson-lane-convenience-center/">Anderson Lane Convenience Center</a>.</li>'
           '</ul></section>'
           if sp in ("/va/","/ca/") else ""
          ),

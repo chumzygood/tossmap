@@ -459,5 +459,11 @@ class FacilityTests(unittest.TestCase):
         html=Path('docs/data/license/index.html').read_text()
         self.assertNotIn('0x80B72C', html)
 
+    def test_displayed_counts_match_facilities_json(self):
+        # Dec 31 2026: every count shown on the built site must equal data/facilities.json.
+        import subprocess, sys
+        r=subprocess.run([sys.executable, str(Path(__file__).with_name('check_counts.py'))], capture_output=True, text=True)
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+
 
 if __name__=='__main__': unittest.main(verbosity=2)
